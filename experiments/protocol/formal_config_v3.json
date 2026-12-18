@@ -1,0 +1,133 @@
+{
+  "created_UTC": "2026-10-27T00:58:03.345477+00:00",
+  "pilot_selection": "cc285ba81c10f787dfc369fc564c18297c2a9ed353134f4654fd617f9eb21a91",
+  "C0": "b6c41cf09659536bc32d074f26524963c5b170da14f9be763be88ba3c42719d6",
+  "data": "63d5558ae47b0470677a47c814ca54c7cb5130cf070e2328697563752c17b6ee",
+  "final_protocol": "c5243f996b34c4ab261122454e1800212999f1816af7c801811175bd617d666a",
+  "methods": [
+    "continued_baseline",
+    "frozen_video_baseline",
+    "svam_cosmos",
+    "svam_structure_control",
+    "robustwam_cosmos",
+    "agra_cosmos",
+    "robustwam_query_control"
+  ],
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "action_updates_each": 5000,
+  "fixed_checkpoint_steps": {
+    "continued_baseline": 5000,
+    "frozen_video_baseline": 5000,
+    "svam_cosmos": 5000,
+    "svam_structure_control": 5000,
+    "robustwam_cosmos": 5000,
+    "agra_cosmos": 5000,
+    "robustwam_query_control": 5000
+  },
+  "checkpoint_rule": "stage chosen in seed0 exposed development, now fixed across all formal seeds; all train to5000 and retain all stages",
+  "optimizer": "unchanged AdamW1e-5,rank8 Q/V action/video LoRA, original per-method freezing",
+  "alignment_weight": 0.1,
+  "video_FM_weight": 1.0,
+  "S_VAM_distillation": {
+    "updates": 8000,
+    "initialization_seed": "100+training_seed, matched to untrained decoder control",
+    "targets": "same fixed300 C0 self-generated train cases;30 episode-disjoint validation clips",
+    "selection": "lowest held-out semantic+geometry future MSE through8000; no simulator outcomes"
+  },
+  "training_GPU": "H100 only for formal cohort",
+  "reuse_seed0_H100_pilots": [
+    "continued_baseline",
+    "robustwam_cosmos",
+    "agra_cosmos",
+    "robustwam_query_control"
+  ],
+  "rerun_seed0_on_H100": [
+    "frozen_video_baseline",
+    "svam_cosmos",
+    "svam_structure_control"
+  ],
+  "hardware_reason": "these pilot paths used H200 or mixed GPUs; rerun to standardize formal training hardware",
+  "source_sha256": {
+    "common.py": "2b6a1b37688d6ce8c66f2fff9299ecd85f811f4e5e88e9df1635f68ffa62c232",
+    "runtime.py": "7146242bd9e8e6efde04935f3b5551cc47abc5225c4ba4608073d6693e8211ab",
+    "data.py": "559178f734ea787711223eb18604257519f77018b7e9fc173ab203d1023d2d19",
+    "methods.py": "30091cd4d94fbda05f02b9c90082acd76fa89f4872ef15ffd56395fe2df170d3",
+    "teachers.py": "13c81e88d6a5aba62fd35e0c8e65989c4a52ec33e953cf70f5620b98d5b0fbbe",
+    "checkpoint.py": "89d867e0f5c1f9ebe843df99e758b23deca7fca757ae3cf466ca596c3bed8974",
+    "engine.py": "c7647cb08eca30df5aef6647008ff09e8ac7bd70506e453fa0ecb3ad4b2ee53a",
+    "train.py": "330ec5b3933fd1bfdb214886be85f0bdfbbaf2bb1d3622ce53a035f1d95b44aa",
+    "svam_factory.py": "16036190541fd4216f0033ba708d17aad1bb1de64d58662477e35fef224994fb",
+    "svam_entry.py": "1e91d2766130b90fbd3a63ce376a24ced20def09850f2b26dd1547c679cba376",
+    "formal_train.py": "4563fc69426b88b1836be98bacb7e3c289364e791e3d58ef151f758189407373",
+    "formal_svam_train.py": "d5c926c1a7cef927135126d4a6e974f9811f5833908ed0946e9ed3f7d0e66f0f",
+    "formal_distill.py": "c60da9c4c79cbace0c1d7809c7f029e48e322c9a525deaa552293bf10d242b1d",
+    "formal_train.sbatch": "aeaa9cab87f9acfd9692c4fc760b1cb9491014f5917f0697d15f29bd6ed15123",
+    "formal_plan.py": "685bb4289337ace8325d6e5596629e7032969406054723b82a87377e0a3070d4"
+  },
+  "all_negative_pilots_retained": true,
+  "positive_development_gain_not_required_for_inclusion": true,
+  "teacher_limitations": {
+    "query_future_cosine": 0.6929325759410858,
+    "repeat_current_future_cosine": 0.9077958724868129,
+    "query_unit_feature_MSE": 0.0007996547747482086,
+    "repeat_current_unit_feature_MSE": 0.000240114933622978,
+    "query_vs_current_cosine": 0.6898156790666177,
+    "query_temporal_delta_cosine": 0.25796812930157487,
+    "predicted_temporal_delta_mean_square": 0.0008077716994309194,
+    "true_temporal_delta_mean_square": 0.000240114933622978,
+    "predicted_external_wrist_cosine": 0.9747668101753987,
+    "teacher_external_wrist_cosine": 0.31338761788858494,
+    "query_shuffled_time_target_cosine": 0.6928656097029297
+  },
+  "LR_calibration": {
+    "scope": "four training windows and20 fixed old validation windows; two matched frozen-C0 calibration arms; not closed-loop success or a replacement main pilot",
+    "only_changed_factor": "LR of learnable queries and prediction head,1e-5 vs1e-4",
+    "objective": "same native action FM plus0.1 teacher cosine, base action/video weights frozen identically in both diagnostic arms",
+    "hidden_cache": "24 transient frozen-C0 one-layer feature tensors only, no dataset hidden cache",
+    "deployed_summaries": {
+      "1e-05": {
+        "train": {
+          "action_loss": 0.020299292635172606,
+          "query_future_cosine": 0.7350671291351318,
+          "repeat_current_future_cosine": 0.9282028824090958,
+          "predicted_external_wrist_cosine": 0.9861622303724289,
+          "teacher_external_wrist_cosine": 0.2975964844226837
+        },
+        "validation": {
+          "action_loss": 0.04399667822290212,
+          "query_future_cosine": 0.49325342327356336,
+          "repeat_current_future_cosine": 0.9131200820207596,
+          "predicted_external_wrist_cosine": 0.9625161349773407,
+          "teacher_external_wrist_cosine": 0.34481346160173415
+        }
+      },
+      "0.0001": {
+        "train": {
+          "action_loss": 0.018406613497063518,
+          "query_future_cosine": 0.7035743594169617,
+          "repeat_current_future_cosine": 0.9282028824090958,
+          "predicted_external_wrist_cosine": 0.9876648038625717,
+          "teacher_external_wrist_cosine": 0.2975964844226837
+        },
+        "validation": {
+          "action_loss": 0.04314143497031182,
+          "query_future_cosine": 0.44388706237077713,
+          "repeat_current_future_cosine": 0.9131200820207596,
+          "predicted_external_wrist_cosine": 0.9587517321109772,
+          "teacher_external_wrist_cosine": 0.34481346160173415
+        }
+      }
+    }
+  },
+  "LR_decision": "higher new-module LR improves four-window noisy-action fit but worsens heldout/deployed teacher prediction; retain original1e-5, do not infer OOD gains from overfit",
+  "final_results_used": false,
+  "formal_evaluation_cases": 149,
+  "clean_new_initializations": 50,
+  "clean_exposed_paired_references": 10,
+  "Plus_unused_variants": 89,
+  "identity_sha256": "4763e4a52de55eef71cb906825953c8a7a4f3fd26753cb617141cdc07018afb9"
+}
