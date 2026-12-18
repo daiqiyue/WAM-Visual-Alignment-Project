@@ -1,0 +1,93 @@
+{
+  "utc": "2026-11-20T20:03:03.873625+00:00",
+  "paired_windows_same_clean_only": true,
+  "results": {
+    "fixed_dense": {
+      "train": {
+        "retained": 48,
+        "gained": 19,
+        "lost": 2,
+        "gain_tasks": {
+          "0": 5,
+          "1": 7,
+          "6": 2,
+          "8": 5
+        },
+        "lost_tasks": {
+          "0": 1,
+          "8": 1
+        },
+        "median_common_settled_pixel_change": 3.3900957668606297
+      },
+      "validation": {
+        "retained": 9,
+        "gained": 6,
+        "lost": 0,
+        "gain_tasks": {
+          "0": 2,
+          "1": 1,
+          "8": 3
+        },
+        "lost_tasks": {},
+        "median_common_settled_pixel_change": 3.4132059105963903
+      },
+      "train_task_median_reference_on_available_validation": {
+        "cases": 15,
+        "pixel_error": 10.169491112334596
+      }
+    },
+    "pose_selected_dense": {
+      "train": {
+        "retained": 35,
+        "gained": 21,
+        "lost": 15,
+        "gain_tasks": {
+          "0": 5,
+          "1": 10,
+          "2": 1,
+          "6": 4,
+          "8": 1
+        },
+        "lost_tasks": {
+          "0": 7,
+          "6": 4,
+          "8": 4
+        },
+        "median_common_settled_pixel_change": 6.89700847084739
+      },
+      "validation": {
+        "retained": 7,
+        "gained": 8,
+        "lost": 2,
+        "gain_tasks": {
+          "0": 4,
+          "1": 2,
+          "8": 2
+        },
+        "lost_tasks": {
+          "0": 1,
+          "8": 1
+        },
+        "median_common_settled_pixel_change": 8.567742286067602
+      },
+      "train_task_median_reference_on_available_validation": {
+        "cases": 13,
+        "pixel_error": 11.081224480044504
+      }
+    },
+    "sparse": {
+      "train_task_median_reference_on_available_validation": {
+        "cases": 9,
+        "pixel_error": 11.736395535891344
+      }
+    }
+  },
+  "common_all_three_validation_windows": 7,
+  "note": "No ground truth landing error for new tracks. Endpoint changes compare noisy estimates of the same recorded windows. Each method baseline uses its own eligible data subset.",
+  "source_sha256": {
+    "alignment/v161_clean_placement_tracks/CPU_7201046/train.json": "776233d085be4002855a1e7f372294d8d05cb79706936df42f958622e8567427",
+    "alignment/v162_transport_geometry/CPU_7201190/train.json": "eb601d5db6d5fae3dec5772902d40debe3d662c80ebf09f011b821d7338f3cc0",
+    "alignment/v161_clean_placement_tracks/CPU_7201046/validation.json": "795f76596336ce7dc2a6b47fe41c041b64471d3356f6b15e6bf7410f9284456a",
+    "alignment/v162_transport_geometry/CPU_7201190/validation.json": "b09fbc415c82c6c9f19419a1b5163883f8d24bd4628225b728e0e9bc5ba4c8ae"
+  }
+}

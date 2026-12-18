@@ -1,0 +1,123 @@
+{
+  "updated_utc": "2026-11-18T13:21:28.265087+00:00",
+  "status": "running_native20k_comparison_first5000_GPU_CPU_verified",
+  "project_objective_achieved": false,
+  "last_goal_turn_classification": "progress: completed actual4k reduction and submitted fixed trainability diagnostic; currentturn actualall5000 GPU/CPU, smoke16 and case integrity evidence completed",
+  "current_report": "alignment/v72_native_anchor/round_5000_review.md",
+  "main_science_plan": "alignment/v72_native_anchor/main_execution_plan.json",
+  "main_plan_sha256": "aadc880e1d00660eeaed55fdbc02e0c860fd94f92510fd95e98a2d8fc49c9fad",
+  "per_arm_total_update_budget": 20000,
+  "latest_all_arms_CPU_verified_step": 5000,
+  "matched_validation": {
+    "none": {
+      "updates": 5000,
+      "action_FM": 0.004295461349358166,
+      "auxiliary_loss": 0.0,
+      "auxiliary_change_pct": null,
+      "checkpoint_sha256": "b1a6eb53d262cdb258775f3e7f4cba0d4c55c1891e4897c941c829ea96bdcdea",
+      "GPU_job": 7157287,
+      "GPU_seconds_this_segment": 3767,
+      "train_episodes": 308,
+      "train_windows": 4877,
+      "CPU_verified": true
+    },
+    "current": {
+      "updates": 5000,
+      "action_FM": 0.004288035179394081,
+      "auxiliary_loss": 0.591144861050055,
+      "auxiliary_change_pct": -0.05656446385596814,
+      "checkpoint_sha256": "f82ea01bbdbeea4081bfdaf8611e9ac347cbad0df85e4dd7d0fa75d75cf8e248",
+      "GPU_job": 7157236,
+      "GPU_seconds_this_segment": 4494,
+      "train_episodes": 308,
+      "train_windows": 4877,
+      "CPU_verified": true
+    },
+    "future": {
+      "updates": 5000,
+      "action_FM": 0.004287478647852303,
+      "auxiliary_loss": 0.4949634465533243,
+      "auxiliary_change_pct": -0.06417898781477804,
+      "checkpoint_sha256": "e04f704115d698cee49a2dbac2db9dbb83079fea1e9e9ac7ccc0f8645cdb26bd",
+      "GPU_job": 7157180,
+      "GPU_seconds_this_segment": 4640,
+      "train_episodes": 308,
+      "train_windows": 4877,
+      "CPU_verified": true
+    }
+  },
+  "next_stage_target": 7500,
+  "main_live_GPU_jobs": {
+    "none": 7158013,
+    "current": 7158014,
+    "future": 7158017
+  },
+  "main_GPU_hours_completed_through5000": 7.408333333333333,
+  "coordinator_CPU_job": 7156263,
+  "resource_monitor_CPU_job": 7157073,
+  "fit_probe": {
+    "directory": "alignment/v76_bridge_fit_h200",
+    "GPU_job": 7158094,
+    "CPU_job": 7158095,
+    "status_observation": {
+      "status": "running",
+      "condition": "bridge1e5",
+      "updates": 512,
+      "GPU_job": "7158094"
+    },
+    "smoke16_completed": true,
+    "smoke_proof": "/path/to/shared/assets/cosmos_visual_alignment/v76_bridge_fit_h200/attempt0/smoke_completed.json",
+    "old_L40S_GPU": 7157872,
+    "old_L40S_GPU_seconds": 0,
+    "science_unchanged_resource_migration": true,
+    "not_automatic_full_training": true
+  },
+  "evaluation": {
+    "new_scored_rollouts": 0,
+    "new_clean_success": null,
+    "new_OOD_success": null,
+    "planned_development_cases_per_model": 140,
+    "planned_development_total": 420,
+    "gate": "All3actual20kCPUproofs then actualH100/8462Y+deployment tests",
+    "case_manifest": "alignment/v73_native_evaluation/case_manifest.json",
+    "role": "Previously exposed Long/LIBERO10 development subset, never unseenfinal or fullPlus"
+  },
+  "initialization_confirmation_cases": {
+    "manifest": "alignment/v77_confirmation_case_lock/case_manifest.json",
+    "manifest_sha256": "a35f79c8f6423607ea5951245facd6fdbb1363412318b2d884d6b021db980e5a",
+    "CPU_integrity_verified": true,
+    "rows": [
+      40,
+      41,
+      42
+    ],
+    "cases_per_checkpoint": 210,
+    "executed_rollouts": 0,
+    "execution_admitted": false,
+    "scope": "Known perturbations,newstoredinitializations;not a substitute for unexposed-variant final"
+  },
+  "data": {
+    "posttraining": "cleanLIBERO10 only; no Plus augmentation/images/operators",
+    "training_episodes": 308,
+    "validation_episodes": 71,
+    "validation_windows": 142,
+    "C0_prior": "releasedC0 sawlibero_all"
+  },
+  "storage": {
+    "shared_root": "/path/to/shared",
+    "cap_bytes": 400000000000,
+    "last_measurement": {
+      "utc": "2026-11-18T12:58:29.331966+00:00",
+      "used_bytes": 383989084672,
+      "anticipated_bytes": 20000000,
+      "cap_bytes": 400000000000,
+      "passed": true,
+      "implementation": "safe_storage atomic-rename retry"
+    },
+    "preserve_old_results": true
+  },
+  "loss_plot": "/path/to/shared/assets/cosmos_visual_alignment/v73_native_evaluation/progress/20261118T125732464722Z/main_losses.png",
+  "alignment_plot": "/path/to/shared/assets/cosmos_visual_alignment/v73_native_evaluation/progress/20261118T125732464722Z/alignment_losses.png",
+  "historical_root_documents": "alignment/documentation_history/root_before5000_20261118T132128Z",
+  "next_action": "Finish prelocked bridge512fitdiagnostic and fixednative20kcomparison; evaluate420developmentonlyafteractualgates. No failed32extension,noautomatic50k."
+}

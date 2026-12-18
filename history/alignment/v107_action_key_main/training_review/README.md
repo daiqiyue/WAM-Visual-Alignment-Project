@@ -1,0 +1,7 @@
+# Actual training observation and execution review
+
+CPU7178701 completed the real learning snapshot, fullSharedcapacity scan and overlap scalar/gradient-norm comparison. Results are read-only and never select checkpoints. All raw CSV and PNG/PDF assets live under the Shared main learning_snapshots directory, linked from ../learning_progress.md. Current-handle startup proof is ../actual_valid_execution_startup.json; the earlier ../actual_main_startup_all3.json is historical.
+
+Independent CPU7178819 is genuinely submitted after the strict three-model main proof7176964. It will inspect the actual completed15000masked-diagnostic exemption, all other prelocked positive-gradient diagnostics, exact execution-source metadata, full retained step sequence and preserved prior logs. That check has not run. Capacity7178047 now waits7176964and7178819; the previously completed7-contract CPU7177834 is retained in sacct and its proof file. Adding its expired livejobid to a new dependency was rejected; the original pending chain was unchanged, and the successful amendment uses live prerequisites plus the preserved completed-contract proof. Error and recovery are in submission_journal.jsonl. No duplicate jobs or newGPUbudget.
+
+This is native784 key alignment, not failed32 continuation or a fullscratch action-head experiment. Clean308train/71validation episodes; noPlus images, operators or augmentation in training. Oldresults preserved. New control success remains unmeasured.

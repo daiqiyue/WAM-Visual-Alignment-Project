@@ -1,0 +1,426 @@
+{
+  "status": "frozen_remaining_common_failure_selection_before_new_frame_decoding",
+  "created_UTC": "2026-11-09T08:07:02.669190+00:00",
+  "source_overlap_sha256": "681023d079030a42ae5eb93d9024e7454d292a73306fe8bfc02069256fd09b44",
+  "prior_review_plan_sha256": "5c8932a67ae43488905c19a0a2f80360886c38f6bbbb0acd447017b24da4a58b",
+  "selection": "Every all12-model common OOD failure absent from v14 fixed review, plus same-task clean reference; no video-content selection",
+  "model": "completed v14 native_photometric seed0 fixed2000; strongest native-domain baseline selected from already exposed results",
+  "selected": [
+    {
+      "case": {
+        "case_id": "plus_case014",
+        "suite": "plus",
+        "task_index": 4,
+        "spec": {
+          "id": 1698,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_39",
+          "category": "Sensor Noise",
+          "difficulty_level": 4,
+          "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+          "suite_index": 1697,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Sensor Noise"
+      },
+      "clean_case": {
+        "case_id": "clean_case004",
+        "suite": "clean",
+        "task_index": 4,
+        "spec": {
+          "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+          "policy_seed": 7,
+          "init_state_id": 0
+        },
+        "category": "Clean"
+      },
+      "videos": [
+        {
+          "role": "Clean reference",
+          "case_id": "clean_case004",
+          "success": true,
+          "steps": 226,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case004/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case004/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case004/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case004/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "b3860076f8e75cd46003b033bb17e05773090e5e597be10cd8e77d941c179b2b",
+            "metadata.json": "07ae1c5c1654294c7f93462499e820a98969ad0ffd8412780e03912143309433",
+            "first_input.json": "67001d7eec504bd1f66514fb607b1738633c774ca90b850c64d10f314f9b1e72",
+            "initial_sim_state.npy": "e463673b04b343674409bb535469bf55000e1fd48eea8d6a4d0de6eb0e25f2a5"
+          }
+        },
+        {
+          "role": "OOD common failure",
+          "case_id": "plus_case014",
+          "success": false,
+          "steps": 520,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case014/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case014/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case014/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case014/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "a60e85f275762dc28291bd78f58ececa125d4e0a85c57b7d929cbdc562b25b39",
+            "metadata.json": "59d0b83919603d2c8eaab2cfe3f0b3e1a0d62f16b7c1e389ecff8008aeec9c04",
+            "first_input.json": "43ef63d814587f9ba08a3bfbad88d4bfb6c43b4ed550a1b0db20c6415d517ad5",
+            "initial_sim_state.npy": "e463673b04b343674409bb535469bf55000e1fd48eea8d6a4d0de6eb0e25f2a5"
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case020",
+        "suite": "plus",
+        "task_index": 6,
+        "spec": {
+          "id": 1788,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_39",
+          "category": "Sensor Noise",
+          "difficulty_level": 4,
+          "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+          "suite_index": 1787,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Sensor Noise"
+      },
+      "clean_case": {
+        "case_id": "clean_case006",
+        "suite": "clean",
+        "task_index": 6,
+        "spec": {
+          "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+          "policy_seed": 7,
+          "init_state_id": 0
+        },
+        "category": "Clean"
+      },
+      "videos": [
+        {
+          "role": "Clean reference",
+          "case_id": "clean_case006",
+          "success": true,
+          "steps": 226,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case006/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case006/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case006/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case006/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "4d2a865d455d30f4176f8697d5e07bb4e5e8f9b4acb1703078435546db84b3eb",
+            "metadata.json": "f7603302dd71d219b04b5157a21b5fd143e2558684acd1002abadd12ae0b7930",
+            "first_input.json": "d88adbedff54546975c8ee85dbe516bc0ecc89aa6dd6aa0526699ccc412f1013",
+            "initial_sim_state.npy": "88415141f3ce8b91e7f56fbb1c14b7b58219afb9d93509f17daa836b3f12d758"
+          }
+        },
+        {
+          "role": "OOD common failure",
+          "case_id": "plus_case020",
+          "success": false,
+          "steps": 520,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case020/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case020/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case020/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case020/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "2dc2f19bacd787e897fb576deedb1501a792f2b1033437ad373d2d9cab69ca98",
+            "metadata.json": "09161528def185d9041df76cf1744995ec638897ca5234f377a15ca1c6425ced",
+            "first_input.json": "ae016451ed631bbd2aff9db7df0b96b2e7b1144a0608b582ad524d7364a0c249",
+            "initial_sim_state.npy": "88415141f3ce8b91e7f56fbb1c14b7b58219afb9d93509f17daa836b3f12d758"
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case022",
+        "suite": "plus",
+        "task_index": 7,
+        "spec": {
+          "id": 142,
+          "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_28",
+          "category": "Background Textures",
+          "difficulty_level": 3,
+          "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+          "suite_index": 141,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Background Textures"
+      },
+      "clean_case": {
+        "case_id": "clean_case007",
+        "suite": "clean",
+        "task_index": 7,
+        "spec": {
+          "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+          "policy_seed": 7,
+          "init_state_id": 0
+        },
+        "category": "Clean"
+      },
+      "videos": [
+        {
+          "role": "Clean reference",
+          "case_id": "clean_case007",
+          "success": true,
+          "steps": 270,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case007/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case007/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case007/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case007/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "ccc3cc1f65e660ba04c29007ad971d1bae3768d383b40178cc4fe9bda9a19c5e",
+            "metadata.json": "7a6e4e909ed0e5e88b48965b1016dc0daab964ff6f0206ff4474aecd7d1c6564",
+            "first_input.json": "0be74dcec63a2bfca408970ffd99d9e6520df064afd71cf483d7065e4015ef76",
+            "initial_sim_state.npy": "b34d263d8dcbf86e8361b1cda6588ed32a4774ba5778bc834108aaf7d3342769"
+          }
+        },
+        {
+          "role": "OOD common failure",
+          "case_id": "plus_case022",
+          "success": false,
+          "steps": 520,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case022/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case022/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case022/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case022/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "d69ff60390cb0b399f4c0156e851bdc2d11c58191279b3d6c80bcbbab0e833e8",
+            "metadata.json": "135b99e7750364dd053d8d927abb967bb876949d4fd800230a75e981e678f116",
+            "first_input.json": "8e74b2db1014179c130bcd54648a8a3938761ef3ceb64ce657d9fa26a71c2c8a",
+            "initial_sim_state.npy": "b34d263d8dcbf86e8361b1cda6588ed32a4774ba5778bc834108aaf7d3342769"
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case023",
+        "suite": "plus",
+        "task_index": 7,
+        "spec": {
+          "id": 1829,
+          "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_0_noise_40",
+          "category": "Sensor Noise",
+          "difficulty_level": 4,
+          "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+          "suite_index": 1828,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Sensor Noise"
+      },
+      "clean_case": {
+        "case_id": "clean_case007",
+        "suite": "clean",
+        "task_index": 7,
+        "spec": {
+          "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+          "policy_seed": 7,
+          "init_state_id": 0
+        },
+        "category": "Clean"
+      },
+      "videos": [
+        {
+          "role": "Clean reference",
+          "case_id": "clean_case007",
+          "success": true,
+          "steps": 270,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case007/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case007/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case007/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case007/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "ccc3cc1f65e660ba04c29007ad971d1bae3768d383b40178cc4fe9bda9a19c5e",
+            "metadata.json": "7a6e4e909ed0e5e88b48965b1016dc0daab964ff6f0206ff4474aecd7d1c6564",
+            "first_input.json": "0be74dcec63a2bfca408970ffd99d9e6520df064afd71cf483d7065e4015ef76",
+            "initial_sim_state.npy": "b34d263d8dcbf86e8361b1cda6588ed32a4774ba5778bc834108aaf7d3342769"
+          }
+        },
+        {
+          "role": "OOD common failure",
+          "case_id": "plus_case023",
+          "success": false,
+          "steps": 520,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case023/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case023/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case023/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case023/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "c58cb6be564cc45490dbe4197c17731447bd5adaf88e126c05348478bc1b4fc1",
+            "metadata.json": "396604a24a19caa34c29336462606f1ecc5261fea530a16408d3310a08cab96b",
+            "first_input.json": "6d2bd9183dac35863e000be3c2dcef9de50254e37236240cf3867dc5459816bc",
+            "initial_sim_state.npy": "b34d263d8dcbf86e8361b1cda6588ed32a4774ba5778bc834108aaf7d3342769"
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case028",
+        "suite": "plus",
+        "task_index": 9,
+        "spec": {
+          "id": 106,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_tb_9",
+          "category": "Background Textures",
+          "difficulty_level": 5,
+          "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "suite_index": 105,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Background Textures"
+      },
+      "clean_case": {
+        "case_id": "clean_case009",
+        "suite": "clean",
+        "task_index": 9,
+        "spec": {
+          "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "policy_seed": 7,
+          "init_state_id": 0
+        },
+        "category": "Clean"
+      },
+      "videos": [
+        {
+          "role": "Clean reference",
+          "case_id": "clean_case009",
+          "success": true,
+          "steps": 240,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case009/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case009/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case009/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case009/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "fe11210bd5cc4ddd729434c9f986f6b86469293d0abdfbc512f0dff4b4a5855c",
+            "metadata.json": "a3dd4a8650b412171f46f9599750e662d152bf89c259b2d59e94aa9d8450ac01",
+            "first_input.json": "1ddaaa612fb30e973cd1ea42e6b7a1fe015acc73df1ceabc5b2c4eec28435a61",
+            "initial_sim_state.npy": "104d04e2af99b685b0416e3c2eeb1a770fbb8e2904701866e0ec07068f58c121"
+          }
+        },
+        {
+          "role": "OOD common failure",
+          "case_id": "plus_case028",
+          "success": false,
+          "steps": 520,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case028/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case028/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case028/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case028/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "25b8d4a9e9e1c40eb8f6300a15154aa0e10d2d5f9045a6010ee1c0ec9b5ff729",
+            "metadata.json": "6f4050a6214207563bbfa7d08fddd3d99a24a221133642ccb7cfd55aa2d31c46",
+            "first_input.json": "c4d682d25835baee6893efc85c00f2ac26b704b565e1b1cad3f058291170ca8b",
+            "initial_sim_state.npy": "104d04e2af99b685b0416e3c2eeb1a770fbb8e2904701866e0ec07068f58c121"
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case029",
+        "suite": "plus",
+        "task_index": 9,
+        "spec": {
+          "id": 1933,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_0_noise_50",
+          "category": "Sensor Noise",
+          "difficulty_level": 5,
+          "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "suite_index": 1932,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Sensor Noise"
+      },
+      "clean_case": {
+        "case_id": "clean_case009",
+        "suite": "clean",
+        "task_index": 9,
+        "spec": {
+          "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "policy_seed": 7,
+          "init_state_id": 0
+        },
+        "category": "Clean"
+      },
+      "videos": [
+        {
+          "role": "Clean reference",
+          "case_id": "clean_case009",
+          "success": true,
+          "steps": 240,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case009/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case009/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case009/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case009/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "fe11210bd5cc4ddd729434c9f986f6b86469293d0abdfbc512f0dff4b4a5855c",
+            "metadata.json": "a3dd4a8650b412171f46f9599750e662d152bf89c259b2d59e94aa9d8450ac01",
+            "first_input.json": "1ddaaa612fb30e973cd1ea42e6b7a1fe015acc73df1ceabc5b2c4eec28435a61",
+            "initial_sim_state.npy": "104d04e2af99b685b0416e3c2eeb1a770fbb8e2904701866e0ec07068f58c121"
+          }
+        },
+        {
+          "role": "OOD common failure",
+          "case_id": "plus_case029",
+          "success": false,
+          "steps": 520,
+          "paths": {
+            "simulator_rollout.mp4": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case029/simulator_rollout.mp4",
+            "metadata.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case029/metadata.json",
+            "first_input.json": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case029/first_input.json",
+            "initial_sim_state.npy": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case029/initial_sim_state.npy"
+          },
+          "sha256": {
+            "simulator_rollout.mp4": "a0928b0bbecca22193c45d3055e984ea26c38ae808e12493083dd9aae472b95d",
+            "metadata.json": "89d0e4a9687f560d51c02379b807f837e5e2d5924947896dd87a9ecd54042e07",
+            "first_input.json": "d58ed409ff82ef65bbbc268ab5c609a485a998d39a89b45db8b3e8d382187346",
+            "initial_sim_state.npy": "104d04e2af99b685b0416e3c2eeb1a770fbb8e2904701866e0ec07068f58c121"
+          }
+        }
+      ]
+    }
+  ],
+  "frame_fractions": [
+    0,
+    0.5,
+    1
+  ],
+  "sources": {
+    "alignment/v15/diagnostics/remaining_common_failure_videos.py": "b0ba26eadbd4f27eaf9b06574c26aa214ecb610e45b2cd427e079242d07f5c68",
+    "alignment/v15/diagnostics/remaining_common_failure_videos.sbatch": "08083ef8b50ce242db3f25e302e037586257693801dd7c45730216375874664b"
+  },
+  "scope": "Same policy clean vs OOD; only first state/input can be paired, later rollout fractions diverge",
+  "new_policy_rollouts": 0,
+  "new_GPU_jobs": 0,
+  "human_reviews": 0,
+  "identity_sha256": "c0caedf896c9a8ebefd3f18f22d5bccb12c2c543b336c59e936d81c1644ff4d2"
+}

@@ -1,0 +1,2301 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_lock.json": "ee6c3044798494c11a403757c2f19ebcf96d2c1f7eac90ec3a1f39225f6aaba4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_results/verified.json": "9e3fd819c366b5a772dca11d673e1c2f131f5e4d6cff536448a3c9ec350864e4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_results/paired.csv": "969907875f0be1dc31cf9d274cd3af55ee9c9a2d21e9362c583de4f1ad471461"
+  },
+  "groups": {
+    "0": {
+      "OOD seven": {
+        "gap_points": 9.285714285714286,
+        "interval_points": [
+          -2.142857142857143,
+          20.0
+        ],
+        "clean_change_points": 0.0,
+        "ood_gain_points": 15.714285714285714,
+        "extra_successes_for_10_point_gap": 0,
+        "thresholds": {
+          "clean_retained": true,
+          "ood_improved": true,
+          "gap_at_most_10": true
+        }
+      },
+      "OOD six": {
+        "gap_points": 11.666666666666659,
+        "interval_points": [
+          0.0,
+          24.166666666666664
+        ],
+        "clean_change_points": 0.0,
+        "ood_gain_points": 18.333333333333332,
+        "extra_successes_for_10_point_gap": 2,
+        "thresholds": {
+          "clean_retained": true,
+          "ood_improved": true,
+          "gap_at_most_10": false
+        }
+      }
+    },
+    "1": {
+      "OOD seven": {
+        "gap_points": 4.285714285714293,
+        "interval_points": [
+          -12.857142857142856,
+          20.0
+        ],
+        "clean_change_points": -5.0,
+        "ood_gain_points": 20.0,
+        "extra_successes_for_10_point_gap": 0,
+        "thresholds": {
+          "clean_retained": true,
+          "ood_improved": true,
+          "gap_at_most_10": true
+        }
+      },
+      "OOD six": {
+        "gap_points": 5.000000000000004,
+        "interval_points": [
+          -11.666666666666666,
+          20.0
+        ],
+        "clean_change_points": -5.0,
+        "ood_gain_points": 23.333333333333332,
+        "extra_successes_for_10_point_gap": 0,
+        "thresholds": {
+          "clean_retained": true,
+          "ood_improved": true,
+          "gap_at_most_10": true
+        }
+      }
+    },
+    "2": {
+      "OOD seven": {
+        "gap_points": 2.857142857142858,
+        "interval_points": [
+          -12.857142857142856,
+          17.142857142857142
+        ],
+        "clean_change_points": 0.0,
+        "ood_gain_points": 20.714285714285715,
+        "extra_successes_for_10_point_gap": 0,
+        "thresholds": {
+          "clean_retained": true,
+          "ood_improved": true,
+          "gap_at_most_10": true
+        }
+      },
+      "OOD six": {
+        "gap_points": 5.000000000000004,
+        "interval_points": [
+          -11.666666666666666,
+          20.0
+        ],
+        "clean_change_points": 0.0,
+        "ood_gain_points": 24.166666666666668,
+        "extra_successes_for_10_point_gap": 0,
+        "thresholds": {
+          "clean_retained": true,
+          "ood_improved": true,
+          "gap_at_most_10": true
+        }
+      }
+    },
+    "pooled": {
+      "OOD seven": {
+        "gap_points": 5.476190476190467,
+        "interval_points": [
+          -7.38095238095238,
+          18.333333333333336
+        ],
+        "clean_change_points": -1.6666666666666667,
+        "ood_gain_points": 18.80952380952381,
+        "extra_successes_for_10_point_gap": 0,
+        "thresholds": {
+          "clean_retained": true,
+          "ood_improved": true,
+          "gap_at_most_10": true
+        }
+      },
+      "OOD six": {
+        "gap_points": 7.222222222222219,
+        "interval_points": [
+          -5.833333333333333,
+          20.833333333333332
+        ],
+        "clean_change_points": -1.6666666666666667,
+        "ood_gain_points": 21.944444444444443,
+        "extra_successes_for_10_point_gap": 0,
+        "thresholds": {
+          "clean_retained": true,
+          "ood_improved": true,
+          "gap_at_most_10": true
+        }
+      }
+    }
+  },
+  "ood": {
+    "distinct_cases": 140,
+    "patterns": {
+      "equal_all_orders": 97,
+      "router_failed_every_order": 18,
+      "both_failed_every_order": 12,
+      "improved_all_orders": 29,
+      "improved_some_without_losses": 7,
+      "worse_all_orders": 6,
+      "worse_some_without_gains": 1
+    },
+    "categories": {
+      "Background Textures": {
+        "equal_all_orders": 7,
+        "router_failed_every_order": 4,
+        "both_failed_every_order": 4,
+        "improved_all_orders": 11,
+        "improved_some_without_losses": 2
+      },
+      "Robot Initial States": {
+        "equal_all_orders": 14,
+        "improved_all_orders": 5,
+        "router_failed_every_order": 4,
+        "both_failed_every_order": 3,
+        "worse_all_orders": 1
+      },
+      "Camera Viewpoints": {
+        "equal_all_orders": 11,
+        "improved_all_orders": 5,
+        "improved_some_without_losses": 3,
+        "router_failed_every_order": 5,
+        "both_failed_every_order": 4,
+        "worse_all_orders": 1
+      },
+      "Language Instructions": {
+        "equal_all_orders": 20
+      },
+      "Sensor Noise": {
+        "improved_all_orders": 6,
+        "worse_some_without_gains": 1,
+        "improved_some_without_losses": 1,
+        "equal_all_orders": 12,
+        "router_failed_every_order": 1,
+        "both_failed_every_order": 1
+      },
+      "Objects Layout": {
+        "worse_all_orders": 1,
+        "router_failed_every_order": 1,
+        "equal_all_orders": 19
+      },
+      "Light Conditions": {
+        "equal_all_orders": 14,
+        "worse_all_orders": 3,
+        "router_failed_every_order": 3,
+        "improved_some_without_losses": 1,
+        "improved_all_orders": 2
+      }
+    },
+    "cases": [
+      {
+        "case": "plus_long_0013_i37",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0031_i21",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0058_i49",
+        "category": "Background Textures",
+        "native": [
+          1,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_some_without_losses"
+      },
+      {
+        "case": "plus_long_0067_i45",
+        "category": "Background Textures",
+        "native": [
+          1,
+          1,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_some_without_losses"
+      },
+      {
+        "case": "plus_long_0089_i26",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0104_i27",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0114_i16",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0137_i36",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0139_i05",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0142_i15",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0148_i27",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0151_i44",
+        "category": "Background Textures",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0177_i37",
+        "category": "Background Textures",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0182_i39",
+        "category": "Background Textures",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0200_i43",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0232_i16",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0260_i46",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0272_i26",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0277_i19",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0284_i49",
+        "category": "Background Textures",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0304_i44",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0311_i27",
+        "category": "Robot Initial States",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0331_i39",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0360_i37",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0395_i21",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0400_i37",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0419_i49",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0440_i45",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0475_i16",
+        "category": "Robot Initial States",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0480_i43",
+        "category": "Robot Initial States",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0493_i49",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0515_i19",
+        "category": "Robot Initial States",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0532_i26",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "worse_all_orders"
+      },
+      {
+        "case": "plus_long_0555_i46",
+        "category": "Robot Initial States",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0575_i05",
+        "category": "Robot Initial States",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0583_i15",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0632_i16",
+        "category": "Robot Initial States",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0640_i36",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0642_i26",
+        "category": "Robot Initial States",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0664_i27",
+        "category": "Robot Initial States",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0694_i44",
+        "category": "Camera Viewpoints",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0700_i27",
+        "category": "Camera Viewpoints",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0723_i39",
+        "category": "Camera Viewpoints",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0728_i37",
+        "category": "Camera Viewpoints",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0735_i37",
+        "category": "Camera Viewpoints",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0754_i21",
+        "category": "Camera Viewpoints",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0815_i45",
+        "category": "Camera Viewpoints",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0822_i49",
+        "category": "Camera Viewpoints",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0867_i43",
+        "category": "Camera Viewpoints",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          1,
+          1
+        ],
+        "pattern": "improved_some_without_losses"
+      },
+      {
+        "case": "plus_long_0868_i16",
+        "category": "Camera Viewpoints",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0898_i19",
+        "category": "Camera Viewpoints",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0913_i49",
+        "category": "Camera Viewpoints",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_0944_i26",
+        "category": "Camera Viewpoints",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0946_i46",
+        "category": "Camera Viewpoints",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_0983_i15",
+        "category": "Camera Viewpoints",
+        "native": [
+          1,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_some_without_losses"
+      },
+      {
+        "case": "plus_long_1003_i05",
+        "category": "Camera Viewpoints",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "worse_all_orders"
+      },
+      {
+        "case": "plus_long_1042_i36",
+        "category": "Camera Viewpoints",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1058_i16",
+        "category": "Camera Viewpoints",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1091_i27",
+        "category": "Camera Viewpoints",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1099_i26",
+        "category": "Camera Viewpoints",
+        "native": [
+          1,
+          0,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_some_without_losses"
+      },
+      {
+        "case": "plus_long_1132_i44",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1137_i27",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1154_i37",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1156_i39",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1190_i21",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1198_i37",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1228_i49",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1242_i45",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1264_i43",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1274_i16",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1305_i49",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1308_i19",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1336_i26",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          0,
+          1
+        ],
+        "router": [
+          1,
+          0,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1339_i46",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          0,
+          1
+        ],
+        "router": [
+          1,
+          0,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1374_i15",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1396_i05",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1418_i16",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1427_i36",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1454_i26",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1468_i27",
+        "category": "Language Instructions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1498_i27",
+        "category": "Sensor Noise",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_1519_i44",
+        "category": "Sensor Noise",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_1557_i39",
+        "category": "Sensor Noise",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_1559_i37",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          0,
+          1,
+          1
+        ],
+        "pattern": "worse_some_without_gains"
+      },
+      {
+        "case": "plus_long_1590_i37",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_some_without_losses"
+      },
+      {
+        "case": "plus_long_1604_i21",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1617_i45",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1652_i49",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1662_i43",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1696_i16",
+        "category": "Sensor Noise",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1729_i49",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1742_i19",
+        "category": "Sensor Noise",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_1798_i46",
+        "category": "Sensor Noise",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_1799_i26",
+        "category": "Sensor Noise",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_1808_i05",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1831_i15",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1841_i36",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1867_i16",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1915_i26",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1916_i27",
+        "category": "Sensor Noise",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1948_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "worse_all_orders"
+      },
+      {
+        "case": "plus_long_1952_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1960_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_1972_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2010_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2017_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2024_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2035_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2047_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2050_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2080_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2089_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2118_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2122_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2151_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2159_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2186_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2196_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2237_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2239_i00",
+        "category": "Objects Layout",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2263_i21",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2270_i37",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "worse_all_orders"
+      },
+      {
+        "case": "plus_long_2300_i45",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2310_i49",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2353_i26",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_some_without_losses"
+      },
+      {
+        "case": "plus_long_2373_i27",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2386_i36",
+        "category": "Light Conditions",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_2395_i16",
+        "category": "Light Conditions",
+        "native": [
+          0,
+          0,
+          0
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "improved_all_orders"
+      },
+      {
+        "case": "plus_long_2399_i05",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2400_i15",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "worse_all_orders"
+      },
+      {
+        "case": "plus_long_2407_i27",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2411_i44",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2426_i39",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2432_i37",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2458_i43",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2466_i16",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          0,
+          0,
+          0
+        ],
+        "pattern": "worse_all_orders"
+      },
+      {
+        "case": "plus_long_2467_i26",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2490_i46",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2500_i49",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      },
+      {
+        "case": "plus_long_2503_i19",
+        "category": "Light Conditions",
+        "native": [
+          1,
+          1,
+          1
+        ],
+        "router": [
+          1,
+          1,
+          1
+        ],
+        "pattern": "equal_all_orders"
+      }
+    ]
+  },
+  "new_optimizer_updates": 0,
+  "new_rollouts": 0,
+  "scope": "Order repeats share starts. Task bootstrap resamples all runs of a task together."
+}

@@ -1,0 +1,1465 @@
+{
+  "created_UTC": "2026-10-28T02:00:07.247720+00:00",
+  "source_instruction_sha256": "f298ea5dfe9a7ddced356d5df35e00a5b1cdb2c23dd22747b02869812611f27a",
+  "immutable_v3_sha256": {
+    "alignment/v3/checkpoint.py": "89d867e0f5c1f9ebe843df99e758b23deca7fca757ae3cf466ca596c3bed8974",
+    "alignment/v3/common.py": "2b6a1b37688d6ce8c66f2fff9299ecd85f811f4e5e88e9df1635f68ffa62c232",
+    "alignment/v3/complete_formal_training.py": "0ec2d49b4534890b25d2aef4ac8aa487e0b565435019e7054d6964216ae9c4ce",
+    "alignment/v3/data.py": "559178f734ea787711223eb18604257519f77018b7e9fc173ab203d1023d2d19",
+    "alignment/v3/engine.py": "c7647cb08eca30df5aef6647008ff09e8ac7bd70506e453fa0ecb3ad4b2ee53a",
+    "alignment/v3/evaluate.py": "b2227f073b10b6b59bac77e36504c743c08acc4121b81953cfeb28cc6e53d3ef",
+    "alignment/v3/evidence/formal_final_integrity.json": "8ce6669850bc5c35d4add74f148ee3272c53abb2dd6de3841f692de4092193a0",
+    "alignment/v3/formal_distill.py": "c60da9c4c79cbace0c1d7809c7f029e48e322c9a525deaa552293bf10d242b1d",
+    "alignment/v3/formal_evaluate.py": "eaf128e3f96f07ef1083f892357d14e11df7d79f593987f2afafa1f8d9f48521",
+    "alignment/v3/formal_evaluate.sbatch": "ebee4c9004df957869e5f4e8550fd14faea99af2942dc8129adc6fde2e7e343f",
+    "alignment/v3/formal_plan.py": "685bb4289337ace8325d6e5596629e7032969406054723b82a87377e0a3070d4",
+    "alignment/v3/formal_render.py": "77b5def725b0d4532a481c49e5310f3b20ac32ac96d7a461450ce06e97103b1a",
+    "alignment/v3/formal_svam_train.py": "d5c926c1a7cef927135126d4a6e974f9811f5833908ed0946e9ed3f7d0e66f0f",
+    "alignment/v3/formal_train.py": "4563fc69426b88b1836be98bacb7e3c289364e791e3d58ef151f758189407373",
+    "alignment/v3/formal_train.sbatch": "aeaa9cab87f9acfd9692c4fc760b1cb9491014f5917f0697d15f29bd6ed15123",
+    "alignment/v3/methods.py": "30091cd4d94fbda05f02b9c90082acd76fa89f4872ef15ffd56395fe2df170d3",
+    "alignment/v3/runtime.py": "7146242bd9e8e6efde04935f3b5551cc47abc5225c4ba4608073d6693e8211ab",
+    "alignment/v3/svam_entry.py": "1e91d2766130b90fbd3a63ce376a24ced20def09850f2b26dd1547c679cba376",
+    "alignment/v3/svam_factory.py": "16036190541fd4216f0033ba708d17aad1bb1de64d58662477e35fef224994fb",
+    "alignment/v3/teachers.py": "13c81e88d6a5aba62fd35e0c8e65989c4a52ec33e953cf70f5620b98d5b0fbbe",
+    "alignment/v3/train.py": "330ec5b3933fd1bfdb214886be85f0bdfbbaf2bb1d3622ce53a035f1d95b44aa",
+    "dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "development_protocol_v3.json": "579c12ba301c0c9be0ff2a4f7f10fc78112b3008ad4f9071659ef7352a5712ff",
+    "final_protocol_v3.json": "0450543f1e42cd1bbc5e3ce759ffde6adec131eec9e2e170d3a95bbac760e9b6",
+    "formal_by_case_v3.csv": "5e9125b9510691e8706691c93b6438d83242213f84bb1cad9b2b4c8f562694b6",
+    "formal_by_seed_v3.csv": "3e63e289af8ccba9a529c0b5b50b7c935caafeba8d008e9fe2f023df4eccb844",
+    "formal_config_v3.json": "b4d3117e322f5280599dab6445c0bb7772d3493544a9b58dff431584d7d72613",
+    "formal_credibility_checks_v3.csv": "fc5c42be80870c9448dd86776e47d5965deb7920af2cb40a1b139374596344cb",
+    "formal_evaluator_lock_v3.json": "a074a1732b632c00fb3857f7f7dc3591194fc7807d190105f61a51bcec2e7544",
+    "formal_paired_differences_v3.csv": "1200010a17a8cd84ec64796e9d8a063efca5c118c9566833fd488170eb4e94f7",
+    "formal_results_v3.json": "c2999349d05be72f2e02fc160448c0b3436f32434abaa568a391866220d48a93",
+    "formal_seed_statistics_v3.csv": "6fe39ca34a164a85ec58976409a574b028d9957f98c8f2a09f20c064f709b8b8"
+  },
+  "v3_final_complete": true,
+  "v3_final_now_exposed_for_v4": true,
+  "never_submit_v3_final": true,
+  "GPU_hour_soft_cap": 10,
+  "planned_diagnostic_wall_hour_upper_bound": 5.0,
+  "one_policy_loaded_at_a_time": true,
+  "case_review": {
+    "all_discordant": 40,
+    "all_common_background_failure_seed_variants": 70,
+    "selected_cases": [
+      {
+        "review_id": "continued_baseline_s0_v198",
+        "review_kind": "discordant",
+        "baseline": "continued_baseline",
+        "training_seed": "0",
+        "variant": "198",
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "category": "Background Textures",
+        "AGRA_success": 1,
+        "baseline_success": 0,
+        "direction": "AGRA_win",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case040/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed0/attempt0/plus/case040/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "continued_baseline_s0_v2380",
+        "review_kind": "discordant",
+        "baseline": "continued_baseline",
+        "training_seed": "0",
+        "variant": "2380",
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "category": "Light Conditions",
+        "AGRA_success": 0,
+        "baseline_success": 1,
+        "direction": "AGRA_loss",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case072/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed0/attempt0/plus/case072/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "continued_baseline_s0_v2518",
+        "review_kind": "discordant",
+        "baseline": "continued_baseline",
+        "training_seed": "0",
+        "variant": "2518",
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "category": "Light Conditions",
+        "AGRA_success": 1,
+        "baseline_success": 0,
+        "direction": "AGRA_win",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case047/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed0/attempt0/plus/case047/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "continued_baseline_s0_v1668",
+        "review_kind": "discordant",
+        "baseline": "continued_baseline",
+        "training_seed": "0",
+        "variant": "1668",
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "category": "Sensor Noise",
+        "AGRA_success": 0,
+        "baseline_success": 1,
+        "direction": "AGRA_loss",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case043/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed0/attempt0/plus/case043/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "continued_baseline_s2_v1640",
+        "review_kind": "discordant",
+        "baseline": "continued_baseline",
+        "training_seed": "2",
+        "variant": "1640",
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "category": "Sensor Noise",
+        "AGRA_success": 1,
+        "baseline_success": 0,
+        "direction": "AGRA_win",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed2/attempt0/plus/case034/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed2/attempt0/plus/case034/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "continued_baseline_s0_v36",
+        "review_kind": "discordant",
+        "baseline": "continued_baseline",
+        "training_seed": "0",
+        "variant": "36",
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "category": "Background Textures",
+        "AGRA_success": 1,
+        "baseline_success": 0,
+        "direction": "AGRA_win",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case030/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed0/attempt0/plus/case030/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "continued_baseline_s2_v2352",
+        "review_kind": "discordant",
+        "baseline": "continued_baseline",
+        "training_seed": "2",
+        "variant": "2352",
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "category": "Light Conditions",
+        "AGRA_success": 0,
+        "baseline_success": 1,
+        "direction": "AGRA_loss",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed2/attempt0/plus/case080/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed2/attempt0/plus/case080/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "continued_baseline_s0_v2492",
+        "review_kind": "discordant",
+        "baseline": "continued_baseline",
+        "training_seed": "0",
+        "variant": "2492",
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "category": "Light Conditions",
+        "AGRA_success": 1,
+        "baseline_success": 0,
+        "direction": "AGRA_win",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case054/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed0/attempt0/plus/case054/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "frozen_video_baseline_s2_v253",
+        "review_kind": "discordant",
+        "baseline": "frozen_video_baseline",
+        "training_seed": "2",
+        "variant": "253",
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "category": "Background Textures",
+        "AGRA_success": 0,
+        "baseline_success": 1,
+        "direction": "AGRA_loss",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed2/attempt0/plus/case059/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/frozen_video_baseline/seed2/attempt0/plus/case059/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "frozen_video_baseline_s0_v36",
+        "review_kind": "discordant",
+        "baseline": "frozen_video_baseline",
+        "training_seed": "0",
+        "variant": "36",
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "category": "Background Textures",
+        "AGRA_success": 1,
+        "baseline_success": 0,
+        "direction": "AGRA_win",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case030/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/frozen_video_baseline/seed0/attempt0/plus/case030/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "frozen_video_baseline_s1_v2352",
+        "review_kind": "discordant",
+        "baseline": "frozen_video_baseline",
+        "training_seed": "1",
+        "variant": "2352",
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "category": "Light Conditions",
+        "AGRA_success": 0,
+        "baseline_success": 1,
+        "direction": "AGRA_loss",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed1/attempt0/plus/case080/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/frozen_video_baseline/seed1/attempt0/plus/case080/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "frozen_video_baseline_s0_v2352",
+        "review_kind": "discordant",
+        "baseline": "frozen_video_baseline",
+        "training_seed": "0",
+        "variant": "2352",
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "category": "Light Conditions",
+        "AGRA_success": 1,
+        "baseline_success": 0,
+        "direction": "AGRA_win",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case080/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/frozen_video_baseline/seed0/attempt0/plus/case080/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "frozen_video_baseline_s0_v1668",
+        "review_kind": "discordant",
+        "baseline": "frozen_video_baseline",
+        "training_seed": "0",
+        "variant": "1668",
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "category": "Sensor Noise",
+        "AGRA_success": 0,
+        "baseline_success": 1,
+        "direction": "AGRA_loss",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case043/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/frozen_video_baseline/seed0/attempt0/plus/case043/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "frozen_video_baseline_s1_v1547",
+        "review_kind": "discordant",
+        "baseline": "frozen_video_baseline",
+        "training_seed": "1",
+        "variant": "1547",
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "category": "Sensor Noise",
+        "AGRA_success": 1,
+        "baseline_success": 0,
+        "direction": "AGRA_win",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed1/attempt0/plus/case017/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/frozen_video_baseline/seed1/attempt0/plus/case017/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "frozen_video_baseline_s0_v2497",
+        "review_kind": "discordant",
+        "baseline": "frozen_video_baseline",
+        "training_seed": "0",
+        "variant": "2497",
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "category": "Light Conditions",
+        "AGRA_success": 0,
+        "baseline_success": 1,
+        "direction": "AGRA_loss",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case055/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/frozen_video_baseline/seed0/attempt0/plus/case055/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "frozen_video_baseline_s1_v2497",
+        "review_kind": "discordant",
+        "baseline": "frozen_video_baseline",
+        "training_seed": "1",
+        "variant": "2497",
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "category": "Light Conditions",
+        "AGRA_success": 1,
+        "baseline_success": 0,
+        "direction": "AGRA_win",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed1/attempt0/plus/case055/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/frozen_video_baseline/seed1/attempt0/plus/case055/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "common_s2_v5",
+        "review_kind": "common_background_failure",
+        "baseline": "continued_baseline",
+        "training_seed": "2",
+        "variant": "5",
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "category": "Background Textures",
+        "AGRA_success": 0,
+        "baseline_success": 0,
+        "direction": "all7_fail",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed2/attempt0/plus/case022/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed2/attempt0/plus/case022/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "common_s0_v59",
+        "review_kind": "common_background_failure",
+        "baseline": "continued_baseline",
+        "training_seed": "0",
+        "variant": "59",
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "category": "Background Textures",
+        "AGRA_success": 0,
+        "baseline_success": 0,
+        "direction": "all7_fail",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case032/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed0/attempt0/plus/case032/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "common_s2_v88",
+        "review_kind": "common_background_failure",
+        "baseline": "continued_baseline",
+        "training_seed": "2",
+        "variant": "88",
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "category": "Background Textures",
+        "AGRA_success": 0,
+        "baseline_success": 0,
+        "direction": "all7_fail",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed2/attempt0/plus/case083/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed2/attempt0/plus/case083/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "common_s1_v129",
+        "review_kind": "common_background_failure",
+        "baseline": "continued_baseline",
+        "training_seed": "1",
+        "variant": "129",
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "category": "Background Textures",
+        "AGRA_success": 0,
+        "baseline_success": 0,
+        "direction": "all7_fail",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed1/attempt0/plus/case074/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed1/attempt0/plus/case074/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "common_s2_v145",
+        "review_kind": "common_background_failure",
+        "baseline": "continued_baseline",
+        "training_seed": "2",
+        "variant": "145",
+        "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "category": "Background Textures",
+        "AGRA_success": 0,
+        "baseline_success": 0,
+        "direction": "all7_fail",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed2/attempt0/plus/case065/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed2/attempt0/plus/case065/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "common_s0_v152",
+        "review_kind": "common_background_failure",
+        "baseline": "continued_baseline",
+        "training_seed": "0",
+        "variant": "152",
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "category": "Background Textures",
+        "AGRA_success": 0,
+        "baseline_success": 0,
+        "direction": "all7_fail",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case004/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed0/attempt0/plus/case004/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "common_s1_v175",
+        "review_kind": "common_background_failure",
+        "baseline": "continued_baseline",
+        "training_seed": "1",
+        "variant": "175",
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "category": "Background Textures",
+        "AGRA_success": 0,
+        "baseline_success": 0,
+        "direction": "all7_fail",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed1/attempt0/plus/case013/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed1/attempt0/plus/case013/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "common_s0_v217",
+        "review_kind": "common_background_failure",
+        "baseline": "continued_baseline",
+        "training_seed": "0",
+        "variant": "217",
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "category": "Background Textures",
+        "AGRA_success": 0,
+        "baseline_success": 0,
+        "direction": "all7_fail",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case039/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed0/attempt0/plus/case039/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "common_s1_v258",
+        "review_kind": "common_background_failure",
+        "baseline": "continued_baseline",
+        "training_seed": "1",
+        "variant": "258",
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "category": "Background Textures",
+        "AGRA_success": 0,
+        "baseline_success": 0,
+        "direction": "all7_fail",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed1/attempt0/plus/case057/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed1/attempt0/plus/case057/simulator_rollout.mp4"
+      },
+      {
+        "review_id": "common_s0_v288",
+        "review_kind": "common_background_failure",
+        "baseline": "continued_baseline",
+        "training_seed": "0",
+        "variant": "288",
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "category": "Background Textures",
+        "AGRA_success": 0,
+        "baseline_success": 0,
+        "direction": "all7_fail",
+        "AGRA_video": "alignment/v3/outputs/formal_evaluation/agra_cosmos/seed0/attempt0/plus/case048/simulator_rollout.mp4",
+        "baseline_video": "alignment/v3/outputs/formal_evaluation/continued_baseline/seed0/attempt0/plus/case048/simulator_rollout.mp4"
+      }
+    ],
+    "selection": "8 per comparison, category/direction round-robin; one deterministic hash-min common failure per task; fixed before reading videos",
+    "sample_steps": [
+      0,
+      8,
+      32,
+      64,
+      128,
+      192,
+      256,
+      384,
+      "last"
+    ],
+    "review_is_agent_assisted_not_human": true
+  },
+  "paired_render_replay": [
+    {
+      "pair_id": "task0_Light",
+      "task_index": 0,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 2413,
+        "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_50",
+        "category": "Light Conditions",
+        "difficulty_level": 4,
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "suite_index": 2412,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case000/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task0_Background",
+      "task_index": 0,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 151,
+        "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_table_3",
+        "category": "Background Textures",
+        "difficulty_level": 2,
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "suite_index": 150,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case000/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task0_Sensor",
+      "task_index": 0,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 1502,
+        "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_20",
+        "category": "Sensor Noise",
+        "difficulty_level": 5,
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "suite_index": 1501,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case000/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task1_Light",
+      "task_index": 1,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 2423,
+        "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_light_25",
+        "category": "Light Conditions",
+        "difficulty_level": 2,
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "suite_index": 2422,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case001/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task1_Background",
+      "task_index": 1,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 183,
+        "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_tb_17",
+        "category": "Background Textures",
+        "difficulty_level": 1,
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "suite_index": 182,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case001/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task1_Sensor",
+      "task_index": 1,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 1551,
+        "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_30",
+        "category": "Sensor Noise",
+        "difficulty_level": 4,
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "suite_index": 1550,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case001/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task2_Light",
+      "task_index": 2,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 2250,
+        "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_13",
+        "category": "Light Conditions",
+        "difficulty_level": 4,
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "suite_index": 2249,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case002/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task2_Background",
+      "task_index": 2,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 12,
+        "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_table_20",
+        "category": "Background Textures",
+        "difficulty_level": 1,
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "suite_index": 11,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case002/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task2_Sensor",
+      "task_index": 2,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 1588,
+        "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_25",
+        "category": "Sensor Noise",
+        "difficulty_level": 4,
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "suite_index": 1587,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case002/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task3_Light",
+      "task_index": 3,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 2330,
+        "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_49",
+        "category": "Light Conditions",
+        "difficulty_level": 4,
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "suite_index": 2329,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case003/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task3_Background",
+      "task_index": 3,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 46,
+        "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_table_22",
+        "category": "Background Textures",
+        "difficulty_level": 5,
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "suite_index": 45,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case003/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task3_Sensor",
+      "task_index": 3,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 1644,
+        "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_0_noise_32",
+        "category": "Sensor Noise",
+        "difficulty_level": 3,
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "suite_index": 1643,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case003/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task4_Light",
+      "task_index": 4,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 2451,
+        "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_28",
+        "category": "Light Conditions",
+        "difficulty_level": 3,
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "suite_index": 2450,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case004/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task4_Background",
+      "task_index": 4,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 210,
+        "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_27",
+        "category": "Background Textures",
+        "difficulty_level": 3,
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "suite_index": 209,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case004/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task4_Sensor",
+      "task_index": 4,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 1698,
+        "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_39",
+        "category": "Sensor Noise",
+        "difficulty_level": 4,
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "suite_index": 1697,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case004/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task5_Light",
+      "task_index": 5,
+      "clean": {
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 2516,
+        "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_39",
+        "category": "Light Conditions",
+        "difficulty_level": 3,
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "suite_index": 2515,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case005/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task5_Background",
+      "task_index": 5,
+      "clean": {
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 286,
+        "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_tb_1",
+        "category": "Background Textures",
+        "difficulty_level": 2,
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "suite_index": 285,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case005/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task5_Sensor",
+      "task_index": 5,
+      "clean": {
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 1730,
+        "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_23",
+        "category": "Sensor Noise",
+        "difficulty_level": 2,
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "suite_index": 1729,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case005/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task6_Light",
+      "task_index": 6,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 2473,
+        "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_18",
+        "category": "Light Conditions",
+        "difficulty_level": 5,
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "suite_index": 2472,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case006/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task6_Background",
+      "task_index": 6,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 243,
+        "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_table_18",
+        "category": "Background Textures",
+        "difficulty_level": 3,
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "suite_index": 242,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case006/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task6_Sensor",
+      "task_index": 6,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 1788,
+        "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_39",
+        "category": "Sensor Noise",
+        "difficulty_level": 4,
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "suite_index": 1787,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case006/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task7_Light",
+      "task_index": 7,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 2400,
+        "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_light_15",
+        "category": "Light Conditions",
+        "difficulty_level": 2,
+        "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "suite_index": 2399,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case007/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task7_Background",
+      "task_index": 7,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 142,
+        "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_28",
+        "category": "Background Textures",
+        "difficulty_level": 3,
+        "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "suite_index": 141,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case007/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task7_Sensor",
+      "task_index": 7,
+      "clean": {
+        "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 1829,
+        "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_0_noise_40",
+        "category": "Sensor Noise",
+        "difficulty_level": 4,
+        "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "suite_index": 1828,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case007/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task8_Light",
+      "task_index": 8,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 2389,
+        "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_34",
+        "category": "Light Conditions",
+        "difficulty_level": 5,
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "suite_index": 2388,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case008/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task8_Background",
+      "task_index": 8,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 115,
+        "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_table_2",
+        "category": "Background Textures",
+        "difficulty_level": 5,
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "suite_index": 114,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case008/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task8_Sensor",
+      "task_index": 8,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 1869,
+        "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_0_noise_34",
+        "category": "Sensor Noise",
+        "difficulty_level": 4,
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "suite_index": 1868,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 0,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case008/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task9_Light",
+      "task_index": 9,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 2338,
+        "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_10",
+        "category": "Light Conditions",
+        "difficulty_level": 5,
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "suite_index": 2337,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case009/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task9_Background",
+      "task_index": 9,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 106,
+        "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_tb_9",
+        "category": "Background Textures",
+        "difficulty_level": 5,
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "suite_index": 105,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case009/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    },
+    {
+      "pair_id": "task9_Sensor",
+      "task_index": 9,
+      "clean": {
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      "plus": {
+        "id": 1933,
+        "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_0_noise_50",
+        "category": "Sensor Noise",
+        "difficulty_level": 5,
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "suite_index": 1932,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      "replay_start_step": 128,
+      "source_executed_actions": "alignment/v3/outputs/evaluation/frozen_video_baseline/C0_reference/clean/case009/actions.npy",
+      "protocol": "old exposed development only; fixed C0 action replay, no policy rollout"
+    }
+  ],
+  "probe_windows": [
+    {
+      "split": "train",
+      "task_index": 0,
+      "episode_index": 307,
+      "frame": 80
+    },
+    {
+      "split": "train",
+      "task_index": 0,
+      "episode_index": 307,
+      "frame": 240
+    },
+    {
+      "split": "train",
+      "task_index": 0,
+      "episode_index": 211,
+      "frame": 67
+    },
+    {
+      "split": "train",
+      "task_index": 0,
+      "episode_index": 211,
+      "frame": 201
+    },
+    {
+      "split": "train",
+      "task_index": 1,
+      "episode_index": 37,
+      "frame": 59
+    },
+    {
+      "split": "train",
+      "task_index": 1,
+      "episode_index": 37,
+      "frame": 177
+    },
+    {
+      "split": "train",
+      "task_index": 1,
+      "episode_index": 224,
+      "frame": 56
+    },
+    {
+      "split": "train",
+      "task_index": 1,
+      "episode_index": 224,
+      "frame": 169
+    },
+    {
+      "split": "train",
+      "task_index": 2,
+      "episode_index": 34,
+      "frame": 110
+    },
+    {
+      "split": "train",
+      "task_index": 2,
+      "episode_index": 34,
+      "frame": 330
+    },
+    {
+      "split": "train",
+      "task_index": 2,
+      "episode_index": 99,
+      "frame": 69
+    },
+    {
+      "split": "train",
+      "task_index": 2,
+      "episode_index": 99,
+      "frame": 209
+    },
+    {
+      "split": "train",
+      "task_index": 3,
+      "episode_index": 134,
+      "frame": 63
+    },
+    {
+      "split": "train",
+      "task_index": 3,
+      "episode_index": 134,
+      "frame": 189
+    },
+    {
+      "split": "train",
+      "task_index": 3,
+      "episode_index": 95,
+      "frame": 58
+    },
+    {
+      "split": "train",
+      "task_index": 3,
+      "episode_index": 95,
+      "frame": 174
+    },
+    {
+      "split": "train",
+      "task_index": 4,
+      "episode_index": 318,
+      "frame": 70
+    },
+    {
+      "split": "train",
+      "task_index": 4,
+      "episode_index": 318,
+      "frame": 210
+    },
+    {
+      "split": "train",
+      "task_index": 4,
+      "episode_index": 281,
+      "frame": 68
+    },
+    {
+      "split": "train",
+      "task_index": 4,
+      "episode_index": 281,
+      "frame": 204
+    },
+    {
+      "split": "train",
+      "task_index": 5,
+      "episode_index": 352,
+      "frame": 68
+    },
+    {
+      "split": "train",
+      "task_index": 5,
+      "episode_index": 352,
+      "frame": 204
+    },
+    {
+      "split": "train",
+      "task_index": 5,
+      "episode_index": 39,
+      "frame": 69
+    },
+    {
+      "split": "train",
+      "task_index": 5,
+      "episode_index": 39,
+      "frame": 209
+    },
+    {
+      "split": "train",
+      "task_index": 6,
+      "episode_index": 270,
+      "frame": 112
+    },
+    {
+      "split": "train",
+      "task_index": 6,
+      "episode_index": 270,
+      "frame": 336
+    },
+    {
+      "split": "train",
+      "task_index": 6,
+      "episode_index": 57,
+      "frame": 89
+    },
+    {
+      "split": "train",
+      "task_index": 6,
+      "episode_index": 57,
+      "frame": 269
+    },
+    {
+      "split": "train",
+      "task_index": 7,
+      "episode_index": 232,
+      "frame": 65
+    },
+    {
+      "split": "train",
+      "task_index": 7,
+      "episode_index": 232,
+      "frame": 197
+    },
+    {
+      "split": "train",
+      "task_index": 7,
+      "episode_index": 119,
+      "frame": 59
+    },
+    {
+      "split": "train",
+      "task_index": 7,
+      "episode_index": 119,
+      "frame": 178
+    },
+    {
+      "split": "train",
+      "task_index": 8,
+      "episode_index": 255,
+      "frame": 70
+    },
+    {
+      "split": "train",
+      "task_index": 8,
+      "episode_index": 255,
+      "frame": 211
+    },
+    {
+      "split": "train",
+      "task_index": 8,
+      "episode_index": 15,
+      "frame": 58
+    },
+    {
+      "split": "train",
+      "task_index": 8,
+      "episode_index": 15,
+      "frame": 174
+    },
+    {
+      "split": "train",
+      "task_index": 9,
+      "episode_index": 180,
+      "frame": 47
+    },
+    {
+      "split": "train",
+      "task_index": 9,
+      "episode_index": 180,
+      "frame": 142
+    },
+    {
+      "split": "train",
+      "task_index": 9,
+      "episode_index": 81,
+      "frame": 41
+    },
+    {
+      "split": "train",
+      "task_index": 9,
+      "episode_index": 81,
+      "frame": 123
+    },
+    {
+      "split": "validation",
+      "task_index": 0,
+      "episode_index": 264,
+      "frame": 69
+    },
+    {
+      "split": "validation",
+      "task_index": 0,
+      "episode_index": 264,
+      "frame": 207
+    },
+    {
+      "split": "validation",
+      "task_index": 1,
+      "episode_index": 152,
+      "frame": 54
+    },
+    {
+      "split": "validation",
+      "task_index": 1,
+      "episode_index": 152,
+      "frame": 162
+    },
+    {
+      "split": "validation",
+      "task_index": 2,
+      "episode_index": 226,
+      "frame": 59
+    },
+    {
+      "split": "validation",
+      "task_index": 2,
+      "episode_index": 226,
+      "frame": 179
+    },
+    {
+      "split": "validation",
+      "task_index": 3,
+      "episode_index": 345,
+      "frame": 71
+    },
+    {
+      "split": "validation",
+      "task_index": 3,
+      "episode_index": 345,
+      "frame": 214
+    },
+    {
+      "split": "validation",
+      "task_index": 4,
+      "episode_index": 223,
+      "frame": 54
+    },
+    {
+      "split": "validation",
+      "task_index": 4,
+      "episode_index": 223,
+      "frame": 163
+    },
+    {
+      "split": "validation",
+      "task_index": 5,
+      "episode_index": 92,
+      "frame": 67
+    },
+    {
+      "split": "validation",
+      "task_index": 5,
+      "episode_index": 92,
+      "frame": 203
+    },
+    {
+      "split": "validation",
+      "task_index": 6,
+      "episode_index": 376,
+      "frame": 112
+    },
+    {
+      "split": "validation",
+      "task_index": 6,
+      "episode_index": 376,
+      "frame": 336
+    },
+    {
+      "split": "validation",
+      "task_index": 7,
+      "episode_index": 347,
+      "frame": 68
+    },
+    {
+      "split": "validation",
+      "task_index": 7,
+      "episode_index": 347,
+      "frame": 204
+    },
+    {
+      "split": "validation",
+      "task_index": 8,
+      "episode_index": 304,
+      "frame": 74
+    },
+    {
+      "split": "validation",
+      "task_index": 8,
+      "episode_index": 304,
+      "frame": 222
+    },
+    {
+      "split": "validation",
+      "task_index": 9,
+      "episode_index": 374,
+      "frame": 41
+    },
+    {
+      "split": "validation",
+      "task_index": 9,
+      "episode_index": 374,
+      "frame": 123
+    }
+  ],
+  "AGRA_validation_samples": 20,
+  "SVAM_validation_samples": 20,
+  "Robust_probe_train_episodes": 20,
+  "Robust_probe_validation_episodes": 10,
+  "action_noise_times": [
+    1,
+    0.75,
+    0.5,
+    0.25
+  ],
+  "fixed_noise_seed_base": 9100,
+  "correction": "not authorized by evidence yet; decide after measured diagnostics; at most one bounded ablation",
+  "future_cache": "bounded query/readout samples only; no whole-dataset multi-layer hidden cache",
+  "identity_sha256": "db3eded9f95480874476bd4df11500b2c7c9ebd9884834f76b59330aaf404c14"
+}

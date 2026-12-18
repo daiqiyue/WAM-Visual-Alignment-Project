@@ -1,0 +1,239 @@
+{
+  "job": "7256123",
+  "init": 8,
+  "plan": "a57a147fbc94f0aebc8b038a4f4c9e1810af0bf90fc6c6cc56f72c80086515f4",
+  "rows": {
+    "clean_t08_i08": {
+      "controls": {
+        "native": {
+          "pots": {
+            "moka_pot_1": {
+              "first_contact": 309,
+              "first_bilateral": 319,
+              "sustained_closed_bilateral": 319,
+              "first_move_2cm": 324,
+              "max_rise_metres": 0.14217359942105035
+            },
+            "moka_pot_2": {
+              "first_contact": 124,
+              "first_bilateral": 126,
+              "sustained_closed_bilateral": 126,
+              "first_move_2cm": 136,
+              "max_rise_metres": 0.12321664370338248
+            }
+          },
+          "goal_predicates": [
+            {
+              "predicate": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "first_true": 398,
+              "final": true
+            },
+            {
+              "predicate": [
+                "on",
+                "moka_pot_2",
+                "flat_stove_1_cook_region"
+              ],
+              "first_true": 196,
+              "final": true
+            },
+            {
+              "predicate": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "first_true": 0,
+              "final": true
+            }
+          ],
+          "steps": 398,
+          "success": true,
+          "reused_saved_physics": true,
+          "initial_sim_max_delta": null,
+          "trace": "/path/to/Conv_AI/alignment/v504_two_pot_stages/CPU_7256051_i08/clean_t08_i08_native.json",
+          "trace_sha256": "405eb2afc8809eedafe1af7d1070dd3e59151ba6867c26a3f7ed5c09d3cd1981",
+          "action_sha256": "e12b7267461be722d368a55939a12d755623406ffc3ed001f9645045f48760bc"
+        }
+      },
+      "reused_exact_actions": {}
+    },
+    "plus_t08_c2_v0_i08": {
+      "controls": {
+        "native": {
+          "pots": {
+            "moka_pot_1": {
+              "first_contact": null,
+              "first_bilateral": null,
+              "sustained_closed_bilateral": null,
+              "first_move_2cm": null,
+              "max_rise_metres": 6.630449633782121e-09
+            },
+            "moka_pot_2": {
+              "first_contact": null,
+              "first_bilateral": null,
+              "sustained_closed_bilateral": null,
+              "first_move_2cm": null,
+              "max_rise_metres": 6.630449633782121e-09
+            }
+          },
+          "goal_predicates": [
+            {
+              "predicate": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "first_true": null,
+              "final": false
+            },
+            {
+              "predicate": [
+                "on",
+                "moka_pot_2",
+                "flat_stove_1_cook_region"
+              ],
+              "first_true": null,
+              "final": false
+            },
+            {
+              "predicate": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "first_true": 0,
+              "final": true
+            }
+          ],
+          "steps": 520,
+          "success": false,
+          "reused_saved_physics": false,
+          "initial_sim_max_delta": 0.0,
+          "trace": "/path/to/Conv_AI/alignment/v504_two_pot_stages/CPU_7256123_i08/plus_t08_c2_v0_i08_native.json",
+          "trace_sha256": "7d1a97633409618702ef9ca85fc0b3962c222a4aa2d5b088e1cc588147fdb015",
+          "action_sha256": "337e6c6424aa14ca028aa0cb6a48f5ed4dcdd9d41084463450bdfc2801e22426"
+        },
+        "early_switch": {
+          "pots": {
+            "moka_pot_1": {
+              "first_contact": null,
+              "first_bilateral": null,
+              "sustained_closed_bilateral": null,
+              "first_move_2cm": null,
+              "max_rise_metres": 6.630449633782121e-09
+            },
+            "moka_pot_2": {
+              "first_contact": null,
+              "first_bilateral": null,
+              "sustained_closed_bilateral": null,
+              "first_move_2cm": null,
+              "max_rise_metres": 6.630449633782121e-09
+            }
+          },
+          "goal_predicates": [
+            {
+              "predicate": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "first_true": null,
+              "final": false
+            },
+            {
+              "predicate": [
+                "on",
+                "moka_pot_2",
+                "flat_stove_1_cook_region"
+              ],
+              "first_true": null,
+              "final": false
+            },
+            {
+              "predicate": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "first_true": 0,
+              "final": true
+            }
+          ],
+          "steps": 520,
+          "success": false,
+          "reused_saved_physics": false,
+          "initial_sim_max_delta": 0.0,
+          "trace": "/path/to/Conv_AI/alignment/v504_two_pot_stages/CPU_7256123_i08/plus_t08_c2_v0_i08_early_switch.json",
+          "trace_sha256": "7d1a97633409618702ef9ca85fc0b3962c222a4aa2d5b088e1cc588147fdb015",
+          "action_sha256": "691ec8575d9fffaad54450e5fb68ad8fdc7f0e77d2f5a87a4ebf51e82d0bcd29"
+        }
+      },
+      "reused_exact_actions": {
+        "future_stall": "native"
+      }
+    },
+    "plus_t08_c2_v1_i08": {
+      "controls": {
+        "native": {
+          "pots": {
+            "moka_pot_1": {
+              "first_contact": 296,
+              "first_bilateral": 401,
+              "sustained_closed_bilateral": 401,
+              "first_move_2cm": 405,
+              "max_rise_metres": 0.1025651184378592
+            },
+            "moka_pot_2": {
+              "first_contact": 108,
+              "first_bilateral": 113,
+              "sustained_closed_bilateral": 113,
+              "first_move_2cm": 129,
+              "max_rise_metres": 0.10421624165940468
+            }
+          },
+          "goal_predicates": [
+            {
+              "predicate": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "first_true": 470,
+              "final": true
+            },
+            {
+              "predicate": [
+                "on",
+                "moka_pot_2",
+                "flat_stove_1_cook_region"
+              ],
+              "first_true": 200,
+              "final": true
+            },
+            {
+              "predicate": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "first_true": 0,
+              "final": true
+            }
+          ],
+          "steps": 470,
+          "success": true,
+          "reused_saved_physics": false,
+          "initial_sim_max_delta": 0.0,
+          "trace": "/path/to/Conv_AI/alignment/v504_two_pot_stages/CPU_7256123_i08/plus_t08_c2_v1_i08_native.json",
+          "trace_sha256": "ec745b3077ed6107bba7ac83a0c95c760a6a23a10cc2a277b2be174ab512f248",
+          "action_sha256": "bea53e80d9b116c8a1ff94d983e881896d78ee7747d0943c61ac091aa442618c"
+        }
+      },
+      "reused_exact_actions": {
+        "future_stall": "native",
+        "early_switch": "native"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Exact raw RGB recovery for the phase supervision experiment
+
+The first registration pass (7734538) rejected the old LeRobot video join. Its action arrays matched the original demos, but the corresponding proprioception differed from the original HDF5 wrist state. Preserve the failed record. The two sources cannot be treated as pixel-aligned copies.
+
+Use both original HDF5 RGB arrays at a fixed stride of 16 original RGB frames instead, paired with physical state t+1. Drop the unpaired end frame and frames without verified wrist parity. Use raw RGB and wrist state from the same HDF5 observation. This change was made before training or examining any visual result. The original train and independent validation split, supervision conditions, evaluation endpoints, encoders, and head hyperparameters are otherwise those in the locked visual protocol and training settings. The reduced stride limits read volume. The original source is streamed with bounded range requests, and lossless image batches are written temporarily for feature extraction. Record all bytes and hashes. No rollout images or simulator-rendered inputs are used.

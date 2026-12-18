@@ -1,0 +1,10 @@
+{
+  "case_ids": ["clean_t08_i07", "clean_t08_i08", "clean_t09_i07", "clean_t09_i08"],
+  "selection": "Both actual clean failures and their same-task init7 success references; no claim these different initializations are paired same-state trajectories.",
+  "frames_per_video": 8,
+  "frame_selection": "All eight evenly spaced decoded frame indices from first through last, fixed before visual inspection; no hand-picked moments.",
+  "source": "Actual completed final20k v112 videos and executed actions only; no generated future frames or new policy inference.",
+  "asset_limit_bytes": 8000000,
+  "limits": "Charge all new images inside the existing admitted v112 clean asset limit, using the same budget lock. Do not alter old videos, results or the prior clean qualification review.",
+  "review": "AI review of sampled frames only, human review absent. Timeout metadata alone cannot identify a perception, planning or control root cause."
+}

@@ -1,0 +1,109 @@
+{
+  "status": "CPU_admitted_GPU_not_run",
+  "CPU_job": "7290758",
+  "utc": "2026-11-24T19:11:52.497383+00:00",
+  "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/step_05000_locked.pt",
+  "checkpoint_sha256": "cac38f9c60a6f7a0831c1d8397eb16022d570233f48b91c813393934078dbc19",
+  "checkpoint_bytes": 2049511589,
+  "initialization": {
+    "mode": "multilayer_baseline",
+    "seed": 0,
+    "video_C0": "b6c41cf09659536bc32d074f26524963c5b170da14f9be763be88ba3c42719d6",
+    "released_C0_prior": "libero_all",
+    "post_training": "LIBERO-10 only",
+    "action_initialization": "fresh native constructor; no released action weights retained",
+    "initial_action_and_bridge_sha256": "3f7710c785dcf2edbc70d0bd263a1cbd935d31d52ea53db1e93595c584ea2d9a",
+    "action_parameters": 167287560,
+    "action_trainable_parameters": 167287560,
+    "video_trainable": true,
+    "video_update": "rank8 Q/V LoRA",
+    "video_layers_zero_based": [
+      0,
+      4,
+      8,
+      12,
+      15,
+      19,
+      23,
+      27
+    ],
+    "extraction": "post-transformer-block forward hook",
+    "memory_shape": [
+      1,
+      784,
+      2048
+    ],
+    "time_groups": [
+      [
+        0
+      ],
+      [
+        2,
+        4,
+        6,
+        8
+      ]
+    ],
+    "cameras": [
+      "external",
+      "wrist"
+    ],
+    "grid": [
+      2,
+      14,
+      28
+    ],
+    "rgb_alignment_offsets": [
+      0,
+      2
+    ],
+    "decoder_sha256": null,
+    "original_action_normalization": true,
+    "bridge": "shared LN + 2048->256 + four spatial-token transformer blocks + 256->2048",
+    "action_architecture": "native DiT-B: eight alternating cross/self pairs; all weights trainable",
+    "reference_to_AGRA": "multi-depth routing follows paper; head size/order/shared narrow bridge and clip horizon are adaptations",
+    "dependency_sha256": {
+      "alignment/v3/runtime.py": "7146242bd9e8e6efde04935f3b5551cc47abc5225c4ba4608073d6693e8211ab",
+      "alignment/src/runtime.py": "baaa74996c6c2c02f14557903f80e13f67fd3e2da5ade40dc245582456ad464c",
+      "alignment/src/svam.py": "dbaa26a7af94771b1d5335df5612c17784ca45eb769723fb9e0759723e478a43",
+      "alignment/v3/svam_factory.py": "16036190541fd4216f0033ba708d17aad1bb1de64d58662477e35fef224994fb",
+      "alignment/src/teachers.py": "49e14432359e9a576e03551e772647925335dc597fde217d72da75f3059fc765",
+      "phase1/vendor/DiT4DiT/DiT4DiT/model/modules/action_model/ActionDiT.py": "052c2fa7cb35fdcad26eff2f0c28df3ee1d3627c65eb229f9c0d6f23c02800b8",
+      "phase1/vendor/DiT4DiT/DiT4DiT/model/modules/action_model/flow_matching_head/cross_attention_dit.py": "8ac2ab966e09aecaf888ca0e021ed1d8652e02cd84613dbcfba641e0da25570f"
+    },
+    "torch_version": "2.7.1+cu128"
+  },
+  "original_full_training_state_sha256": "7cada483417024c167d52b17ba780297cfdff9aa83f6d229009bde66fc078b88",
+  "train_window_index": 0,
+  "probe_update_index": 5000,
+  "physical_action_seed": 81,
+  "expected_trainable_elements": 170728200,
+  "scope": "Raw original versus byteplane-gzip cold runtime/AdamW/RNG next update and actual physical actions. Exactly two discarded update calls; zero retained updates/new rollouts/shared assets. Legacy v6 architecture and LR, not current warm-head method.",
+  "sources": {
+    "dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "alignment/src/teachers.py": "49e14432359e9a576e03551e772647925335dc597fde217d72da75f3059fc765",
+    "alignment/v6/teachers.py": "2bde69f53e212a7aab17b690382fafbd42eaf7dfdd1a7a508e8e49028f6e05d0",
+    "alignment/v143_spatial_grasp_policy/GPU_ENV.sh": "139586d7609af243b7e281e544a6c0805e9db2ec353592f50fc9203e28f475db",
+    "alignment/checkpoint_codec_feasibility/benchmark.py": "040bb0fbd99a17d4c255629f96e24583c1460796efa2174cab544f61f4a87359",
+    "phase1/vendor/DiT4DiT/DiT4DiT/model/modules/action_model/ActionDiT.py": "052c2fa7cb35fdcad26eff2f0c28df3ee1d3627c65eb229f9c0d6f23c02800b8",
+    "alignment/v6/train.py": "d79b314a4d739935f0f79a47b52c6d49ffcb704c7f0e7cae71f72d892f6a299a",
+    "phase1/vendor/DiT4DiT/DiT4DiT/model/modules/action_model/flow_matching_head/cross_attention_dit.py": "8ac2ab966e09aecaf888ca0e021ed1d8652e02cd84613dbcfba641e0da25570f",
+    "alignment/v6/checkpoint.py": "6285c3a9bcc558e8e5cd0c1f6b72b0182dbd119e33eaa338240029e5f3df122e",
+    "alignment/src/runtime.py": "baaa74996c6c2c02f14557903f80e13f67fd3e2da5ade40dc245582456ad464c",
+    "alignment/v6/runtime.py": "b83ef184f2b1ae2a629d4d205bb9c19b6f828fd65900e6fbdcd412c41c724918",
+    "alignment/v6/storage.py": "4263cff3af6f574701477ea7e15c6fa21fde9ab4c1dca46d9ce0644bc9ba9c46",
+    "alignment/v6/data.py": "44b5e13900a0756f5809733b8fb1aaa0559fb447788bdb4ec782ee5f96b38c08",
+    "alignment/v84_head_fit/checkpoint.py": "8141b3c4a210d347f259f3fa020b994052f1e16f191d6b09d4031c372b6e9666",
+    "alignment/checkpoint_codec_feasibility/full_action_head/gpu_qualification/GPU.sbatch": "a597fa7312b5cdd1a03f4aa98f18dbe8201ce6582fc7a7399eb2c11e11a464ee",
+    "alignment/v6/readout.py": "135b4bbcb6c7237108f46983100cfa017b4e862fb55360f40092fd9bc8463645",
+    "alignment/v3/runtime.py": "7146242bd9e8e6efde04935f3b5551cc47abc5225c4ba4608073d6693e8211ab",
+    "alignment/checkpoint_codec_feasibility/full_action_head/gpu_qualification/CPU.sbatch": "e1983727668f375a757385e43b0ec42c26015086b8959b72743a774bda36a3c2",
+    "alignment/native_kv_alignment_followup/state_digest.py": "21d57fab91499f4c36d15206f551a74dac48c5d3b4afc6726992bc4965e4c770",
+    "alignment/src/svam.py": "dbaa26a7af94771b1d5335df5612c17784ca45eb769723fb9e0759723e478a43",
+    "alignment/checkpoint_codec_feasibility/codec.py": "5637d440764a38077ad100d734f9fa6d1d5885dce8a8060382762d5eec71f7f3",
+    "alignment/v3/svam_factory.py": "16036190541fd4216f0033ba708d17aad1bb1de64d58662477e35fef224994fb",
+    "alignment/checkpoint_codec_feasibility/full_action_head/gpu_qualification/check.py": "833d4a6b525cb44f393f82fb122595309bd3a4367745c22a585fc7ab99156464",
+    "alignment/v6/stage.py": "f005e2fcece998a0ac367c796d02298ac4ed3bce5c9b6350b6de78ae69738a18",
+    "alignment/checkpoint_codec_feasibility/full_action_head/CPU_7278803/summary.json": "fed632bc69bcd774cace49bb609c7a6b08a787be1d5911474e3013b70bc33fe6"
+  }
+}

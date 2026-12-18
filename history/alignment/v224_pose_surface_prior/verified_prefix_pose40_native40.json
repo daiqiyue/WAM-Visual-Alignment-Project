@@ -1,0 +1,1344 @@
+{
+  "utc": "2026-11-21T09:25:04.463965+00:00",
+  "scope": "only exact audited direct development cases",
+  "metrics": {
+    "pose_vs_same_checkpoint": {
+      "Clean": {
+        "cases": 20,
+        "base": 20,
+        "new": 20,
+        "gains": 0,
+        "regressions": 0,
+        "intervened_action_chunks": 417,
+        "total_action_chunks": 647
+      },
+      "OOD": {
+        "cases": 20,
+        "base": 18,
+        "new": 16,
+        "gains": 0,
+        "regressions": 2,
+        "intervened_action_chunks": 290,
+        "total_action_chunks": 774
+      },
+      "Background Textures": {
+        "cases": 8,
+        "base": 8,
+        "new": 6,
+        "gains": 0,
+        "regressions": 2,
+        "intervened_action_chunks": 139,
+        "total_action_chunks": 325
+      },
+      "Light Conditions": {
+        "cases": 8,
+        "base": 8,
+        "new": 8,
+        "gains": 0,
+        "regressions": 0,
+        "intervened_action_chunks": 126,
+        "total_action_chunks": 256
+      },
+      "Sensor Noise": {
+        "cases": 4,
+        "base": 2,
+        "new": 2,
+        "gains": 0,
+        "regressions": 0,
+        "intervened_action_chunks": 25,
+        "total_action_chunks": 193
+      }
+    },
+    "native_15k_vs_original_v184": {
+      "Clean": {
+        "cases": 20,
+        "base": 20,
+        "new": 20,
+        "gains": 0,
+        "regressions": 0
+      },
+      "OOD": {
+        "cases": 20,
+        "base": 18,
+        "new": 17,
+        "gains": 0,
+        "regressions": 1
+      },
+      "Background Textures": {
+        "cases": 8,
+        "base": 8,
+        "new": 7,
+        "gains": 0,
+        "regressions": 1
+      },
+      "Light Conditions": {
+        "cases": 8,
+        "base": 8,
+        "new": 8,
+        "gains": 0,
+        "regressions": 0
+      },
+      "Sensor Noise": {
+        "cases": 4,
+        "base": 2,
+        "new": 2,
+        "gains": 0,
+        "regressions": 0
+      }
+    }
+  },
+  "case_rows": {
+    "pose_vs_same_checkpoint": [
+      {
+        "case_id": "clean_t00_i07",
+        "task_index": 0,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 253,
+        "usage": {
+          "chunks": 32,
+          "intervened": 6,
+          "selected": 6,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t00_i08",
+        "task_index": 0,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 253,
+        "usage": {
+          "chunks": 32,
+          "intervened": 7,
+          "selected": 7,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t01_i07",
+        "task_index": 1,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 235,
+        "usage": {
+          "chunks": 30,
+          "intervened": 25,
+          "selected": 25,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t01_i08",
+        "task_index": 1,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 245,
+        "usage": {
+          "chunks": 31,
+          "intervened": 27,
+          "selected": 27,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t02_i07",
+        "task_index": 2,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 242,
+        "usage": {
+          "chunks": 31,
+          "intervened": 5,
+          "selected": 5,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t02_i08",
+        "task_index": 2,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 230,
+        "usage": {
+          "chunks": 29,
+          "intervened": 4,
+          "selected": 4,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t03_i07",
+        "task_index": 3,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 206,
+        "usage": {
+          "chunks": 26,
+          "intervened": 15,
+          "selected": 15,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t03_i08",
+        "task_index": 3,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 208,
+        "usage": {
+          "chunks": 26,
+          "intervened": 16,
+          "selected": 16,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t04_i07",
+        "task_index": 4,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 227,
+        "usage": {
+          "chunks": 29,
+          "intervened": 29,
+          "selected": 29,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t04_i08",
+        "task_index": 4,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 217,
+        "usage": {
+          "chunks": 28,
+          "intervened": 28,
+          "selected": 28,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t05_i07",
+        "task_index": 5,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 330,
+        "usage": {
+          "chunks": 42,
+          "intervened": 34,
+          "selected": 34,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t05_i08",
+        "task_index": 5,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 257,
+        "usage": {
+          "chunks": 33,
+          "intervened": 21,
+          "selected": 21,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t06_i07",
+        "task_index": 6,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 222,
+        "usage": {
+          "chunks": 28,
+          "intervened": 22,
+          "selected": 22,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t06_i08",
+        "task_index": 6,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 231,
+        "usage": {
+          "chunks": 29,
+          "intervened": 24,
+          "selected": 24,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t07_i07",
+        "task_index": 7,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 249,
+        "usage": {
+          "chunks": 32,
+          "intervened": 21,
+          "selected": 21,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t07_i08",
+        "task_index": 7,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 249,
+        "usage": {
+          "chunks": 32,
+          "intervened": 26,
+          "selected": 26,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t08_i07",
+        "task_index": 8,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 365,
+        "usage": {
+          "chunks": 46,
+          "intervened": 33,
+          "selected": 33,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t08_i08",
+        "task_index": 8,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 392,
+        "usage": {
+          "chunks": 49,
+          "intervened": 37,
+          "selected": 37,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t09_i07",
+        "task_index": 9,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 248,
+        "usage": {
+          "chunks": 31,
+          "intervened": 17,
+          "selected": 17,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "clean_t09_i08",
+        "task_index": 9,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 248,
+        "usage": {
+          "chunks": 31,
+          "intervened": 20,
+          "selected": 20,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c0_v0_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 298,
+        "usage": {
+          "chunks": 38,
+          "intervened": 6,
+          "selected": 6,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c0_v0_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 257,
+        "usage": {
+          "chunks": 33,
+          "intervened": 6,
+          "selected": 6,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c0_v1_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 249,
+        "usage": {
+          "chunks": 32,
+          "intervened": 5,
+          "selected": 5,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c0_v1_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 254,
+        "usage": {
+          "chunks": 32,
+          "intervened": 6,
+          "selected": 6,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c1_v0_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 245,
+        "usage": {
+          "chunks": 31,
+          "intervened": 3,
+          "selected": 3,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c1_v0_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 259,
+        "usage": {
+          "chunks": 33,
+          "intervened": 7,
+          "selected": 7,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c1_v1_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 254,
+        "usage": {
+          "chunks": 32,
+          "intervened": 4,
+          "selected": 4,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c1_v1_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 246,
+        "usage": {
+          "chunks": 31,
+          "intervened": 5,
+          "selected": 5,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c2_v0_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Sensor Noise",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 0,
+        "new": 0,
+        "steps": 520,
+        "usage": {
+          "chunks": 65,
+          "intervened": 7,
+          "selected": 7,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c2_v0_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Sensor Noise",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 0,
+        "new": 0,
+        "steps": 520,
+        "usage": {
+          "chunks": 65,
+          "intervened": 4,
+          "selected": 4,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c2_v1_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Sensor Noise",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 263,
+        "usage": {
+          "chunks": 33,
+          "intervened": 5,
+          "selected": 5,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t00_c2_v1_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Sensor Noise",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 239,
+        "usage": {
+          "chunks": 30,
+          "intervened": 9,
+          "selected": 9,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t01_c0_v0_i07",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 238,
+        "usage": {
+          "chunks": 30,
+          "intervened": 26,
+          "selected": 26,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t01_c0_v0_i08",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 247,
+        "usage": {
+          "chunks": 31,
+          "intervened": 26,
+          "selected": 26,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t01_c0_v1_i07",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 239,
+        "usage": {
+          "chunks": 30,
+          "intervened": 27,
+          "selected": 27,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t01_c0_v1_i08",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 238,
+        "usage": {
+          "chunks": 30,
+          "intervened": 24,
+          "selected": 24,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t01_c1_v0_i07",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 0,
+        "steps": 520,
+        "usage": {
+          "chunks": 65,
+          "intervened": 39,
+          "selected": 39,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t01_c1_v0_i08",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 0,
+        "steps": 520,
+        "usage": {
+          "chunks": 65,
+          "intervened": 26,
+          "selected": 26,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t01_c1_v1_i07",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 234,
+        "usage": {
+          "chunks": 30,
+          "intervened": 24,
+          "selected": 24,
+          "first_chunk_intervened": true
+        }
+      },
+      {
+        "case_id": "plus_t01_c1_v1_i08",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 297,
+        "usage": {
+          "chunks": 38,
+          "intervened": 31,
+          "selected": 31,
+          "first_chunk_intervened": true
+        }
+      }
+    ],
+    "native_15k_vs_original_v184": [
+      {
+        "case_id": "clean_t00_i07",
+        "task_index": 0,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 253,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t00_i08",
+        "task_index": 0,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 251,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t01_i07",
+        "task_index": 1,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 236,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t01_i08",
+        "task_index": 1,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 242,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t02_i07",
+        "task_index": 2,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 240,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t02_i08",
+        "task_index": 2,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 232,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t03_i07",
+        "task_index": 3,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 204,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t03_i08",
+        "task_index": 3,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 210,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t04_i07",
+        "task_index": 4,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 225,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t04_i08",
+        "task_index": 4,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 217,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t05_i07",
+        "task_index": 5,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 357,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t05_i08",
+        "task_index": 5,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 261,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t06_i07",
+        "task_index": 6,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 220,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t06_i08",
+        "task_index": 6,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 227,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t07_i07",
+        "task_index": 7,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 250,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t07_i08",
+        "task_index": 7,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 248,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t08_i07",
+        "task_index": 8,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 371,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t08_i08",
+        "task_index": 8,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 398,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t09_i07",
+        "task_index": 9,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 244,
+        "usage": null
+      },
+      {
+        "case_id": "clean_t09_i08",
+        "task_index": 9,
+        "suite": "clean",
+        "category": "Clean",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 257,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c0_v0_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 247,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c0_v0_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 247,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c0_v1_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 249,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c0_v1_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 249,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c1_v0_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 252,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c1_v0_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 266,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c1_v1_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 243,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c1_v1_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 252,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c2_v0_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Sensor Noise",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 0,
+        "new": 0,
+        "steps": 520,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c2_v0_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Sensor Noise",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 0,
+        "new": 0,
+        "steps": 520,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c2_v1_i07",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Sensor Noise",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 238,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t00_c2_v1_i08",
+        "task_index": 0,
+        "suite": "plus",
+        "category": "Sensor Noise",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 245,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t01_c0_v0_i07",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 232,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t01_c0_v0_i08",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 242,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t01_c0_v1_i07",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 239,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t01_c0_v1_i08",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Light Conditions",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 245,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t01_c1_v0_i07",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 269,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t01_c1_v0_i08",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 0,
+        "steps": 520,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t01_c1_v1_i07",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 7,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 244,
+        "usage": null
+      },
+      {
+        "case_id": "plus_t01_c1_v1_i08",
+        "task_index": 1,
+        "suite": "plus",
+        "category": "Background Textures",
+        "init_state_id": 8,
+        "policy_seed": 7,
+        "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+        "base": 1,
+        "new": 1,
+        "steps": 281,
+        "usage": null
+      }
+    ]
+  },
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v224_pose_surface_prior/development/verified_shard0.json": "abd02ad53d96bf99ad1f762f291df394dce987de05b4eaf36686c41bc3fbfd09",
+    "/path/to/Conv_AI/alignment/v224_pose_surface_prior/development/verified_shard1.json": "da80af60e6be059b5275e21884626f453305b2002a2cc81f623b82d6cbf7c402",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/development/matched_native/verified_shard0.json": "f548f9ab10aa33d25ea490bcd7ca666ace84752ddd38f0f932bddfcc357efddb",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/development/matched_native/verified_shard1.json": "7cd56dd2347240a0fedef42fc36093e873fc9e101ab51ff07c65e241e5b8e7d6",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_paired_10k_clean20_plus120.json": "d9207cc13111f3da9db675a586c73242ec049546932df0e66371cebc3a0cc3b7"
+  },
+  "protocol": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407"
+}

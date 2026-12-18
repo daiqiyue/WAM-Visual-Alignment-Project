@@ -1,0 +1,15 @@
+# v18：真实对照等值与语义smoke通过，完整5000训练进行中
+
+GPU6902483完成737秒，GPU6902487完成383秒（各包含zero-teacher16与semantic16，两阶段同一个GPU作业只计一次）。CPU6902484/6902488各完成32秒，全部通过。先导／全量教师及校准共711GPU秒，现已完成GPU作业合计1831秒（0.50861小时），不含正在运行的完整训练。旧v17费用不改。
+
+两种设置在teacher权重为0时，前16步全部公共loss／增强逐值一致；与各自旧v16 comparator的336个参数、optimizer moments、原生8×7动作也精确相同。这是实际GPU执行和CPU载入checkpoint的证明，不是按模块名推断，所以允许复用旧两个5000基线／80条开发rollout。新增4个projector参数在zero-teacher路径未影响原功能。
+
+带真实语义监督的两组16步smoke也完成：340张量和optimizer有限，锁定checkpoint与实际恢复的全部payload精确相等，参数及所有下一步loss／增强精确恢复；teacher只进loss、current-only semantic梯度到实际视频LoRA、future噪声与原位置索引、native采样重复全部通过。
+
+需保留的优化差异：zero-teacher两组各1/16步触发原global clip1；语义两组各16/16步触发，首步global norm约2.214。这是添加辅助头后真实的全参数梯度差异，不能把标量权重1.7419解释成动作梯度倍率，也不能由clip频次断言控制退化或把AdamW更新简单乘成0.45。保留固定配方，记录后续全部grad_norm和验证趋势；不在未见控制结果时自动改教师、LR、clip或归一化。即使以后有收益，也不能将所有系统级差异归为单一语义因果。
+
+两条完整训练GPU6902485/6902489已实际RUNNING并产生更新，均独立从同C0开始，不继承16步smoke或旧模型。已经在CPU逐条确认完整训练前16步精确重现自己的semantic smoke；原始证据monitoring/full_first16_CPU_replay.json。固定5000和原500/1000/2000/2500/3500/5000验证／保留点不变，各训练最多覆盖308训练episode/1987窗口/5000访问，71验证episode仍排除。
+
+截至当前，尚无新的完整训练／控制成功率。完整CPU终审6902486/6902490仍等待。新eval common/evaluator/launch已写出，340参数严格恢复后移除loss-only projector，线上不读Theia目标；但独立评测源锁、提交／审计脚本尚待完成，不能声称它们实际通过或新80条已经提交。
+
+每条新5000模型计划只评旧已暴露40 case，先锁定两条完整checkpoint再评测。与旧seed0两基线组成2×2、共160执行（新80＋旧80）；不把旧3seed数量当成新方法重复数。原v17三seed结论、全部旧失败、协议和哈希保留；140预留未提交，v3 final不重跑。用户goal仍未达到。

@@ -1,0 +1,47 @@
+{
+  "status": "completed_fixed5000_clean_window_action_and_addition_diagnostic",
+  "GPU_job": "7167003",
+  "utc": "2026-11-19T05:08:28.486261+00:00",
+  "plan_sha256": "38452fb4e0c3456f984d4542bc4012582c7d036f7db710640a3ad599da7911d9",
+  "completed_windows": 60,
+  "new_training_updates": 0,
+  "new_rollouts": 0,
+  "summary": [
+    {
+      "arm": "none",
+      "native_additions": 640,
+      "BF16_addition_changed_fraction": 0.8142645941840277,
+      "FP32_sum_of_cast_delta_changed_fraction": 0.9999986436631945,
+      "mean_native_RMS": 10.98424602597952,
+      "mean_raw_branch_RMS": 0.10421501902746969,
+      "mean_effective_added_RMS": 0.10558269617613406
+    },
+    {
+      "arm": "current",
+      "native_additions": 640,
+      "BF16_addition_changed_fraction": 0.7945070619936343,
+      "FP32_sum_of_cast_delta_changed_fraction": 0.9999963831018519,
+      "mean_native_RMS": 10.987949012219905,
+      "mean_raw_branch_RMS": 0.08523143152706325,
+      "mean_effective_added_RMS": 0.08686826127232053
+    },
+    {
+      "arm": "future",
+      "native_additions": 640,
+      "BF16_addition_changed_fraction": 0.7763762297453703,
+      "FP32_sum_of_cast_delta_changed_fraction": 0.9999963831018519,
+      "mean_native_RMS": 10.98690341413021,
+      "mean_raw_branch_RMS": 0.07942386789072771,
+      "mean_effective_added_RMS": 0.08099725840147584
+    }
+  ],
+  "expected_windows": 60,
+  "native_replay_exact": true,
+  "original_precision_unchanged": true,
+  "limitation": "Fixed clean validation observations only. Whole parallel branch interventions are not future-only removal and do not establish closed-loop benefit; zero-states changes input distribution.",
+  "files": {
+    "actions.csv": "3d253e6ba7ce346634e28510f271836813a1b21fceb7ec67e67a3d01171260c7",
+    "paired_action_differences.csv": "26b93345b7b49ed50102626cc02a2b31f3c9988e86c07d1a7b0ca50b44a2e2db",
+    "layer_additions.csv": "254750cd009002f963cc14e2ba45d685c87e8fa11025d832f0d0a4d2a406f7e2"
+  }
+}

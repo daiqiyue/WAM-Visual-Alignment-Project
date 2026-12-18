@@ -1,0 +1,89 @@
+{
+  "utc": "2026-11-20T19:44:16.909649+00:00",
+  "resampling": "20000 paired draws over original validation episodes with fixed random seed 159; descriptive",
+  "sources": {
+    "alignment/v159_carried_region_alignment/GPU_7200404/initial.json": "668887e223e0bbfa1bf73c565a6630827cd14ba5f5f7cec87becf07006c0d092",
+    "alignment/v159_carried_region_alignment/GPU_7200404/completed.json": "756f98fbe9f2646b97f31d734b102f2d046df8cb01de3c029e202e06ef341272"
+  },
+  "metrics": {
+    "initial": {
+      "nll": 2.8299287774346094,
+      "mae": 0.012050537003967758,
+      "first_four": 0.011972540527648574
+    },
+    "detached": {
+      "nll": 2.8320869532498447,
+      "mae": 0.012095656712496317,
+      "first_four": 0.012006745265408457
+    },
+    "aligned": {
+      "nll": 2.8318996646187524,
+      "mae": 0.012097153647383566,
+      "first_four": 0.0120307818320435
+    }
+  },
+  "paired_deltas": {
+    "nll": {
+      "source": "detached",
+      "candidate": "aligned",
+      "units": 22,
+      "mean": -0.00018728863109241831,
+      "bootstrap_95": [
+        -0.0012216784737326882,
+        0.0010343464938077059
+      ],
+      "improves": 13,
+      "worsens": 9
+    },
+    "mae": {
+      "source": "detached",
+      "candidate": "aligned",
+      "units": 71,
+      "mean": 1.4969348872492204e-06,
+      "bootstrap_95": [
+        -2.962196690681875e-05,
+        3.3575509392826995e-05
+      ],
+      "improves": 36,
+      "worsens": 35
+    },
+    "first_four": {
+      "source": "detached",
+      "candidate": "aligned",
+      "units": 71,
+      "mean": 2.403656663504288e-05,
+      "bootstrap_95": [
+        -2.610277353912739e-05,
+        7.574290623057625e-05
+      ],
+      "improves": 32,
+      "worsens": 39
+    },
+    "detached_nll_vs_initial": {
+      "source": "initial",
+      "candidate": "detached",
+      "units": 22,
+      "mean": 0.0021581758152354846,
+      "bootstrap_95": [
+        0.0009752078489823775,
+        0.0033168901096690784
+      ],
+      "improves": 4,
+      "worsens": 18
+    },
+    "aligned_nll_vs_initial": {
+      "source": "initial",
+      "candidate": "aligned",
+      "units": 22,
+      "mean": 0.0019708871841430664,
+      "bootstrap_95": [
+        0.0008796128359707919,
+        0.003114570270885121
+      ],
+      "improves": 6,
+      "worsens": 16
+    }
+  },
+  "measured_short_run_only": true,
+  "no_new_rollouts": true
+}

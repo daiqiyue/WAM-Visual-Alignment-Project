@@ -1,0 +1,39 @@
+stage: scratch_action_head_training_adequacy
+plan: training_plan.json
+qualification:
+  job: 7078666
+  allocated_GPU_seconds: 468
+  independent_CPU_verifier: 7078861
+  main_updates: 16
+  start: 5000
+  stop: 5016
+  status: completed
+main:
+  status: running_first_segment_later_segments_wait_for_independent_verification
+  origin: original_v6_locked5000
+  targets: [10000, 15000, 20000]
+  GPU_jobs: [7078911, 7078913, 7078915]
+  independent_CPU_verifiers: [7078912, 7078914, 7078916]
+  expand_alignment_arms: false
+training_data: clean_LIBERO10_only
+validation: 71_episode_disjoint_episodes_142_fixed_windows
+closedloop:
+  status: not_run_waiting_actual20000_audit
+  fixed_case_protocol: closedloop_protocol.json
+  max_new_rollouts: 40
+  reused_reference_rollouts: 40
+  cases_csv: closedloop_cases.csv
+  controller_CPU_job: 7079734
+  controller_state: running
+  deployment_probe_GPU_job: 7079402
+  deployment_probe_state: completed_0_0
+  deployment_probe_GPU_seconds: 262
+  no_automatic_new_teacher_training: true
+shared_storage_cap_bytes: 400000000000
+extra_checkpoint_peak_reserve_bytes: 12000000000
+GPU_hours_cap: null
+resource_policy: actual_Slurm_permissions_one_H100_per_job
+old_results: read_only
+
+learning_snapshot: learning_at5000/summary.json
+measured6000_validation: milestone6000.json

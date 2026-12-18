@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v480_local_visual_phase/probe.py": "ca424795148506c2086df522478a1caf2497dce9b38094c2ccbf0ac5b0a43d27",
+    "/path/to/Conv_AI/alignment/v480_local_visual_phase/CPU.sbatch": "bbc2029801e0a0843fe7a270cee2ce721e6537a06600864e805af4c07239c288",
+    "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/verified.json": "9fbc56a0657fafdcb588c2d55799880324d7ef19e7d53f7467d8fb534ee81463",
+    "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/plan.json": "8b5ac61adc8c96601db8e97e81ada39303d16017cca36f4f6a2628d53766f860",
+    "/path/to/Conv_AI/alignment/v477_visual_demo_phase/plan.json": "2ed1665aeaaf2efd714a3597e054c7738eb8835f6bf8aeb644568d86cf69b141",
+    "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/probe.py": "3d5e59c60e10c22676a781b92362aa0207cfaf97bf8436659791bd6ff2a7a888",
+    "/path/to/Conv_AI/alignment/v477_visual_demo_phase/probe.py": "eb1cd2a6029059329a87a03b9fd1c8e9390f16e8707c26447e93c2fa486913c8",
+    "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/probe.py": "a2c2428995ce3e8a8f479853edb92eece371605cf946dc6cb4a66eb4c88c1014",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/alignment/v463_clean_grasp_target_prior/cue.py": "8b17c3c1c2cf41a9cdbfdabfc47f892990d2ec25b4a537d3982a916b64dacb3e",
+    "/path/to/Conv_AI/alignment/v468_dynamic_wrist_grasp_prior/cue.py": "20c8e6c2133a16b1495c1b2c90aee588e71da0e9ba96f8873d647f4a640bf511",
+    "/path/to/Conv_AI/alignment/v468_dynamic_wrist_grasp_prior/probe.py": "b3e7906a4d5b2d054575e7de97be939f16dc31bd4af3f156ea7ebc1bd0bc7ad7",
+    "/path/to/Conv_AI/alignment/v463_clean_grasp_target_prior/support_verified.json": "6d4ae9c4b02dac959cc22181a6df66d74bfeefdcde52422b32fb2f459bd16c74",
+    "/path/to/Conv_AI/alignment/v142_projected_grasp/completed.json": "03dea1a98a820aacb66aa8caaef56f9182da2f5a60424a4674cfe0a486300d5d",
+    "/path/to/Conv_AI/alignment/v468_dynamic_wrist_grasp_prior/cue_verified.json": "aafed604544f2506775628b197f864174baee9d4a84428851b8f5af4a0ef8003"
+  },
+  "feature_bins": {
+    "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/GPU_7252673/completed.json": "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/GPU_7252673/features.npz",
+    "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/GPU_7252674/completed.json": "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/GPU_7252674/features.npz",
+    "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/GPU_7252675/completed.json": "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/GPU_7252675/features.npz",
+    "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/GPU_7252676/completed.json": "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/GPU_7252676/features.npz"
+  },
+  "arms": [
+    "global",
+    "global_causal",
+    "task_region",
+    "task_region_causal",
+    "shifted",
+    "shifted_causal"
+  ],
+  "primary": "Every fourth usable unaltered original clean frame. Open-start 5/7 vote and AUC.",
+  "candidate": "In each view use mean and spread of offset-one DINOv3 edges with both endpoints in the projected clean grasp support.",
+  "control": "Roll the same edge-anchor masks by seven in each direction, preserving the exact per-map counts.",
+  "fallback": "Any pair without sufficient local edges on either end uses the original global distance for that camera.",
+  "gate": "Task-region causal must add at least five hits without more false alerts versus global causal and shifted causal.",
+  "optimizer_updates": 0,
+  "new_scored_rollouts": 0,
+  "plus_fit_inputs": 0,
+  "identity_sha256": "8421a3687218e9f641ef4cd87ca484ef45dd2d5164a8c77816fac06a8230cef4"
+}

@@ -1,0 +1,78 @@
+{
+  "utc": "2026-11-24T20:04:04.310213+00:00",
+  "previous_goal_turn_classification": "progress: complete379-path lossless archival preservation, independent audit, and fixed initial-policy case context",
+  "current_goal_turn_classification": "progress: both real5000-step runs and CPU audits completed, all10000 learning records/cost verified, legacy full-head GPU cold codec proof passed, and169691 new small-file hashes measured",
+  "goal_achieved": false,
+  "training": {
+    "reference_control": {
+      "job": "7287300",
+      "status": "gpu_completed_cpu_audit_pending",
+      "step": 15000
+    },
+    "reference_and_KV": {
+      "job": "7287301",
+      "status": "gpu_completed_cpu_audit_pending",
+      "step": 15000
+    }
+  },
+  "final_training_report": {
+    "CPU_job": "7291472",
+    "summary": "/path/to/Conv_AI/alignment/policy_reference_alignment/training_report/CPU_7291472/summary.json",
+    "report": "/path/to/Conv_AI/alignment/policy_reference_alignment/training_report/CPU_7291472/findings.md",
+    "sha256": "b6ea14c5d467c8832dee2122d809b366a3f514cfa23e6eb04e88a158bec2f42d"
+  },
+  "evaluation_dispatch": {
+    "reference_control": {
+      "jobs": {
+        "0": "7291500"
+      },
+      "utc": "2026-11-24T19:48:28.625546+00:00",
+      "status": "submitted_candidate_shard",
+      "cpu_job": "7287410"
+    },
+    "reference_and_KV": {
+      "jobs": {
+        "0": "7291543"
+      },
+      "utc": "2026-11-24T20:02:42.352565+00:00",
+      "status": "evaluation_terminal_requires_review",
+      "cpu_job": "7287411",
+      "eval_terminal": [
+        "FAILED",
+        "1:0"
+      ]
+    }
+  },
+  "new_valid_rollouts": 0,
+  "new_success_rate": "unavailable",
+  "capacity_at_dispatch": {
+    "reference_control": {
+      "allocated_bytes": 397850592768,
+      "own_bytes": 544931840,
+      "own_reservation": 1000000000,
+      "other_reserved_bytes": 512000000,
+      "projected_bytes": 398817660928,
+      "limit": 400000000000,
+      "completed_previous_report_sha256": "67f66dd833fbbcf835b3a3c3db687f265def9a47633c70e81affa116e2b3b4c2"
+    },
+    "reference_and_KV": {
+      "allocated_bytes": 397850592768,
+      "own_bytes": 544931840,
+      "own_reservation": 1000000000,
+      "other_reserved_bytes": 512000000,
+      "projected_bytes": 398817660928,
+      "limit": 400000000000,
+      "completed_previous_report_sha256": "67f66dd833fbbcf835b3a3c3db687f265def9a47633c70e81affa116e2b3b4c2"
+    }
+  },
+  "legacy_codec_proof": {
+    "GPU_job": "7290775",
+    "summary": "/path/to/Conv_AI/alignment/checkpoint_codec_feasibility/full_action_head/gpu_qualification/GPU_7290775/summary.json",
+    "sha256": "592a1d6f6de42db4b48ebda78395e6873ccdf0f7ed117cfe619d4e6eba44c597"
+  },
+  "small_file_readback": {
+    "CPU_job": "7290934",
+    "summary": "/path/to/Conv_AI/alignment/policy_reference_alignment/asset_catalog/small_files/CPU_7290934/summary.json",
+    "sha256": "eccf5ff4ef658bb0c1b11bef627db3772201e189fd9b0cc3e5b41929a31063e8"
+  }
+}

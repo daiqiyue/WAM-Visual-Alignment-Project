@@ -1,0 +1,173 @@
+{
+  "cpu_job": "7273788",
+  "status": "completed",
+  "plan": "61baa364312ca1a9fc155a3284fa4a402511e4b53c13afe3bc7630b91441144d",
+  "logged_full_5000_update_sequence_complete": true,
+  "actual_validation_steps": [
+    10000,
+    10016,
+    11000,
+    12500,
+    15000
+  ],
+  "validation": [
+    {
+      "step": 10000,
+      "source": "/path/to/Conv_AI/alignment/native_kv_weight_followup/training/GPU_7273785_attempt_0/validation_10000.json",
+      "source_sha256": "79f631d66a4a85656e2059d9c532b102ddc0162b02e156bbd98d154d0a13ce25",
+      "action_fm": 0.003039511253185813,
+      "action_mae": 0.012050627030928492,
+      "first_four": 0.012054461746881311,
+      "auxiliary": 2.393391466140747,
+      "episodes": 71,
+      "auxiliary_windows": 20
+    },
+    {
+      "step": 10016,
+      "source": "/path/to/Conv_AI/alignment/native_kv_weight_followup/training/GPU_7273785_attempt_0/validation_10016.json",
+      "source_sha256": "1cf55a50049391d4b7e4a4b4fd44b300bc0e4e9064423cf5850374ff23687bc6",
+      "action_fm": 0.0030385226198401576,
+      "action_mae": 0.012034678315001041,
+      "first_four": 0.01203993503625331,
+      "auxiliary": 2.393033981323242,
+      "episodes": 71,
+      "auxiliary_windows": 20
+    },
+    {
+      "step": 11000,
+      "source": "/path/to/Conv_AI/alignment/native_kv_weight_followup/training/GPU_7273785_attempt_0/validation_11000.json",
+      "source_sha256": "76566d5ad23b86d0892d8648436c1f4d1e8ce670cde193e325865d45d2536c50",
+      "action_fm": 0.003077681361542667,
+      "action_mae": 0.012110931249532166,
+      "first_four": 0.012118753422814927,
+      "auxiliary": 2.382377600669861,
+      "episodes": 71,
+      "auxiliary_windows": 20
+    },
+    {
+      "step": 12500,
+      "source": "/path/to/Conv_AI/alignment/native_kv_weight_followup/training/GPU_7273785_attempt_0/validation_12500.json",
+      "source_sha256": "99d1f9513a8906f2283a27c0584e3c76d4fb609c943f06be436322ead8db1b27",
+      "action_fm": 0.00312172691768173,
+      "action_mae": 0.012273390687569788,
+      "first_four": 0.012255502730301099,
+      "auxiliary": 2.371138310432434,
+      "episodes": 71,
+      "auxiliary_windows": 20
+    },
+    {
+      "step": 15000,
+      "source": "/path/to/Conv_AI/alignment/native_kv_weight_followup/training/GPU_7273785_attempt_2/validation_15000.json",
+      "source_sha256": "65766d2229ed7c046673c3dcd4db3b27c9a51ad8adb11dad64598140e5e75e5a",
+      "action_fm": 0.0031806025499335334,
+      "action_mae": 0.01238524025048407,
+      "first_four": 0.012382978751924503,
+      "auxiliary": 2.3543487071990965,
+      "episodes": 71,
+      "auxiliary_windows": 20
+    }
+  ],
+  "prior_learning_summary": {
+    "path": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/learning_review/CPU_7262994",
+    "cpu_job": "7262994",
+    "summary_sha256": "a60be005c02bea24c0515736ca01db4a89e433b13d6ba41a581a6410bf0dd40c",
+    "report_sha256": "4bc194bde795b9c473fb82a58df354911525dc4be16a21d922c5d754a89e0ba2",
+    "latest_candidate_step": 15000,
+    "new_rollouts": 0
+  },
+  "prior_learning_summary_sha256": "a60be005c02bea24c0515736ca01db4a89e433b13d6ba41a581a6410bf0dd40c",
+  "matched_native15k_validation": {
+    "action_fm": 0.0031071264081770672,
+    "action_mae": 0.012061008645549248,
+    "first_four": 0.012053789378097663,
+    "auxiliary": 2.392483949661255,
+    "episodes": 71,
+    "auxiliary_windows": 20
+  },
+  "costs": {
+    "jobs": [
+      {
+        "role": "two-arm qualification",
+        "job": "7273783",
+        "sacct": "7273783|COMPLETED|0:0|1109|0",
+        "allocations": [
+          {
+            "job": "7273783",
+            "node": "compute-node",
+            "resources": {
+              "cpu": "8",
+              "gres/gpu:h100": "1",
+              "mem": "96G",
+              "node": "1"
+            },
+            "actual_allocated_wall_seconds": 1109,
+            "gpus": 1,
+            "gpu_seconds": 1109,
+            "recorded_host_memory": "69009956K",
+            "gpu_peak_memory": "unavailable"
+          }
+        ],
+        "log_sha256": "ffe5434434b0ce9f02dca985c38891b69eb04d0ac317c08d6dccabe38e51dc2b"
+      },
+      {
+        "role": "two-allocation main",
+        "job": "7273785",
+        "sacct": "7273785|COMPLETED|0:0|4010|2",
+        "allocations": [
+          {
+            "job": "7273785",
+            "node": "compute-node",
+            "resources": {
+              "cpu": "6",
+              "gres/gpu:h100": "1",
+              "mem": "96G",
+              "node": "1"
+            },
+            "actual_allocated_wall_seconds": 3665,
+            "gpus": 1,
+            "gpu_seconds": 3665,
+            "recorded_host_memory": "46672608K",
+            "gpu_peak_memory": "unavailable"
+          },
+          {
+            "job": "7273785",
+            "node": "compute-node",
+            "resources": {
+              "cpu": "4",
+              "gres/gpu:h100": "1",
+              "mem": "96G",
+              "node": "1"
+            },
+            "actual_allocated_wall_seconds": 105,
+            "gpus": 1,
+            "gpu_seconds": 105,
+            "recorded_host_memory": "647644K",
+            "gpu_peak_memory": "unavailable"
+          },
+          {
+            "job": "7273785",
+            "node": "compute-node",
+            "resources": {
+              "cpu": "4",
+              "gres/gpu:h100": "1",
+              "mem": "96G",
+              "node": "1"
+            },
+            "actual_allocated_wall_seconds": 4010,
+            "gpus": 1,
+            "gpu_seconds": 4010,
+            "recorded_host_memory": "68911092K",
+            "gpu_peak_memory": "unavailable"
+          }
+        ],
+        "log_sha256": "8e92a4a9b6ff419148cdece66929c6c0e5f136e997d5aa2dca9fc7b647f4cdaa"
+      }
+    ],
+    "completed_training_related_gpu_seconds": 8889,
+    "completed_training_related_gpu_hours": 2.4691666666666667,
+    "includes": "All actual allocations and discarded qualification/boundary probes",
+    "excludes": "Reused controls, earlier experiments, subsequent closed-loop evaluation"
+  },
+  "new_optimizer_updates": 0,
+  "new_rollouts": 0
+}

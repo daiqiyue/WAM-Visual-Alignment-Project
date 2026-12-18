@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v446_background_action_onset/temporal.py": "ca0ea53618da47577acdb4e80b92a3287a0d604c5436e27acf84226b2352eb49",
+    "/path/to/Conv_AI/alignment/v440_clean_patch_memory_retrieval/verified.json": "8ab0a17071421af41695ce9df8231252d5cd9342198a6ec339c81841e8584ae3",
+    "/path/to/Conv_AI/alignment/v251_pregrasp_action_causality/GPU_7222482/completed.json": "e3406248f61b1cec14b54ab8087a02f34d2fe1610bea17bb0a7a317357ea94ec",
+    "/path/to/Conv_AI/alignment/v446_background_action_onset/completed.json": "51aab3c62f2a4337522d14179ea7a76485072f60499a1404b30f1552287398b3"
+  },
+  "hypothesis": "A correction computed at the current observation helps more if its direction agrees with the same clean-retrieval correction from an earlier observation.",
+  "method": "Keep only positive projection of current first-four-step XYZ correction onto the mean direction at the earlier stage; keep original remaining channels.",
+  "controls": "Raw native and matched correction, halve current correction, and reuse a different texture at the same initial state as the history.",
+  "timeline": "Earlier observation is lead32, current is lead16 on same archived sequence. Compute each correction from Plus observation and original clean demonstration bank; matched clean plans score only.",
+  "clean_eligibility": "Unavailable. No contiguous historical retrieval plans in independent clean demonstrations. Fixed-state development comparison only.",
+  "arms": [
+    "native",
+    "current_only",
+    "half_current",
+    "history_agreement",
+    "other_texture_history"
+  ],
+  "updates": 0,
+  "plus_fit_inputs": 0,
+  "scored_rollouts": 0
+}

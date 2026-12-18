@@ -1,0 +1,88 @@
+{
+  "through": 2500,
+  "CPU_job": "6898274",
+  "CPU_elapsed_seconds": 28,
+  "source_summary_sha256": "8b72b4a583e7cf615f5dc1c0f54bc28a4f02fc7d5446a9d94eef25cc5923693d",
+  "method_relative_to_control_percent": [
+    {
+      "training_seed": 0,
+      "mean_action_loss": 0.17327228195684885,
+      "mean_official_optical_action_loss": -0.46622627771899516,
+      "mean_photometric_action_loss": -2.1569510040604922,
+      "mean_background_action_loss": -5.8891028880596945,
+      "mean_alignment_loss": -16.893741771455804,
+      "mean_video_loss": 0.00939477737273986
+    },
+    {
+      "training_seed": 1,
+      "mean_action_loss": 1.576673514593696,
+      "mean_official_optical_action_loss": 0.4419711415539318,
+      "mean_photometric_action_loss": -1.910624718538445,
+      "mean_background_action_loss": -5.702768448557993,
+      "mean_alignment_loss": -15.92110087343752,
+      "mean_video_loss": 0.06194422603302829
+    },
+    {
+      "training_seed": 2,
+      "mean_action_loss": -0.04429978506607091,
+      "mean_official_optical_action_loss": -0.6837846582401941,
+      "mean_photometric_action_loss": -1.4633863541187009,
+      "mean_background_action_loss": -4.780390437590853,
+      "mean_alignment_loss": -16.78219374644008,
+      "mean_video_loss": -0.010644989828911822
+    }
+  ],
+  "coverage": [
+    {
+      "model": "native_official_aug",
+      "training_seed": 0,
+      "actual_action_updates": 2500,
+      "actual_video_FM_updates": 2429,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 0,
+      "actual_action_updates": 2500,
+      "actual_video_FM_updates": 2429,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_aug",
+      "training_seed": 1,
+      "actual_action_updates": 2500,
+      "actual_video_FM_updates": 2429,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 1,
+      "actual_action_updates": 2500,
+      "actual_video_FM_updates": 2429,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_aug",
+      "training_seed": 2,
+      "actual_action_updates": 2500,
+      "actual_video_FM_updates": 2429,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 2,
+      "actual_action_updates": 2500,
+      "actual_video_FM_updates": 2429,
+      "unique_windows": 1987,
+      "episodes": 308
+    }
+  ],
+  "extra_GPU_jobs": 0,
+  "extra_rollouts": 0,
+  "conclusion": "Original2500 midpoint: auxiliary memory fit and background action FM improve; clean/optical small matched differences vary across seeds. Actual losses keep improving, insufficient to infer control benefit, plateau or convergence. Retain all fixed checkpoints and complete5000/160 gates."
+}

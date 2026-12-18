@@ -1,0 +1,2474 @@
+{
+  "status": "completed_real_native_current_Theia_encoder_contract",
+  "GPU_job": "6900919",
+  "checked_UTC": "2026-11-09T16:43:57.765362+00:00",
+  "plan_sha256": "329aab4eb7bc647ca9618d225518125c083960d4c87d1f0a0077ee04c507fe14",
+  "teacher_identity": {
+    "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+    "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+    "output": "encoder_patch768_no_CLS",
+    "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+    "cameras": [
+      "external",
+      "wrist"
+    ],
+    "times": [
+      "current_T0_only"
+    ],
+    "grid": [
+      14,
+      28
+    ],
+    "packing": "row then external14cols then wrist14cols",
+    "processor": {
+      "_processor_class": null,
+      "do_resize": true,
+      "do_rescale": true,
+      "do_normalize": true,
+      "size": {
+        "height": 224,
+        "width": 224
+      },
+      "resample": 2,
+      "rescale_factor": 0.00392156862745098,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "do_convert_rgb": null,
+      "image_processor_type": "ViTImageProcessor"
+    },
+    "loss_only": true,
+    "old_v6_cache_not_read_or_written": true
+  },
+  "windows": 30,
+  "training_windows": 10,
+  "validation_windows": 20,
+  "episodes": 20,
+  "target_shape": [
+    1,
+    392,
+    768
+  ],
+  "current_time_only": true,
+  "real_future_teacher_frames": 0,
+  "policy_RGB_exact": true,
+  "camera_patch_layout_exact": true,
+  "model_frozen": true,
+  "repeated_features_exact": true,
+  "RNG_unchanged": true,
+  "no_window_dict_API": true,
+  "features_path": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v18/current_teacher_pilot30_attempt0/targets.pt",
+  "features_sha256": "bba837f3d83add2f34eba38cbf310c0791d6e26c9a78402555d40a594edacd87",
+  "storage_bytes": 18075017,
+  "rows": [
+    {
+      "split": "train",
+      "index": 0,
+      "sample": "episode190:frame12",
+      "task_index": 0,
+      "episode_index": 190,
+      "cache_key": "16ff8614a7e8ef0b5eab98cf87aea1f5a061aa73860e04b726d2e785ad4cd5bc",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "train",
+        "sample": "episode190:frame12",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "515c554e63694a1a809bf5a6c5fe0a3f7cb94f4893a027897a26359f5d6ef9d1",
+          "47d0a429432964e594fcbadf20511ca41bf05bda960eb1e9c127edb0b28eb826"
+        ],
+        "policy224_RGB_sha256": [
+          "c230bd411f13e8da7f429d6d44e9a53bddfbee77f09e3f160e7b73479b0158e2",
+          "e918265ca8438b24b26e469440e3620b0b738f6b1d66217f06537fab7e299383"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.01537942886352539,
+      "two_view_encode_seconds": 16.817517569987103,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "train",
+      "index": 1,
+      "sample": "episode168:frame50",
+      "task_index": 1,
+      "episode_index": 168,
+      "cache_key": "6bce3b349b2e1ef43a544eafb323d454caf734b5ce5f42f9f798db7da4c91f1c",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "train",
+        "sample": "episode168:frame50",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "14dc9ddbc9bc874154fab86021357fa56abecb8fd37d513b3fe1fffddee88c21",
+          "68024c672c236a96c233517b75d94306c334383a65747c5280dfbb344040a15a"
+        ],
+        "policy224_RGB_sha256": [
+          "b503d222030f2bc7c7a79bedee5d1560ea3d917eb2ed811037827f771cd1d586",
+          "7c305e43a4753cb2ff6fe2ffa684a39bf449a6ef1db8b5552a3e56ba5585430a"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015302181243896484,
+      "two_view_encode_seconds": 0.01490169099997729,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "train",
+      "index": 2,
+      "sample": "episode139:frame43",
+      "task_index": 2,
+      "episode_index": 139,
+      "cache_key": "57f9a4309a6f05ac8594228b538d1e159cf4a542fdf4ad0dadedb6ba903b03a6",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "train",
+        "sample": "episode139:frame43",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "a71173a3aeca3d56b5fa63a39cb139c544a77924e6c1c80f031d0236311a064c",
+          "d9b1267c40ecdba45f441822e94c71d164b7e5a2b0f2d24d6b3844bc18a897e9"
+        ],
+        "policy224_RGB_sha256": [
+          "0f0f61dc1405fa0b18d06633c83676ebc9ac18545738c65973fbf07e2d70d654",
+          "8a07bfb04ad0029998e5bfc4c456612b2ebbb72a957bcf767829997f088bedb0"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015371322631835938,
+      "two_view_encode_seconds": 0.014962083077989519,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "train",
+      "index": 3,
+      "sample": "episode50:frame16",
+      "task_index": 3,
+      "episode_index": 50,
+      "cache_key": "d22c922564df3d49648b0b54ad957dc2da76242c05887e1c7cfd1721a4dd09d7",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "train",
+        "sample": "episode50:frame16",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "0bfb90a59a0b6825ddcc46c801789a12b7a8d119996bdf5b829e665ba9f53000",
+          "20dc2410cc73a8278ea2b19561a7c8e24dc3f67000dd979ee902a6e275d6b811"
+        ],
+        "policy224_RGB_sha256": [
+          "3a1b34f2ca41c58bdbf03b290a034025f75c4cf880daee869f0675365ae1cf08",
+          "991279561c69e8de2c902ff33487837d90a4f97b63558b8134d953945040735b"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015476703643798828,
+      "two_view_encode_seconds": 0.014704820001497865,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "train",
+      "index": 4,
+      "sample": "episode237:frame61",
+      "task_index": 4,
+      "episode_index": 237,
+      "cache_key": "ca7c11eac4c41e02adc48a9719ff9e8f3be2bbbde5d8098694d4c9c49e5b0473",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "train",
+        "sample": "episode237:frame61",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "e96975f308a025e33c3e88c9b93ecb2e637494be89156986f025d35767ff9b5c",
+          "bc15b57f016d0ad1c483e678eb47cd849930f6e8d25fc32dc07857a8fe05a2c3"
+        ],
+        "policy224_RGB_sha256": [
+          "09a539664b7db9cc382ab1e4bea595d8b349fe22a8200b4d0b680b2fa4a9976d",
+          "f972f796cfc29d23b788b1a9be5e81edf6756af334cd0ae5bbe403eb27bd3da2"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015170097351074219,
+      "two_view_encode_seconds": 0.014527529012411833,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "train",
+      "index": 5,
+      "sample": "episode219:frame42",
+      "task_index": 5,
+      "episode_index": 219,
+      "cache_key": "ea8e71a82f165c824c63e5b4046fcf6c312724e9a1262648d139523c1a86091d",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "train",
+        "sample": "episode219:frame42",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "fba9681323ce2e4d16d5e675782cd88b28ca171af882449e17a625b2e0f038ef",
+          "a560b621b46d705a4f5b3433de83f1c26419428affd2dbeb63dacb30cc5aae58"
+        ],
+        "policy224_RGB_sha256": [
+          "5083812ed65d77f4f04a8efe5cb9fdfebe2fc7f01a954d1e6c5787f9c2aa2019",
+          "6baa206f7fb72bf9fa58189ed3178874ee4070f05ad3a7454496c0219fa10bed"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015255451202392578,
+      "two_view_encode_seconds": 0.014829512918367982,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "train",
+      "index": 6,
+      "sample": "episode283:frame118",
+      "task_index": 6,
+      "episode_index": 283,
+      "cache_key": "9f41ccfff3f23a3a92cd7f2a6aa22eceace74d29f3cb353fa91d94184714e5cd",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "train",
+        "sample": "episode283:frame118",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "1ff9791eca86d03da88423b3bb8e1cec3554cfb4dfad9a5d7d5ef88157d54d8b",
+          "b8c241cc97d11b0ecded9aa4b3cb2165860a8cd6f0e1fca760d1dc92c694db71"
+        ],
+        "policy224_RGB_sha256": [
+          "e66ce84e0067459dd61cf8e10e1a0c8d60600c7d5d63618d638ff8688bf5453f",
+          "f93356c4e7b32b989c24095572819803fe17af1df69d0a4f9433dc64ce68bb56"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015209674835205078,
+      "two_view_encode_seconds": 0.01499814703129232,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "train",
+      "index": 7,
+      "sample": "episode273:frame82",
+      "task_index": 7,
+      "episode_index": 273,
+      "cache_key": "152b9db2e380cd213ac8f5f2669e166ccfcd54470e2547da0a1e970d8b4615ee",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "train",
+        "sample": "episode273:frame82",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "0e580b347866e01132f8251f50650bcbe3bb76faac425873c181a06d95706479",
+          "95481365a892725b052b6588609ed0e7c959f8a71daf2a1f6cfe4965dcc086c5"
+        ],
+        "policy224_RGB_sha256": [
+          "d1c420ca3fc981a82576a7957698ed1efafd50b0067bb2f67ce79ee4f203fdfa",
+          "16742ca9dda9d4f28a53fdf449f04be1d4155ffe0b35a8e484521cfe912b046f"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015507221221923828,
+      "two_view_encode_seconds": 0.014348590048030019,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "train",
+      "index": 8,
+      "sample": "episode338:frame58",
+      "task_index": 8,
+      "episode_index": 338,
+      "cache_key": "59102e4aee6d588b978c97b547c36a5658b491477706925cc9e2e47b8590b420",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "train",
+        "sample": "episode338:frame58",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "54b4fcbd28b62154759b7ba7d2f6104a6d360de3985bf60027f90876bcd09ca6",
+          "a993428189f4881cf4c967663ff2408dc9bed10742322f215582d1b912f31bad"
+        ],
+        "policy224_RGB_sha256": [
+          "4b942be7736907fc74be0e9f06d4a6d6af4f443732261946ad69e01c4f6f4591",
+          "84fd7ac824019ca1ef0d498b29bb50de66e407a088dea576039b0bbeaa3eb0a3"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015570640563964844,
+      "two_view_encode_seconds": 0.014530387939885259,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "train",
+      "index": 9,
+      "sample": "episode258:frame47",
+      "task_index": 9,
+      "episode_index": 258,
+      "cache_key": "ad81d1edee0c399ec2b1d6324872b84dee7b5885331ccb4582060677f16a1bef",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "train",
+        "sample": "episode258:frame47",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "a3bfec5b9004264740b690a8cd3a9d40af20779ede65f5ff67808dad0470b615",
+          "b966d301afed405a2f3078cbeb7134abd4e7054024f5ebeb850b5055b87ccefa"
+        ],
+        "policy224_RGB_sha256": [
+          "a6f68d4cfbe7c298e15897c106a8ebec44f133156e5a69a9178f62e0cdd5f353",
+          "656d060803d59844d6f77e46845d9f9fd87d96addacd97108e0df4692eaacaf1"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.01478719711303711,
+      "two_view_encode_seconds": 0.014594903099350631,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 0,
+      "sample": "episode33:frame64",
+      "task_index": 0,
+      "episode_index": 33,
+      "cache_key": "ba7ce136f42a07eda1c263efbcc6879ebf81ebd4fd3723ab3e7b4d9da5aa91f5",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode33:frame64",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "6a0d6bea4e0496f2116aa4446ba2948ec5a78778f09b55d9f6a0bb623b432fec",
+          "91eca0217703eba13d176eaf87b0160727eb7f295c35d71ccb78d021377f7d45"
+        ],
+        "policy224_RGB_sha256": [
+          "ac06d53187960124cf8c6f304d4a33403b080b7ed82daf3497932142960bca18",
+          "a8f45fa51fe9b7a597a62a2c380483bde4e467b073f17820d4226a9fbab93db7"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.014700889587402344,
+      "two_view_encode_seconds": 0.014235014095902443,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 1,
+      "sample": "episode33:frame193",
+      "task_index": 0,
+      "episode_index": 33,
+      "cache_key": "ef5708e4ebf2faa212a8feb09ad37d0dc1a27356ea4f481b5050b6dec8d01f4a",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode33:frame193",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "87f9f8523b1b1a6bb9aea44c6dd9776857d16ea13550e47aef0d92c6cc9553dd",
+          "9a9be5e9c26060c9ee7886adb7f018ac8d083d5bdcd4bbce5f11535319542223"
+        ],
+        "policy224_RGB_sha256": [
+          "5ec429209184806fb9075c49491f41f8a71c979bb31564a37fc063085f66a27d",
+          "dd7a54c2a7e224b82e1098ece437e23b832d69d9cf69ed021fd8c3e6e6ae4185"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015584945678710938,
+      "two_view_encode_seconds": 0.013993344968184829,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 14,
+      "sample": "episode19:frame62",
+      "task_index": 1,
+      "episode_index": 19,
+      "cache_key": "2ec4ada62b5a982d98189fbd5a46eb9adb4863269510ef32546f63eafe4315f6",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode19:frame62",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "21f18f71ff0c66c46ef9b8a9d9852a389544a0ad42636c89a7633db644b0ac4b",
+          "f5be8068df5f3a0707707351234bf5642f9abc375226baa2d1054f4a28f9ffe8"
+        ],
+        "policy224_RGB_sha256": [
+          "75e7b1a3872f91201414b02a1f53b93eff3307f0910e23c4f81979b705598692",
+          "e1a4a6b1bcc8ea440a1c97359878882f2564db08781d30b0827c9a6c18f23651"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.01513051986694336,
+      "two_view_encode_seconds": 0.014182271086610854,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 15,
+      "sample": "episode19:frame186",
+      "task_index": 1,
+      "episode_index": 19,
+      "cache_key": "67858b72bfaba205ebab9bf8df493ea11c3ef7a95aaf5e21bd3b119372afeec5",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode19:frame186",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "d23be208dc5c48bd692d0cb408167c5ae988a4c8d964aa8cee0768fc9d6c59c2",
+          "8bb4a7917cc65e9d9ba47816d48886ea3464eceaad1fe4a48d6d52582e03b1fe"
+        ],
+        "policy224_RGB_sha256": [
+          "f8318bd21a955a0d440ef7768a4cc8c640f0837c3cf7d7dc8f03b3d81d2cc135",
+          "4748f594eca2c31fda59c8d85434efafc785d9ef1a4c687ac62dedb33f26d445"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.014841556549072266,
+      "two_view_encode_seconds": 0.014049384044483304,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 28,
+      "sample": "episode84:frame61",
+      "task_index": 2,
+      "episode_index": 84,
+      "cache_key": "bde1cdf2abd0973715a6f5fbf70ecc92397f453a6be2c1efedfe85edc6026cd8",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode84:frame61",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "a195cc70da9cf2bb29873ac887ea8930d7edad9427dc3431fd07f616d90b3eff",
+          "2f1653b7b6f91db15dcfea708b7590562a018f06668b594b51429080ee331b38"
+        ],
+        "policy224_RGB_sha256": [
+          "7d93c3bbbb690e38003a5286014bf60b6c2c61a8d41882bc14e58d23aa9f934c",
+          "6f26ed2c1f83df0b824166dcfe437c596605c30d824a075ad64e8e961425b3a8"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015607357025146484,
+      "two_view_encode_seconds": 0.014234408969059587,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 29,
+      "sample": "episode84:frame184",
+      "task_index": 2,
+      "episode_index": 84,
+      "cache_key": "6bec75bfc1bea938582c6fa8a5c9da88ba6d337d3c10a1d67ecd891035bee132",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode84:frame184",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "62eb5cd4e1d1b1ef643fbb63bfb66846845c7a1e107e12b96c8bf5ee9eb7fdc8",
+          "74fa035dff2fe65e3daf528f0d6f04fbdf4d23376dbf8f26825abb1f4f80203a"
+        ],
+        "policy224_RGB_sha256": [
+          "82eb93af1dff8b1f5e4b81314af4b94fad23457fc8c9d2cae913c30e25b6a523",
+          "7f6467eddd1d60d6a40dc1f27adb257c7b3b4bbd78296b9bc7a10fb3a1c146c7"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.01533651351928711,
+      "two_view_encode_seconds": 0.013979612966068089,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 40,
+      "sample": "episode48:frame69",
+      "task_index": 3,
+      "episode_index": 48,
+      "cache_key": "31486104225b99fe65fe1d4ed930a7e91f0aa74170eb39ed4f1003da1fcc555d",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode48:frame69",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "dba5b41615109d8afe5b4511b28cc9f10cbfab67f34373a958e3d87972ce0a70",
+          "a4bceac6f03b36ec2233e1f22b8129a9ef17f2ce2395f5a7215e2087f2ac16b7"
+        ],
+        "policy224_RGB_sha256": [
+          "5695509da186dafff835d1e1e209705cdfaa804c90173921e6afa934ba45f05c",
+          "c3ea7d63aa670361b75cd6858a6b3e093b7a488969cb698c044d8e57a1d2eed2"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015569210052490234,
+      "two_view_encode_seconds": 0.014247641083784401,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 41,
+      "sample": "episode48:frame207",
+      "task_index": 3,
+      "episode_index": 48,
+      "cache_key": "816cc502e3899fa9f48a6ca6f16301fc49a5a0e5f34bcff36c0cc8d3ebb9e358",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode48:frame207",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "e097670f242a96fbd2577775491876847bfc18f2da1ed131264886e5ff721e7b",
+          "3c6626a82fc1bb6d4a19cde674dbad5cf4e2421b716bad10cc26496c6d7874c9"
+        ],
+        "policy224_RGB_sha256": [
+          "ed9eaf3ae454e228c81808096078c586beb8cb837d41dfc2b68761e40e7da481",
+          "08055175b17434e64b2ee8296559488c25d93d86ecb33be3909245889ef21689"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.0155792236328125,
+      "two_view_encode_seconds": 0.014156557968817651,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 56,
+      "sample": "episode41:frame58",
+      "task_index": 4,
+      "episode_index": 41,
+      "cache_key": "fcce993dbfb9ce672e9fd85a2f9b856998f3de5650f0db6b403d257e19d29ca8",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode41:frame58",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "8272de2cac8e12d3b075ca473d0c77db4413216f4ac844c3541c21cccb03cb60",
+          "ba83ba2468869ddbe4266dd6607c3b80736618f1b167d4ad1e5baee1d33bc468"
+        ],
+        "policy224_RGB_sha256": [
+          "2fa9a0135313ad77da0cd9561f816943e3e0ef9140c1d36de3f2c88e566f1958",
+          "bf0e8fb2dc879ad7b05ebb9f522b7ea2d97c50bd8df63a62c9300db746883e6c"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015361785888671875,
+      "two_view_encode_seconds": 0.014390876982361078,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 57,
+      "sample": "episode41:frame176",
+      "task_index": 4,
+      "episode_index": 41,
+      "cache_key": "eb8c66aec3be66aee2a41c55cf800901df4ffa69fe19ef367b1bca7c92cb23e6",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode41:frame176",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "1795d94430f48455059c92ca98e3664a7f0fed9f2d936beb3bd7c888b9f497e5",
+          "87bafe79306f3714f01fc32da7fade5f99ca8629e52bc7f3599246c79d688e92"
+        ],
+        "policy224_RGB_sha256": [
+          "2151b139b8828bf26f0db3a778c39b4bf2f23c03be9ca0e482674ebb0332606e",
+          "513c333b357fdb0563904909a76f19d4ecda6121f9f55182cc29fe968875234a"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015512466430664062,
+      "two_view_encode_seconds": 0.014334610081277788,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 72,
+      "sample": "episode92:frame69",
+      "task_index": 5,
+      "episode_index": 92,
+      "cache_key": "8e6d817a3fe08aaec159699a5200fdb86ebc29dc6a1a8bcc99dc32f59278dcfa",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode92:frame69",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "8ae1f89c27f7ed3a45bf79e6350385359f093309dce5d7a5e7abf27e1e549184",
+          "9d16b8b4cb389c0c317727b0f680ff9d4e06d7a6456614a76c2dc5c791a3ec43"
+        ],
+        "policy224_RGB_sha256": [
+          "ae96c64848f0c5b93e756c042ea63ef45dd6f0d100903b3bc950d77b809a844a",
+          "5deb6e7c48b3cb6bd7fd261542806c3ca7d0a892d215a6ed15ff23c13dd15456"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.014753341674804688,
+      "two_view_encode_seconds": 0.014291796018369496,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 73,
+      "sample": "episode92:frame209",
+      "task_index": 5,
+      "episode_index": 92,
+      "cache_key": "a4437977557d110f8e845724ac739715bf21f78966914445bbb929ab4063d665",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode92:frame209",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "84ccdfb5d9fda625c4b6f71b2937512aa4c681632ea481ceb5ad790c14872d46",
+          "b2e2cc1cc27f175c3e5f7ca142b9396b335f1c38d04224f681ca1d40be2cdc2e"
+        ],
+        "policy224_RGB_sha256": [
+          "e9ffee8603ca36761df979d1c78e477de7a1ad43954cde9f9f1b49f393f5582f",
+          "29439d1b1dee92fd29c7d0c4baa3dfa8bb7cc938e259829c72f4a23c584d2afe"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.014991283416748047,
+      "two_view_encode_seconds": 0.014136117999441922,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 84,
+      "sample": "episode10:frame95",
+      "task_index": 6,
+      "episode_index": 10,
+      "cache_key": "ebf6576e85253d36051d37b002fdb5449d431cd1d8307ef00a160e178891c712",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode10:frame95",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "2e7ad6289ddaad83f4c9038e82b92b983c5acf7751dd23e2c9b5cb7e492f34d0",
+          "9d44a4bc38fb605bac6eb681ba89d7b9b31b1c39a2813c85e516a853f4be33ea"
+        ],
+        "policy224_RGB_sha256": [
+          "1f67f1a0e3c8bf63274175a75a63f08e01945dcc4d89a45b133bf197af4d3835",
+          "3448968389a3be9d6bb6c1efffa29ed661377599c91d86eff739c0f7811ac9df"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.014850139617919922,
+      "two_view_encode_seconds": 0.014439499005675316,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 85,
+      "sample": "episode10:frame286",
+      "task_index": 6,
+      "episode_index": 10,
+      "cache_key": "8e2e91d91a1c3db5c4fa14b16c6b0ecac387488efd6752dea8dbed4a9a484bd1",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode10:frame286",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "0f654665bda0d10048f987e99e4f5348f9db9e2ced0122a02bafc237a7547df4",
+          "6e4b2db4ba9a006c1be61a159235a96e6b075106db64e9f1eb2a9761c3cfe958"
+        ],
+        "policy224_RGB_sha256": [
+          "3263568d1259ef0202b5f3ae4d07b47ab79f4630807771e82bdb454ae27b4919",
+          "1c4915bccccae50506dd065899354f53a8027102c31cfcb5602b754dda7e31c7"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015327930450439453,
+      "two_view_encode_seconds": 0.014219689997844398,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 94,
+      "sample": "episode17:frame62",
+      "task_index": 7,
+      "episode_index": 17,
+      "cache_key": "1528ac0d4558d4afcc5c14234648f916f84bf00eee5989157475bb7a09354c38",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode17:frame62",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "e774363a3245fbd0e28ff8623885d40c25a488b072864ecac53554a1644a5548",
+          "39768e4d81664d49ee885822d076ecb780bcc482f4da5de0235c889cd2b0797d"
+        ],
+        "policy224_RGB_sha256": [
+          "1d30d7cd68f37a7977ba96888d4f162e023b7ab8a18e094b5fd721a641f42e39",
+          "7dbc849a8956d7db9e9734b98fe55013f9f7efed77ecec50a57425a939b817e6"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015389442443847656,
+      "two_view_encode_seconds": 0.014365538023412228,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 95,
+      "sample": "episode17:frame186",
+      "task_index": 7,
+      "episode_index": 17,
+      "cache_key": "0050f03146aaf13621f5d91ee8f12c435734f608da9a761518feedf3baef5719",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode17:frame186",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "97535575375090ec6a379d7878563fce934504d311e96f013b98129f06d2f77d",
+          "97956037aae36729e4f6584da733800d16f1dc83c49a6943fc6fcd656423f1cb"
+        ],
+        "policy224_RGB_sha256": [
+          "326c76ac25ab9b58780ea1ef03d2319cf26d3625d7e41bfd166f6d6917230353",
+          "d601fa49e918fa0f45e9f7036502b1dc78232447f429fec34680c59cb7422244"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015447616577148438,
+      "two_view_encode_seconds": 0.014069315046072006,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 112,
+      "sample": "episode14:frame64",
+      "task_index": 8,
+      "episode_index": 14,
+      "cache_key": "87dd06c60211bf0f0f0486793c8eaa1109d25338dfa2f6e787f394ce88ba37af",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode14:frame64",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "33d50081beba542e451c3490a72cfa7d36db9c9e84db7a858d7ce69c662d47ce",
+          "501152c3e57b64c299018cd47f735d94190c15dd219cf69a95456951db7305d0"
+        ],
+        "policy224_RGB_sha256": [
+          "fb800b9cf334e682d18d6bd8156874e2db9d8b63c7c784b14a8cb49d33fa1a96",
+          "56ad99723f4200ad262c632d348c44aabb938e9571eaede629066b5ab1ad818b"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.014996051788330078,
+      "two_view_encode_seconds": 0.014233269030228257,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 113,
+      "sample": "episode14:frame192",
+      "task_index": 8,
+      "episode_index": 14,
+      "cache_key": "fc5daf087c577a88b4cab75db2071f38b8d5050cfd14a440c6c7f3844a7ad086",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode14:frame192",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "d44bf68200fdcfba0e2c9ffa84ba39d71027ae825d3be796809474d0854cad4a",
+          "8b4b4f1e0131bb67af7ab69232bcfc1150bfb3fc4efa8467fc9efabef0ca64be"
+        ],
+        "policy224_RGB_sha256": [
+          "011b5fb026ee7ed2986a80f64b8c337f63233177e80f3302f77fe1e487f90551",
+          "09f5faeeaf01442ef7125298cbe47e86f8eb31132101d847c57c978ee970d713"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.014827251434326172,
+      "two_view_encode_seconds": 0.014222941943444312,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 126,
+      "sample": "episode27:frame58",
+      "task_index": 9,
+      "episode_index": 27,
+      "cache_key": "9e4b2c4361c4f4428e942797435b660332bc01bf92e131b2d2d1071a87e0c481",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode27:frame58",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "679460eb7b815eb4600f0856a1f10ace83e87592a36e6a31f3e8c507868899f1",
+          "8b938942ccc532b17f70c74f403bcefc5a7840dba139c8a15987af6f07089245"
+        ],
+        "policy224_RGB_sha256": [
+          "1c6f3757a84285a5f133bd470248459fea452a4e4936c0db2ab4fea9eb77ef62",
+          "10c730fdd32fc9bb245179789c7ab61c928308d7a16c8ce83cb15a818a0adb8a"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.01546621322631836,
+      "two_view_encode_seconds": 0.014270569081418216,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    },
+    {
+      "split": "validation",
+      "index": 127,
+      "sample": "episode27:frame174",
+      "task_index": 9,
+      "episode_index": 27,
+      "cache_key": "0dc3a11feff0a7d7095efe10573edce9ce1753f744ea171beded97194abf4308",
+      "RGB_identity": {
+        "teacher": {
+          "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+          "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+          "output": "encoder_patch768_no_CLS",
+          "input": "same native current uint8 RGB, same OpenCV INTER_AREA224 as actor",
+          "cameras": [
+            "external",
+            "wrist"
+          ],
+          "times": [
+            "current_T0_only"
+          ],
+          "grid": [
+            14,
+            28
+          ],
+          "packing": "row then external14cols then wrist14cols",
+          "processor": {
+            "_processor_class": null,
+            "do_resize": true,
+            "do_rescale": true,
+            "do_normalize": true,
+            "size": {
+              "height": 224,
+              "width": 224
+            },
+            "resample": 2,
+            "rescale_factor": 0.00392156862745098,
+            "image_mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "image_std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "do_convert_rgb": null,
+            "image_processor_type": "ViTImageProcessor"
+          },
+          "loss_only": true,
+          "old_v6_cache_not_read_or_written": true
+        },
+        "split": "validation",
+        "sample": "episode27:frame174",
+        "render": "51c6e0578842f2f6b518aacbeeadb28f3f1468aa84f12689cce1dc64c95cc033",
+        "raw_current_RGB_sha256": [
+          "96571b0952a31fb8a985c2d91d43691d49de1aee33852c7785832a503aac31b6",
+          "3cd7ac5f9f91a8475dece90da5ed8ec842932c1a26d7c3f533be784010ee8b73"
+        ],
+        "policy224_RGB_sha256": [
+          "01121380004088c83ab5381756388fb6eb43d0464f010bc7756a0b1460bbb3a3",
+          "9c4411e00c5d872669a0ff92d39551a61bdb43edea503a3d94657edb03f731f5"
+        ]
+      },
+      "feature_shape": [
+        1,
+        392,
+        768
+      ],
+      "original_dtype": "torch.float32",
+      "cache_dtype": "torch.bfloat16",
+      "BF16_cache_max_abs_error": 0.015460491180419922,
+      "two_view_encode_seconds": 0.014255753019824624,
+      "repeat_exact": true,
+      "RNG_unchanged": true,
+      "proprio_instruction_do_not_enter_teacher": true,
+      "future_window_dict_rejected": true
+    }
+  ],
+  "elapsed_seconds": 38.27251269703265,
+  "allocation": {
+    "JobId": "6900919",
+    "JobName": "v18-native-Theia-current30",
+    "MCS_label": "N/A",
+    "Priority": "583339",
+    "Nice": "0",
+    "QOS": "coe-ice",
+    "JobState": "RUNNING",
+    "Reason": "None",
+    "Dependency": "(null)",
+    "Requeue": "0",
+    "Restarts": "0",
+    "BatchFlag": "1",
+    "Reboot": "0",
+    "ExitCode": "0:0",
+    "RunTime": "00:00:01",
+    "TimeLimit": "01:00:00",
+    "TimeMin": "N/A",
+    "SubmitTime": "2026-11-09T11:39:48",
+    "EligibleTime": "2026-11-09T11:40:06",
+    "AccrueTime": "2026-11-09T11:40:07",
+    "StartTime": "2026-11-09T11:40:25",
+    "EndTime": "2026-11-09T12:40:25",
+    "Deadline": "N/A",
+    "PreemptEligibleTime": "2026-11-09T12:10:25",
+    "PreemptTime": "None",
+    "SuspendTime": "None",
+    "SecsPreSuspend": "0",
+    "LastSchedEval": "2026-11-09T11:40:25",
+    "Scheduler": "Backfill",
+    "NumNodes": "1",
+    "NumCPUs": "8",
+    "NumTasks": "1",
+    "CPUs/Task": "8",
+    "ReqB:S:C:T": "0:0:*:*",
+    "ReqTRES": "cpu=8,mem=32G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+    "AllocTRES": "cpu=8,mem=32G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+    "Socks/Node": "*",
+    "NtasksPerN:B:S:C": "0:0:*:*",
+    "CoreSpec": "*",
+    "MinCPUsNode": "8",
+    "MinMemoryNode": "32G",
+    "MinTmpDiskNode": "0",
+    "Features": "(null)",
+    "DelayBoot": "00:00:00",
+    "OverSubscribe": "NO",
+    "Exclusive": "NO",
+    "Contiguous": "0",
+    "Licenses": "(null)",
+    "LicensesAlloc": "(null)",
+    "SubmitLine": "sbatch",
+    "--dependency": "afterok:6900918",
+    "TresPerNode": "gres/gpu:h100:1",
+    "TresPerTask": "cpu=8"
+  },
+  "new_training": 0,
+  "new_rollouts": 0,
+  "gradient_calibration": "not_run",
+  "actor_use_and_restore_test": "not_run",
+  "goal_achieved": false,
+  "limit": "Native current-only target admission, not an AGRA replication, trained policy, learned alignment or control improvement"
+}

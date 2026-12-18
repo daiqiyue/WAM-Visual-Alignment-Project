@@ -1,0 +1,61 @@
+status: 20000_completed_verified_fixed80_completed
+original_plan: experiment_plan.json
+continuation_plan: continuation_training_plan.json
+arms:
+- semantic_control
+- semantic_theia
+method_difference: TheiaH8_cosine0.1_vs0_in_same_action_visibleP_structure
+main5000:
+  status: completed_independently_verified_and_agent_reviewed
+  control_FM: 0.22883185901692216
+  Theia_FM: 0.22212705671997138
+  review: review5000.json
+continuation:
+  status: all20000_completed_GPU_and_independent_CPU
+  targets:
+  - 10000
+  - 15000
+  - 20000
+  jobs:
+    preflight: 7085111
+    semantic_control_qualification5016: 7085112
+    semantic_control_verify5016: 7085113
+    semantic_control_train10000: 7085114
+    semantic_control_verify10000: 7085115
+    semantic_control_train15000: 7085116
+    semantic_control_verify15000: 7085117
+    semantic_control_train20000: 7085118
+    semantic_control_verify20000: 7085119
+    semantic_theia_qualification5016: 7085120
+    semantic_theia_verify5016: 7085121
+    semantic_theia_train10000: 7085122
+    semantic_theia_verify10000: 7085123
+    semantic_theia_train15000: 7085124
+    semantic_theia_verify15000: 7085125
+    semantic_theia_train20000: 7085126
+    semantic_theia_verify20000: 7085127
+    controller: 7085128
+  gate: 16update exact own5k restore plus independentCPU; then segmentCPU proofs
+  no_automatic_beyond20000: true
+closedloop:
+  status: completed80_strictly_verified
+  models: 2
+  cases_per_model: 40
+  max_new_rollouts: 80
+  case_protocol: continuation_case_protocol.json
+  case_list_sha256: 062d4438381921ec7a80a392b4f2f62c01d3441c79c5202aadf5036a37b26aaa
+  scope: exposedLIBERO10/Long visual dev subset
+training: cleanLIBERO10only
+shared_storage_cap_bytes: 400000000000
+GPU_hour_cap: null
+teacher_head_LR_loss_unchanged: true
+latest_15000_CPU_verified: true
+matched_15000_review: matched15000_review.json
+latest_15000_new_rollouts: 0
+actual_20000_review:
+  status: completed_GPU_and_independent_CPU
+  control_FM: 0.109089716
+  Theia_FM: 0.101478555
+  Theia_aux_cosine_loss: 0.569088184
+  fixed80_development: completed80_clean0vs2_of10_OOD0vs0_of30
+  separate_equal_budget50k: ../v46;admitted_after_clean_curve_review;no_OOD_outcomes_used

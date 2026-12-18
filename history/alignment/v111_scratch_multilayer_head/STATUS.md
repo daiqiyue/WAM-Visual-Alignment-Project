@@ -1,0 +1,13 @@
+# Status
+
+2026-11-20 UTC: Actual20k head fitting is COMPLETED and GPU/independentCPU verified: GPU7181030 COMPLETED0:0/5079seconds, CPU7181031 COMPLETED0:0/96seconds. The fullFP32/AdamW/RNG checkpoint is71,197,715bytes, SHA457a02586ebf2944118d0ec0bcf5ee23bbe1af3e8cbcc46d4910c2456aa07182. Parameters, optimizer/RNG, normalized and physical actions restore exactly. No resource guard was needed. See completed.json and actual_progress.json.
+
+The earlier full-C0 16-update GPU qualification passed: all6,538,088 head parameters in the trainable scope, FP32 parameters/AdamW/RNG next-update replay exact, all8readers receive2352tokens, action positions0–7 intact, frozen encoder gradients absent. Two17th-update probes were rolled back to16. See GPU16_completed_review.json and the source qualification receipt.
+
+Cache extraction completed:5000distinctcleantrainwindows/308episodes,142validationwindows/71separateepisodes, all3layers BF16,48,168,960,000bytes training features in RAM, no hidden-state disk dumps. Final exposure is640000windows/2560000action-noise evaluations, not independent demonstrations. Initial full142actionFM1.134600842→1k0.125792573→2.5k0.085645755→5k0.077870550→10k0.065345683→15k0.070086516→20k0.070303865. Late validation did not continue improving; no automatic extra steps. See learning_progress.md and the completed actual curves.
+
+Evaluation CPU7181427 passed8contracts, resource amendmentCPU7182584 passed4, capacityCPU7182645 COMPLETED0:0/134seconds with the entire originalmain/v110remaining reserve retained and400GBcap satisfied. CleanGPU7182646 failedCUDAinitialization beforeC0/anypolicyaction (16seconds, node01128); logs/proof retained. Sameclean recovery7183061 excludes previously observedCUDA-failure nodes, summary7181588 updated. No actualclean/OODresult or AGRA/S-VAMintegration is claimed.
+
+Original failed32 remains stopped. v107/v110 source, budgets and science/evaluation plans unchanged. CPU7181050 completed the new common5k learning snapshot; no additional GPU or rollout was used for that analysis. This frozen-encoder fresh-head baseline does not yet complete AGRA/S-VAM integration or the OOD objective.
+
+2026-11-20T02:44 UTC: Existing four-checkpoint late-validation CPU pairing completed,0newtraining/rollouts/GPU. Clean current valid handle7183545 isPENDING MaxGRESRunMinsPerUser; summary7181588 waits it. Historical references above to7183061 are superseded: thatH200attempt failedcanonicalphysicsguard with0policyactions and is preserved; currentrecovery restoresoriginalH100/8462conditions. See learning_review/late_validation/findings.md and v112STATUS.

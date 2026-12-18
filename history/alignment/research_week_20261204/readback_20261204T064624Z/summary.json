@@ -1,0 +1,59 @@
+{
+  "utc": "2026-12-04T06:46:26.001491+00:00",
+  "status": "completed_CPU_readback",
+  "sources": {
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/progress_readback/mean_none_boundary10000_20261204T063915Z/summary.json": "efc6f200e6b8cd0f4141376a170919aaf3b66b2311afc511ae2624dea44d5175",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/progress_readback/mean_task_boundary4000_20261204T063915Z/summary.json": "17a8f1adccdcb3e2b68b60f90a668a37e9ec8453fccc27c93c79e0ffc70d8498",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/progress_readback/mean_teacher_boundary4000_20261204T063915Z/summary.json": "bb3d41239416065ccbc34f4b1c13be6ce052614c628149dfb1f2d61ed782d3bd"
+  },
+  "methods": [
+    {
+      "arm": "mean_none",
+      "label": "No new alignment",
+      "actual_saved_new_updates": 10000,
+      "unique_train_windows": 10000,
+      "actual_train_episodes": 308,
+      "actual_video_updates": 9701,
+      "latest_validation_offset": 10000,
+      "validation_action_FM": 0.0030336257613027915,
+      "validation_six_arm_MAE": 0.01204515916978948,
+      "new_clean_success_rate": null,
+      "new_Plus_success_rate": null
+    },
+    {
+      "arm": "mean_task",
+      "label": "Task-mean control",
+      "actual_saved_new_updates": 4000,
+      "unique_train_windows": 4000,
+      "actual_train_episodes": 308,
+      "actual_video_updates": 3870,
+      "latest_validation_offset": 2000,
+      "validation_action_FM": 0.0030476493656620527,
+      "validation_six_arm_MAE": 0.012048425075629214,
+      "new_clean_success_rate": null,
+      "new_Plus_success_rate": null
+    },
+    {
+      "arm": "mean_teacher",
+      "label": "V-JEPA2 mean alignment",
+      "actual_saved_new_updates": 4000,
+      "unique_train_windows": 4000,
+      "actual_train_episodes": 308,
+      "actual_video_updates": 3870,
+      "latest_validation_offset": 2000,
+      "validation_action_FM": 0.003031680253756554,
+      "validation_six_arm_MAE": 0.012052456713940165,
+      "new_clean_success_rate": null,
+      "new_Plus_success_rate": null
+    }
+  ],
+  "matched_validation_offsets": [
+    0,
+    16,
+    1000,
+    2000
+  ],
+  "no_new_closedloop_results": true,
+  "no_configuration_or_checkpoint_selected": true,
+  "inference": "Small validation changes do not establish convergence or OOD benefit. Task and teacher controls have not completed the locked 20k budget."
+}

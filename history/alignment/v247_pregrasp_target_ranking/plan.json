@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-21T14:23:35.721197+00:00",
+  "original": "371f8ea34bff2b982968e5b578412c86b3e4cc80d7c8ce15e0dada24c1ea9959",
+  "matched_extraction": "804ae5d1c72ea2ae63a9f8d9ba88e7d606dabf737ce17f5d4d3bb223bb976686",
+  "inputs": "current RGB features, task index; matched geometry prior also uses current proprio and elapsed frame",
+  "labels": "same-frame support tiles of next verified object and each separate other visible registered object",
+  "train_only_fit": true,
+  "original_clean_only": true,
+  "methods": [
+    "proprio_task_prior",
+    "native_rank",
+    "dinov2_rank",
+    "native_shifted",
+    "dinov2_shifted"
+  ],
+  "regularization": 0.02,
+  "optical_shift": [
+    5,
+    7
+  ],
+  "one_cell_px": 18.285714285714285,
+  "primary": "episode-balanced fraction preferring target to an actual disjoint registered object",
+  "secondary": "free-grid point error overall and where the independent geometry prior misses by one native cell",
+  "ranking_score": "mean patch logits over each region; no region coordinates provided to patch scorer",
+  "files": {
+    "/path/to/Conv_AI/alignment/v247_pregrasp_target_ranking/rank.py": "0f62fcd3ba4fdf58bf90c29b3de7084fd79a7bfe2a3623cabac4e5cff152d2e5",
+    "/path/to/Conv_AI/alignment/v247_pregrasp_target_ranking/RANK_CPU.sbatch": "4e9c2a510a465e60ea18908029e2ca0aecf11b692f9873cfdc24f4547cff869c",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/plan.json": "7d7fdfec96f80941d6ed498f3269069beea005906f8c737596c5b18291aeb4a9",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/recovery_plan.json": "5cba154068f3ef533c3a6a8d932d91679cdc7173491e7ea8d03f740b4c0cc711"
+  },
+  "identity_sha256": "f0bbda34725b274e3b41437400d2e07418d8fa931e6e85e7d1bcbc366ec1928a"
+}

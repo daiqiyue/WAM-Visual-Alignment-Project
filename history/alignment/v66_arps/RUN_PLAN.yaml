@@ -1,0 +1,123 @@
+{
+  "created_utc": "2026-11-17T05:55:18.997725+00:00",
+  "scope": "Requested paper-inspired adaptation and bounded CPU implementation checks; existing broad goal remains paused",
+  "paper": {
+    "title": "The Right Future for Action: Learning Action-Relevant Predictive States in World Action Models",
+    "arxiv": "2609.23369v1",
+    "url": "https://arxiv.org/html/2609.23369v1",
+    "official_ARPS_code_found_in_consulted_sources": false,
+    "replication_claim": false
+  },
+  "state": "completed CPU core/native-class contracts; full pretrainedteacher/C0 GPU integration, policytraining/rollout not run",
+  "video_model": "Cosmos-Predict2.5-2B releasedC0",
+  "action_expert": "existing nativeDiT architecture/actionnormalization/8-stepchunk/4-step sampler; no new query tokens prepended to actions",
+  "backbone_features": {
+    "post_block_zero_based_layers": [
+      8,
+      17,
+      27
+    ],
+    "direct_input_tokens": "current latent slots of current-observation/noise-only conditioning pass; not realfuture trainingpass hidden",
+    "native_shape": [
+      1,
+      784,
+      2048
+    ],
+    "current_view_layout": "time,row,camera,column;external thenwrist;each14x14",
+    "existing_future_noise_slots": "preserved upstream; no input/normalization/position protocol change"
+  },
+  "predictive_state": {
+    "width": 512,
+    "depth": 3,
+    "heads": 8,
+    "horizons": 2,
+    "cameras": 2,
+    "queries_per_horizon_camera": 8,
+    "total_queries": 32,
+    "mixing": "globalselfattention acrossbothhorizons/cameras; crossattention toallselecteddepths",
+    "native_visual_memory": "32x2048 fromlearnedprojection;allnativevisualcontextpassesthroughstate;no densebypass/nozero residualgate",
+    "inference_video_early_stop": false
+  },
+  "teacher_candidate": {
+    "model": "facebook/vjepa2-vitl-fpc64-256",
+    "revision": "b3c1679b7c34d3255ef3547f27c7b226aefab26f",
+    "model_safetensors_bytes": 1303947864,
+    "model_safetensors_sha256": "25466aef85727d16546c6cf8c99f12fcfad9cbca8225d45f23685e2e025b786b",
+    "weights_downloaded": false,
+    "trained_teacher_comparison_on_our_data": "unavailable",
+    "role": "frozen loss-only",
+    "current_clip_relative_indices": [
+      -12,
+      -8,
+      -4,
+      0
+    ],
+    "first_frame_clamping": "negative historyindicesclamped0; no positive futureleak forcurrentendpoint",
+    "processing": "each camera encoded separately; temporalaverage native tubelets; explicit8x8 spatialpool/camera;128totalteacherpositions; appropriateofficialprocessor stilltovalidate",
+    "future_targets": "separate horizonpositionquery absolute/deltaheads; allfieldsdetached",
+    "stats": "train-only channelmean/std floor1e-3; not fullcovariancewhitening"
+  },
+  "horizons": {
+    "units": "stored cleanLIBEROdatasetframe indices; not seconds or rawsimulatorsteps; no-op removal disclosed",
+    "near_offsets": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "far_offsets": [
+      10,
+      12,
+      14,
+      16
+    ],
+    "near_relation_to_Cosmos": "same four endpoints asnativeexistingcompressedfuturegroup",
+    "far_relation_to_Cosmos": "teacher-only nextactionchunk horizon; no fabricated second Cosmosfuturelatent",
+    "validity": "completeendpointgrouprequired; invalidhorizonmaskedbeforearithmetic; no boundaryclamp countedasfuture"
+  },
+  "losses": {
+    "retain": "native actionFM+native existing5frame videoFM",
+    "representation": "absolute+delta (cosine+SmoothL1); zero delta targets omit undefinedcosine butretainSmoothL1",
+    "optional_new_improvement": "frozen train-only episode-crossfit futuredelta-to-residual-action metric; extra loss, not extra policyinput",
+    "innovation_context": "current teacherpooledfields+existingproprio+task encoding canexplain action; futuredelta predicts residual beyondpresent",
+    "labels": "clean normalized56D actionchunk only usedfittrainmetric; no validation/OOD labelsfitit",
+    "metric_removed_at_inference": true,
+    "alignment_weight": "not calibrated; do not copy1.0/oldTheia0.1; calibration must usecleantrain gradientsbeforeanyOOD result",
+    "innovation_weight": "not calibrated; added onlyafter unweightedARPSadaptation matchedcomparison"
+  },
+  "training_plan_not_launched": {
+    "data": "308cleantrain/71episodeheldoutvalidation/142fixedvalwindows",
+    "C0_prior": "published C0 sawlibero_all",
+    "matched_arms": [
+      "compact_no_alignment",
+      "compact_current_teacher",
+      "compact_future_abs_and_delta"
+    ],
+    "later_single_change_arm": "compact_future_plus_action_innovation_metric",
+    "initialization": "same C0 nativeactor/video plus same randomnewstatemodules; no legacytrainedbranches inheritance",
+    "budget": "not admitted/calibrated; recordoptimupdates,accumulation,windowexposures andGPUhours; originalpapersteps notdirectlycomparable",
+    "eval": "prelockedolddevelopmentLong/10correspondingPlus subset;futureunseenlist separate fromexposedv3final",
+    "no_Plus_training": true,
+    "no_test_environment_augmentation": true
+  },
+  "resources": {
+    "whole_shared_cap_bytes": 400000000000,
+    "successful_whole_directory_scan_bytes": 375514759680,
+    "reserved_new_assets_now": 0,
+    "new_GPU_compute": 0,
+    "new_rollouts": 0,
+    "new_checkpoints": 0,
+    "future_assets_and_checkpoints": "Shared only; code/smallreports personal",
+    "actual_new_storage": "small code and source text only; no fullteacherdownload/admission",
+    "successful_whole_directory_scan_note": "375.515GB scanned before boundedCPU checks; no Shared weights/checkpoints/targetcache/video were added bythisbranch"
+  },
+  "deliverable": "CPU-tested reusablecore; not a trained/evaluated ARPS policy",
+  "CPU_completed_proof": "completion_verified.json",
+  "matched_current_control": {
+    "absolute_head_target": "current teacher",
+    "second_head_target": "current teacher, not delta in this control",
+    "state_and_head_counts": "identical to future arm",
+    "eligibility": "same completefuturehorizon masks"
+  },
+  "next_required_decision": "First compare compact_none/current/future matched baselines; innovationmetric only if cleanheldout actionreadout improves; no automaticbroadsearch"
+}

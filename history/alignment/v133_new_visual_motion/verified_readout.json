@@ -1,0 +1,56 @@
+{
+  "utc": "2026-11-20T12:27:37.650559+00:00",
+  "GPU_job": "7193259",
+  "independently_verified": true,
+  "heldout_episode_count": 71,
+  "active_episodes": 58,
+  "metrics": {
+    "kinematic_and_task": {
+      "pooled_average_precision": 0.14354294512390364,
+      "active_frame_average_precision": 0.45944056958987767,
+      "active_frame_hits_top3": 45,
+      "active_frames": 79,
+      "quiet_patch_positive_prevalence": 0.028588685323132676
+    },
+    "with_external_current": {
+      "pooled_average_precision": 0.26104930123439957,
+      "active_frame_average_precision": 0.5733503047585327,
+      "active_frame_hits_top3": 59,
+      "active_frames": 79,
+      "quiet_patch_positive_prevalence": 0.028588685323132676
+    },
+    "with_external_current_and_future": {
+      "pooled_average_precision": 0.3568484153540506,
+      "active_frame_average_precision": 0.6382172758749607,
+      "active_frame_hits_top3": 61,
+      "active_frames": 79,
+      "quiet_patch_positive_prevalence": 0.028588685323132676
+    }
+  },
+  "paired_vs_nonvisual": {
+    "with_external_current": {
+      "win_frames": 14,
+      "loss_frames": 0,
+      "episode_balanced_AP_gain_pp": 14.62026837677755,
+      "episode_cluster_interval_pp": [
+        7.331631303850895,
+        22.055258158984344
+      ]
+    },
+    "with_external_current_and_future": {
+      "win_frames": 18,
+      "loss_frames": 2,
+      "episode_balanced_AP_gain_pp": 20.3139316943263,
+      "episode_cluster_interval_pp": [
+        12.308899319577673,
+        28.749924771436987
+      ]
+    }
+  },
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v133_new_visual_motion/GPU_7193259/completed.json": "706b4b1456e96477a85e76eaca1d663de2a1f3fd967178000801b2f7240d061a",
+    "/path/to/Conv_AI/alignment/v133_new_visual_motion/probe_plan.json": "20a947ea7a9e01d00206bac2577b93620baa7a46c1a9b8ac9cbda37f68c83af9",
+    "/path/to/Conv_AI/alignment/v133_new_visual_motion/targets.json": "90dba4a533bd15ce56e29b077831673b823bff422e1217e2bb67cfce3213a5dd"
+  },
+  "scope": "clean readout of pixel motion novelty; no evidence of contacts or new policy success"
+}

@@ -1,0 +1,2269 @@
+{
+  "lock": "0ec81fc280d1479bf4dc12d346172ef18c485d6773244bfd135cbe514f004b8d",
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/first_grasp_confirmation/residual_0_CPU_7610584/verified.json": "af395e975de41907507299794bbf2db32d65ab3ba013971c3b443619bc015bc3",
+    "/path/to/Conv_AI/alignment/research_week_20261204/first_grasp_confirmation/residual_1_CPU_7610585/verified.json": "1a204e5bc5abcc4f99e29db111753b88ad709c4924a1f85dc7ee0eeb6374b5a6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/first_grasp_confirmation/residual_2_CPU_7610586/verified.json": "fa296e2bb17c9f2dc93408d1280f44d8ea787cc85b81ba68b1f3d09591288e7a",
+    "/path/to/Conv_AI/alignment/research_week_20261204/first_grasp_confirmation/residual_3_CPU_7610587/verified.json": "b9dcfdbaf31b7b7e4f50cb6f6be21ce1a01d139056e19958ac112dc7e2cbab24",
+    "/path/to/Conv_AI/alignment/research_week_20261204/first_grasp_confirmation/residual_4_CPU_7610588/verified.json": "43d59e00a9e59c5c41b9cec79a3d49b7b1c9f52ce9761163dc34f499d6e0e33d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/first_grasp_confirmation/residual_5_CPU_7610552/verified.json": "4918f739a2175d9f0faa22c0e4f367aef2eac883f904ddf41b50a72a59296f0d"
+  },
+  "metrics": {
+    "all_remaining": {
+      "cases": 26,
+      "failures_by_category": {
+        "Background Textures": 3,
+        "Robot Initial States": 6,
+        "Camera Viewpoints": 5,
+        "Sensor Noise": 7,
+        "Objects Layout": 2,
+        "Light Conditions": 2,
+        "Language Instructions": 1
+      },
+      "goal_stages": {
+        "no_sustained_grasp": 17,
+        "lost_previous_goal": 2,
+        "grasp_without_substantial_motion": 2,
+        "grasp_and_motion_without_goal": 7,
+        "fixture_or_other_goal": 2
+      },
+      "case_stages": {
+        "no_sustained_grasp": 16,
+        "lost_previous_goal": 2,
+        "grasp_without_substantial_motion": 2,
+        "grasp_and_motion_without_goal": 6,
+        "fixture_or_other_goal": 2
+      }
+    },
+    "all_three_failed": {
+      "cases": 20,
+      "failures_by_category": {
+        "Background Textures": 3,
+        "Robot Initial States": 4,
+        "Camera Viewpoints": 4,
+        "Sensor Noise": 5,
+        "Objects Layout": 2,
+        "Language Instructions": 1,
+        "Light Conditions": 1
+      },
+      "goal_stages": {
+        "no_sustained_grasp": 16,
+        "lost_previous_goal": 2,
+        "grasp_without_substantial_motion": 1,
+        "grasp_and_motion_without_goal": 5
+      },
+      "case_stages": {
+        "no_sustained_grasp": 15,
+        "lost_previous_goal": 2,
+        "grasp_without_substantial_motion": 1,
+        "grasp_and_motion_without_goal": 4
+      }
+    }
+  },
+  "rows": [
+    {
+      "case": "plus_long_0132_i47",
+      "category": "Background Textures",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "moka_pot_2",
+            "flat_stove_1_cook_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": 353
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": 409,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "on",
+                "moka_pot_2",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "initially": true,
+              "first_true_step": 0,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "moka_pot_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 317,
+              "moves_two_cm_step": 333
+            },
+            "moka_pot_2": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 353
+            },
+            "flat_stove_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0516_i18",
+      "category": "Robot Initial States",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "in",
+            "black_book_1",
+            "desk_caddy_1_back_contain_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": 1
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "black_book_1",
+                "desk_caddy_1_back_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "black_book_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 1
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0870_i45",
+      "category": "Camera Viewpoints",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "porcelain_mug_1",
+            "plate_1"
+          ],
+          "stage": "lost_previous_goal",
+          "first_true_step": 83,
+          "first_grasp_step": 44,
+          "first_two_cm_step": 42
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "porcelain_mug_1",
+                "plate_1"
+              ],
+              "initially": false,
+              "first_true_step": 83,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "on",
+                "white_yellow_mug_1",
+                "plate_2"
+              ],
+              "initially": false,
+              "first_true_step": 221,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "porcelain_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 44,
+              "moves_two_cm_step": 42
+            },
+            "white_yellow_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 180,
+              "moves_two_cm_step": 186
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_1686_i03",
+      "category": "Sensor Noise",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "porcelain_mug_1",
+            "plate_1"
+          ],
+          "stage": "grasp_without_substantial_motion",
+          "first_true_step": null,
+          "first_grasp_step": 53,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 27,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "porcelain_mug_1",
+                "plate_1"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "on",
+                "white_yellow_mug_1",
+                "plate_2"
+              ],
+              "initially": false,
+              "first_true_step": 225,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "porcelain_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 53,
+              "moves_two_cm_step": null
+            },
+            "white_yellow_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 193,
+              "moves_two_cm_step": 196
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_1951_i00",
+      "category": "Objects Layout",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "moka_pot_1",
+            "flat_stove_1_cook_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "initially": false,
+              "first_true_step": 81,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "flat_stove_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": 57,
+              "moves_two_cm_step": null
+            },
+            "moka_pot_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0219_i03",
+      "category": "Background Textures",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "porcelain_mug_1",
+            "plate_1"
+          ],
+          "stage": "lost_previous_goal",
+          "first_true_step": 115,
+          "first_grasp_step": 60,
+          "first_two_cm_step": 65
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "porcelain_mug_1",
+                "plate_1"
+              ],
+              "initially": false,
+              "first_true_step": 115,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "on",
+                "white_yellow_mug_1",
+                "plate_2"
+              ],
+              "initially": false,
+              "first_true_step": 243,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "porcelain_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 60,
+              "moves_two_cm_step": 65
+            },
+            "white_yellow_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 205,
+              "moves_two_cm_step": 208
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0565_i20",
+      "category": "Robot Initial States",
+      "switch": null,
+      "all_failed": false,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "porcelain_mug_1",
+            "plate_1"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "porcelain_mug_1",
+                "plate_1"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "on",
+                "chocolate_pudding_1",
+                "living_room_table_plate_right_region"
+              ],
+              "initially": false,
+              "first_true_step": 206,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "porcelain_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            },
+            "chocolate_pudding_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 187,
+              "moves_two_cm_step": 191
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0906_i18",
+      "category": "Camera Viewpoints",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "in",
+            "black_book_1",
+            "desk_caddy_1_back_contain_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": 1
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "black_book_1",
+                "desk_caddy_1_back_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "black_book_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 1
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_1705_i45",
+      "category": "Sensor Noise",
+      "switch": null,
+      "all_failed": false,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "white_yellow_mug_1",
+            "plate_2"
+          ],
+          "stage": "grasp_and_motion_without_goal",
+          "first_true_step": null,
+          "first_grasp_step": 171,
+          "first_two_cm_step": 174
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 46,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "porcelain_mug_1",
+                "plate_1"
+              ],
+              "initially": false,
+              "first_true_step": 90,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "on",
+                "white_yellow_mug_1",
+                "plate_2"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "porcelain_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 50,
+              "moves_two_cm_step": 56
+            },
+            "white_yellow_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 171,
+              "moves_two_cm_step": 174
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_1959_i00",
+      "category": "Objects Layout",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "moka_pot_1",
+            "flat_stove_1_cook_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "initially": false,
+              "first_true_step": 79,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "flat_stove_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": 76,
+              "moves_two_cm_step": null
+            },
+            "moka_pot_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0277_i18",
+      "category": "Background Textures",
+      "switch": 96,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "in",
+            "black_book_1",
+            "desk_caddy_1_back_contain_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": 1
+        }
+      ],
+      "arms": {
+        "guarded": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "black_book_1",
+                "desk_caddy_1_back_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "black_book_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 1
+            }
+          },
+          "simultaneous_goal_step": null
+        },
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "black_book_1",
+                "desk_caddy_1_back_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "black_book_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 1
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0606_i47",
+      "category": "Robot Initial States",
+      "switch": 80,
+      "all_failed": false,
+      "remaining": false,
+      "unmet": [],
+      "arms": {
+        "guarded": {
+          "outcome": 1,
+          "steps": 312,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "alphabet_soup_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": 191,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "in",
+                "cream_cheese_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": 312,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "alphabet_soup_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 128,
+              "moves_two_cm_step": 133
+            },
+            "cream_cheese_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 262,
+              "moves_two_cm_step": 268
+            }
+          },
+          "simultaneous_goal_step": 312
+        },
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "alphabet_soup_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "in",
+                "cream_cheese_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": 261,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "alphabet_soup_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            },
+            "cream_cheese_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 195,
+              "moves_two_cm_step": 203
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0966_i03",
+      "category": "Camera Viewpoints",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "porcelain_mug_1",
+            "plate_1"
+          ],
+          "stage": "grasp_and_motion_without_goal",
+          "first_true_step": null,
+          "first_grasp_step": 50,
+          "first_two_cm_step": 51
+        },
+        {
+          "goal": [
+            "on",
+            "chocolate_pudding_1",
+            "living_room_table_plate_right_region"
+          ],
+          "stage": "grasp_and_motion_without_goal",
+          "first_true_step": null,
+          "first_grasp_step": 174,
+          "first_two_cm_step": 184
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "porcelain_mug_1",
+                "plate_1"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "on",
+                "chocolate_pudding_1",
+                "living_room_table_plate_right_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "porcelain_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 50,
+              "moves_two_cm_step": 51
+            },
+            "chocolate_pudding_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 174,
+              "moves_two_cm_step": 184
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_1713_i18",
+      "category": "Sensor Noise",
+      "switch": 96,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "in",
+            "black_book_1",
+            "desk_caddy_1_back_contain_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": 1
+        }
+      ],
+      "arms": {
+        "guarded": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 4,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "black_book_1",
+                "desk_caddy_1_back_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "black_book_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 1
+            }
+          },
+          "simultaneous_goal_step": null
+        },
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 4,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "black_book_1",
+                "desk_caddy_1_back_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "black_book_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 1
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_2142_i00",
+      "category": "Objects Layout",
+      "switch": 64,
+      "all_failed": false,
+      "remaining": false,
+      "unmet": [],
+      "arms": {
+        "guarded": {
+          "outcome": 1,
+          "steps": 233,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "porcelain_mug_1",
+                "plate_1"
+              ],
+              "initially": false,
+              "first_true_step": 111,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "on",
+                "white_yellow_mug_1",
+                "plate_2"
+              ],
+              "initially": false,
+              "first_true_step": 233,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "porcelain_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 56,
+              "moves_two_cm_step": 57
+            },
+            "white_yellow_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 197,
+              "moves_two_cm_step": 199
+            }
+          },
+          "simultaneous_goal_step": 233
+        },
+        "router": {
+          "outcome": 1,
+          "steps": 234,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "porcelain_mug_1",
+                "plate_1"
+              ],
+              "initially": false,
+              "first_true_step": 95,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "on",
+                "white_yellow_mug_1",
+                "plate_2"
+              ],
+              "initially": false,
+              "first_true_step": 234,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "porcelain_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 56,
+              "moves_two_cm_step": 57
+            },
+            "white_yellow_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 193,
+              "moves_two_cm_step": 196
+            }
+          },
+          "simultaneous_goal_step": 234
+        }
+      }
+    },
+    {
+      "case": "plus_long_0314_i19",
+      "category": "Robot Initial States",
+      "switch": 64,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "in",
+            "alphabet_soup_1",
+            "basket_1_contain_region"
+          ],
+          "stage": "grasp_and_motion_without_goal",
+          "first_true_step": null,
+          "first_grasp_step": 54,
+          "first_two_cm_step": 57
+        },
+        {
+          "goal": [
+            "in",
+            "tomato_sauce_1",
+            "basket_1_contain_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "guarded": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "alphabet_soup_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "in",
+                "tomato_sauce_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "alphabet_soup_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 54,
+              "moves_two_cm_step": 57
+            },
+            "tomato_sauce_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        },
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "alphabet_soup_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "in",
+                "tomato_sauce_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": 269,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "alphabet_soup_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 54,
+              "moves_two_cm_step": 57
+            },
+            "tomato_sauce_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 218,
+              "moves_two_cm_step": 173
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0634_i47",
+      "category": "Robot Initial States",
+      "switch": 136,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "moka_pot_1",
+            "flat_stove_1_cook_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "guarded": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "on",
+                "moka_pot_2",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": 383,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "initially": true,
+              "first_true_step": 0,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "moka_pot_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            },
+            "moka_pot_2": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 123,
+              "moves_two_cm_step": 334
+            },
+            "flat_stove_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        },
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": 376,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "on",
+                "moka_pot_2",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "initially": true,
+              "first_true_step": 0,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "moka_pot_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 305,
+              "moves_two_cm_step": 313
+            },
+            "moka_pot_2": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 123,
+              "moves_two_cm_step": 330
+            },
+            "flat_stove_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_1057_i47",
+      "category": "Camera Viewpoints",
+      "switch": 128,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "moka_pot_1",
+            "flat_stove_1_cook_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "guarded": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "on",
+                "moka_pot_2",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": 272,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "initially": true,
+              "first_true_step": 0,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "moka_pot_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            },
+            "moka_pot_2": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 183,
+              "moves_two_cm_step": 117
+            },
+            "flat_stove_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        },
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": 405,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "on",
+                "moka_pot_2",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "initially": true,
+              "first_true_step": 0,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "moka_pot_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 322,
+              "moves_two_cm_step": 334
+            },
+            "moka_pot_2": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 117
+            },
+            "flat_stove_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_1812_i47",
+      "category": "Sensor Noise",
+      "switch": 80,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "in",
+            "alphabet_soup_1",
+            "basket_1_contain_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        },
+        {
+          "goal": [
+            "in",
+            "cream_cheese_1",
+            "basket_1_contain_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "guarded": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 16,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "alphabet_soup_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "in",
+                "cream_cheese_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "alphabet_soup_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            },
+            "cream_cheese_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        },
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 16,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "alphabet_soup_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "in",
+                "cream_cheese_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": 260,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "alphabet_soup_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            },
+            "cream_cheese_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 195,
+              "moves_two_cm_step": 203
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_2455_i03",
+      "category": "Light Conditions",
+      "switch": null,
+      "all_failed": false,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "porcelain_mug_1",
+            "plate_1"
+          ],
+          "stage": "grasp_without_substantial_motion",
+          "first_true_step": null,
+          "first_grasp_step": 53,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "porcelain_mug_1",
+                "plate_1"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "on",
+                "white_yellow_mug_1",
+                "plate_2"
+              ],
+              "initially": false,
+              "first_true_step": 226,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "porcelain_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 53,
+              "moves_two_cm_step": null
+            },
+            "white_yellow_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 193,
+              "moves_two_cm_step": 196
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0453_i02",
+      "category": "Robot Initial States",
+      "switch": null,
+      "all_failed": false,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "close",
+            "white_cabinet_1_bottom_region"
+          ],
+          "stage": "fixture_or_other_goal",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "close",
+                "white_cabinet_1_bottom_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "in",
+                "akita_black_bowl_1",
+                "white_cabinet_1_bottom_region"
+              ],
+              "initially": false,
+              "first_true_step": 142,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "white_cabinet_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            },
+            "akita_black_bowl_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 89,
+              "moves_two_cm_step": 97
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0644_i38",
+      "category": "Robot Initial States",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "in",
+            "white_yellow_mug_1",
+            "microwave_1_heating_region"
+          ],
+          "stage": "grasp_and_motion_without_goal",
+          "first_true_step": null,
+          "first_grasp_step": 102,
+          "first_two_cm_step": 113
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "white_yellow_mug_1",
+                "microwave_1_heating_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "close",
+                "microwave_1"
+              ],
+              "initially": false,
+              "first_true_step": 319,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "white_yellow_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 102,
+              "moves_two_cm_step": 113
+            },
+            "microwave_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_1320_i18",
+      "category": "Language Instructions",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "in",
+            "black_book_1",
+            "desk_caddy_1_back_contain_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": 1
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "black_book_1",
+                "desk_caddy_1_back_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "black_book_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 1
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_1825_i26",
+      "category": "Sensor Noise",
+      "switch": null,
+      "all_failed": false,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "in",
+            "alphabet_soup_1",
+            "basket_1_contain_region"
+          ],
+          "stage": "grasp_and_motion_without_goal",
+          "first_true_step": null,
+          "first_grasp_step": 54,
+          "first_two_cm_step": 61
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 36,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "alphabet_soup_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "in",
+                "cream_cheese_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": 269,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "alphabet_soup_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 54,
+              "moves_two_cm_step": 61
+            },
+            "cream_cheese_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 214,
+              "moves_two_cm_step": 219
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_2500_i18",
+      "category": "Light Conditions",
+      "switch": 96,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "in",
+            "black_book_1",
+            "desk_caddy_1_back_contain_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": 1
+        }
+      ],
+      "arms": {
+        "guarded": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "black_book_1",
+                "desk_caddy_1_back_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "black_book_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 1
+            }
+          },
+          "simultaneous_goal_step": null
+        },
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "black_book_1",
+                "desk_caddy_1_back_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "black_book_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 1
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0489_i45",
+      "category": "Robot Initial States",
+      "switch": 64,
+      "all_failed": false,
+      "remaining": false,
+      "unmet": [],
+      "arms": {
+        "guarded": {
+          "outcome": 1,
+          "steps": 253,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "porcelain_mug_1",
+                "plate_1"
+              ],
+              "initially": false,
+              "first_true_step": 136,
+              "at_end": true
+            },
+            {
+              "goal": [
+                "on",
+                "white_yellow_mug_1",
+                "plate_2"
+              ],
+              "initially": false,
+              "first_true_step": 253,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "porcelain_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 51,
+              "moves_two_cm_step": 104
+            },
+            "white_yellow_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 220,
+              "moves_two_cm_step": 220
+            }
+          },
+          "simultaneous_goal_step": 253
+        },
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "porcelain_mug_1",
+                "plate_1"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "on",
+                "white_yellow_mug_1",
+                "plate_2"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            }
+          ],
+          "subjects": {
+            "porcelain_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 51,
+              "moves_two_cm_step": null
+            },
+            "white_yellow_mug_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": 192
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_0787_i02",
+      "category": "Camera Viewpoints",
+      "switch": null,
+      "all_failed": false,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "close",
+            "white_cabinet_1_bottom_region"
+          ],
+          "stage": "fixture_or_other_goal",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 0,
+          "predicates": [
+            {
+              "goal": [
+                "close",
+                "white_cabinet_1_bottom_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "in",
+                "akita_black_bowl_1",
+                "white_cabinet_1_bottom_region"
+              ],
+              "initially": false,
+              "first_true_step": 141,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "white_cabinet_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            },
+            "akita_black_bowl_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 90,
+              "moves_two_cm_step": 97
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_1541_i47",
+      "category": "Sensor Noise",
+      "switch": null,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "in",
+            "cream_cheese_1",
+            "basket_1_contain_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        }
+      ],
+      "arms": {
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 15,
+          "predicates": [
+            {
+              "goal": [
+                "in",
+                "cream_cheese_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "in",
+                "butter_1",
+                "basket_1_contain_region"
+              ],
+              "initially": false,
+              "first_true_step": 250,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "cream_cheese_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            },
+            "butter_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 190,
+              "moves_two_cm_step": 195
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    },
+    {
+      "case": "plus_long_1852_i47",
+      "category": "Sensor Noise",
+      "switch": 128,
+      "all_failed": true,
+      "remaining": true,
+      "unmet": [
+        {
+          "goal": [
+            "on",
+            "moka_pot_1",
+            "flat_stove_1_cook_region"
+          ],
+          "stage": "no_sustained_grasp",
+          "first_true_step": null,
+          "first_grasp_step": null,
+          "first_two_cm_step": null
+        },
+        {
+          "goal": [
+            "on",
+            "moka_pot_2",
+            "flat_stove_1_cook_region"
+          ],
+          "stage": "grasp_and_motion_without_goal",
+          "first_true_step": null,
+          "first_grasp_step": 229,
+          "first_two_cm_step": 240
+        }
+      ],
+      "arms": {
+        "guarded": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 15,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "on",
+                "moka_pot_2",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "initially": true,
+              "first_true_step": 0,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "moka_pot_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            },
+            "moka_pot_2": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 229,
+              "moves_two_cm_step": 240
+            },
+            "flat_stove_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        },
+        "router": {
+          "outcome": 0,
+          "steps": 520,
+          "skipped_image_noise_code": 15,
+          "predicates": [
+            {
+              "goal": [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "on",
+                "moka_pot_2",
+                "flat_stove_1_cook_region"
+              ],
+              "initially": false,
+              "first_true_step": null,
+              "at_end": false
+            },
+            {
+              "goal": [
+                "turnon",
+                "flat_stove_1"
+              ],
+              "initially": true,
+              "first_true_step": 0,
+              "at_end": true
+            }
+          ],
+          "subjects": {
+            "moka_pot_1": {
+              "movable": true,
+              "sustained_bilateral_closed_step": 322,
+              "moves_two_cm_step": null
+            },
+            "moka_pot_2": {
+              "movable": true,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            },
+            "flat_stove_1": {
+              "movable": false,
+              "sustained_bilateral_closed_step": null,
+              "moves_two_cm_step": null
+            }
+          },
+          "simultaneous_goal_step": null
+        }
+      }
+    }
+  ],
+  "new_policy_rollouts": 0,
+  "plus_training_inputs": 0
+}

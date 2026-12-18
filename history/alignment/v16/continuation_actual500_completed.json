@@ -1,0 +1,141 @@
+{
+  "recorded_UTC": "2026-11-09T10:57:30.019857+00:00",
+  "status": "actual500_CPU_analysis_completed_full5000_pair_continues",
+  "training_plan_sha256": "1df3ce4522a35de21d9e11a3999a484122151cc3e9722bf58f83b45fbc346389",
+  "source_files": 259,
+  "user_GPU_hour_cap": null,
+  "CPU_preflight": {
+    "job": "6892880",
+    "state": "completed",
+    "elapsed_seconds": 142
+  },
+  "paired_smoke": {
+    "GPU_job": "6892917",
+    "state": "completed",
+    "allocated_GPU_seconds": 633,
+    "retained_updates_each": 16,
+    "CPU_admission_job": "6892918",
+    "CPU_admission_elapsed_seconds": 18,
+    "passed": true
+  },
+  "full_training_jobs": {
+    "native_official_aug": {
+      "GPU": "6893179",
+      "CPU_admission": "6893180"
+    },
+    "native_official_memory": {
+      "GPU": "6893181",
+      "CPU_admission": "6893182"
+    },
+    "CPU_next_dispatch": "6893183"
+  },
+  "full_first16_proof": "evidence/full_independent_C0_first16.json",
+  "full_endpoints_completed": false,
+  "terminal_raw_curve_CPU_job": "6893227",
+  "new_development80": "not_run_pending_both_full_admissions",
+  "success_rate": null,
+  "next_action": "Re-poll owned GPU jobs6893179/6893181; do not duplicate. At both actual1000 locked checkpoints, optionally run frozen monitoring/milestone.sbatch with V16_THROUGH=1000 after checking no existing job/output. Keep fixed5000 endpoints; own full CPU admits then dispatcher6893183 schedules80. Terminal raw curve job6893227 already queued, do not duplicate actual_05000 output.",
+  "global_goal_achieved": false,
+  "latest_findings": "training500_findings.md",
+  "latest_completed_analysis": {
+    "status": "completed_actual500_CPU_analysis_full5000_still_running",
+    "recorded_UTC": "2026-11-09T10:56:27.022805+00:00",
+    "training_plan_sha256": "1df3ce4522a35de21d9e11a3999a484122151cc3e9722bf58f83b45fbc346389",
+    "CPU_job": "6893621",
+    "CPU_elapsed_seconds": 82,
+    "fixed_validation_windows": 20,
+    "validation_episodes": 10,
+    "metrics": [
+      {
+        "metric": "mean_action_loss",
+        "label": "Clean\u52a8\u4f5cFM",
+        "control": 0.034057806490454826,
+        "memory": 0.03396118655800819,
+        "relative_change_percent": -0.28369393805121046,
+        "tasks_lower_out_of10": 5
+      },
+      {
+        "metric": "mean_official_optical_action_loss",
+        "label": "\u5b98\u65b9\u5149\u5b66\u52a8\u4f5cFM",
+        "control": 0.09963315082713961,
+        "memory": 0.09965666751377285,
+        "relative_change_percent": 0.02360327505253057,
+        "tasks_lower_out_of10": 4
+      },
+      {
+        "metric": "mean_photometric_action_loss",
+        "label": "\u5149\u5ea6\u52a8\u4f5cFM",
+        "control": 0.10548177408054471,
+        "memory": 0.1044894115999341,
+        "relative_change_percent": -0.9407904723453431,
+        "tasks_lower_out_of10": 7
+      },
+      {
+        "metric": "mean_background_action_loss",
+        "label": "\u80cc\u666f\u52a8\u4f5cFM",
+        "control": 0.5559348342008888,
+        "memory": 0.5567203486338258,
+        "relative_change_percent": 0.14129613483675474,
+        "tasks_lower_out_of10": 3
+      },
+      {
+        "metric": "mean_official_optical_memory_error",
+        "label": "\u5b98\u65b9\u5149\u5b66memory\u8bef\u5dee",
+        "control": 0.09694524174556136,
+        "memory": 0.09579825447872281,
+        "relative_change_percent": -1.18312899755193,
+        "tasks_lower_out_of10": 10
+      },
+      {
+        "metric": "mean_photometric_memory_error",
+        "label": "\u5149\u5ea6memory\u8bef\u5dee",
+        "control": 0.11987694930285216,
+        "memory": 0.11785382367670535,
+        "relative_change_percent": -1.6876685950988457,
+        "tasks_lower_out_of10": 10
+      },
+      {
+        "metric": "mean_background_memory_error",
+        "label": "\u80cc\u666fmemory\u8bef\u5dee",
+        "control": 0.36560290679335594,
+        "memory": 0.35856105089187623,
+        "relative_change_percent": -1.9260940683548444,
+        "tasks_lower_out_of10": 10
+      },
+      {
+        "metric": "mean_video_loss",
+        "label": "Clean\u89c6\u9891FM",
+        "control": 0.21017568185925484,
+        "memory": 0.21032541301101446,
+        "relative_change_percent": 0.07124094968318229,
+        "tasks_lower_out_of10": 3
+      }
+    ],
+    "source_prefix500_sha256": {
+      "native_official_aug": "b3e242ef7a3ab74fdfd568ca66998e6eac4dc5efeaec1299823f0561aa198176",
+      "native_official_memory": "7388ec9c7045b7ecfccb279a4ab3c975951a91a0edc2f8aea8dba62894ab83a0"
+    },
+    "checkpoint500_sha256": {
+      "native_official_aug": "461c3989adc921aed5cb5e6419ed2de1c2fd8795890bd036809bcb077ef92768",
+      "native_official_memory": "fcab48852514d2a221feb3c83b085bc873d657157f58a80513d5d1124382a5c0"
+    },
+    "current_training": {
+      "native_official_aug": {
+        "state": "running",
+        "actual_logged_updates": 720,
+        "error": null
+      },
+      "native_official_memory": {
+        "state": "running",
+        "actual_logged_updates": 736,
+        "error": null
+      }
+    },
+    "new_policy_rollouts": 0,
+    "new_success_rate": null,
+    "goal_achieved": false,
+    "next_decision": "Continue already locked independent-C0 full5000 pair and fixed80 development; do not tune from this500-step snapshot"
+  },
+  "case_exposure_mapping": "diagnostics/exposure_revision1/fixed_case_training_exposure.json",
+  "previous_turn_classification": "progress: actual500 checkpoint/optimizer and RNG audit, raw curves and all-case known-family annotations completed"
+}

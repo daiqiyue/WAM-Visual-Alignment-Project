@@ -1,0 +1,88 @@
+{
+  "through": 2000,
+  "CPU_job": "6898034",
+  "CPU_elapsed_seconds": 28,
+  "source_summary_sha256": "21ced5f86e260e4c3ea5ea1298c40316df2cc697d518b6922a1a01a112cc931c",
+  "method_relative_to_control_percent": [
+    {
+      "training_seed": 0,
+      "mean_action_loss": 0.5374149407590734,
+      "mean_official_optical_action_loss": 0.48737827364961905,
+      "mean_photometric_action_loss": -3.948948439928379,
+      "mean_background_action_loss": -6.700109917937425,
+      "mean_alignment_loss": -13.80085835183773,
+      "mean_video_loss": -0.08254692294445976
+    },
+    {
+      "training_seed": 1,
+      "mean_action_loss": 1.4379248686926083,
+      "mean_official_optical_action_loss": 1.2167077422000405,
+      "mean_photometric_action_loss": -3.2577411247008414,
+      "mean_background_action_loss": -6.128963390350927,
+      "mean_alignment_loss": -12.912413564254399,
+      "mean_video_loss": 0.015009329384896297
+    },
+    {
+      "training_seed": 2,
+      "mean_action_loss": -0.01480938929847575,
+      "mean_official_optical_action_loss": 0.3560388235683387,
+      "mean_photometric_action_loss": -3.16906339705596,
+      "mean_background_action_loss": -4.895143078922082,
+      "mean_alignment_loss": -13.171127045421539,
+      "mean_video_loss": -0.10428331242342548
+    }
+  ],
+  "coverage": [
+    {
+      "model": "native_official_aug",
+      "training_seed": 0,
+      "actual_action_updates": 2000,
+      "actual_video_FM_updates": 1940,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 0,
+      "actual_action_updates": 2000,
+      "actual_video_FM_updates": 1940,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_aug",
+      "training_seed": 1,
+      "actual_action_updates": 2000,
+      "actual_video_FM_updates": 1940,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 1,
+      "actual_action_updates": 2000,
+      "actual_video_FM_updates": 1940,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_aug",
+      "training_seed": 2,
+      "actual_action_updates": 2000,
+      "actual_video_FM_updates": 1940,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 2,
+      "actual_action_updates": 2000,
+      "actual_video_FM_updates": 1940,
+      "unique_windows": 1987,
+      "episodes": 308
+    }
+  ],
+  "extra_GPU_jobs_for_curves": 0,
+  "extra_rollouts": 0,
+  "conclusion": "Auxiliary memory progress continues, background/photometric action losses lower, but clean/official-optical matched advantages at1000 are not stable across later progress. Absolute losses still improve; this is not proof of overfitting or a plateau. Keep fixed5000 and original control evaluation."
+}

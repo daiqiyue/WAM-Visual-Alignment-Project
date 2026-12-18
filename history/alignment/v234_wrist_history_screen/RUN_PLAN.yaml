@@ -1,0 +1,11 @@
+version: v234
+data: original_clean_libero10_heldout_142_windows
+checkpoint: v184_native_10000
+past_gap_frames: 8
+arms: [native, same_index, transported]
+metric: per_episode_paired_normalized_action_mae
+stages:
+  cpu_preflight: {status: completed, evidence: plan.json}
+  frozen_action_readout: {status: completed, job: 7219175, evidence: verified.json}
+  policy_updates: {status: not_run}
+  closed_loop: {status: not_run}

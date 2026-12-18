@@ -1,0 +1,63 @@
+{
+  "step": 10000,
+  "receipt": {
+    "path": "/path/to/shared/assets/cosmos_visual_alignment/v123_action_protected_alignment/norm_only/training/GPU_7191905/step_10000.pt.gz",
+    "bytes": 90924425,
+    "sha256": "36fa5ab5935c9099bea1bd745a2884d4b940882458285cec6aa838294fa879a1",
+    "format": "gzip_of_original_torch_serialization",
+    "uncompressed_bytes": 98645397,
+    "uncompressed_sha256": "1279bfbc6cb95a8b919fff92bef5fdc40c4e779bdaddc32f06fec7205b68f88d",
+    "exact_training_resume_available": true,
+    "tensor_or_optimizer_precision_changed": false
+  },
+  "parameter_sha256": "6ecdd262ed07d535324f40981432577724321369558e3f43f1f8a39af4d7f5d3",
+  "validation": {
+    "step": 10000,
+    "scope": "full",
+    "path": "/path/to/Conv_AI/alignment/v123_action_protected_alignment/production/GPU_7191905/validation_full_10000.json",
+    "sha256": "b05b73920750ec4bac29648bfe635e1d4270727dc650ac84c1ff93551377f488",
+    "mean_action_loss": 0.005581996756364775,
+    "mean_spatial_MSE": 0.050737385861050914
+  },
+  "optimizer_RNG_restore_exact": true,
+  "action_restore_exact": true,
+  "capacity": {
+    "utc": "2026-11-20T12:11:12.601959+00:00",
+    "existing": {
+      "utc": "2026-11-20T12:11:11.600653+00:00",
+      "used_bytes": 390178880512,
+      "anticipated_bytes": 2231379814,
+      "cap_bytes": 400000000000,
+      "passed": true,
+      "implementation": "safe_storage atomic-rename retry",
+      "reservations": {
+        "native": 0,
+        "fresh": 0,
+        "patch_train": 0,
+        "patch_eval": 95220838,
+        "existing_eval_margin": 100000000,
+        "uniform_spatial": 927101440,
+        "wrist_spatial": 1109057536
+      }
+    },
+    "additional_existing": {
+      "weighted_fit": 234056000,
+      "weighted_eval": 2462228480,
+      "v121": 283552896,
+      "v122": 280729728
+    },
+    "ours": {
+      "norm_only": {
+        "training": 234189120,
+        "evaluation": 650000000
+      },
+      "action_protected": {
+        "training": 143265600,
+        "evaluation": 650000000
+      }
+    },
+    "projected_bytes": 397348282150,
+    "cap_bytes": 400000000000,
+    "passed": true
+  }
+}

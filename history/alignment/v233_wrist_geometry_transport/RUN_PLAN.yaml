@@ -1,0 +1,10 @@
+version: v233
+data: original_clean_libero10_verified_wrist_depth
+frame_intervals: [8, 16, 24]
+fit: training_episode_only_work_surface_height
+evaluation: heldout_episode_world_distance
+stages:
+  analytic_geometry_check: {status: completed}
+  heldout_geometry: {job: 7219040, status: completed, evidence: verified.json}
+  policy_updates: {status: not_run}
+  scored_rollouts: {status: not_run}

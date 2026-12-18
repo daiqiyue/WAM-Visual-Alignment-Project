@@ -1,0 +1,27 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v476_causal_demo_phase/probe.py": "a4aba6ac04e31fb7f28926fd7dad71eb4d778caa4f96b1c3cd70433735086fa1",
+    "/path/to/Conv_AI/alignment/v128_clean_motion_prior/retrieval.py": "3089d00746cc245a72618acd27ef857e8af8a01116b15d3465535abbeab1b508",
+    "/path/to/Conv_AI/alignment/v463_clean_grasp_target_prior/probe.py": "232f179e3f92b58535f183b905e588f6a1dc68ce4fb01faec1ab303baa35c84b",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/alignment/v463_clean_grasp_target_prior/plan.json": "add3eda2176f3c82d8e4ed74a3e36f2c2deb5ed1ceb49ca15b4380a57392c16e",
+    "/path/to/Conv_AI/alignment/v476_causal_demo_phase/CPU.sbatch": "7375bbb681f1c5a32285564db9cba5ab3359405345f1440f1c17b7dc852b6b7c"
+  },
+  "arms": [
+    "local_window",
+    "causal_path"
+  ],
+  "stride": 8,
+  "initial_max": 24,
+  "max_offset": 12,
+  "history_weight": 0.75,
+  "fit_episodes": 308,
+  "held_episodes": 71,
+  "observations": "Current and previous observed proprioception only. Registry task selects the same clean reference bank.",
+  "future_boundary": "Reference actions come from other original clean training episodes. Held actions are used for scoring only.",
+  "diagnostics": "Full held episodes, equal episode weight, fixed 8-demonstration-frame stride. No environment execution.",
+  "optimizer_updates": 0,
+  "plus_fit_inputs": 0,
+  "new_rollouts": 0,
+  "identity_sha256": "ec6068627e35faa14aeab327ca823539fc4dce1227d83734659409154b2af5c3"
+}

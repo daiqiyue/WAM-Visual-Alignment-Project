@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-21T17:30:20.092690+00:00",
+  "original_clean_only": true,
+  "no_ood_fit": true,
+  "folds": 5,
+  "estimator": "episode-out-of-fold prediction of gallery minus ridge target-center distance",
+  "selection": "use ridge iff predicted gallery error minus ridge error is greater than zero",
+  "inference_inputs": "current wrist observation scores, task, proprio, elapsed frame",
+  "gate": "selective readout improves held-out mean pixel error versus always gallery, upper episode-paired interval below zero",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v268_clean_target_map_selection/screen.py": "95ff888ac7d6bece18ac3cfaef967f576cc0621913e64a12f14d4c6c0ee9d46a",
+    "/path/to/Conv_AI/alignment/v268_clean_target_map_selection/SCREEN_CPU.sbatch": "500d6330d21f048782f7ae1d4c311938c7d053942188877fa55d0ab282350266",
+    "/path/to/Conv_AI/alignment/v257_clean_target_gallery/plan.json": "2698253297d6b8d8506011fbe1e4c3100e887ee84eb7e198c2d1d0cf239e4d8e",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/recovery_plan.json": "5cba154068f3ef533c3a6a8d932d91679cdc7173491e7ea8d03f740b4c0cc711",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/comparison_GPU_7221536/train.npz": "b95bf9a2d7e1442088914ea88c6338aa26eac8c9ed5c17f410796d0b355ccd0d",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/comparison_GPU_7221536/validation.npz": "6528b306e1e7f5d849636b54506bb91d6aad3bab54a9f301d20ef9a1ebfd13cc"
+  },
+  "identity_sha256": "1f43b708c8aa375cdb9e8eb41265d0d0059933e045c42e32ef32dc8f3ab2d5b5"
+}

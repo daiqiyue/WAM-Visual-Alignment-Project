@@ -1,0 +1,65 @@
+{
+  "status": "completed_independent_readout_audit",
+  "parent_summary": {
+    "status": "completed",
+    "CPU_job": "7293658",
+    "summary": "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/CPU_7293658/summary.json",
+    "sha256": "f013b8dd5a9d7698222d3736f46c09aae3534fe04650e14f36cc4619f22f02b9",
+    "report": "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/CPU_7293658/findings.md"
+  },
+  "all2272_readout_CSV_rows_agree": true,
+  "validation_episodes": 71,
+  "views": [
+    {
+      "view": "external",
+      "teacher_MSE": 0.5907549961246874,
+      "task_mean_MSE": 1.0839040868903744,
+      "shuffled_teacher_MSE": 1.135146947101625,
+      "relative_MSE": 0.5450251579173501
+    },
+    {
+      "view": "wrist",
+      "teacher_MSE": 0.4369524550494281,
+      "task_mean_MSE": 1.0303464315309572,
+      "shuffled_teacher_MSE": 1.1174655931917392,
+      "relative_MSE": 0.42408304787368956
+    }
+  ],
+  "includes_failed_GPU_seconds": 332,
+  "total_readout_GPU_seconds": 1099,
+  "total_readout_GPU_hours": 0.30527777777777776,
+  "CPU_wall_seconds": 319,
+  "CPU_allocated_cores": 2,
+  "CPU_core_hours": 0.17722222222222223,
+  "teacher_encoded_clips": 2132,
+  "teacher_encoding_seconds": 48.41523909033276,
+  "Shared_asset_bytes": 154219469,
+  "assets": [
+    {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/absolute_kv_teacher_feasibility/GPU_7294037_means.npz",
+      "bytes": 56868962,
+      "sha256": "1720053565de66f5886caa1745d65ce33af645e78f6670bf4d87dd107752d08c"
+    },
+    {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/absolute_kv_teacher_feasibility/CPU_7293658_fitted_readout.npz",
+      "bytes": 97350507,
+      "sha256": "757248e350e8e9873bef5ce0cfe614b99d275a60243b0b952e787bcc3f974619"
+    }
+  ],
+  "noise_windows": 20,
+  "independent_noise_episodes": 10,
+  "median_noise_RMS_over_within_task_SD": {
+    "external": 0.12423309443648717,
+    "wrist": 0.07409344353055182
+  },
+  "retained_policy_updates": 0,
+  "new_rollouts": 0,
+  "Plus_inputs": 0,
+  "metric_reference": "FM parity against actual current pretraining common-C0 measurements, verified against old142 MAE rows; old v184 file did not record FM.",
+  "scope": "Only mean predictability and sensitivity in clean data. Relation stability does not establish mean OOD stability. No robustness or future-dynamics benefit measured.",
+  "inputs": {
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/CPU_7293658/all_validation_readouts.csv": "8a19c5117553e88c720d2208df3fa1292e9ceae777e5226e444f20e163f83f22",
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/GPU_7294037/completed.json": "74dfe3afc8738912c9152ccf7afac0f6598dce917fab453f93359b45e39cecba",
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/CPU_7293658/summary.json": "f013b8dd5a9d7698222d3736f46c09aae3534fe04650e14f36cc4619f22f02b9"
+  }
+}

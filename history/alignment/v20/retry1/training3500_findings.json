@@ -1,0 +1,101 @@
+{
+  "status": "completed_read_only_CPU_actual3500_original20",
+  "checked_UTC": "2026-11-10T03:05:02.726142+00:00",
+  "optimizer_updates": 3500,
+  "common_metrics": [
+    {
+      "metric": "mean_action_loss",
+      "label": "Clean action FM",
+      "moving_clean": 0.024985883140470833,
+      "fixed_C0": 0.024884048197418452,
+      "fixed_vs_moving_percent": -0.4075699164999058
+    },
+    {
+      "metric": "mean_official_optical_action_loss",
+      "label": "Optical action FM",
+      "moving_clean": 0.047072167368605734,
+      "fixed_C0": 0.04703640947118402,
+      "fixed_vs_moving_percent": -0.07596399193117165
+    },
+    {
+      "metric": "mean_background_action_loss",
+      "label": "Background action FM",
+      "moving_clean": 0.2699190015438944,
+      "fixed_C0": 0.2741456319112331,
+      "fixed_vs_moving_percent": 1.56588841213956
+    },
+    {
+      "metric": "mean_video_loss",
+      "label": "Video FM",
+      "moving_clean": 0.12490994008257986,
+      "fixed_C0": 0.12475094459950924,
+      "fixed_vs_moving_percent": -0.12728809489901405
+    },
+    {
+      "metric": "mean_alignment_loss",
+      "label": "OWN-clean memory relative MSE",
+      "moving_clean": 0.06360943736508488,
+      "fixed_C0": 0.07145274905487894,
+      "fixed_vs_moving_percent": 12.330421419666958
+    }
+  ],
+  "coverage": [
+    {
+      "setting": "Moving clean target",
+      "optimizer_updates": 3500,
+      "episodes": 308,
+      "unique_windows": 1987,
+      "video_updates": 3403,
+      "global_norm_gt1": 515
+    },
+    {
+      "setting": "Fixed C0 target",
+      "optimizer_updates": 3500,
+      "episodes": 308,
+      "unique_windows": 1987,
+      "video_updates": 3403,
+      "global_norm_gt1": 519
+    }
+  ],
+  "fixed_C0_optical_memory_error": 0.08147228164598345,
+  "fixed_vs_initial_percent": -16.06384218963115,
+  "fixed_vs2500_percent": -2.6875527409643496,
+  "moving_C0_optical_at3500": null,
+  "moving_C0_at3500_status": "unavailable; original fixed-C0 diagnostic measured only0/1000/5000",
+  "checkpoint": "/path/to/Conv_AI/alignment/v20/retry1/outputs/fixed_C0_5000_attempt0/native_official_memory/seed0/step_03500_locked.pt",
+  "checkpoint_sha256": "15d5a396521ed0baf7f32a0bb8fe410e1c2c80404dba455b3baa98bcbcf93447",
+  "intermediate_checkpoint_recovery": "not separately tested; full5000 CPU admission still required",
+  "RNG_modes_instrumentation": {
+    "passed": true,
+    "RNG_unchanged": true,
+    "module_modes_restored": true
+  },
+  "C0_reference_stability": {
+    "passed": true,
+    "RNG_and_modes_hooks_parameter_identity_version_restored": true,
+    "anchors": [
+      {
+        "sample": "episode190:frame12",
+        "seed": 123123,
+        "exact_initial_C0": true,
+        "H17_sha256": "3c28703d3ff1004a683aae35d4873c284acb29129ba75681c84d3e766506e888"
+      },
+      {
+        "sample": "episode33:frame64",
+        "seed": 900,
+        "exact_initial_C0": true,
+        "H17_sha256": "0393a765e00d48aaa3369d2fcee783f7eb34fa1bd8c0d4bfd985006c2e7d8264"
+      }
+    ],
+    "hidden_states_on_disk": 0
+  },
+  "new_validation_computation": 0,
+  "new_training_updates": 0,
+  "new_rollouts": 0,
+  "success_rate": null,
+  "goal_achieved": false,
+  "source_metrics_sha256": {
+    "/path/to/Conv_AI/alignment/v20/retry1/outputs/fixed_C0_5000_attempt0/native_official_memory/seed0/validation_03500.json": "6bbbf3d317b0530b33d0d1f93b898e50a5fd74e38e931e580e11c1f796f629d0",
+    "/path/to/Conv_AI/alignment/v16/outputs/native5000_attempt0/native_official_memory/seed0/validation_03500.json": "fb8fbbf2c8ad3215fb791db58028505a060ba8790e1f43a170cf22240e00d7b8"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "completed_actual2500_CPU29sec_and_AI_curves_full5000_running",
+  "checked_UTC": "2026-11-10T02:38:31.249473+00:00",
+  "CPU_job": "6913595",
+  "CPU_seconds": 29,
+  "training_plan_sha256": "536566325bd171a79acd33fc444a8fa86df00fd2c7e783d18e01ae2c4adf4b13",
+  "analysis_manifest_sha256": "e1f234a980a29e8605b9619b0ec461a355d9fc9591ae2151f18afb7237e57f12",
+  "actual_validation_steps": [
+    0,
+    500,
+    1000,
+    2000,
+    2500
+  ],
+  "validation_windows": 20,
+  "validation_episodes": 10,
+  "raw_training_rows": 5000,
+  "new_training_updates_in_curves": 2500,
+  "reused_training_updates_in_curves": 2500,
+  "common_comparisons": [
+    {
+      "metric": "mean_action_loss",
+      "moving_target": 0.0265299592865631,
+      "fixed_C0_target": 0.026361972256563605,
+      "difference_percent": -0.6331974662493245
+    },
+    {
+      "metric": "mean_official_optical_action_loss",
+      "moving_target": 0.05250687706284225,
+      "fixed_C0_target": 0.052853985549882056,
+      "difference_percent": 0.6610724279495273
+    },
+    {
+      "metric": "mean_background_action_loss",
+      "moving_target": 0.2975316582713276,
+      "fixed_C0_target": 0.3027013335376978,
+      "difference_percent": 1.7375210747005099
+    },
+    {
+      "metric": "mean_video_loss",
+      "moving_target": 0.1289460975676775,
+      "fixed_C0_target": 0.1288223390467465,
+      "difference_percent": -0.09597694173415494
+    },
+    {
+      "metric": "mean_alignment_loss",
+      "moving_target": 0.07223923420533537,
+      "fixed_C0_target": 0.07700673136860132,
+      "difference_percent": 6.599595380142942
+    }
+  ],
+  "new_fixed_C0_optical_memory_MSE": 0.0837223643437028,
+  "new_fixed_C0_vs_initial_percent": -13.745712727849202,
+  "old_fixed_C0_2000_2500": "unavailable; no interpolation",
+  "coverage": [
+    {
+      "setting": "Moving clean target",
+      "optimizer_updates": 2500,
+      "episodes": 308,
+      "unique_windows": 1987,
+      "clipped_norm_gt1": 342,
+      "video_updates": 2429
+    },
+    {
+      "setting": "Fixed C0 target",
+      "optimizer_updates": 2500,
+      "episodes": 308,
+      "unique_windows": 1987,
+      "clipped_norm_gt1": 346,
+      "video_updates": 2429
+    }
+  ],
+  "checkpoint2500": "/path/to/Conv_AI/alignment/v20/retry1/outputs/fixed_C0_5000_attempt0/native_official_memory/seed0/step_02500_locked.pt",
+  "checkpoint2500_sha256": "2eaff2964a98e6693b3fadc68fbfe7ec910e2cc3286e8bbdb3d937c6d44c0dde",
+  "checkpoint2500_recovery": "not independently tested; full5000 recovery still required",
+  "fixed_C0_stability_passed": true,
+  "extra_RNG_mode_instrumentation2500": "unavailable; original core midpoint emits no extra file, not a failed test",
+  "AI_images_actually_viewed": 2,
+  "human_reviews": 0,
+  "figures": "/path/to/shared/assets/cosmos_visual_alignment/figures/v20_fixed_C0_target/learning2500_CPU_6913595",
+  "CPU_recovery": "source unchanged after observer6911392 QOSMaxSubmitJobPerUserLimit; actual reader6913595 completed29sec",
+  "new_GPU_jobs": 0,
+  "new_validation_computation": 0,
+  "new_policy_rollouts": 0,
+  "new_success_rate": null,
+  "full_training_completed": false,
+  "goal_achieved": false,
+  "limits": "Offline20-window/10-episode learning curves, not control improvement or convergence. Same fixed5000 endpoint and original40-case protocol remain locked."
+}

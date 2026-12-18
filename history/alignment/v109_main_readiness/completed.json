@@ -1,0 +1,88 @@
+{
+  "status": "completed_CPU_forecast_and_accounting_regression_not_training_admission",
+  "utc": "2026-11-19T15:12:23.956104+00:00",
+  "CPU_job": "7172138",
+  "tests": 5,
+  "failures": 0,
+  "errors": 0,
+  "actual_dataset_class_coverage_restore_passed": true,
+  "no_images_decoded": true,
+  "actual_policy_updates": 0,
+  "model_loaded": false,
+  "new_GPU_jobs": 0,
+  "new_rollouts": 0,
+  "new_checkpoints": 0,
+  "new_shared_assets": 0,
+  "training_hold_active": true,
+  "planned_updates": 20000,
+  "forecast_points": [
+    {
+      "updates": 16,
+      "episodes": 16,
+      "unique_windows": 16,
+      "role": "Deterministic sampler forecast, zero executed updates"
+    },
+    {
+      "updates": 2500,
+      "episodes": 308,
+      "unique_windows": 2477,
+      "role": "Deterministic sampler forecast, zero executed updates"
+    },
+    {
+      "updates": 5000,
+      "episodes": 308,
+      "unique_windows": 4877,
+      "role": "Deterministic sampler forecast, zero executed updates"
+    },
+    {
+      "updates": 10000,
+      "episodes": 308,
+      "unique_windows": 9452,
+      "role": "Deterministic sampler forecast, zero executed updates"
+    },
+    {
+      "updates": 15000,
+      "episodes": 308,
+      "unique_windows": 13749,
+      "role": "Deterministic sampler forecast, zero executed updates"
+    },
+    {
+      "updates": 20000,
+      "episodes": 308,
+      "unique_windows": 17788,
+      "role": "Deterministic sampler forecast, zero executed updates"
+    }
+  ],
+  "planned_stage_counts": {
+    "0": 6669,
+    "1": 6668,
+    "2": 6663
+  },
+  "planned_near_valid": 19389,
+  "planned_far_valid": 18797,
+  "planned_full_action_windows": 19471,
+  "minimum_episode_exposures": 50,
+  "maximum_episode_exposures": 84,
+  "independent_validation_episodes": 71,
+  "source_sha256": {
+    "alignment/v6/data.py": "44b5e13900a0756f5809733b8fb1aaa0559fb447788bdb4ec782ee5f96b38c08",
+    "alignment/v3/data.py": "559178f734ea787711223eb18604257519f77018b7e9fc173ab203d1023d2d19",
+    "alignment/v66_arps/temporal.py": "11a5dfa94d932c2abbfcb56447634465d33bfcc0a868adefa787e568c4626609",
+    "dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "alignment/v107_action_key_main/helpers.py": "b1d907211c7c6ec09bb82050312c76b354693f891f6dd17a64a958079e7ea6f2",
+    "alignment/v107_action_key_main/verify.py": "e6c5fec43f661060f87ed1c715091b82b1cd8476fb8fb2de4ae328e46916cb4f",
+    "alignment/v107_action_key_main/verify.sbatch": "3b10186d3f996151d12ef73e24559ed26a341e777775dcd139cd01bc4498316b",
+    "alignment/v107_action_key_main/test_accounting.py": "b0f9301eaba07e05c0edc57a2420e15665aa13a5de3b26602924704c0718842f",
+    "alignment/v107_action_key_main/common.py": "dc59e9e68e2dfea4f79e398891b006805bb006bc96f0260fdcc47fb12fd8fe8d",
+    "alignment/v107_action_key_main/accounting.py": "85901631fdb4f629abb3c3b794a08c942982dcd1f851aaad3145005aeb5bd1df",
+    "alignment/v107_action_key_main/CPU.sbatch": "c1a849d27775a662e442c19d9bebcf8ba5c06d289ad6924103f04a35b1246147",
+    "alignment/v107_action_key_main/train.py": "d3bb84045cb004c31fcb4ad6ac1822bbe35b9ee1d209db3e5432e4ae609355ca",
+    "alignment/v107_action_key_main/__init__.py": "69fd5add328c5870487005b8955c159148a00438c73a711a4cdd53e7d6264faf",
+    "alignment/v107_action_key_main/prepare.py": "94559794802a3d44ff3ae8b21158561a18ccc93707dcb5fabd376db3a66de0ec",
+    "alignment/v107_action_key_main/GPU.sbatch": "481747510026acda822ff9c974e4a740b567c58e0128b1d6614222b346d19efa",
+    "alignment/v109_main_readiness/CPU.sbatch": "cf1d35cdbd040ecfa6e44f0416600682fba2510cdfb0870856ef0cec2ae63ec4",
+    "alignment/v109_main_readiness/audit.py": "20637615cce88ee6f7b291530ec35a33402e69eb930e6ed24b805b77e3395d80",
+    "alignment/v109_main_readiness/__init__.py": "ea85436fb8935070ed619fba13d6644ba221c50af8f3aa566b027e330cab0051"
+  },
+  "limitation": "Metadata-only deterministic forecast, not observed data coverage or GPU qualification. Accounting tests use synthetic counters; no new teacher timing measurement. Original16qualification timing split unavailable."
+}

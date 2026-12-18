@@ -1,0 +1,81 @@
+{
+  "status": "environment_failed_not_policy_failure",
+  "case": {
+    "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_1",
+    "category": "Light Conditions",
+    "official_id": 2246,
+    "suite_index": 2245,
+    "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+    "base_task_index": 2,
+    "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_1.bddl",
+    "bddl_sha256": "9e24cc582b877b617981ddf7ce72b7e658c7dd232e0dc5b962ffa87efa389f6f",
+    "official_initial_states": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.pruned_init",
+    "init_sha256": "02a8401f8d59f5447fc8c5a16f4c158dd8c426c3eaed6779927a2a53e9abf3c5",
+    "official_reshape_one_state": false,
+    "bddl_language": "turn on the stove and put the moka pot on it",
+    "init_state_row": 0,
+    "environment_seed": 7,
+    "policy_loaded": false
+  },
+  "job": "7090814",
+  "policy_loaded": false,
+  "teacher_loaded": false,
+  "new_policy_rollouts": 0,
+  "noops": 10,
+  "policy_success": null,
+  "scope": "environment compatibility only, not control evaluation",
+  "GPU_binding": {
+    "CUDA_VISIBLE_DEVICES_unchanged": "0",
+    "SLURM_JOB_GPUS": "6",
+    "current_CUDA_driver_device_handle": 0,
+    "selected_EGL_index": 0,
+    "EGL_mapping": [
+      {
+        "EGL_index": 0,
+        "CUDA_driver_device_handle": 0
+      },
+      {
+        "EGL_index": 1,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 2,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 3,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 4,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 5,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 6,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 7,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 8,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 9,
+        "CUDA_driver_device_handle": null
+      }
+    ],
+    "CUDA_name": "NVIDIA H100 80GB HBM3",
+    "source": "https://registry.khronos.org/EGL/extensions/NV/EGL_NV_device_cuda.txt",
+    "no_model_or_case_change": true,
+    "installed_packages_unchanged": true
+  },
+  "error": "Traceback (most recent call last):\n  File \"/path/to/Conv_AI/alignment/env_overlay/wand/api.py\", line 159, in <module>\n    libraries = load_library()\n  File \"/path/to/Conv_AI/alignment/env_overlay/wand/api.py\", line 148, in load_library\n    raise IOError('cannot find library; tried paths: ' + repr(tried_paths))\nOSError: cannot find library; tried paths: []\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/path/to/Conv_AI/alignment/evaluation_scope_20261115/environment_smoke.py\", line 39, in child\n    from libero.libero.envs import OffScreenRenderEnv\n  File \"/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/envs/__init__.py\", line 6, in <module>\n    from .env_wrapper import OffScreenRenderEnv, SegmentationRenderEnv\n  File \"/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/envs/env_wrapper.py\", line 15, in <module>\n    from wand.api import library as wandlibrary\n  File \"/path/to/Conv_AI/alignment/env_overlay/wand/api.py\", line 183, in <module>\n    raise ImportError('MagickWand shared library not found.\\n'\nImportError: MagickWand shared library not found.\nYou probably had not installed ImageMagick library.\nTry to install:\n  https://docs.wand-py.org/en/latest/guide/install.html\n",
+  "utc": "2026-11-15T19:38:49.848842+00:00"
+}

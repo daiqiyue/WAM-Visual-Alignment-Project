@@ -1,0 +1,45 @@
+{
+  "utc": "2026-11-18T14:07:38.651572+00:00",
+  "GPU_plan_sha256": "d9d5224481a996bb2100b2b589a8aa9eabc272f482809b2e18561f0d85101a0f",
+  "sources": {
+    "alignment/v78_readout_geometry/analyze.py": "a62bfc411dfc4b5117846ce724f4f559ff24332a1f82e982d233137ff6c8d658",
+    "alignment/v78_readout_geometry/solver.py": "02dba11ab370883d021c6768ab5d54a1dcd11b2aa3cc5e619b1dd1425879f7ae",
+    "alignment/v78_readout_geometry/analyze.sbatch": "a38bd8e7de53931064ec06d02850dad6f81ec55b1680bf9361b537c137c7da90",
+    "alignment/v78_readout_geometry/CPU_numeric_reproduction.json": "fbf833eac3cf212a502b43480d8ad0825fc12fc01775c071c7927eda41edd8b5",
+    "alignment/v78_readout_geometry/debug_numerics.py": "433068f880eb78203394acb7f9221aa2976be45026d7cd2d323bc5562e4ae865"
+  },
+  "fixed_metrics": [
+    "actualnativeBF16MSE,auxiliary,cosine",
+    "FP32parametercontinuouslinear reference computedFP64",
+    "per-token idealcentered normball MSEfloor",
+    "required minimum normalized-input norm andnormconstraintactivity",
+    "readout spectrum/rank/conditioning",
+    "time/view/window/patch fullrecords",
+    "nativevscontinuousreadoutpredictiondifference"
+  ],
+  "constraints": {
+    "centered_input": true,
+    "norm_squared_max": 2048,
+    "teacher_width": 1024,
+    "student_width": 2048
+  },
+  "solver": "EigenAAtranspose, pertarget nonnegative dual bisection; directresidual/norm/KKTchecks; independentSLSQPtoyfeasible/infeasible andzerorank tests",
+  "interpretation": "Idealcontinuousnormball MSEbound only; not a BF16bound, neural attainability guarantee, trainedSmoothL1cosine floor, or OODcontrol result. Four windows, no independent count inflation fromnoise/patches.",
+  "all_rows_retained": true,
+  "no_followup_train_submit": true,
+  "CPU_validation_recovery": {
+    "utc": "2026-11-18T14:22:28.418959+00:00",
+    "original_analysis_plan_sha256": "e79a725b573d1695ebe5cb8c9524559a6f77d515591a8f7cc6ff306dec8cf51a",
+    "failed_CPU_job": 7158533,
+    "reproduction_CPU_job": 7158594,
+    "real_data_solve_function_AST_identical": true,
+    "real_metrics_unchanged": true,
+    "new_model_data_viewed_before_fix": false,
+    "optimizer_status_preserved": true,
+    "objective_agreement_tolerance_unchanged": 1e-08,
+    "new_primal_tolerance": 1e-08,
+    "new_KKT_tolerance": 1e-07,
+    "reason": "CPU SLSQPstatus8 at independent toy optimum despite2.8e-11objectivegap and3.7e-9KKTresidual. Use analytic derivatives and explicitprimal/dual/KKT/objective certification, not successflag alone. NoGPUrepeat."
+  },
+  "identity_sha256": "1356f9a48fae4d4aa9682a2996a1d089a7bae774adcd8ad158950be3854f12ca"
+}

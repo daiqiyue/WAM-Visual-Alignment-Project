@@ -1,0 +1,54 @@
+{
+  "case": "clean_t00_i08",
+  "paired_start": {
+    "image_sha256": "0b3183ebbc9010d33f43e947588bcb45ed93ef89c8711be477a7d8597fe578d5",
+    "wrist_sha256": "9ce4fee9c6136caa2a74a196592dc264029f6b95f5d59c11380f8281ce98097d",
+    "proprio_sha256": "78f7dabbd949a38980c09174566452e2cca8e123f5079c9dad7b3eba7b01b2cb",
+    "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+    "post_warmup_simulator_state_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+  },
+  "candidate_steps": 520,
+  "native_steps": 251,
+  "first_eight": {
+    "first_execution_difference": 0,
+    "first_translation_difference": 0,
+    "first_rotation_difference": 0,
+    "first_gripper_difference": null,
+    "same_command_prefix": 0,
+    "step_counts": [
+      8,
+      8
+    ],
+    "first_difference_only_gripper": false,
+    "first_different_chunk_pose_exact": false
+  },
+  "candidate_grip": {
+    "first_sustained_close": 61,
+    "starts_closed": false,
+    "closes": 9,
+    "executed_steps": 520
+  },
+  "native_grip": {
+    "first_sustained_close": 62,
+    "starts_closed": false,
+    "closes": 2,
+    "executed_steps": 251
+  },
+  "existing_edge_gate": {
+    "case": "clean_t00_i08",
+    "category": "Clean",
+    "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+    "reference_task": 5,
+    "exterior": 0.9549446492535623,
+    "wrist": 0.7214183858363055,
+    "weakest": 0.7214183858363055,
+    "active": false
+  },
+  "sources": {
+    "/path/to/Conv_AI/alignment/v473_joint_geometric_closedloop/development/task_region/private_rollouts/rollouts/clean/clean_t00_i08/actions.npy": "b8b9063c11a9910ac6c4e51957150969152c16ba4c2b6b4553010c9afaa97b6e",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t00_i08/actions.npy": "bc7563393e582d4b5871ed8cb2edced44cd11b09748f19ab0047b538b3263c30",
+    "/path/to/Conv_AI/alignment/v473_joint_geometric_closedloop/verified_task_region_clean.json": "b3e1206c9ad6cc9f29530d4a290ea6e62743f1ddd9a33bc03ab16f0116b81387",
+    "/path/to/Conv_AI/alignment/v457_edge_gate_runtime/verified.json": "19b210b70908d25f961ce6ca330b0e6a4cea8328376584b2b7b95a44546114b6"
+  },
+  "scope": "Observed command timing. No inference on physical contact or failure cause."
+}

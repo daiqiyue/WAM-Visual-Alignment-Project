@@ -1,0 +1,55 @@
+{
+  "utc": "2026-11-20T09:29:56.802493+00:00",
+  "status": "actual_GPU_gradient_results_verified",
+  "source": "/path/to/Conv_AI/alignment/v123_action_protected_alignment/GPU_7190379/completed.json",
+  "source_sha256": "42438814478905683ff7a5b0fed8ddd8fc69fe7ebd7c3c304e6fb1806d934725",
+  "all_constraints_checked": 4640,
+  "matched_windows_each_step": 20,
+  "summary": {
+    "native_05000": {
+      "adam_conflicts": 9,
+      "raw_conflicts": 9,
+      "windows": 20,
+      "median_adam_cosine": 0.0445537052790966,
+      "median_teacher_to_action_norm": 28.454145610306888,
+      "median_retained_norm_fraction": 0.008799475013248736
+    },
+    "spatial_05000": {
+      "adam_conflicts": 16,
+      "raw_conflicts": 16,
+      "windows": 20,
+      "median_adam_cosine": -0.10187569930950009,
+      "median_teacher_to_action_norm": 3.1369360872018457,
+      "median_retained_norm_fraction": 0.08122138519193609
+    },
+    "native_10000": {
+      "adam_conflicts": 9,
+      "raw_conflicts": 9,
+      "windows": 20,
+      "median_adam_cosine": 0.033902761640828234,
+      "median_teacher_to_action_norm": 25.48423794259199,
+      "median_retained_norm_fraction": 0.009815181605540783
+    },
+    "spatial_10000": {
+      "adam_conflicts": 13,
+      "raw_conflicts": 15,
+      "windows": 20,
+      "median_adam_cosine": -0.056048472645671685,
+      "median_teacher_to_action_norm": 1.8788422653004835,
+      "median_retained_norm_fraction": 0.13310117747322658
+    }
+  },
+  "pairs": {
+    "05000": {
+      "native_only_conflicts": 2,
+      "aligned_only_conflicts": 9,
+      "both_conflict": 7
+    },
+    "10000": {
+      "native_only_conflicts": 2,
+      "aligned_only_conflicts": 6,
+      "both_conflict": 7
+    }
+  },
+  "new_scores": 0
+}

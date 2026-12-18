@@ -1,0 +1,91 @@
+{
+  "state": "completed_and_CPU_admitted",
+  "checked_UTC": "2026-11-09T20:53:57.544983+00:00",
+  "GPU_job": "6907160",
+  "CPU_job": "6907161",
+  "GPU_seconds": 550,
+  "previous_failed_diagnostic_GPU_seconds": 271,
+  "whole_v18_GPU_seconds": 23704,
+  "new_training": 0,
+  "new_rollouts": 0,
+  "original_metric_checks_all_exact": 160,
+  "scalar_rows": 9600,
+  "validation_windows": 20,
+  "independent_episodes": 10,
+  "comparisons": [
+    {
+      "model": "native_theia_current",
+      "control": "native_official_aug",
+      "branch": "clean",
+      "own_clean_MSE_method": 0.0,
+      "own_clean_MSE_control": 0.0,
+      "fixed_C0_MSE_method": 0.0637761155841872,
+      "fixed_C0_MSE_control": 0.007039860548684373,
+      "fixed_C0_MSE_change_percent": 805.9286777506672,
+      "RMS_to_C0_method": 0.9947563957422971,
+      "RMS_to_C0_control": 0.9956944819539786
+    },
+    {
+      "model": "native_theia_current",
+      "control": "native_official_aug",
+      "branch": "official_optical",
+      "own_clean_MSE_method": 0.03257801555446349,
+      "own_clean_MSE_control": 0.07734116897336207,
+      "fixed_C0_MSE_method": 0.10140583259053529,
+      "fixed_C0_MSE_control": 0.08508118044119328,
+      "fixed_C0_MSE_change_percent": 19.187148162131272,
+      "RMS_to_C0_method": 0.9393469076603651,
+      "RMS_to_C0_control": 0.9210495043545961
+    },
+    {
+      "model": "native_theia_current",
+      "control": "native_official_aug",
+      "branch": "background",
+      "own_clean_MSE_method": 0.12465642942115665,
+      "own_clean_MSE_control": 0.25888406988233326,
+      "fixed_C0_MSE_method": 0.21315367361530663,
+      "fixed_C0_MSE_control": 0.27378940852358935,
+      "fixed_C0_MSE_change_percent": -22.146851930927937,
+      "RMS_to_C0_method": 0.8890821501612663,
+      "RMS_to_C0_control": 0.8643799912184477
+    },
+    {
+      "model": "native_memory_theia_current",
+      "control": "native_official_memory",
+      "branch": "clean",
+      "own_clean_MSE_method": 0.0,
+      "own_clean_MSE_control": 0.0,
+      "fixed_C0_MSE_method": 0.09261333849281073,
+      "fixed_C0_MSE_control": 0.025236393278464674,
+      "fixed_C0_MSE_change_percent": 266.98325894232187,
+      "RMS_to_C0_method": 1.023638267070055,
+      "RMS_to_C0_control": 1.0191819593310356
+    },
+    {
+      "model": "native_memory_theia_current",
+      "control": "native_official_memory",
+      "branch": "official_optical",
+      "own_clean_MSE_method": 0.02477160359849222,
+      "own_clean_MSE_control": 0.057145314844092354,
+      "fixed_C0_MSE_method": 0.12266411804594099,
+      "fixed_C0_MSE_control": 0.08216644467320293,
+      "fixed_C0_MSE_change_percent": 49.28736241881673,
+      "RMS_to_C0_method": 0.9770280987024307,
+      "RMS_to_C0_control": 0.955501613765955
+    },
+    {
+      "model": "native_memory_theia_current",
+      "control": "native_official_memory",
+      "branch": "background",
+      "own_clean_MSE_method": 0.10080569107085466,
+      "own_clean_MSE_control": 0.19421929651871322,
+      "fixed_C0_MSE_method": 0.2234790644608438,
+      "fixed_C0_MSE_control": 0.23844140954315662,
+      "fixed_C0_MSE_change_percent": -6.275061496650269,
+      "RMS_to_C0_method": 0.9353495288640261,
+      "RMS_to_C0_control": 0.9090791512280703
+    }
+  ],
+  "scale_interpretation": "All-regions RMS ratios near one; no gross scale collapse evidence. C0 is a fixed reference, not ground truth or necessarily optimal representation. Own-clean comparisons across trained networks do not alone measure robustness.",
+  "next_single_factor": "Exactly one new Memory+Theia setting, semantic_weight=old/10; unchanged teacher/layer/head/LR/global clip/data, independent sameC0 fixed5000 after actual16 smoke. No lambda sweep, no automatic longer training or new3seed."
+}

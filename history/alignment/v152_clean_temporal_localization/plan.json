@@ -1,0 +1,39 @@
+{
+  "utc": "2026-11-20T17:50:00.192238+00:00",
+  "selection": "d7b18c09ae31e954808c5007a95f853f983d1510fc34b93eb03850c15e25cf98",
+  "train_template_plan": "11da56c8bf70eb684666958edda94c13257f52e12355ca5ffa7d06200afea821",
+  "validation_labels_hash": "54788ff596c6f27bef2f101c06669412ae60aa3a7a0df98ba2e8d669e0c1a70a",
+  "fit_validation_labels": false,
+  "methods": [
+    "phase_prior",
+    "single_frame_dino",
+    "causal_track"
+  ],
+  "hit_radius_pixels": 18.285714285714285,
+  "track_radius_pixels": 40.0,
+  "appearance_update_rate": 0.15,
+  "no_observations_after_query": true,
+  "Plus_images_read": 0,
+  "primary": "all annotated late targets on 12 new clean validation demonstrations",
+  "criteria": "track mean error lower than both controls; one-token hits at least phase prior and >=80%",
+  "tests": {
+    "follows_moving_identity": true,
+    "prefix_is_unchanged_by_later_view": true
+  },
+  "sources": {
+    "alignment/v152_clean_temporal_localization/track.py": "2a5a52460e58a9d9405fd7fb21ca254bc71785b127b8f4b993dbe230cb860c0c",
+    "alignment/v152_clean_temporal_localization/frames.py": "b8a31bdafb1530868b51c9b42714830ffcaa4a11e7b203de8de7a74619d69368",
+    "alignment/v152_clean_temporal_localization/verify.py": "2000777a0fe2678b4eb888fb2d2727e9d55412d77657cccf134fc66efcf695d7",
+    "alignment/v152_clean_temporal_localization/TRACK_GPU.sbatch": "6e68ee51c8c495cfad3bc9748620368ce0ca15dab4e824a715f3f59c0da8840a",
+    "alignment/v152_clean_temporal_localization/VERIFY_CPU.sbatch": "832e232623d21c61183408a8afd0b7550dc1caf21a40c4ef0992f0f2164f78b4",
+    "alignment/v151_clean_object_templates/probe_plan.json": "79fcc4bb51bb9342e86997579f857e6d47731b849d3ea6527b9d4e53380e6dd7",
+    "alignment/v152_clean_temporal_localization/tracks.json": "410ead8f79d83bfa1baebf711824c9a22466d2907bdc340a2f096e7837b1aa74",
+    "dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "alignment/v152_clean_temporal_localization/late_boxes.json": "54788ff596c6f27bef2f101c06669412ae60aa3a7a0df98ba2e8d669e0c1a70a",
+    "alignment/assets/facebook/dinov2-with-registers-base/config.json": "6af60aa760138fc90db0ba37b7701730b140b9bf1742514412d03050e72bf7e0",
+    "alignment/assets/facebook/dinov2-with-registers-base/model.safetensors": "7a6f7b3b9fa4b8732e707476a03cd6cdce210048582f21aafb7991c17d98e362",
+    "alignment/v151_clean_object_templates/probe.py": "3987720415b478cd714a32bff8ada6fbd84a6b1c8f6e490558b9063301c8859f",
+    "alignment/v151_clean_object_templates/frames.py": "ef95abb888ee8ed06b61954c9475025b05354a7408457007738f00f8e1345e18"
+  },
+  "identity_sha256": "7873fc83e37b70c99eb80a4c8f4d12c1d4274af749547fd5981af3fb05449e2e"
+}

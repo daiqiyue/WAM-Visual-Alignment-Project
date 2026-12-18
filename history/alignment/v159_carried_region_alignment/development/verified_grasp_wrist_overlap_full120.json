@@ -1,0 +1,1819 @@
+{
+  "utc": "2026-11-21T00:12:29.173539+00:00",
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v159_carried_region_alignment/development/plus_prefix120_paired_readback.json": "147d999f5f378f0cacfa7e1d3044243e850152d1c35f1f48245443a2c68b1aef",
+    "/path/to/Conv_AI/alignment/v129_motion_correspondence/development/summary.json": "5763733df5aa2a4ac2544351fe999f0f783c3666a5a5d7ea4d3dac0fafb533d3",
+    "/path/to/Conv_AI/alignment/v149_background_contact_replay/first_and_later_movable_subjects.json": "103e6a9b2ca6ef2f51390d76000bf2a3b70f7e3b78d2b2ec58a62e1513de748e"
+  },
+  "scope": "same 120 exposed three-category development cases, starts and RNG paired; checkpoints and methods differ",
+  "metrics": {
+    "Plus": {
+      "cases": 120,
+      "wrist": 69,
+      "grasp": 65,
+      "both_fail": 46,
+      "same": 106,
+      "wrist_only": 9,
+      "grasp_only": 5
+    },
+    "Light Conditions": {
+      "cases": 40,
+      "wrist": 34,
+      "grasp": 34,
+      "both_fail": 3,
+      "same": 34,
+      "grasp_only": 3,
+      "wrist_only": 3
+    },
+    "Background Textures": {
+      "cases": 40,
+      "wrist": 12,
+      "grasp": 10,
+      "both_fail": 27,
+      "same": 36,
+      "wrist_only": 3,
+      "grasp_only": 1
+    },
+    "Sensor Noise": {
+      "cases": 40,
+      "wrist": 23,
+      "grasp": 21,
+      "both_fail": 16,
+      "same": 36,
+      "grasp_only": 1,
+      "wrist_only": 3
+    }
+  },
+  "background": {
+    "common_aligned_background_failures": 27,
+    "also_failed_in_archived_native_20k": 27,
+    "no_new_predicate_in_archived_native_20k": 20,
+    "first_movable_subject_missing_in_archived_native_20k": 20,
+    "first_movable_subject_missing_despite_on_time_closure_in_archived_native_20k": 4,
+    "scope": "mechanics from original native20k trajectories only",
+    "background_cases": [
+      {
+        "case_id": "plus_t01_c1_v0_i07",
+        "task": 1,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t02_c1_v0_i07",
+        "task": 2,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t02_c1_v0_i08",
+        "task": 2,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t02_c1_v1_i08",
+        "task": 2,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t03_c1_v0_i07",
+        "task": 3,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t03_c1_v1_i07",
+        "task": 3,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t03_c1_v1_i08",
+        "task": 3,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t04_c1_v0_i07",
+        "task": 4,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t04_c1_v0_i08",
+        "task": 4,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t04_c1_v1_i07",
+        "task": 4,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t04_c1_v1_i08",
+        "task": 4,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t05_c1_v1_i07",
+        "task": 5,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t05_c1_v1_i08",
+        "task": 5,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t06_c1_v0_i07",
+        "task": 6,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t06_c1_v0_i08",
+        "task": 6,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t06_c1_v1_i07",
+        "task": 6,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t06_c1_v1_i08",
+        "task": 6,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t07_c1_v1_i07",
+        "task": 7,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t07_c1_v1_i08",
+        "task": 7,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t08_c1_v0_i07",
+        "task": 8,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t08_c1_v0_i08",
+        "task": 8,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t08_c1_v1_i07",
+        "task": 8,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t08_c1_v1_i08",
+        "task": 8,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t09_c1_v0_i07",
+        "task": 9,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t09_c1_v0_i08",
+        "task": 9,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t09_c1_v1_i07",
+        "task": 9,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      },
+      {
+        "case_id": "plus_t09_c1_v1_i08",
+        "task": 9,
+        "category": "Background Textures",
+        "wrist": false,
+        "grasp": false,
+        "grasp_detached": false,
+        "same_start_verified": true
+      }
+    ],
+    "archived_physical_rows": [
+      {
+        "case": "plus_t01_c1_v0_i07",
+        "task": 1,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "cream_cheese_1"
+        ],
+        "later_moved_clean_subjects": [
+          "butter_1"
+        ],
+        "missing_first_subject_move": false,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": true,
+        "new_goal_seen": true,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t02_c1_v0_i07",
+        "task": 2,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "moka_pot_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": true,
+        "closed_command_delayed_or_absent": false
+      },
+      {
+        "case": "plus_t02_c1_v0_i08",
+        "task": 2,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "moka_pot_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": true,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t02_c1_v1_i08",
+        "task": 2,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "moka_pot_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": true,
+        "closed_command_delayed_or_absent": false
+      },
+      {
+        "case": "plus_t03_c1_v0_i07",
+        "task": 3,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "akita_black_bowl_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": false,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": true,
+        "new_goal_seen": true,
+        "closed_command_delayed_or_absent": false
+      },
+      {
+        "case": "plus_t03_c1_v1_i07",
+        "task": 3,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "akita_black_bowl_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": false,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": true,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": false
+      },
+      {
+        "case": "plus_t03_c1_v1_i08",
+        "task": 3,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "akita_black_bowl_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": false,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": true,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t04_c1_v0_i07",
+        "task": 4,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "porcelain_mug_1"
+        ],
+        "later_moved_clean_subjects": [
+          "white_yellow_mug_1"
+        ],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": false
+      },
+      {
+        "case": "plus_t04_c1_v0_i08",
+        "task": 4,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "porcelain_mug_1"
+        ],
+        "later_moved_clean_subjects": [
+          "white_yellow_mug_1"
+        ],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": false
+      },
+      {
+        "case": "plus_t04_c1_v1_i07",
+        "task": 4,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "porcelain_mug_1"
+        ],
+        "later_moved_clean_subjects": [
+          "white_yellow_mug_1"
+        ],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t04_c1_v1_i08",
+        "task": 4,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "porcelain_mug_1"
+        ],
+        "later_moved_clean_subjects": [
+          "white_yellow_mug_1"
+        ],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t05_c1_v1_i07",
+        "task": 5,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "black_book_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t05_c1_v1_i08",
+        "task": 5,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "black_book_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t06_c1_v0_i07",
+        "task": 6,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "porcelain_mug_1"
+        ],
+        "later_moved_clean_subjects": [
+          "chocolate_pudding_1"
+        ],
+        "missing_first_subject_move": false,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": true,
+        "closed_command_delayed_or_absent": false
+      },
+      {
+        "case": "plus_t06_c1_v0_i08",
+        "task": 6,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "porcelain_mug_1"
+        ],
+        "later_moved_clean_subjects": [
+          "chocolate_pudding_1"
+        ],
+        "missing_first_subject_move": false,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": true,
+        "closed_command_delayed_or_absent": false
+      },
+      {
+        "case": "plus_t06_c1_v1_i07",
+        "task": 6,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "porcelain_mug_1"
+        ],
+        "later_moved_clean_subjects": [
+          "chocolate_pudding_1"
+        ],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t06_c1_v1_i08",
+        "task": 6,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "porcelain_mug_1"
+        ],
+        "later_moved_clean_subjects": [
+          "chocolate_pudding_1"
+        ],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t07_c1_v1_i07",
+        "task": 7,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "alphabet_soup_1"
+        ],
+        "later_moved_clean_subjects": [
+          "cream_cheese_1"
+        ],
+        "missing_first_subject_move": false,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": false
+      },
+      {
+        "case": "plus_t07_c1_v1_i08",
+        "task": 7,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "alphabet_soup_1"
+        ],
+        "later_moved_clean_subjects": [
+          "cream_cheese_1"
+        ],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t08_c1_v0_i07",
+        "task": 8,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "moka_pot_2"
+        ],
+        "later_moved_clean_subjects": [
+          "moka_pot_1"
+        ],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t08_c1_v0_i08",
+        "task": 8,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "moka_pot_2"
+        ],
+        "later_moved_clean_subjects": [
+          "moka_pot_1"
+        ],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t08_c1_v1_i07",
+        "task": 8,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "moka_pot_2"
+        ],
+        "later_moved_clean_subjects": [
+          "moka_pot_1"
+        ],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": false,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t08_c1_v1_i08",
+        "task": 8,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "moka_pot_2"
+        ],
+        "later_moved_clean_subjects": [
+          "moka_pot_1"
+        ],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": true,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t09_c1_v0_i07",
+        "task": 9,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "white_yellow_mug_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t09_c1_v0_i08",
+        "task": 9,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "white_yellow_mug_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t09_c1_v1_i07",
+        "task": 9,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "white_yellow_mug_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      },
+      {
+        "case": "plus_t09_c1_v1_i08",
+        "task": 9,
+        "success": false,
+        "first_moved_clean_subjects": [
+          "white_yellow_mug_1"
+        ],
+        "later_moved_clean_subjects": [],
+        "missing_first_subject_move": true,
+        "missing_first_subject_contact": true,
+        "missing_later_subject_move": false,
+        "all_clean_moved_subjects_also_moved": false,
+        "new_goal_seen": false,
+        "closed_command_delayed_or_absent": true
+      }
+    ]
+  },
+  "rows": [
+    {
+      "case_id": "plus_t00_c0_v0_i07",
+      "task": 0,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t00_c0_v0_i08",
+      "task": 0,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t00_c0_v1_i07",
+      "task": 0,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t00_c0_v1_i08",
+      "task": 0,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t00_c1_v0_i07",
+      "task": 0,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t00_c1_v0_i08",
+      "task": 0,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t00_c1_v1_i07",
+      "task": 0,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t00_c1_v1_i08",
+      "task": 0,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t00_c2_v0_i07",
+      "task": 0,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t00_c2_v0_i08",
+      "task": 0,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t00_c2_v1_i07",
+      "task": 0,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t00_c2_v1_i08",
+      "task": 0,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c0_v0_i07",
+      "task": 1,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c0_v0_i08",
+      "task": 1,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c0_v1_i07",
+      "task": 1,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c0_v1_i08",
+      "task": 1,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i07",
+      "task": 1,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i08",
+      "task": 1,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": false,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c1_v1_i07",
+      "task": 1,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c1_v1_i08",
+      "task": 1,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c2_v0_i07",
+      "task": 1,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c2_v0_i08",
+      "task": 1,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c2_v1_i07",
+      "task": 1,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t01_c2_v1_i08",
+      "task": 1,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c0_v0_i07",
+      "task": 2,
+      "category": "Light Conditions",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c0_v0_i08",
+      "task": 2,
+      "category": "Light Conditions",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c0_v1_i07",
+      "task": 2,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c0_v1_i08",
+      "task": 2,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c1_v0_i07",
+      "task": 2,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c1_v0_i08",
+      "task": 2,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c1_v1_i07",
+      "task": 2,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c1_v1_i08",
+      "task": 2,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c2_v0_i07",
+      "task": 2,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c2_v0_i08",
+      "task": 2,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": true,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i07",
+      "task": 2,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i08",
+      "task": 2,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i07",
+      "task": 3,
+      "category": "Light Conditions",
+      "wrist": false,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i08",
+      "task": 3,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c0_v1_i07",
+      "task": 3,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c0_v1_i08",
+      "task": 3,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c1_v0_i07",
+      "task": 3,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c1_v0_i08",
+      "task": 3,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c1_v1_i07",
+      "task": 3,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c1_v1_i08",
+      "task": 3,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c2_v0_i07",
+      "task": 3,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c2_v0_i08",
+      "task": 3,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c2_v1_i07",
+      "task": 3,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t03_c2_v1_i08",
+      "task": 3,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c0_v0_i07",
+      "task": 4,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c0_v0_i08",
+      "task": 4,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c0_v1_i07",
+      "task": 4,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c0_v1_i08",
+      "task": 4,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c1_v0_i07",
+      "task": 4,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c1_v0_i08",
+      "task": 4,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c1_v1_i07",
+      "task": 4,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c1_v1_i08",
+      "task": 4,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c2_v0_i07",
+      "task": 4,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c2_v0_i08",
+      "task": 4,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c2_v1_i07",
+      "task": 4,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t04_c2_v1_i08",
+      "task": 4,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c0_v0_i07",
+      "task": 5,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c0_v0_i08",
+      "task": 5,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c0_v1_i07",
+      "task": 5,
+      "category": "Light Conditions",
+      "wrist": false,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c0_v1_i08",
+      "task": 5,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c1_v0_i07",
+      "task": 5,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": false,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c1_v0_i08",
+      "task": 5,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c1_v1_i07",
+      "task": 5,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c1_v1_i08",
+      "task": 5,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c2_v0_i07",
+      "task": 5,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c2_v0_i08",
+      "task": 5,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c2_v1_i07",
+      "task": 5,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t05_c2_v1_i08",
+      "task": 5,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": false,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c0_v0_i07",
+      "task": 6,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c0_v0_i08",
+      "task": 6,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c0_v1_i07",
+      "task": 6,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c0_v1_i08",
+      "task": 6,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c1_v0_i07",
+      "task": 6,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c1_v0_i08",
+      "task": 6,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c1_v1_i07",
+      "task": 6,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c1_v1_i08",
+      "task": 6,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c2_v0_i07",
+      "task": 6,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c2_v0_i08",
+      "task": 6,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c2_v1_i07",
+      "task": 6,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t06_c2_v1_i08",
+      "task": 6,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c0_v0_i07",
+      "task": 7,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c0_v0_i08",
+      "task": 7,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c0_v1_i07",
+      "task": 7,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c0_v1_i08",
+      "task": 7,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c1_v0_i07",
+      "task": 7,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c1_v0_i08",
+      "task": 7,
+      "category": "Background Textures",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c1_v1_i07",
+      "task": 7,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c1_v1_i08",
+      "task": 7,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c2_v0_i07",
+      "task": 7,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c2_v0_i08",
+      "task": 7,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c2_v1_i07",
+      "task": 7,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t07_c2_v1_i08",
+      "task": 7,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c0_v0_i07",
+      "task": 8,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c0_v0_i08",
+      "task": 8,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c0_v1_i07",
+      "task": 8,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c0_v1_i08",
+      "task": 8,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c1_v0_i07",
+      "task": 8,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c1_v0_i08",
+      "task": 8,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c1_v1_i07",
+      "task": 8,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c1_v1_i08",
+      "task": 8,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c2_v0_i07",
+      "task": 8,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c2_v0_i08",
+      "task": 8,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c2_v1_i07",
+      "task": 8,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": false,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t08_c2_v1_i08",
+      "task": 8,
+      "category": "Sensor Noise",
+      "wrist": true,
+      "grasp": false,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c0_v0_i07",
+      "task": 9,
+      "category": "Light Conditions",
+      "wrist": false,
+      "grasp": true,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c0_v0_i08",
+      "task": 9,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c0_v1_i07",
+      "task": 9,
+      "category": "Light Conditions",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c0_v1_i08",
+      "task": 9,
+      "category": "Light Conditions",
+      "wrist": true,
+      "grasp": false,
+      "grasp_detached": true,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c1_v0_i07",
+      "task": 9,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c1_v0_i08",
+      "task": 9,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c1_v1_i07",
+      "task": 9,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c1_v1_i08",
+      "task": 9,
+      "category": "Background Textures",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c2_v0_i07",
+      "task": 9,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c2_v0_i08",
+      "task": 9,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c2_v1_i07",
+      "task": 9,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    },
+    {
+      "case_id": "plus_t09_c2_v1_i08",
+      "task": 9,
+      "category": "Sensor Noise",
+      "wrist": false,
+      "grasp": false,
+      "grasp_detached": false,
+      "same_start_verified": true
+    }
+  ]
+}

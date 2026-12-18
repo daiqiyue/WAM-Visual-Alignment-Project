@@ -1,0 +1,57 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v477_visual_demo_phase/probe.py": "eb1cd2a6029059329a87a03b9fd1c8e9390f16e8707c26447e93c2fa486913c8",
+    "/path/to/Conv_AI/alignment/v477_visual_demo_phase/CPU.sbatch": "ca0676b60cefb97d3bfcd994523493d8b93bc3ca302934cb939cd94a4049ce0d",
+    "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/verified.json": "68bfef4df5c7432c2fb1e35c12088f743bd7791fce685acc06f48506fea2b82b",
+    "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/plan.json": "f4aaa24e6719aa193b5c07abe7e1fa8af67146551fe315a7b7ca1b932593fe8b",
+    "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/probe.py": "a2c2428995ce3e8a8f479853edb92eece371605cf946dc6cb4a66eb4c88c1014",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0"
+  },
+  "artifacts": [
+    {
+      "proof": "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/GPU_7249347/completed.json",
+      "proof_sha256": "1b4c6c05d3d3a5ec30357d673aec358a287798918bc5e7a127536b4adff485f3",
+      "arrays": "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/GPU_7249347/reference.npz",
+      "arrays_sha256": "777ddb97513b74b7e80b7299bd3a394d471f004372f64d9c129a0ce8d575e38b"
+    },
+    {
+      "proof": "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/GPU_7249336/completed.json",
+      "proof_sha256": "45833af028754aa6e363c8445fb8b63543242dc706d7e8ec628e2ee3e17f4c87",
+      "arrays": "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/GPU_7249336/reference.npz",
+      "arrays_sha256": "e3757a0a801070ebd64dd8247337188c5ff4b3580407fd6eae10baaecf91a69e"
+    },
+    {
+      "proof": "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/GPU_7249337/completed.json",
+      "proof_sha256": "0d41fd7f29618025d9a01dd692bd3ffa3719c83d7f012366f7f47ea2cabf8aeb",
+      "arrays": "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/GPU_7249337/reference.npz",
+      "arrays_sha256": "4fea2dfb0fe6a78c75d0b11c18a37611aceb172a9f157b12e82fc3cdba258947"
+    },
+    {
+      "proof": "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/GPU_7249338/completed.json",
+      "proof_sha256": "8e6c58aba9099af20ab15d2426daeb0bd09e972034486b5ea96bc498ef661c6a",
+      "arrays": "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/GPU_7249338/reference.npz",
+      "arrays_sha256": "8d1e68cd36a7544ffa95c06ce6e378577b00a86f5a9a9df679ace8ae2b83acb8"
+    }
+  ],
+  "arms": [
+    "visual",
+    "visual_causal",
+    "visual_pose",
+    "visual_pose_causal"
+  ],
+  "history_weight": 0.75,
+  "max_advance": "floor(1.5 * elapsed + 4)",
+  "history": "Earlier archived observations in the same query episode, never later rows or held labels.",
+  "sampling": "The archived grid includes regular and label-stratified times. Timing performance is diagnostic only.",
+  "fusion": "Equal weight of squared standardized frozen DINOv3 and proprioceptive frame distances.",
+  "threshold": 0.7142857142857143,
+  "fit_episodes": 308,
+  "held_episodes": 71,
+  "primary": "On open-start held rows, report closing AUROC and paired hits/false alerts at five-of-seven votes.",
+  "sensitivity": "Recheck the regular archive subset with a fresh path that has no event-stratified query history.",
+  "gate": "Consider deployment only with more closing hits and no additional false alerts versus both matched static arms, plus nonnegative ordinary-grid AUC change.",
+  "optimizer_updates": 0,
+  "plus_fit_inputs": 0,
+  "new_rollouts": 0,
+  "identity_sha256": "68341184f36215d67d7a0484631ce61ee71658d61aa80611ddc4ac1e1a613c99"
+}

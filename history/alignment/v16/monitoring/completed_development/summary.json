@@ -1,0 +1,187 @@
+{
+  "status": "completed_CPU_all80_presentation_and_start_pairing",
+  "CPU_job": "6896410",
+  "checked_UTC": "2026-11-09T13:12:13.684290+00:00",
+  "training_plan_sha256": "1df3ce4522a35de21d9e11a3999a484122151cc3e9722bf58f83b45fbc346389",
+  "main_report_sha256": "a0684985f022f0a9333eb858871d401da937fb7277d39f2120e02257e72766fa",
+  "valid_trials": 80,
+  "summary": [
+    {
+      "model": "native_official_aug",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "model": "native_official_aug",
+      "group": "OOD",
+      "successes": 18,
+      "trials": 30,
+      "rate": 0.6
+    },
+    {
+      "model": "native_official_aug",
+      "group": "Light",
+      "successes": 8,
+      "trials": 10,
+      "rate": 0.8
+    },
+    {
+      "model": "native_official_aug",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "model": "native_official_aug",
+      "group": "Sensor",
+      "successes": 4,
+      "trials": 10,
+      "rate": 0.4
+    },
+    {
+      "model": "native_official_memory",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_official_memory",
+      "group": "OOD",
+      "successes": 21,
+      "trials": 30,
+      "rate": 0.7
+    },
+    {
+      "model": "native_official_memory",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_official_memory",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "model": "native_official_memory",
+      "group": "Sensor",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    }
+  ],
+  "paired_differences": [
+    {
+      "control": "native_official_aug",
+      "method": "native_official_memory",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "clean_case009"
+      ]
+    },
+    {
+      "control": "native_official_aug",
+      "method": "native_official_memory",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": 10.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        23.333333333333332
+      ],
+      "gains": [
+        "plus_case018",
+        "plus_case020",
+        "plus_case026"
+      ],
+      "losses": []
+    },
+    {
+      "control": "native_official_aug",
+      "method": "native_official_memory",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": 10.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        30.0
+      ],
+      "gains": [
+        "plus_case018"
+      ],
+      "losses": []
+    },
+    {
+      "control": "native_official_aug",
+      "method": "native_official_memory",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "native_official_aug",
+      "method": "native_official_memory",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": 20.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        50.0
+      ],
+      "gains": [
+        "plus_case020",
+        "plus_case026"
+      ],
+      "losses": []
+    }
+  ],
+  "prior_common_failure_subset": [
+    {
+      "model": "native_official_aug",
+      "successes": 0,
+      "trials": 9,
+      "successful_cases": [],
+      "scope": "Fixed prior12-model common-failure subset, not a new benchmark or an alignment-only causal comparison with old2000 models"
+    },
+    {
+      "model": "native_official_memory",
+      "successes": 1,
+      "trials": 9,
+      "successful_cases": [
+        "plus_case020"
+      ],
+      "scope": "Fixed prior12-model common-failure subset, not a new benchmark or an alignment-only causal comparison with old2000 models"
+    }
+  ],
+  "clean_OOD_initial_state_comparisons": 60,
+  "exact_clean_OOD_initial_state_pairs": 60,
+  "within_diagnostic1e12_pairs": 60,
+  "initial_proprio_hash_equal_pairs": 60,
+  "frozen_within_case_AB_gate": "Unchanged exact physics/input gate already passed by primary report;1e-12 is descriptive here only",
+  "figures": "/path/to/shared/assets/cosmos_visual_alignment/figures/v16_completed_development/fixed_attempt0",
+  "human_reviews": 0,
+  "new_GPU_jobs": 0,
+  "new_policy_rollouts": 0,
+  "goal_achieved": false,
+  "interpretation": "One seed/exposed cases; task bootstrap is descriptive, not training-seed or unseen-family evidence. Shared initial state does not prove identical dynamics or later trajectories."
+}

@@ -1,0 +1,23 @@
+{
+  "observed_utc": "2026-11-24T14:23:29.933684+00:00",
+  "sources": {
+    "alignment/v123_action_protected_alignment/projection.py": "30c0400730fcfb439090dea7364cc9c9742a5172483ad427e7b1b6ab1f518f54",
+    "alignment/v123_action_protected_alignment/update_trial.py": "9d85ad433426c3b2f01d3c706a460e7d73f14f649c10baec986d1d073c1e1c34",
+    "alignment/v123_action_protected_alignment/train_production.py": "2c807980cb2040be5571d5fda2f66b71a1e322e5a99e5e7f6a09da384337f64f",
+    "alignment/v126_future_noise_consistency/qualify.py": "5c63e755e7c5a7ce0e89a665df2c6c5f79543aa1c0a665671c4cd08c9dfea743",
+    "alignment/v72_native_anchor/core.py": "1f34e6590dad380187a200ed6a6d61f3002df147ed78975d1fb4433ea2ad9a3d"
+  },
+  "source_read_checks": {
+    "v123_production_imports_actual_update_trial": true,
+    "v123_action_protected_calls_projection_helper": true,
+    "v123_projection_only_when_negative_action_teacher_dot": true,
+    "v123_projected_norm_cap_in_saved_diagonal_metric": true,
+    "v126_reference_is_same_current_policy_not_frozen_C0": true,
+    "v126_current_latent_kept_and_future_noise_only_replaced": true,
+    "v126_consistency_only_first_six_continuous_action_dimensions": true,
+    "v72_frozen_layernorm_plus_linear2048_to1024": true,
+    "v72_labels_are_teacher_fields_and_not_C0_policy_outputs": true,
+    "new_method_or_GPU_submitted": false
+  },
+  "scope": "Read corresponding production-call and target/loss source; not rerunning historical training, gradients, policy recovery or rollout."
+}

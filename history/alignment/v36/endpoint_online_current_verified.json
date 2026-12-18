@@ -1,0 +1,55 @@
+{
+  "status": "completed",
+  "utc": "2026-11-15T08:09:38.322865+00:00",
+  "source": "online_current",
+  "job": 7072557,
+  "Slurm": "COMPLETED 0:0",
+  "allocated_GPU_seconds": 8059,
+  "allocated_GPU_hours": 2.238611111111111,
+  "main_optimizer_updates": 5000,
+  "restore_probe_updates": 2,
+  "training_episodes": 308,
+  "distinct_training_windows": 4877,
+  "tasks": 10,
+  "validation": {
+    "0": {
+      "mean_action_loss": 0.004338923799698766,
+      "mean_alignment_loss": 0.993921913731266
+    },
+    "1000": {
+      "mean_action_loss": 0.004348036372570098,
+      "mean_alignment_loss": 0.6318436034128699
+    },
+    "2000": {
+      "mean_action_loss": 0.004327574086090235,
+      "mean_alignment_loss": 0.5298287834919674
+    },
+    "2500": {
+      "mean_action_loss": 0.004304662724984744,
+      "mean_alignment_loss": 0.4905364964629563
+    },
+    "3000": {
+      "mean_action_loss": 0.004283616633087226,
+      "mean_alignment_loss": 0.45647180689052796
+    },
+    "4000": {
+      "mean_action_loss": 0.004330055464328017,
+      "mean_alignment_loss": 0.40791111282059844
+    },
+    "5000": {
+      "mean_action_loss": 0.004299720995821728,
+      "mean_alignment_loss": 0.3775878088994765
+    }
+  },
+  "locked_latest_equal_parameters_optimizer_rng_coverage": true,
+  "strict_sources_match": true,
+  "native_inference_exact_repeat": true,
+  "all_state_restore_passed": true,
+  "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v36/outputs/online_current_pilot5000_attempt0/warm_theia/seed0/step_05000_locked.pt",
+  "checkpoint_sha256": "33fea2352c4a92d9bce355917f598f953abf0a9aed581b84913646307220be1f",
+  "trainable_tensors": 346,
+  "trainable_parameters": 10102144,
+  "new_rollouts": 0,
+  "shared_cap_bytes": 400000000000,
+  "interpretation": "completed training and fitting checks; no new closed-loop result or OOD gain yet"
+}

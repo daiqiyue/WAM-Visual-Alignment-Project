@@ -1,0 +1,5 @@
+# Action opportunity at verified empty-grasp alarms
+
+Measure whether returning control immediately can help when the empty-grasp alarm is physically correct. Include all 16 true empty events from the locked 59-case development comparison. All are disturbed starts, including the three that the current controller completed. Use the first alarm, the same RGB reset and seed, the same command prefix, and the existing immediate native fallback. Retain every true loss. Existing success must be measured on the same saved case and policy. The preregistered action opportunity is at least three additional successes net and at most one loss of a prior success.
+
+The 16 cases are chosen using simulator contact evidence from already exposed, replayed trajectories. That privileged choice answers a control question. It cannot be reported as the success rate of a visual policy or used for parameter fitting. The candidate branch sees only the existing proprioceptive inputs while executing. The independent 159-case results remain separate.

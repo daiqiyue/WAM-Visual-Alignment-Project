@@ -1,0 +1,61 @@
+round: v6
+role: new_development_experiment
+actual_progress_source: evidence/progress.json
+seed: 0
+user_choice: Theia_replaces_AGRA_frozen_teacher_only
+video_initialization: published_C0
+action_initialization: fresh_random_full_head_and_bridge
+video_layers_zero_based: [0, 4, 8, 12, 15, 19, 23, 27]
+alignment_layer_zero_based: 8
+svam_decoder_input_layer_zero_based: 17
+rgb_alignment_offsets: [0, 2]
+dataset_split: ../../dataset_split_v3.json
+validation: fixed_20_windows_from_10_episode_disjoint_validation_episodes
+formal_evaluation: not_run
+v3_final_for_selection: forbidden
+initial_stage_gpu_hour_cap: 2.0
+initial_stage_actual_GPU_seconds: 6011
+separate_adequacy_stage_gpu_hour_cap: 2.6666666667
+stages:
+  cpu_correctness: completed_4_tests_passed
+  strict_theia_restore: completed_198_encoder_keys_strict
+  storage_migration: completed_73343_SHA256_verified_files
+  historical_integrity: completed_21_formal_checkpoints_and_13_fingerprints
+  gpu_small_fit_64_updates: completed_all_7_arms_exact_restore_6834639
+  actual_smoke_allocated_GPU_seconds: 1013
+  four_window_capacity_512: completed_6834842_probe_1_31227_to_0_08332
+  conditional_pilot_CPU_gate: completed_passed_6834911
+  throughput_budget_check: smoke_measured_about_1_second_per_joint_update
+  bounded_full_data_pilot: completed_6835102_three_independent_C0_starts_500_updates
+  locked_control_development: completed_6842247_24_valid_rollouts_all_policy_step_limit_failures
+  control_scope: four_of_ten_tasks_four_clean_four_Plus_cases_per_model_one_seed
+  control_clean_successes: {multilayer_baseline: 0/4, agra_dinov2: 0/4, agra_theia: 0/4}
+  control_Plus_successes: {multilayer_baseline: 0/4, agra_dinov2: 0/4, agra_theia: 0/4}
+  matched_initial_state_and_input_pairs: 16/16
+  separate_baseline_adequacy: completed_6843048_5000_updates_exact_restore
+  adequacy_resume: own_full_data500_baseline_locked_checkpoint
+  adequacy_target_updates: 5000
+  adequacy_validation_steps: [1000, 2000, 2500, 3500, 5000]
+  adequacy_retained_checkpoints: [1000, 2000, 2500, 3500, 5000]
+  adequacy_training_max_GPU_seconds: 8100
+  adequacy_conditional_control_max_GPU_seconds: 1500
+  adequacy_control: only_four_fixed_clean_cases_after_successful_train_and_exact_restore
+  adequacy_CPU_afterany_job: 6843049
+  automatic_teacher_SVAM_extension: forbidden_pending_baseline_adequacy
+adequacy_interim_snapshot:
+  source: evidence/adequacy_loss_snapshot.json
+  training_state: completed
+  measured_updates_at_snapshot: 5000
+  validation_action_loss: {1000: 0.4031704951, 2000: 0.2500834130, 2500: 0.2952991895}
+  clean_control: completed_6845044_four_valid_520_step_failures
+  clean_success_rate: 0.0
+  Theia_and_SVAM_decision: hold_pending_frozen_head_diagnostic_6854248
+  report: adequacy_latest.md
+arms:
+  - singlelayer_baseline
+  - multilayer_baseline
+  - agra_dinov2
+  - agra_theia
+  - multilayer_frozen
+  - svam
+  - svam_structure_control

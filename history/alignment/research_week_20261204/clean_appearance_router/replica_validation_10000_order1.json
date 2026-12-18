@@ -1,0 +1,41 @@
+{
+  "step": 10000,
+  "rows": {
+    "original": {
+      "metrics": {
+        "action_mae": 0.012050627030928492,
+        "first_four": 0.012054461746881311,
+        "clean_correspondence_accuracy": 0.5171673819742489,
+        "clean_episode_macro_px": 46.725390531393685,
+        "correspondence_hits": 241,
+        "correspondence_total": 466
+      },
+      "source": {
+        "path": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/GPU_7205171/validation_10000.json",
+        "digest": "3b7999d8ea7b806b8747de68b2cab896e70becfc0bd19eccc9b51147eec85b75",
+        "proof": "b8e9be180b28562ec38b6affdf88b2db1c1c15836f83cc9da7eb185fdef5d626"
+      }
+    },
+    "order_1": {
+      "metrics": {
+        "action_mae": 0.012027007925982462,
+        "first_four": 0.012056220809789976,
+        "clean_correspondence_accuracy": 0.5171673819742489,
+        "clean_episode_macro_px": 46.725390531393685,
+        "correspondence_hits": 241,
+        "correspondence_total": 466
+      },
+      "source": {
+        "path": "/path/to/Conv_AI/alignment/research_week_20261204/clean_appearance_router/replica_training/order_1/7584476/validation_10000.json",
+        "digest": "d332b0fb225b5791effd8347a44520b18acf4416105e74ff88ed0838ff96161b",
+        "proof": "be22b2f813b48a6040a2c9bb913fb77f65c15719efc8f06f977844e30db4029f",
+        "checkpoint": "1846d13821569b435e9585ca7146ae8d0da0453b46245272a95bf7b4d80acfec",
+        "retained_updates": 5000
+      },
+      "action_windows_improved": 72,
+      "action_windows_degraded": 69,
+      "mean_action_mae_delta": -2.3619104946029963e-05
+    }
+  },
+  "scope": "Fixed clean validation. Action metrics use the same 142 windows. Wrist localization uses 233 windows. Reading these points adds zero policy rollout scores."
+}

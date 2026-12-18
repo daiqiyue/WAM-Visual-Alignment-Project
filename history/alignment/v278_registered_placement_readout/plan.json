@@ -1,0 +1,56 @@
+{
+  "utc": "2026-11-21T18:15:31.256421+00:00",
+  "raw_clean_only": true,
+  "teacher_only_target": true,
+  "source_checkpoint": {
+    "step": 10000,
+    "receipt": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/training/checkpoint_10000.pt.gz",
+      "bytes": 90760512,
+      "sha256": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98544981,
+      "uncompressed_sha256": "881fb6b7d65d6afbc436079f49932b4329b1f9f2fef830b2abe18683337f7a44",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    },
+    "full_restore_exact": true,
+    "fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8",
+    "validation": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/GPU_7205171/validation_10000.json",
+    "validation_sha256": "3b7999d8ea7b806b8747de68b2cab896e70becfc0bd19eccc9b51147eec85b75"
+  },
+  "checkpoint_plan": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/plan.json",
+  "leads": [
+    8,
+    16,
+    32
+  ],
+  "penalty": 0.7,
+  "arms": [
+    "clock",
+    "proprio",
+    "native",
+    "native_reordered",
+    "dinov2",
+    "dinov2_reordered"
+  ],
+  "target": "from current held object position to registered stable placement in current gripper frame",
+  "query": "same current original images, past/current proprio and elapsed count as v276",
+  "labels_verified_job": "7225786",
+  "multi_object_windows": "exclude any simultaneous ambiguous current windows",
+  "decision": "matched probe improves over proprio and own spatially shuffled control; >=20 heldout episodes across >=4 tasks",
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v278_registered_placement_readout/readout.py": "7c00dd3d505202c8b6a65a81862db614ad6529453c5c4fa40b975799897b721f",
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/readout.py": "0bf613d96215389c4a960f9431ff1e817403d20514ebf0e70b73d98223fd17d4",
+    "/path/to/Conv_AI/alignment/v275_clean_placement_displacement/plan.json": "c5d3af60f9ab26dccdf865dd97976f3ba4ea443f631e41a843f0d18fbf6dcfc6",
+    "/path/to/Conv_AI/alignment/v275_clean_placement_displacement/verified.json": "e86ca8b05a77b43f2d3f299c77ce4f50557d4e2e9f2debfc9e9f0ba6ff6bfa77",
+    "/path/to/Conv_AI/alignment/v259_gallery_attention/plan.json": "657dd28293d70d181bb04f2160711446091b0060d1824070226b254253a0598a",
+    "/path/to/Conv_AI/alignment/v278_registered_placement_readout/PREPARE_CPU.sbatch": "8340f0d65c375e58a965778b2df29ba74b53ddb2ad872c34badc03b782a63ad8",
+    "/path/to/Conv_AI/alignment/v278_registered_placement_readout/PROBE_GPU.sbatch": "8931d2f7619048faf8eacba48c6d9720103c77272bde577d76dd73a89be9041a",
+    "/path/to/Conv_AI/alignment/v278_registered_placement_readout/AUDIT_CPU.sbatch": "0775bfa985b24d18dd317e99ba44f0b74c006b83c8868a475f1a75bb5425a3cb",
+    "/path/to/Conv_AI/alignment/v278_registered_placement_readout/DISPATCH_CPU.sbatch": "77eb949214d2f16dd82c7a5ff7c39307ec47058fc8acd0519dc7497be8ed6632",
+    "/path/to/Conv_AI/alignment/v278_registered_placement_readout/dispatch.py": "85fc1d1bfc7b5f70df18d35b0c29ae7dd5b601db095f477c5de92944d7f3f233",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0"
+  },
+  "identity_sha256": "1396c50568e3fbb8a6144316bce63a078f165afeb534131b4b539c6f30cc6dab"
+}

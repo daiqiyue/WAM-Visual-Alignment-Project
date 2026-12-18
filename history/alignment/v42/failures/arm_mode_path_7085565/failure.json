@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-15T15:58:47.177337+00:00",
+  "GPU_job": 7085565,
+  "GPU_state": "FAILED",
+  "exit_code": "1:0",
+  "error": "FileNotFoundError in finalos.link: arm directory scratch_baseline differs from core mode directory multilayer_baseline",
+  "affected": "newv42 bookkeeping/evidence placement only; original20k and otheractiveexperiments unchanged",
+  "actual_valid_core": {
+    "updates": 16,
+    "all_parameters_optimizer_RNG_next_update_exact": true,
+    "native4step8action_sampling": true
+  },
+  "actual_core_folder": "/path/to/Conv_AI/alignment/v42/outputs/through20016_attempt0/multilayer_baseline/seed0",
+  "split_metadata_folder": "/path/to/Conv_AI/alignment/v42/outputs/through20016_attempt0/scratch_baseline/seed0",
+  "repair": "preserve both originalfolders; CPUaudit can consolidate read-only evidence aliases and hardlink the actualcheckpoint; independent adapter uses core mode directory and attempt1; prove actualcore output paths before retry",
+  "no_policy_method_change": true,
+  "no_success_based_rerun": true,
+  "no_old_result_overwrite": true
+}

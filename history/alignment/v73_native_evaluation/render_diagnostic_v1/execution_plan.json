@@ -1,0 +1,62 @@
+{
+  "utc": "2026-11-18T07:58:15.616890+00:00",
+  "cases": [
+    {
+      "case_id": "clean_t00_i07",
+      "suite": "clean",
+      "task_index": 0,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+      "variant_previously_exposed": true,
+      "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/clean_t00_i07.json",
+      "canonical_reference_sha256": "972031bf21be33d6888627659680258bb43fdba8210383e91c3d049ebd2b2462",
+      "reference_vector": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/rollouts/baseline/clean/clean_t00_i07/initial_sim_state.npy"
+    },
+    {
+      "case_id": "clean_t01_i07",
+      "suite": "clean",
+      "task_index": 1,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+      "variant_previously_exposed": true,
+      "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/clean_t01_i07.json",
+      "canonical_reference_sha256": "38997659d493d1c11fbb498323f554ad128b705da772c54631fb5e09211f60a1",
+      "reference_vector": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/rollouts/baseline/clean/clean_t01_i07/initial_sim_state.npy"
+    },
+    {
+      "case_id": "clean_t02_i07",
+      "suite": "clean",
+      "task_index": 2,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+      "variant_previously_exposed": true,
+      "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/clean_t02_i07.json",
+      "canonical_reference_sha256": "12a5140291ba6ae4c9b28ff987a9ed6c7991a6ffb7c726925156b1b2715d7c37",
+      "reference_vector": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/rollouts/baseline/clean/clean_t02_i07/initial_sim_state.npy"
+    }
+  ],
+  "sources": {
+    "alignment/v73_native_evaluation/render_diagnostic_v1/capture.py": "c5a8a5d06faa02f9d71710651853fe74847bfc59ebff4176dbbb91faf133796d",
+    "alignment/v73_native_evaluation/render_diagnostic_v1/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "selection": "firstthree tasks from the lockedclean state7 list; all prior mismatches, no policy outcome selection",
+  "reason": "v73 probe all10 exactRGB/proprio/instruction but hidden-state SHA mismatch; compare numeric arrays before attributing to hardware",
+  "new_rollouts": 0,
+  "new_training_updates": 0,
+  "identity_sha256": "84376942221f3731bac3a95ef2b7a2094db62d26a47ca9407cd9acb25dee2858"
+}

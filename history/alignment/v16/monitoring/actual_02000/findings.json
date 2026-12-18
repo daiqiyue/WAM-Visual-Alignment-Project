@@ -1,0 +1,253 @@
+{
+  "status": "completed_actual2000_CPU_analysis_full5000_still_running",
+  "recorded_UTC": "2026-11-09T11:35:01.081930+00:00",
+  "training_plan_sha256": "1df3ce4522a35de21d9e11a3999a484122151cc3e9722bf58f83b45fbc346389",
+  "CPU_checkpoints_and_curves": {
+    "job": "6894305",
+    "elapsed_seconds": 134
+  },
+  "CPU_actual_coverage": {
+    "job": "6894306",
+    "elapsed_seconds": 12
+  },
+  "metrics": [
+    {
+      "metric": "mean_action_loss",
+      "label": "Clean\u52a8\u4f5cFM",
+      "control": 0.026650415390031414,
+      "memory": 0.026793638704111798,
+      "relative_change_percent": 0.5374149407590734,
+      "tasks_lower_out_of10": 6
+    },
+    {
+      "metric": "mean_official_optical_action_loss",
+      "label": "\u5b98\u65b9\u5149\u5b66\u52a8\u4f5cFM",
+      "control": 0.05584523295983672,
+      "memory": 0.05611741049215198,
+      "relative_change_percent": 0.48737827364961905,
+      "tasks_lower_out_of10": 5
+    },
+    {
+      "metric": "mean_photometric_action_loss",
+      "label": "\u5149\u5ea6\u52a8\u4f5cFM",
+      "control": 0.06440265299752354,
+      "memory": 0.06185942543670535,
+      "relative_change_percent": -3.948948439928379,
+      "tasks_lower_out_of10": 6
+    },
+    {
+      "metric": "mean_background_action_loss",
+      "label": "\u80cc\u666f\u52a8\u4f5cFM",
+      "control": 0.35258393217809497,
+      "memory": 0.3289604211691767,
+      "relative_change_percent": -6.700109917937425,
+      "tasks_lower_out_of10": 7
+    },
+    {
+      "metric": "mean_official_optical_memory_error",
+      "label": "\u5b98\u65b9\u5149\u5b66memory\u8bef\u5dee",
+      "control": 0.090515289735049,
+      "memory": 0.07802340281195938,
+      "relative_change_percent": -13.80085835183773,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_photometric_memory_error",
+      "label": "\u5149\u5ea6memory\u8bef\u5dee",
+      "control": 0.1036670884117484,
+      "memory": 0.08671044930815697,
+      "relative_change_percent": -16.35682005097171,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_background_memory_error",
+      "label": "\u80cc\u666fmemory\u8bef\u5dee",
+      "control": 0.3143241353332996,
+      "memory": 0.25929257199168204,
+      "relative_change_percent": -17.507902561559195,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_video_loss",
+      "label": "Clean\u89c6\u9891FM",
+      "control": 0.13262719623744487,
+      "memory": 0.13251771656796335,
+      "relative_change_percent": -0.08254692294445976,
+      "tasks_lower_out_of10": 7
+    }
+  ],
+  "retained500_1000_sha256_unchanged": {
+    "native_official_aug:500": "461c3989adc921aed5cb5e6419ed2de1c2fd8795890bd036809bcb077ef92768",
+    "native_official_memory:500": "fcab48852514d2a221feb3c83b085bc873d657157f58a80513d5d1124382a5c0",
+    "native_official_aug:1000": "06a92d57bd8eaeff472a7af9b341ac9255ffbe18489867dda9674a8121bee727",
+    "native_official_memory:1000": "4fa21355bc2223d73125c58bd915fca5b331fa2b66360dd711cec888eebb6460"
+  },
+  "checkpoint2000_sha256": {
+    "native_official_aug": "2919eb441ba8d61dc750947255add628567e142397d62270cf817ff5ff23263a",
+    "native_official_memory": "05536bd762b264ed87ee1bf018566143a9bc28d5e9ea62e61afbd04803bcf510"
+  },
+  "coverage": [
+    {
+      "model": "native_official_aug",
+      "optimizer_updates": 2000,
+      "unique_real_windows": 1987,
+      "unique_train_episodes": 308,
+      "original_validation_episodes_excluded": 71,
+      "fixed_offline_validation_episodes": 10,
+      "episode_quarter_counts": {
+        "0": 504,
+        "1": 507,
+        "2": 515,
+        "3": 474
+      },
+      "augmentation_branches": {
+        "original_v8": 1002,
+        "official_external_optical": 998
+      },
+      "actual_optical_joint_cells": 50,
+      "actual_optical_joint_cell_counts": {
+        "gaussian_blur:severity4": 19,
+        "glass_blur:severity9": 21,
+        "fog:severity3": 24,
+        "zoom_blur:severity4": 22,
+        "gaussian_blur:severity2": 13,
+        "zoom_blur:severity7": 20,
+        "motion_blur:severity3": 16,
+        "zoom_blur:severity6": 15,
+        "zoom_blur:severity5": 20,
+        "glass_blur:severity7": 29,
+        "fog:severity8": 26,
+        "motion_blur:severity2": 22,
+        "glass_blur:severity5": 23,
+        "motion_blur:severity8": 20,
+        "fog:severity5": 18,
+        "gaussian_blur:severity3": 16,
+        "motion_blur:severity6": 11,
+        "glass_blur:severity1": 23,
+        "motion_blur:severity10": 19,
+        "motion_blur:severity5": 21,
+        "motion_blur:severity1": 18,
+        "gaussian_blur:severity5": 21,
+        "fog:severity10": 24,
+        "gaussian_blur:severity8": 13,
+        "fog:severity6": 13,
+        "gaussian_blur:severity6": 16,
+        "gaussian_blur:severity10": 22,
+        "glass_blur:severity10": 31,
+        "gaussian_blur:severity9": 22,
+        "gaussian_blur:severity1": 25,
+        "gaussian_blur:severity7": 24,
+        "glass_blur:severity4": 17,
+        "glass_blur:severity8": 23,
+        "zoom_blur:severity10": 25,
+        "fog:severity1": 20,
+        "fog:severity7": 21,
+        "glass_blur:severity2": 25,
+        "zoom_blur:severity9": 19,
+        "zoom_blur:severity8": 19,
+        "fog:severity4": 30,
+        "glass_blur:severity6": 18,
+        "motion_blur:severity4": 14,
+        "zoom_blur:severity3": 16,
+        "motion_blur:severity7": 25,
+        "fog:severity9": 18,
+        "motion_blur:severity9": 14,
+        "zoom_blur:severity1": 20,
+        "fog:severity2": 19,
+        "zoom_blur:severity2": 14,
+        "glass_blur:severity3": 14
+      },
+      "original_clean_video_FM_updates": 1940,
+      "updates_prefix_sha256": "7061de7a2d866c2348060b82741e49a56392da93d6438d6e0dd92bd5123fc047"
+    },
+    {
+      "model": "native_official_memory",
+      "optimizer_updates": 2000,
+      "unique_real_windows": 1987,
+      "unique_train_episodes": 308,
+      "original_validation_episodes_excluded": 71,
+      "fixed_offline_validation_episodes": 10,
+      "episode_quarter_counts": {
+        "0": 504,
+        "1": 507,
+        "2": 515,
+        "3": 474
+      },
+      "augmentation_branches": {
+        "original_v8": 1002,
+        "official_external_optical": 998
+      },
+      "actual_optical_joint_cells": 50,
+      "actual_optical_joint_cell_counts": {
+        "gaussian_blur:severity4": 19,
+        "glass_blur:severity9": 21,
+        "fog:severity3": 24,
+        "zoom_blur:severity4": 22,
+        "gaussian_blur:severity2": 13,
+        "zoom_blur:severity7": 20,
+        "motion_blur:severity3": 16,
+        "zoom_blur:severity6": 15,
+        "zoom_blur:severity5": 20,
+        "glass_blur:severity7": 29,
+        "fog:severity8": 26,
+        "motion_blur:severity2": 22,
+        "glass_blur:severity5": 23,
+        "motion_blur:severity8": 20,
+        "fog:severity5": 18,
+        "gaussian_blur:severity3": 16,
+        "motion_blur:severity6": 11,
+        "glass_blur:severity1": 23,
+        "motion_blur:severity10": 19,
+        "motion_blur:severity5": 21,
+        "motion_blur:severity1": 18,
+        "gaussian_blur:severity5": 21,
+        "fog:severity10": 24,
+        "gaussian_blur:severity8": 13,
+        "fog:severity6": 13,
+        "gaussian_blur:severity6": 16,
+        "gaussian_blur:severity10": 22,
+        "glass_blur:severity10": 31,
+        "gaussian_blur:severity9": 22,
+        "gaussian_blur:severity1": 25,
+        "gaussian_blur:severity7": 24,
+        "glass_blur:severity4": 17,
+        "glass_blur:severity8": 23,
+        "zoom_blur:severity10": 25,
+        "fog:severity1": 20,
+        "fog:severity7": 21,
+        "glass_blur:severity2": 25,
+        "zoom_blur:severity9": 19,
+        "zoom_blur:severity8": 19,
+        "fog:severity4": 30,
+        "glass_blur:severity6": 18,
+        "motion_blur:severity4": 14,
+        "zoom_blur:severity3": 16,
+        "motion_blur:severity7": 25,
+        "fog:severity9": 18,
+        "motion_blur:severity9": 14,
+        "zoom_blur:severity1": 20,
+        "fog:severity2": 19,
+        "zoom_blur:severity2": 14,
+        "glass_blur:severity3": 14
+      },
+      "original_clean_video_FM_updates": 1940,
+      "updates_prefix_sha256": "40c2ca137b5b5485c7fd365a47960ae7ec3f68a2af4ee40685ebc89cce6854ec"
+    }
+  ],
+  "current_training": {
+    "native_official_aug": {
+      "status": "running",
+      "actual_logged_updates": 2274,
+      "error": null
+    },
+    "native_official_memory": {
+      "status": "running",
+      "actual_logged_updates": 2277,
+      "error": null
+    }
+  },
+  "new_policy_rollouts": 0,
+  "new_success_rate": null,
+  "goal_achieved": false,
+  "next_decision": "Continue locked5000 pair and fixed80 development. Mixed offline action metrics do not justify selecting2000 or changing weight. Reserved140 remain unrun."
+}

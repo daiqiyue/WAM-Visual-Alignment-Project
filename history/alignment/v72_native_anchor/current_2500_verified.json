@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "utc": "2026-11-18T10:50:27.533020+00:00",
+  "GPU_job": 7155018,
+  "allocated_GPU_seconds": 4589,
+  "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+  "main_plan_sha256": "aadc880e1d00660eeaed55fdbc02e0c860fd94f92510fd95e98a2d8fc49c9fad",
+  "arm": "current",
+  "target": 2500,
+  "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v72_native_anchor/main_outputs/current_to02500_attempt0/latest.pt",
+  "checkpoint_sha256": "f6d2d3a4879addc003276d93812e41b4a3b5815ee63d53411a230e95777d9faf",
+  "train_episodes": 308,
+  "validation_episodes": 71,
+  "validation_windows": 142,
+  "train_windows": 2477,
+  "points": [
+    {
+      "step": 0,
+      "mean_action_loss": 0.0043386125830116905,
+      "mean_representation_loss": 0.5914794282174446
+    },
+    {
+      "step": 1000,
+      "mean_action_loss": 0.004351945965949276,
+      "mean_representation_loss": 0.5914401596700641
+    },
+    {
+      "step": 2000,
+      "mean_action_loss": 0.004337835958568563,
+      "mean_representation_loss": 0.5913717452908905
+    },
+    {
+      "step": 2500,
+      "mean_action_loss": 0.004313373179043787,
+      "mean_representation_loss": 0.5913520535113106
+    }
+  ],
+  "teacher_readout_frozen": true,
+  "parameters_optimizer_RNG_nextupdate_exact": true,
+  "teacher_free_deployment_exact": true,
+  "new_rollouts": 0
+}

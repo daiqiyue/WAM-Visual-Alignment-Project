@@ -1,0 +1,277 @@
+{
+  "status": "completed",
+  "created_UTC": "2026-10-28T17:16:50.241647+00:00",
+  "rollouts": 120,
+  "models": {
+    "svam_cosmos": {
+      "clean": {
+        "native": {
+          "successes": 10,
+          "trials": 10,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": 0
+        },
+        "repeat_predicted_current": {
+          "successes": 10,
+          "trials": 10,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": 0
+        },
+        "reverse_future_time": {
+          "successes": 10,
+          "trials": 10,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": 0
+        }
+      },
+      "plus": {
+        "native": {
+          "successes": 5,
+          "trials": 10,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": 0
+        },
+        "repeat_predicted_current": {
+          "successes": 6,
+          "trials": 10,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [
+            "task06_plus"
+          ],
+          "net_intervention_minus_native": 1
+        },
+        "reverse_future_time": {
+          "successes": 7,
+          "trials": 10,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [
+            "task06_plus",
+            "task09_plus"
+          ],
+          "net_intervention_minus_native": 2
+        }
+      },
+      "all": {
+        "native": {
+          "successes": 15,
+          "trials": 20,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": 0
+        },
+        "repeat_predicted_current": {
+          "successes": 16,
+          "trials": 20,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [
+            "task06_plus"
+          ],
+          "net_intervention_minus_native": 1
+        },
+        "reverse_future_time": {
+          "successes": 17,
+          "trials": 20,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [
+            "task06_plus",
+            "task09_plus"
+          ],
+          "net_intervention_minus_native": 2
+        }
+      }
+    },
+    "svam_structure_control": {
+      "clean": {
+        "native": {
+          "successes": 10,
+          "trials": 10,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": 0
+        },
+        "repeat_predicted_current": {
+          "successes": 10,
+          "trials": 10,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": 0
+        },
+        "reverse_future_time": {
+          "successes": 10,
+          "trials": 10,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": 0
+        }
+      },
+      "plus": {
+        "native": {
+          "successes": 6,
+          "trials": 10,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": 0
+        },
+        "repeat_predicted_current": {
+          "successes": 5,
+          "trials": 10,
+          "native_success_intervention_fail": [
+            "task04_plus"
+          ],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": -1
+        },
+        "reverse_future_time": {
+          "successes": 6,
+          "trials": 10,
+          "native_success_intervention_fail": [
+            "task04_plus"
+          ],
+          "native_fail_intervention_success": [
+            "task06_plus"
+          ],
+          "net_intervention_minus_native": 0
+        }
+      },
+      "all": {
+        "native": {
+          "successes": 16,
+          "trials": 20,
+          "native_success_intervention_fail": [],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": 0
+        },
+        "repeat_predicted_current": {
+          "successes": 15,
+          "trials": 20,
+          "native_success_intervention_fail": [
+            "task04_plus"
+          ],
+          "native_fail_intervention_success": [],
+          "net_intervention_minus_native": -1
+        },
+        "reverse_future_time": {
+          "successes": 16,
+          "trials": 20,
+          "native_success_intervention_fail": [
+            "task04_plus"
+          ],
+          "native_fail_intervention_success": [
+            "task06_plus"
+          ],
+          "net_intervention_minus_native": 0
+        }
+      }
+    }
+  },
+  "model_response_comparison": {
+    "repeat_predicted_current": {
+      "svam_net_success_change": 1,
+      "control_net_success_change": -1,
+      "difference_of_net_responses": 2,
+      "different_response_cases": [
+        "task04_plus",
+        "task06_plus"
+      ]
+    },
+    "reverse_future_time": {
+      "svam_net_success_change": 2,
+      "control_net_success_change": 0,
+      "difference_of_net_responses": 2,
+      "different_response_cases": [
+        "task04_plus",
+        "task09_plus"
+      ]
+    }
+  },
+  "paired_initial_state_and_inputs_all120": true,
+  "same_initial_state_across_models_all20": true,
+  "RNG_counter_cache_all_trials_verified": true,
+  "new_policy_training_updates": 0,
+  "single_seed_exploratory_old_development": true,
+  "formal_results_not_modified": true,
+  "paired_action_metrics": "first8 commands generated from identical initial observation/noise; full shared-prefix differences are descriptive and state-confounded after policies diverge",
+  "native_fusion_precision": {
+    "svam_cosmos": {
+      "FP32_add_changed_fraction": {
+        "mean": 0.9999878019094467,
+        "min": 0.9998897314071655,
+        "max": 0.9999987483024597
+      },
+      "native_head_cast_changed_fraction": {
+        "mean": 0.5336350262165069,
+        "min": 0.4506935477256775,
+        "max": 0.6008070111274719
+      },
+      "FP32_changed_but_head_cast_identical_fraction": {
+        "mean": 0.46635277271270753,
+        "min": 0.3991904556751251,
+        "max": 0.5492970943450928
+      },
+      "true_residual_RMS": {
+        "mean": 0.04229530217126012,
+        "min": 0.030416840687394142,
+        "max": 0.05391634628176689
+      },
+      "effective_head_cast_delta_RMS": {
+        "mean": 0.041646524146199224,
+        "min": 0.030201764777302742,
+        "max": 0.053280606865882874
+      },
+      "raw_feature_RMS": {
+        "mean": 126.3738006591797,
+        "min": 113.2423095703125,
+        "max": 132.68995666503906
+      },
+      "fusion_output_weight_Frobenius": {
+        "mean": 0.3444401025772095,
+        "min": 0.3444401025772095,
+        "max": 0.3444401025772095
+      }
+    },
+    "svam_structure_control": {
+      "FP32_add_changed_fraction": {
+        "mean": 0.9999928772449493,
+        "min": 0.9999657273292542,
+        "max": 0.9999993443489075
+      },
+      "native_head_cast_changed_fraction": {
+        "mean": 0.5439323171973228,
+        "min": 0.4582924246788025,
+        "max": 0.6030852794647217
+      },
+      "FP32_changed_but_head_cast_identical_fraction": {
+        "mean": 0.4560605615377426,
+        "min": 0.39690476655960083,
+        "max": 0.5416988134384155
+      },
+      "true_residual_RMS": {
+        "mean": 0.043678810261189936,
+        "min": 0.03238815441727638,
+        "max": 0.05453871563076973
+      },
+      "effective_head_cast_delta_RMS": {
+        "mean": 0.043145522102713586,
+        "min": 0.031551480293273926,
+        "max": 0.053776755928993225
+      },
+      "raw_feature_RMS": {
+        "mean": 126.3738006591797,
+        "min": 113.2423095703125,
+        "max": 132.68995666503906
+      },
+      "fusion_output_weight_Frobenius": {
+        "mean": 0.34330254793167114,
+        "min": 0.34330254793167114,
+        "max": 0.34330254793167114
+      }
+    }
+  },
+  "new_model_selection_from_v3_final": false,
+  "not_human_annotations": true,
+  "simultaneous_time_reversal_identifiability_limit": "evidence/fusion_permutation_CPU.json; context-row permutation before RMS matching; no clean temporal-order-only interpretation"
+}

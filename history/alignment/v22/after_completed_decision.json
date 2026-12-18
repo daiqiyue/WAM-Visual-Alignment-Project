@@ -1,0 +1,18 @@
+{
+  "checked_UTC": "2026-11-10T11:31:23.246185+00:00",
+  "training_plan_sha256": "743d68da7af39e8b198032032a382892bca1b91b6b8005652498845ab660f4fa",
+  "strict_new_control_trials": 40,
+  "reused_matched_trials": 80,
+  "AI_reviewed_paired_sheets": 40,
+  "decision": "Do not extend steps or seeds of v22 global action-gradient weighted Memory",
+  "do_not_expand_current_weighted_Memory": true,
+  "replication_priority": false,
+  "evidence": "vs uniform: clean equal10/10, OOD20/30 versus23/30, zero gains, three losses001/002/018; both frozen priority checks fail",
+  "next_single_factor": "v23 separate per-latent-time weight normalization, leaving nominal current/future mass50/50; preserve everything else",
+  "rationale": "Actual final500 future nominal token-weight mass21.67%, versus50% uniform. Test whether global normalization is harmful; this is not established cause of regression.",
+  "next_requires": "Frozen source/formula and CPU tests; real GPU global16 exact v22 regression + fresh C0 timebalanced16; actual restore/native/RNG admission before independent fixed5000 and exposed40 development comparison",
+  "no_changes_to_teacher_action_head_LR_lambda_data_or_inference": true,
+  "no_success_dependent_case_or_checkpoint_selection": true,
+  "formal_or_reserved_used": false,
+  "goal_achieved": false
+}

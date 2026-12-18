@@ -1,0 +1,6840 @@
+{
+  "status": "completed_matched_grasp_map_qualification",
+  "utc": "2026-11-20T16:13:30.171741+00:00",
+  "device": {
+    "JobId": "7196720",
+    "JobName": "v143-grasp-map-qualification",
+    "MCS_label": "N/A",
+    "Priority": "583339",
+    "Nice": "0",
+    "QOS": "coe-ice",
+    "JobState": "RUNNING",
+    "Reason": "None",
+    "Dependency": "(null)",
+    "Requeue": "0",
+    "Restarts": "0",
+    "BatchFlag": "1",
+    "Reboot": "0",
+    "ExitCode": "0:0",
+    "RunTime": "00:03:27",
+    "TimeLimit": "00:45:00",
+    "TimeMin": "N/A",
+    "SubmitTime": "2026-11-20T10:57:09",
+    "EligibleTime": "2026-11-20T10:57:30",
+    "AccrueTime": "Unknown",
+    "StartTime": "2026-11-20T10:57:55",
+    "EndTime": "2026-11-20T11:42:56",
+    "Deadline": "N/A",
+    "PreemptEligibleTime": "2026-11-20T11:27:55",
+    "PreemptTime": "None",
+    "SuspendTime": "None",
+    "SecsPreSuspend": "0",
+    "LastSchedEval": "2026-11-20T10:57:55",
+    "Scheduler": "Backfill",
+    "NumNodes": "1",
+    "NumCPUs": "8",
+    "NumTasks": "1",
+    "CPUs/Task": "8",
+    "ReqB:S:C:T": "0:0:*:*",
+    "ReqTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+    "AllocTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+    "Socks/Node": "*",
+    "NtasksPerN:B:S:C": "0:0:*:*",
+    "CoreSpec": "*",
+    "MinCPUsNode": "8",
+    "MinMemoryNode": "96G",
+    "MinTmpDiskNode": "0",
+    "Features": "platinum8462y+",
+    "DelayBoot": "00:00:00",
+    "OverSubscribe": "NO",
+    "Exclusive": "NO",
+    "Contiguous": "0",
+    "Licenses": "(null)",
+    "LicensesAlloc": "(null)",
+    "SubmitLine": "sbatch",
+    "--dependency": "afterok:7196712",
+    "--kill-on-invalid-dep": "yes",
+    "KillOnInvalidDependent": "Yes",
+    "TresPerNode": "gres/gpu:h100:1",
+    "TresPerTask": "cpu=8"
+  },
+  "identity_sha256": "4e57298d26f16042b1a763ba129dea08229f013f54cdd8741e4678072f4ffa0f",
+  "allocated_aux_weight": 0.02217582843259342,
+  "calibration": [
+    {
+      "action": 0.00025511786225251853,
+      "grasp": 0.0006483521428890526,
+      "window": {
+        "episode_index": 284,
+        "task_index": 7,
+        "frame": 181,
+        "split": "train"
+      }
+    },
+    {
+      "action": 5.5431301007047296e-05,
+      "grasp": 0.0006229564314708114,
+      "window": {
+        "episode_index": 232,
+        "task_index": 7,
+        "frame": 62,
+        "split": "train"
+      }
+    },
+    {
+      "action": 9.311752364737913e-05,
+      "grasp": 0.0006078769220039248,
+      "window": {
+        "episode_index": 53,
+        "task_index": 7,
+        "frame": 49,
+        "split": "train"
+      }
+    },
+    {
+      "action": 6.828658661106601e-05,
+      "grasp": 0.0006829178309999406,
+      "window": {
+        "episode_index": 273,
+        "task_index": 7,
+        "frame": 234,
+        "split": "train"
+      }
+    },
+    {
+      "action": 0.0035919994115829468,
+      "grasp": 0.0006854976527392864,
+      "window": {
+        "episode_index": 116,
+        "task_index": 7,
+        "frame": 191,
+        "split": "train"
+      }
+    },
+    {
+      "action": 9.42033002502285e-05,
+      "grasp": 0.0006611088174395263,
+      "window": {
+        "episode_index": 122,
+        "task_index": 7,
+        "frame": 192,
+        "split": "train"
+      }
+    },
+    {
+      "action": 0.0008918805397115648,
+      "grasp": 0.0006068758084438741,
+      "window": {
+        "episode_index": 378,
+        "task_index": 7,
+        "frame": 45,
+        "split": "train"
+      }
+    },
+    {
+      "action": 2.1182926502660848e-05,
+      "grasp": 0.0006031988887116313,
+      "window": {
+        "episode_index": 360,
+        "task_index": 7,
+        "frame": 38,
+        "split": "train"
+      }
+    }
+  ],
+  "initial_head": "eae8ab4ab746e337c612c0d1af483f63760e738c88c5eb6a9b4e65be1f6748a4",
+  "initial": {
+    "actions": [
+      {
+        "key": "episode33:frame64",
+        "mae": 0.010746017020816604,
+        "first_four": 0.008970473737766346
+      },
+      {
+        "key": "episode33:frame193",
+        "mae": 0.01520076256322985,
+        "first_four": 0.012063841995162269
+      },
+      {
+        "key": "episode125:frame60",
+        "mae": 0.009830302481229106,
+        "first_four": 0.008218321483582258
+      },
+      {
+        "key": "episode125:frame180",
+        "mae": 0.009662758636598786,
+        "first_four": 0.006215598434209824
+      },
+      {
+        "key": "episode129:frame62",
+        "mae": 0.01352255962168177,
+        "first_four": 0.012187090702354908
+      },
+      {
+        "key": "episode129:frame186",
+        "mae": 0.013748133419236789,
+        "first_four": 0.009963385411538184
+      },
+      {
+        "key": "episode257:frame74",
+        "mae": 0.011117593312519602,
+        "first_four": 0.010912230713681007
+      },
+      {
+        "key": "episode257:frame222",
+        "mae": 0.00833132426487282,
+        "first_four": 0.009727465260463456
+      },
+      {
+        "key": "episode264:frame71",
+        "mae": 0.012305790131601194,
+        "first_four": 0.013308892686230442
+      },
+      {
+        "key": "episode264:frame213",
+        "mae": 0.010312694202487668,
+        "first_four": 0.012420328333973885
+      },
+      {
+        "key": "episode346:frame68",
+        "mae": 0.013667598347334812,
+        "first_four": 0.01108300891549637
+      },
+      {
+        "key": "episode346:frame205",
+        "mae": 0.009289357267941037,
+        "first_four": 0.005489752084637682
+      },
+      {
+        "key": "episode362:frame64",
+        "mae": 0.009232940268702805,
+        "first_four": 0.008747027022764087
+      },
+      {
+        "key": "episode362:frame194",
+        "mae": 0.009382841468323022,
+        "first_four": 0.008904822325954834
+      },
+      {
+        "key": "episode19:frame62",
+        "mae": 0.00907493419557189,
+        "first_four": 0.010434367305909594
+      },
+      {
+        "key": "episode19:frame186",
+        "mae": 0.007918105383093158,
+        "first_four": 0.009436422182867924
+      },
+      {
+        "key": "episode62:frame62",
+        "mae": 0.012087435968472468,
+        "first_four": 0.011497427166129151
+      },
+      {
+        "key": "episode62:frame187",
+        "mae": 0.011704262433340773,
+        "first_four": 0.012070113618392497
+      },
+      {
+        "key": "episode152:frame56",
+        "mae": 0.011647113712873155,
+        "first_four": 0.012491545557471303
+      },
+      {
+        "key": "episode152:frame168",
+        "mae": 0.010392814486597976,
+        "first_four": 0.009526857174932957
+      },
+      {
+        "key": "episode210:frame71",
+        "mae": 0.007810020256632318,
+        "first_four": 0.0083479518070817
+      },
+      {
+        "key": "episode210:frame213",
+        "mae": 0.012596114460999766,
+        "first_four": 0.014862938939283291
+      },
+      {
+        "key": "episode252:frame57",
+        "mae": 0.006696579749889982,
+        "first_four": 0.0058201902235547704
+      },
+      {
+        "key": "episode252:frame173",
+        "mae": 0.007132785996266951,
+        "first_four": 0.007175057699593405
+      },
+      {
+        "key": "episode355:frame59",
+        "mae": 0.007121630502903524,
+        "first_four": 0.00814255820781303
+      },
+      {
+        "key": "episode355:frame177",
+        "mae": 0.009118891301720092,
+        "first_four": 0.010198636562563479
+      },
+      {
+        "key": "episode369:frame51",
+        "mae": 0.009948769693437498,
+        "first_four": 0.011118943400409384
+      },
+      {
+        "key": "episode369:frame154",
+        "mae": 0.007209981781973814,
+        "first_four": 0.005653220054227859
+      },
+      {
+        "key": "episode84:frame61",
+        "mae": 0.01400961953913793,
+        "first_four": 0.012148700499286255
+      },
+      {
+        "key": "episode84:frame184",
+        "mae": 0.020976446418596122,
+        "first_four": 0.02666263674230625
+      },
+      {
+        "key": "episode140:frame77",
+        "mae": 0.014684172405395657,
+        "first_four": 0.010923273473357161
+      },
+      {
+        "key": "episode140:frame233",
+        "mae": 0.01964843412861228,
+        "first_four": 0.021609282509113353
+      },
+      {
+        "key": "episode142:frame74",
+        "mae": 0.013022933810134418,
+        "first_four": 0.013410980182622248
+      },
+      {
+        "key": "episode142:frame224",
+        "mae": 0.015034299343824387,
+        "first_four": 0.01467498205602169
+      },
+      {
+        "key": "episode226:frame61",
+        "mae": 0.014790591745016476,
+        "first_four": 0.01136417182472845
+      },
+      {
+        "key": "episode226:frame185",
+        "mae": 0.012398197713385647,
+        "first_four": 0.011681062421606233
+      },
+      {
+        "key": "episode339:frame93",
+        "mae": 0.018158279679482803,
+        "first_four": 0.01752825011499226
+      },
+      {
+        "key": "episode339:frame279",
+        "mae": 0.019436891462343436,
+        "first_four": 0.017373842575276893
+      },
+      {
+        "key": "episode342:frame103",
+        "mae": 0.010884136043993445,
+        "first_four": 0.009076503968875235
+      },
+      {
+        "key": "episode342:frame310",
+        "mae": 0.012595211155712605,
+        "first_four": 0.013480895509322485
+      },
+      {
+        "key": "episode48:frame69",
+        "mae": 0.01210308651207015,
+        "first_four": 0.013349979844254753
+      },
+      {
+        "key": "episode48:frame207",
+        "mae": 0.012183303440300127,
+        "first_four": 0.01003789622336626
+      },
+      {
+        "key": "episode72:frame67",
+        "mae": 0.01480847601002703,
+        "first_four": 0.012560830761988958
+      },
+      {
+        "key": "episode72:frame202",
+        "mae": 0.008224351637181826,
+        "first_four": 0.005945757720231389
+      },
+      {
+        "key": "episode87:frame65",
+        "mae": 0.008862772743062427,
+        "first_four": 0.010863979502270618
+      },
+      {
+        "key": "episode87:frame196",
+        "mae": 0.007388446402425568,
+        "first_four": 0.009226267769311866
+      },
+      {
+        "key": "episode93:frame58",
+        "mae": 0.011971255330233058,
+        "first_four": 0.012020311104909828
+      },
+      {
+        "key": "episode93:frame175",
+        "mae": 0.011797480168752372,
+        "first_four": 0.010514797642827034
+      },
+      {
+        "key": "episode184:frame59",
+        "mae": 0.011610293804551475,
+        "first_four": 0.013723845283190409
+      },
+      {
+        "key": "episode184:frame178",
+        "mae": 0.013694414529406155,
+        "first_four": 0.012152520474046469
+      },
+      {
+        "key": "episode203:frame60",
+        "mae": 0.014594518598945191,
+        "first_four": 0.014175550236056248
+      },
+      {
+        "key": "episode203:frame181",
+        "mae": 0.011459462228231132,
+        "first_four": 0.009802174754440784
+      },
+      {
+        "key": "episode345:frame73",
+        "mae": 0.015101974461382875,
+        "first_four": 0.009933133997643987
+      },
+      {
+        "key": "episode345:frame220",
+        "mae": 0.012266837138061723,
+        "first_four": 0.013873585344602665
+      },
+      {
+        "key": "episode351:frame66",
+        "mae": 0.008176923552431012,
+        "first_four": 0.010441364293607572
+      },
+      {
+        "key": "episode351:frame198",
+        "mae": 0.00858103639135758,
+        "first_four": 0.008740983592967192
+      },
+      {
+        "key": "episode41:frame58",
+        "mae": 0.010744310129666701,
+        "first_four": 0.011621620816489061
+      },
+      {
+        "key": "episode41:frame176",
+        "mae": 0.012985241735198846,
+        "first_four": 0.016763725279209513
+      },
+      {
+        "key": "episode74:frame65",
+        "mae": 0.016573754818333935,
+        "first_four": 0.016787584987469018
+      },
+      {
+        "key": "episode74:frame197",
+        "mae": 0.013461476502319178,
+        "first_four": 0.011667814726630846
+      },
+      {
+        "key": "episode98:frame71",
+        "mae": 0.009251426071083793,
+        "first_four": 0.009405724743070701
+      },
+      {
+        "key": "episode98:frame213",
+        "mae": 0.009979087607158968,
+        "first_four": 0.012440079939551651
+      },
+      {
+        "key": "episode196:frame67",
+        "mae": 0.012684353122798106,
+        "first_four": 0.013398255764817199
+      },
+      {
+        "key": "episode196:frame201",
+        "mae": 0.013024388308015963,
+        "first_four": 0.016065250616520643
+      },
+      {
+        "key": "episode222:frame60",
+        "mae": 0.009671157245369008,
+        "first_four": 0.010066788410767913
+      },
+      {
+        "key": "episode222:frame181",
+        "mae": 0.011321921580626318,
+        "first_four": 0.009038516417300949
+      },
+      {
+        "key": "episode223:frame56",
+        "mae": 0.01006131389294751,
+        "first_four": 0.010632546230529746
+      },
+      {
+        "key": "episode223:frame169",
+        "mae": 0.010218977152059475,
+        "first_four": 0.01014724870522817
+      },
+      {
+        "key": "episode266:frame59",
+        "mae": 0.014280299539677799,
+        "first_four": 0.009802221631010374
+      },
+      {
+        "key": "episode266:frame179",
+        "mae": 0.013612576391703138,
+        "first_four": 0.00890214954658101
+      },
+      {
+        "key": "episode297:frame58",
+        "mae": 0.012009805863878379,
+        "first_four": 0.010481525561772287
+      },
+      {
+        "key": "episode297:frame176",
+        "mae": 0.013496056907266999,
+        "first_four": 0.009759810462128371
+      },
+      {
+        "key": "episode92:frame69",
+        "mae": 0.011070723499869928,
+        "first_four": 0.010253775476788482
+      },
+      {
+        "key": "episode92:frame209",
+        "mae": 0.013311066354314486,
+        "first_four": 0.012823049910366535
+      },
+      {
+        "key": "episode132:frame77",
+        "mae": 0.0066843619182084995,
+        "first_four": 0.007690277261038621
+      },
+      {
+        "key": "episode132:frame233",
+        "mae": 0.008465619777174046,
+        "first_four": 0.005689499744524558
+      },
+      {
+        "key": "episode234:frame63",
+        "mae": 0.010032393271103501,
+        "first_four": 0.006578123817841212
+      },
+      {
+        "key": "episode234:frame190",
+        "mae": 0.030076879309490323,
+        "first_four": 0.029122610421230394
+      },
+      {
+        "key": "episode340:frame70",
+        "mae": 0.005506354713967691,
+        "first_four": 0.0069105097791180015
+      },
+      {
+        "key": "episode340:frame210",
+        "mae": 0.012036868409874538,
+        "first_four": 0.009511034237220883
+      },
+      {
+        "key": "episode350:frame69",
+        "mae": 0.010105252661257206,
+        "first_four": 0.011864551420633992
+      },
+      {
+        "key": "episode350:frame207",
+        "mae": 0.015543894531826178,
+        "first_four": 0.014367738583435615
+      },
+      {
+        "key": "episode363:frame68",
+        "mae": 0.008650652094123265,
+        "first_four": 0.0073637257640560465
+      },
+      {
+        "key": "episode363:frame205",
+        "mae": 0.013818032520551546,
+        "first_four": 0.009705911060639968
+      },
+      {
+        "key": "episode10:frame95",
+        "mae": 0.008235483391520878,
+        "first_four": 0.009267370701612284
+      },
+      {
+        "key": "episode10:frame286",
+        "mae": 0.010039056379658481,
+        "first_four": 0.009516687132418156
+      },
+      {
+        "key": "episode54:frame100",
+        "mae": 0.010280448303092271,
+        "first_four": 0.010087978793308139
+      },
+      {
+        "key": "episode54:frame300",
+        "mae": 0.01328074982545028,
+        "first_four": 0.01730068284086883
+      },
+      {
+        "key": "episode115:frame93",
+        "mae": 0.011236525358981453,
+        "first_four": 0.010292210538561145
+      },
+      {
+        "key": "episode115:frame279",
+        "mae": 0.010132504549498359,
+        "first_four": 0.01013525885840257
+      },
+      {
+        "key": "episode314:frame95",
+        "mae": 0.01159420527498393,
+        "first_four": 0.011930451961234212
+      },
+      {
+        "key": "episode314:frame286",
+        "mae": 0.01654312959484135,
+        "first_four": 0.01294455168923984
+      },
+      {
+        "key": "episode376:frame114",
+        "mae": 0.01195226270404722,
+        "first_four": 0.009659199339997334
+      },
+      {
+        "key": "episode376:frame342",
+        "mae": 0.016539681984189276,
+        "first_four": 0.01585834170691669
+      },
+      {
+        "key": "episode17:frame62",
+        "mae": 0.01838263578247279,
+        "first_four": 0.014872336527332664
+      },
+      {
+        "key": "episode17:frame186",
+        "mae": 0.017094792739953846,
+        "first_four": 0.017634728147337835
+      },
+      {
+        "key": "episode42:frame60",
+        "mae": 0.012259575286104033,
+        "first_four": 0.011701289137514928
+      },
+      {
+        "key": "episode42:frame182",
+        "mae": 0.012341250088259889,
+        "first_four": 0.011041423082739735
+      },
+      {
+        "key": "episode128:frame63",
+        "mae": 0.014875377499265596,
+        "first_four": 0.01633830162851761
+      },
+      {
+        "key": "episode128:frame189",
+        "mae": 0.013938142685219646,
+        "first_four": 0.010520447821666798
+      },
+      {
+        "key": "episode201:frame60",
+        "mae": 0.01762756813938419,
+        "first_four": 0.02436038638309886
+      },
+      {
+        "key": "episode201:frame181",
+        "mae": 0.010890285047935322,
+        "first_four": 0.010232789364332954
+      },
+      {
+        "key": "episode215:frame61",
+        "mae": 0.014805590125130644,
+        "first_four": 0.014553182821449203
+      },
+      {
+        "key": "episode215:frame184",
+        "mae": 0.009524201935467621,
+        "first_four": 0.010225848838066062
+      },
+      {
+        "key": "episode305:frame60",
+        "mae": 0.010486174452429017,
+        "first_four": 0.009777181704218188
+      },
+      {
+        "key": "episode305:frame181",
+        "mae": 0.010808787017595023,
+        "first_four": 0.013979906720730165
+      },
+      {
+        "key": "episode320:frame60",
+        "mae": 0.012734032400961345,
+        "first_four": 0.010182425088714808
+      },
+      {
+        "key": "episode320:frame182",
+        "mae": 0.014800828803951541,
+        "first_four": 0.012610571924597025
+      },
+      {
+        "key": "episode328:frame67",
+        "mae": 0.01371220248741641,
+        "first_four": 0.014621233892588256
+      },
+      {
+        "key": "episode328:frame202",
+        "mae": 0.011118820485232087,
+        "first_four": 0.014050957281142473
+      },
+      {
+        "key": "episode347:frame70",
+        "mae": 0.010645338843460195,
+        "first_four": 0.0102284887592153
+      },
+      {
+        "key": "episode347:frame210",
+        "mae": 0.01630934761487879,
+        "first_four": 0.016327454475685954
+      },
+      {
+        "key": "episode14:frame64",
+        "mae": 0.012514165476507818,
+        "first_four": 0.013355831431302553
+      },
+      {
+        "key": "episode14:frame192",
+        "mae": 0.01751309462027469,
+        "first_four": 0.01940137582520644
+      },
+      {
+        "key": "episode177:frame60",
+        "mae": 0.01637042814400047,
+        "first_four": 0.019216392499705155
+      },
+      {
+        "key": "episode177:frame182",
+        "mae": 0.014154828153550625,
+        "first_four": 0.01583385281264782
+      },
+      {
+        "key": "episode189:frame62",
+        "mae": 0.011321528969953457,
+        "first_four": 0.012986723178376755
+      },
+      {
+        "key": "episode189:frame188",
+        "mae": 0.013500812567751078,
+        "first_four": 0.012239905559302619
+      },
+      {
+        "key": "episode192:frame57",
+        "mae": 0.01290744855456675,
+        "first_four": 0.012072110587420562
+      },
+      {
+        "key": "episode192:frame171",
+        "mae": 0.010489354686190685,
+        "first_four": 0.008386854703227678
+      },
+      {
+        "key": "episode274:frame57",
+        "mae": 0.0109904288983671,
+        "first_four": 0.011025575853030508
+      },
+      {
+        "key": "episode274:frame171",
+        "mae": 0.012316607258981094,
+        "first_four": 0.014030267969549945
+      },
+      {
+        "key": "episode304:frame76",
+        "mae": 0.011057729003368877,
+        "first_four": 0.012987873410262788
+      },
+      {
+        "key": "episode304:frame228",
+        "mae": 0.013521717221010476,
+        "first_four": 0.010107815265655518
+      },
+      {
+        "key": "episode371:frame62",
+        "mae": 0.008111977678102752,
+        "first_four": 0.011135155179848274
+      },
+      {
+        "key": "episode371:frame187",
+        "mae": 0.01325517671648413,
+        "first_four": 0.014027294547607502
+      },
+      {
+        "key": "episode27:frame58",
+        "mae": 0.00842088363909473,
+        "first_four": 0.00889955561918517
+      },
+      {
+        "key": "episode27:frame174",
+        "mae": 0.010103428076642254,
+        "first_four": 0.010206623778988918
+      },
+      {
+        "key": "episode55:frame44",
+        "mae": 0.012737201036846576,
+        "first_four": 0.013442399038467556
+      },
+      {
+        "key": "episode55:frame132",
+        "mae": 0.009578171807030836,
+        "first_four": 0.012586522847414017
+      },
+      {
+        "key": "episode64:frame47",
+        "mae": 0.008681980825106924,
+        "first_four": 0.009894836558184275
+      },
+      {
+        "key": "episode64:frame141",
+        "mae": 0.013376490935722055,
+        "first_four": 0.011986197515701255
+      },
+      {
+        "key": "episode141:frame43",
+        "mae": 0.009156611078651622,
+        "first_four": 0.0108564604112568
+      },
+      {
+        "key": "episode141:frame129",
+        "mae": 0.014520705832789341,
+        "first_four": 0.013260554522275925
+      },
+      {
+        "key": "episode154:frame60",
+        "mae": 0.006737453678700452,
+        "first_four": 0.007627551851328462
+      },
+      {
+        "key": "episode154:frame182",
+        "mae": 0.010699175579550987,
+        "first_four": 0.010479829545753697
+      },
+      {
+        "key": "episode290:frame37",
+        "mae": 0.011061690864153206,
+        "first_four": 0.011438951982806126
+      },
+      {
+        "key": "episode290:frame111",
+        "mae": 0.011245181231060997,
+        "first_four": 0.014090580400079489
+      },
+      {
+        "key": "episode348:frame51",
+        "mae": 0.010726399991350869,
+        "first_four": 0.008462677088876566
+      },
+      {
+        "key": "episode348:frame155",
+        "mae": 0.012829635835563144,
+        "first_four": 0.012231890577822924
+      },
+      {
+        "key": "episode374:frame43",
+        "mae": 0.013635408715344965,
+        "first_four": 0.01350484462454915
+      },
+      {
+        "key": "episode374:frame129",
+        "mae": 0.009837526051948467,
+        "first_four": 0.007456532679498196
+      }
+    ],
+    "labels": [
+      {
+        "key": "episode33:frame30",
+        "kl": 3.026824712753296,
+        "error_tokens": 4.74790096282959
+      },
+      {
+        "key": "episode33:frame176",
+        "kl": 3.024355411529541,
+        "error_tokens": 5.203898906707764
+      },
+      {
+        "key": "episode125:frame36",
+        "kl": 3.079859972000122,
+        "error_tokens": 4.657225131988525
+      },
+      {
+        "key": "episode125:frame178",
+        "kl": 3.042459726333618,
+        "error_tokens": 4.776872634887695
+      },
+      {
+        "key": "episode129:frame32",
+        "kl": 3.010838270187378,
+        "error_tokens": 4.992558479309082
+      },
+      {
+        "key": "episode129:frame181",
+        "kl": 3.030066967010498,
+        "error_tokens": 4.8859663009643555
+      },
+      {
+        "key": "episode257:frame69",
+        "kl": 3.269868850708008,
+        "error_tokens": 6.072506427764893
+      },
+      {
+        "key": "episode257:frame220",
+        "kl": 3.0913259983062744,
+        "error_tokens": 5.610179901123047
+      },
+      {
+        "key": "episode264:frame32",
+        "kl": 3.1180617809295654,
+        "error_tokens": 5.637881755828857
+      },
+      {
+        "key": "episode264:frame194",
+        "kl": 3.1714375019073486,
+        "error_tokens": 5.964715957641602
+      },
+      {
+        "key": "episode346:frame32",
+        "kl": 3.0386974811553955,
+        "error_tokens": 4.576364517211914
+      },
+      {
+        "key": "episode346:frame172",
+        "kl": 3.016176462173462,
+        "error_tokens": 3.8770251274108887
+      },
+      {
+        "key": "episode362:frame36",
+        "kl": 3.4992470741271973,
+        "error_tokens": 6.62263822555542
+      },
+      {
+        "key": "episode362:frame181",
+        "kl": 3.5004472732543945,
+        "error_tokens": 6.592869758605957
+      },
+      {
+        "key": "episode19:frame38",
+        "kl": 3.108889102935791,
+        "error_tokens": 5.6471967697143555
+      },
+      {
+        "key": "episode19:frame193",
+        "kl": 3.0002694129943848,
+        "error_tokens": 4.79339599609375
+      },
+      {
+        "key": "episode62:frame41",
+        "kl": 3.0367956161499023,
+        "error_tokens": 4.871702194213867
+      },
+      {
+        "key": "episode62:frame177",
+        "kl": 3.0307326316833496,
+        "error_tokens": 4.978961944580078
+      },
+      {
+        "key": "episode152:frame37",
+        "kl": 3.2685322761535645,
+        "error_tokens": 6.087244033813477
+      },
+      {
+        "key": "episode152:frame175",
+        "kl": 3.044447898864746,
+        "error_tokens": 5.545598983764648
+      },
+      {
+        "key": "episode210:frame27",
+        "kl": 3.040771722793579,
+        "error_tokens": 5.210058212280273
+      },
+      {
+        "key": "episode210:frame165",
+        "kl": 3.192746877670288,
+        "error_tokens": 5.872443675994873
+      },
+      {
+        "key": "episode210:frame239",
+        "kl": 2.9929966926574707,
+        "error_tokens": 4.646040439605713
+      },
+      {
+        "key": "episode252:frame45",
+        "kl": 3.0006611347198486,
+        "error_tokens": 4.581930637359619
+      },
+      {
+        "key": "episode252:frame179",
+        "kl": 3.2767202854156494,
+        "error_tokens": 6.204984664916992
+      },
+      {
+        "key": "episode355:frame45",
+        "kl": 3.037141799926758,
+        "error_tokens": 4.697063446044922
+      },
+      {
+        "key": "episode355:frame183",
+        "kl": 3.076009750366211,
+        "error_tokens": 5.306236743927002
+      },
+      {
+        "key": "episode369:frame29",
+        "kl": 3.0912837982177734,
+        "error_tokens": 5.568624496459961
+      },
+      {
+        "key": "episode369:frame151",
+        "kl": 3.007450819015503,
+        "error_tokens": 5.1729736328125
+      },
+      {
+        "key": "episode84:frame80",
+        "kl": 2.9952633380889893,
+        "error_tokens": 4.431163787841797
+      },
+      {
+        "key": "episode140:frame80",
+        "kl": 3.0663490295410156,
+        "error_tokens": 3.3931260108947754
+      },
+      {
+        "key": "episode142:frame86",
+        "kl": 3.040409564971924,
+        "error_tokens": 3.123762369155884
+      },
+      {
+        "key": "episode226:frame73",
+        "kl": 3.0378267765045166,
+        "error_tokens": 3.705411911010742
+      },
+      {
+        "key": "episode339:frame78",
+        "kl": 3.0152740478515625,
+        "error_tokens": 3.078596353530884
+      },
+      {
+        "key": "episode342:frame88",
+        "kl": 3.074326992034912,
+        "error_tokens": 3.070042133331299
+      },
+      {
+        "key": "episode342:frame156",
+        "kl": 3.045470714569092,
+        "error_tokens": 3.0981032848358154
+      },
+      {
+        "key": "episode48:frame49",
+        "kl": 3.0384042263031006,
+        "error_tokens": 4.152609825134277
+      },
+      {
+        "key": "episode48:frame208",
+        "kl": 2.998429298400879,
+        "error_tokens": 4.0250043869018555
+      },
+      {
+        "key": "episode72:frame48",
+        "kl": 3.0423500537872314,
+        "error_tokens": 3.3104734420776367
+      },
+      {
+        "key": "episode72:frame186",
+        "kl": 2.9945385456085205,
+        "error_tokens": 5.019182205200195
+      },
+      {
+        "key": "episode87:frame38",
+        "kl": 2.9970061779022217,
+        "error_tokens": 4.476663112640381
+      },
+      {
+        "key": "episode87:frame187",
+        "kl": 3.0614047050476074,
+        "error_tokens": 2.8150386810302734
+      },
+      {
+        "key": "episode93:frame41",
+        "kl": 3.0663769245147705,
+        "error_tokens": 4.989337921142578
+      },
+      {
+        "key": "episode93:frame163",
+        "kl": 3.0359461307525635,
+        "error_tokens": 4.4491071701049805
+      },
+      {
+        "key": "episode184:frame38",
+        "kl": 3.050945997238159,
+        "error_tokens": 4.581844806671143
+      },
+      {
+        "key": "episode184:frame160",
+        "kl": 3.01867938041687,
+        "error_tokens": 4.828993797302246
+      },
+      {
+        "key": "episode203:frame35",
+        "kl": 3.0206961631774902,
+        "error_tokens": 3.6257922649383545
+      },
+      {
+        "key": "episode203:frame169",
+        "kl": 3.0648577213287354,
+        "error_tokens": 3.411196708679199
+      },
+      {
+        "key": "episode345:frame55",
+        "kl": 3.027623414993286,
+        "error_tokens": 4.481418132781982
+      },
+      {
+        "key": "episode345:frame199",
+        "kl": 3.4975428581237793,
+        "error_tokens": 6.590939521789551
+      },
+      {
+        "key": "episode351:frame61",
+        "kl": 3.0417749881744385,
+        "error_tokens": 4.408207416534424
+      },
+      {
+        "key": "episode351:frame186",
+        "kl": 3.064450979232788,
+        "error_tokens": 4.424095630645752
+      },
+      {
+        "key": "episode41:frame30",
+        "kl": 2.991225242614746,
+        "error_tokens": 4.3944315910339355
+      },
+      {
+        "key": "episode41:frame155",
+        "kl": 2.9976518154144287,
+        "error_tokens": 3.576864719390869
+      },
+      {
+        "key": "episode74:frame49",
+        "kl": 3.014202833175659,
+        "error_tokens": 5.351733684539795
+      },
+      {
+        "key": "episode74:frame177",
+        "kl": 2.989333391189575,
+        "error_tokens": 4.76413106918335
+      },
+      {
+        "key": "episode98:frame77",
+        "kl": 2.973611354827881,
+        "error_tokens": 3.4612009525299072
+      },
+      {
+        "key": "episode98:frame199",
+        "kl": 3.008056640625,
+        "error_tokens": 3.9238193035125732
+      },
+      {
+        "key": "episode196:frame53",
+        "kl": 3.008531332015991,
+        "error_tokens": 5.111104965209961
+      },
+      {
+        "key": "episode196:frame187",
+        "kl": 3.0234553813934326,
+        "error_tokens": 4.705107688903809
+      },
+      {
+        "key": "episode222:frame37",
+        "kl": 2.983643054962158,
+        "error_tokens": 3.9341654777526855
+      },
+      {
+        "key": "episode222:frame169",
+        "kl": 2.988187313079834,
+        "error_tokens": 4.184453964233398
+      },
+      {
+        "key": "episode223:frame36",
+        "kl": 2.945084810256958,
+        "error_tokens": 3.563448429107666
+      },
+      {
+        "key": "episode223:frame147",
+        "kl": 3.148174524307251,
+        "error_tokens": 5.861217021942139
+      },
+      {
+        "key": "episode266:frame40",
+        "kl": 2.975890874862671,
+        "error_tokens": 3.8981549739837646
+      },
+      {
+        "key": "episode266:frame153",
+        "kl": 3.0000247955322266,
+        "error_tokens": 4.695499897003174
+      },
+      {
+        "key": "episode297:frame37",
+        "kl": 2.976135015487671,
+        "error_tokens": 4.578594207763672
+      },
+      {
+        "key": "episode297:frame149",
+        "kl": 3.003026008605957,
+        "error_tokens": 4.6449809074401855
+      },
+      {
+        "key": "episode92:frame49",
+        "kl": 3.0048537254333496,
+        "error_tokens": 5.1756272315979
+      },
+      {
+        "key": "episode92:frame191",
+        "kl": 3.007607936859131,
+        "error_tokens": 5.341931343078613
+      },
+      {
+        "key": "episode132:frame51",
+        "kl": 2.954475164413452,
+        "error_tokens": 4.398870468139648
+      },
+      {
+        "key": "episode132:frame231",
+        "kl": 2.966426134109497,
+        "error_tokens": 3.7476391792297363
+      },
+      {
+        "key": "episode234:frame40",
+        "kl": 3.0317142009735107,
+        "error_tokens": 4.882987976074219
+      },
+      {
+        "key": "episode234:frame176",
+        "kl": 3.0048346519470215,
+        "error_tokens": 4.082448482513428
+      },
+      {
+        "key": "episode340:frame34",
+        "kl": 3.0131497383117676,
+        "error_tokens": 4.842168807983398
+      },
+      {
+        "key": "episode340:frame213",
+        "kl": 3.032538652420044,
+        "error_tokens": 5.094909191131592
+      },
+      {
+        "key": "episode350:frame67",
+        "kl": 2.9942567348480225,
+        "error_tokens": 3.873502016067505
+      },
+      {
+        "key": "episode350:frame200",
+        "kl": 3.062180519104004,
+        "error_tokens": 3.983837366104126
+      },
+      {
+        "key": "episode363:frame44",
+        "kl": 2.9951813220977783,
+        "error_tokens": 5.325834274291992
+      },
+      {
+        "key": "episode363:frame194",
+        "kl": 3.0113470554351807,
+        "error_tokens": 4.679121017456055
+      },
+      {
+        "key": "episode10:frame84",
+        "kl": 2.9848544597625732,
+        "error_tokens": 3.6628880500793457
+      },
+      {
+        "key": "episode10:frame271",
+        "kl": 2.99652361869812,
+        "error_tokens": 4.247706890106201
+      },
+      {
+        "key": "episode54:frame100",
+        "kl": 2.9773964881896973,
+        "error_tokens": 3.2247350215911865
+      },
+      {
+        "key": "episode54:frame291",
+        "kl": 2.9843101501464844,
+        "error_tokens": 3.733975648880005
+      },
+      {
+        "key": "episode115:frame93",
+        "kl": 3.017807722091675,
+        "error_tokens": 2.7547709941864014
+      },
+      {
+        "key": "episode115:frame275",
+        "kl": 3.0228304862976074,
+        "error_tokens": 3.582993507385254
+      },
+      {
+        "key": "episode314:frame84",
+        "kl": 3.030776023864746,
+        "error_tokens": 4.257274150848389
+      },
+      {
+        "key": "episode314:frame268",
+        "kl": 2.988381862640381,
+        "error_tokens": 3.702934741973877
+      },
+      {
+        "key": "episode376:frame104",
+        "kl": 3.0173251628875732,
+        "error_tokens": 4.164950370788574
+      },
+      {
+        "key": "episode376:frame356",
+        "kl": 2.990654230117798,
+        "error_tokens": 3.9190516471862793
+      },
+      {
+        "key": "episode17:frame44",
+        "kl": 2.999048948287964,
+        "error_tokens": 4.5465216636657715
+      },
+      {
+        "key": "episode17:frame159",
+        "kl": 3.014152765274048,
+        "error_tokens": 5.099409103393555
+      },
+      {
+        "key": "episode42:frame44",
+        "kl": 2.99194073677063,
+        "error_tokens": 4.937470436096191
+      },
+      {
+        "key": "episode42:frame166",
+        "kl": 3.0063552856445312,
+        "error_tokens": 4.972142696380615
+      },
+      {
+        "key": "episode128:frame47",
+        "kl": 2.959423303604126,
+        "error_tokens": 4.7549729347229
+      },
+      {
+        "key": "episode128:frame179",
+        "kl": 3.0576305389404297,
+        "error_tokens": 5.285684585571289
+      },
+      {
+        "key": "episode201:frame45",
+        "kl": 3.033564567565918,
+        "error_tokens": 4.569053649902344
+      },
+      {
+        "key": "episode201:frame170",
+        "kl": 2.9680840969085693,
+        "error_tokens": 4.022885322570801
+      },
+      {
+        "key": "episode215:frame44",
+        "kl": 2.9328949451446533,
+        "error_tokens": 4.854118824005127
+      },
+      {
+        "key": "episode215:frame176",
+        "kl": 3.050837755203247,
+        "error_tokens": 5.306980609893799
+      },
+      {
+        "key": "episode305:frame36",
+        "kl": 2.9847354888916016,
+        "error_tokens": 3.601135492324829
+      },
+      {
+        "key": "episode305:frame158",
+        "kl": 2.9539003372192383,
+        "error_tokens": 4.788036823272705
+      },
+      {
+        "key": "episode320:frame36",
+        "kl": 3.0108001232147217,
+        "error_tokens": 3.9287619590759277
+      },
+      {
+        "key": "episode320:frame160",
+        "kl": 3.011692762374878,
+        "error_tokens": 5.439211845397949
+      },
+      {
+        "key": "episode328:frame53",
+        "kl": 2.986366033554077,
+        "error_tokens": 4.094699382781982
+      },
+      {
+        "key": "episode328:frame184",
+        "kl": 3.03214955329895,
+        "error_tokens": 5.395856857299805
+      },
+      {
+        "key": "episode347:frame33",
+        "kl": 2.990708827972412,
+        "error_tokens": 3.567559242248535
+      },
+      {
+        "key": "episode347:frame159",
+        "kl": 3.036181926727295,
+        "error_tokens": 3.21708607673645
+      },
+      {
+        "key": "episode347:frame199",
+        "kl": 3.2714731693267822,
+        "error_tokens": 6.180994033813477
+      },
+      {
+        "key": "episode14:frame78",
+        "kl": 3.013152837753296,
+        "error_tokens": 3.0843844413757324
+      },
+      {
+        "key": "episode177:frame63",
+        "kl": 2.9972751140594482,
+        "error_tokens": 4.322468280792236
+      },
+      {
+        "key": "episode189:frame71",
+        "kl": 3.013916254043579,
+        "error_tokens": 3.353628635406494
+      },
+      {
+        "key": "episode192:frame68",
+        "kl": 3.0734217166900635,
+        "error_tokens": 3.8060708045959473
+      },
+      {
+        "key": "episode274:frame70",
+        "kl": 2.9980013370513916,
+        "error_tokens": 3.3290891647338867
+      },
+      {
+        "key": "episode304:frame68",
+        "kl": 3.043461561203003,
+        "error_tokens": 3.2029056549072266
+      },
+      {
+        "key": "episode371:frame71",
+        "kl": 3.02213454246521,
+        "error_tokens": 3.62195086479187
+      },
+      {
+        "key": "episode27:frame49",
+        "kl": 2.9790549278259277,
+        "error_tokens": 3.4596850872039795
+      },
+      {
+        "key": "episode55:frame57",
+        "kl": 2.993929624557495,
+        "error_tokens": 4.388510704040527
+      },
+      {
+        "key": "episode64:frame63",
+        "kl": 3.0043439865112305,
+        "error_tokens": 3.717414379119873
+      },
+      {
+        "key": "episode141:frame37",
+        "kl": 3.04156756401062,
+        "error_tokens": 3.949680805206299
+      },
+      {
+        "key": "episode154:frame65",
+        "kl": 3.0361764430999756,
+        "error_tokens": 3.5346553325653076
+      },
+      {
+        "key": "episode290:frame41",
+        "kl": 3.0190484523773193,
+        "error_tokens": 4.292446136474609
+      },
+      {
+        "key": "episode348:frame61",
+        "kl": 3.0273079872131348,
+        "error_tokens": 4.800933837890625
+      },
+      {
+        "key": "episode374:frame68",
+        "kl": 2.9615488052368164,
+        "error_tokens": 4.887613296508789
+      }
+    ],
+    "mae": 0.01202474962805858,
+    "first_four": 0.011793186097000584,
+    "kl": 3.0407500651574906,
+    "target_error": 4.488195621198224
+  },
+  "results": {
+    "detached": {
+      "updates": [
+        {
+          "step": 5001,
+          "key": "episode247:frame207",
+          "action": 0.004644251428544521,
+          "auxiliary": null,
+          "video": 1.014267921447754,
+          "gradient": null
+        },
+        {
+          "step": 5002,
+          "key": "episode108:frame69",
+          "action": 0.0010882868664339185,
+          "auxiliary": null,
+          "video": 0.004414053168147802,
+          "gradient": null
+        },
+        {
+          "step": 5003,
+          "key": "episode34:frame377",
+          "action": 0.2656944990158081,
+          "auxiliary": null,
+          "video": 0.5865907669067383,
+          "gradient": null
+        },
+        {
+          "step": 5004,
+          "key": "episode235:frame44",
+          "action": 0.00046005085459910333,
+          "auxiliary": 3.0356192588806152,
+          "video": 0.006638756487518549,
+          "gradient": {
+            "raw_video_LoRA_norm": 0.0,
+            "only_current_wrist_has_direct_gradient": false
+          }
+        },
+        {
+          "step": 5005,
+          "key": "episode25:frame50",
+          "action": 0.00854617077857256,
+          "auxiliary": null,
+          "video": 0.012084633111953735,
+          "gradient": null
+        },
+        {
+          "step": 5006,
+          "key": "episode308:frame280",
+          "action": 0.0033272600267082453,
+          "auxiliary": null,
+          "video": 1.0085747241973877,
+          "gradient": null
+        },
+        {
+          "step": 5007,
+          "key": "episode73:frame172",
+          "action": 0.000801114656496793,
+          "auxiliary": null,
+          "video": 0.012532343156635761,
+          "gradient": null
+        },
+        {
+          "step": 5008,
+          "key": "episode85:frame30",
+          "action": 0.0006241890951059759,
+          "auxiliary": 2.988612413406372,
+          "video": 0.01953708752989769,
+          "gradient": null
+        },
+        {
+          "step": 5009,
+          "key": "episode90:frame214",
+          "action": 0.034571148455142975,
+          "auxiliary": null,
+          "video": 0.070009745657444,
+          "gradient": null
+        },
+        {
+          "step": 5010,
+          "key": "episode229:frame152",
+          "action": 0.0019249639008194208,
+          "auxiliary": null,
+          "video": 0.14641371369361877,
+          "gradient": null
+        },
+        {
+          "step": 5011,
+          "key": "episode323:frame14",
+          "action": 0.0016562994569540024,
+          "auxiliary": null,
+          "video": 0.0051171318627893925,
+          "gradient": null
+        },
+        {
+          "step": 5012,
+          "key": "episode170:frame38",
+          "action": 0.0007203863351605833,
+          "auxiliary": 3.014267683029175,
+          "video": 0.014610272832214832,
+          "gradient": null
+        },
+        {
+          "step": 5013,
+          "key": "episode365:frame47",
+          "action": 0.004129510372877121,
+          "auxiliary": null,
+          "video": 0.1332062929868698,
+          "gradient": null
+        },
+        {
+          "step": 5014,
+          "key": "episode253:frame7",
+          "action": 0.011872755363583565,
+          "auxiliary": null,
+          "video": 0.13303717970848083,
+          "gradient": null
+        },
+        {
+          "step": 5015,
+          "key": "episode275:frame129",
+          "action": 0.004361696075648069,
+          "auxiliary": null,
+          "video": 0.01502517145127058,
+          "gradient": null
+        },
+        {
+          "step": 5016,
+          "key": "episode302:frame198",
+          "action": 0.026347266510128975,
+          "auxiliary": 3.0652592182159424,
+          "video": 0.07303425669670105,
+          "gradient": null
+        },
+        {
+          "step": 5017,
+          "key": "episode51:frame328",
+          "action": 0.0012856734683737159,
+          "auxiliary": null,
+          "video": 0.040169939398765564,
+          "gradient": null
+        },
+        {
+          "step": 5018,
+          "key": "episode172:frame71",
+          "action": 0.0027904228772968054,
+          "auxiliary": null,
+          "video": 0.07240555435419083,
+          "gradient": null
+        },
+        {
+          "step": 5019,
+          "key": "episode262:frame34",
+          "action": 0.0014195385156199336,
+          "auxiliary": null,
+          "video": 0.12636485695838928,
+          "gradient": null
+        },
+        {
+          "step": 5020,
+          "key": "episode302:frame37",
+          "action": 0.003978629130870104,
+          "auxiliary": 2.9462082386016846,
+          "video": 0.8435512781143188,
+          "gradient": null
+        },
+        {
+          "step": 5021,
+          "key": "episode295:frame94",
+          "action": 0.0010066375834867358,
+          "auxiliary": null,
+          "video": 0.005115670617669821,
+          "gradient": null
+        },
+        {
+          "step": 5022,
+          "key": "episode5:frame219",
+          "action": 0.011297201737761497,
+          "auxiliary": null,
+          "video": 0.004632203374058008,
+          "gradient": null
+        },
+        {
+          "step": 5023,
+          "key": "episode269:frame171",
+          "action": 0.0013949719723314047,
+          "auxiliary": null,
+          "video": 0.009396667592227459,
+          "gradient": null
+        },
+        {
+          "step": 5024,
+          "key": "episode302:frame190",
+          "action": 0.0011435283813625574,
+          "auxiliary": 2.876723051071167,
+          "video": 0.29912158846855164,
+          "gradient": null
+        },
+        {
+          "step": 5025,
+          "key": "episode174:frame196",
+          "action": 0.005218818783760071,
+          "auxiliary": null,
+          "video": 0.00792799424380064,
+          "gradient": null
+        },
+        {
+          "step": 5026,
+          "key": "episode71:frame164",
+          "action": 0.0004971506423316896,
+          "auxiliary": null,
+          "video": 0.02256939560174942,
+          "gradient": null
+        },
+        {
+          "step": 5027,
+          "key": "episode214:frame25",
+          "action": 0.0011978772236034274,
+          "auxiliary": null,
+          "video": 0.054970379918813705,
+          "gradient": null
+        },
+        {
+          "step": 5028,
+          "key": "episode245:frame73",
+          "action": 0.0008030413882806897,
+          "auxiliary": 2.9365599155426025,
+          "video": 0.008624233305454254,
+          "gradient": null
+        },
+        {
+          "step": 5029,
+          "key": "episode144:frame147",
+          "action": 0.0006246207049116492,
+          "auxiliary": null,
+          "video": 0.282248854637146,
+          "gradient": null
+        },
+        {
+          "step": 5030,
+          "key": "episode159:frame93",
+          "action": 0.0010125614935532212,
+          "auxiliary": null,
+          "video": 0.023721611127257347,
+          "gradient": null
+        },
+        {
+          "step": 5031,
+          "key": "episode22:frame228",
+          "action": 0.0003691580204758793,
+          "auxiliary": null,
+          "video": 0.12823976576328278,
+          "gradient": null
+        },
+        {
+          "step": 5032,
+          "key": "episode145:frame74",
+          "action": 0.004005545284599066,
+          "auxiliary": 2.9837117195129395,
+          "video": 0.05811285972595215,
+          "gradient": null
+        },
+        {
+          "step": 5033,
+          "key": "episode99:frame272",
+          "action": 0.004845820367336273,
+          "auxiliary": null,
+          "video": 0.12641994655132294,
+          "gradient": null
+        },
+        {
+          "step": 5034,
+          "key": "episode277:frame191",
+          "action": 0.013193008489906788,
+          "auxiliary": null,
+          "video": 0.010541769675910473,
+          "gradient": null
+        },
+        {
+          "step": 5035,
+          "key": "episode124:frame59",
+          "action": 0.07383749634027481,
+          "auxiliary": null,
+          "video": 0.008119390346109867,
+          "gradient": null
+        },
+        {
+          "step": 5036,
+          "key": "episode312:frame63",
+          "action": 0.001280943164601922,
+          "auxiliary": 2.9292731285095215,
+          "video": 0.004851728677749634,
+          "gradient": null
+        },
+        {
+          "step": 5037,
+          "key": "episode143:frame243",
+          "action": 0.0012161164777353406,
+          "auxiliary": null,
+          "video": 0.004318821243941784,
+          "gradient": null
+        },
+        {
+          "step": 5038,
+          "key": "episode296:frame251",
+          "action": 0.0003631242725532502,
+          "auxiliary": null,
+          "video": null,
+          "gradient": null
+        },
+        {
+          "step": 5039,
+          "key": "episode89:frame211",
+          "action": 0.3118097484111786,
+          "auxiliary": null,
+          "video": 0.05792200565338135,
+          "gradient": null
+        },
+        {
+          "step": 5040,
+          "key": "episode45:frame44",
+          "action": 0.005169681739062071,
+          "auxiliary": 3.0151331424713135,
+          "video": 0.006591304205358028,
+          "gradient": null
+        },
+        {
+          "step": 5041,
+          "key": "episode107:frame48",
+          "action": 0.0026384778320789337,
+          "auxiliary": null,
+          "video": 0.004861590918153524,
+          "gradient": null
+        },
+        {
+          "step": 5042,
+          "key": "episode110:frame123",
+          "action": 0.001206525950692594,
+          "auxiliary": null,
+          "video": 0.0055634803138673306,
+          "gradient": null
+        },
+        {
+          "step": 5043,
+          "key": "episode139:frame77",
+          "action": 0.0005306494422256947,
+          "auxiliary": null,
+          "video": 0.0223217885941267,
+          "gradient": null
+        },
+        {
+          "step": 5044,
+          "key": "episode259:frame38",
+          "action": 0.0006215336034074426,
+          "auxiliary": 2.902808666229248,
+          "video": 0.009696122258901596,
+          "gradient": null
+        },
+        {
+          "step": 5045,
+          "key": "episode188:frame124",
+          "action": 0.004000381100922823,
+          "auxiliary": null,
+          "video": 0.007202061824500561,
+          "gradient": null
+        },
+        {
+          "step": 5046,
+          "key": "episode118:frame17",
+          "action": 0.0029897461645305157,
+          "auxiliary": null,
+          "video": 0.0038385067600756884,
+          "gradient": null
+        },
+        {
+          "step": 5047,
+          "key": "episode283:frame101",
+          "action": 0.0007387078367173672,
+          "auxiliary": null,
+          "video": 0.011493237689137459,
+          "gradient": null
+        },
+        {
+          "step": 5048,
+          "key": "episode243:frame216",
+          "action": 0.0015145324869081378,
+          "auxiliary": 3.0013773441314697,
+          "video": 0.012128160335123539,
+          "gradient": null
+        },
+        {
+          "step": 5049,
+          "key": "episode338:frame65",
+          "action": 0.007630472537130117,
+          "auxiliary": null,
+          "video": 0.01851782388985157,
+          "gradient": null
+        },
+        {
+          "step": 5050,
+          "key": "episode109:frame14",
+          "action": 0.00027457918622530997,
+          "auxiliary": null,
+          "video": 0.003827786771580577,
+          "gradient": null
+        },
+        {
+          "step": 5051,
+          "key": "episode315:frame83",
+          "action": 0.0026249191723763943,
+          "auxiliary": null,
+          "video": 0.003519067307934165,
+          "gradient": null
+        },
+        {
+          "step": 5052,
+          "key": "episode161:frame240",
+          "action": 0.0022020365577191114,
+          "auxiliary": 2.7689881324768066,
+          "video": 0.0944162979722023,
+          "gradient": null
+        },
+        {
+          "step": 5053,
+          "key": "episode324:frame192",
+          "action": 0.0012527154758572578,
+          "auxiliary": null,
+          "video": 0.04345403239130974,
+          "gradient": null
+        },
+        {
+          "step": 5054,
+          "key": "episode263:frame134",
+          "action": 0.0271401759237051,
+          "auxiliary": null,
+          "video": 0.04416373372077942,
+          "gradient": null
+        },
+        {
+          "step": 5055,
+          "key": "episode281:frame191",
+          "action": 0.004815376363694668,
+          "auxiliary": null,
+          "video": 0.007236425299197435,
+          "gradient": null
+        },
+        {
+          "step": 5056,
+          "key": "episode286:frame194",
+          "action": 0.000992757617495954,
+          "auxiliary": 2.7297675609588623,
+          "video": 0.05718136206269264,
+          "gradient": null
+        },
+        {
+          "step": 5057,
+          "key": "episode204:frame183",
+          "action": 0.012781204655766487,
+          "auxiliary": null,
+          "video": 0.02192947454750538,
+          "gradient": null
+        },
+        {
+          "step": 5058,
+          "key": "episode53:frame146",
+          "action": 0.0027924259193241596,
+          "auxiliary": null,
+          "video": 0.003695552935823798,
+          "gradient": null
+        },
+        {
+          "step": 5059,
+          "key": "episode198:frame84",
+          "action": 0.0005584774189628661,
+          "auxiliary": null,
+          "video": 0.01246840599924326,
+          "gradient": null
+        },
+        {
+          "step": 5060,
+          "key": "episode135:frame177",
+          "action": 0.002166102174669504,
+          "auxiliary": 2.7413101196289062,
+          "video": 0.014060460962355137,
+          "gradient": null
+        },
+        {
+          "step": 5061,
+          "key": "episode301:frame206",
+          "action": 0.0006575382431037724,
+          "auxiliary": null,
+          "video": 0.011243639513850212,
+          "gradient": null
+        },
+        {
+          "step": 5062,
+          "key": "episode216:frame9",
+          "action": 0.0005990027566440403,
+          "auxiliary": null,
+          "video": 0.005499150138348341,
+          "gradient": null
+        },
+        {
+          "step": 5063,
+          "key": "episode186:frame291",
+          "action": 0.08424226194620132,
+          "auxiliary": null,
+          "video": 0.1348341554403305,
+          "gradient": null
+        },
+        {
+          "step": 5064,
+          "key": "episode291:frame174",
+          "action": 0.028522539883852005,
+          "auxiliary": 2.857745885848999,
+          "video": 0.005740785505622625,
+          "gradient": null
+        },
+        {
+          "step": 5065,
+          "key": "episode171:frame69",
+          "action": 0.0015940360026434064,
+          "auxiliary": null,
+          "video": 0.7331576943397522,
+          "gradient": null
+        },
+        {
+          "step": 5066,
+          "key": "episode102:frame220",
+          "action": 0.0005375565961003304,
+          "auxiliary": null,
+          "video": 0.008021287620067596,
+          "gradient": null
+        },
+        {
+          "step": 5067,
+          "key": "episode70:frame328",
+          "action": 0.0015384190483018756,
+          "auxiliary": null,
+          "video": 0.2592567801475525,
+          "gradient": null
+        },
+        {
+          "step": 5068,
+          "key": "episode77:frame224",
+          "action": 0.0011814447352662683,
+          "auxiliary": 2.786815643310547,
+          "video": 0.004268910735845566,
+          "gradient": null
+        },
+        {
+          "step": 5069,
+          "key": "episode254:frame186",
+          "action": 0.009299732744693756,
+          "auxiliary": null,
+          "video": 0.0136349406093359,
+          "gradient": null
+        },
+        {
+          "step": 5070,
+          "key": "episode261:frame195",
+          "action": 0.0012085888301953673,
+          "auxiliary": null,
+          "video": null,
+          "gradient": null
+        },
+        {
+          "step": 5071,
+          "key": "episode309:frame82",
+          "action": 0.0299968384206295,
+          "auxiliary": null,
+          "video": 0.004124253988265991,
+          "gradient": null
+        },
+        {
+          "step": 5072,
+          "key": "episode101:frame187",
+          "action": 0.0006921332096680999,
+          "auxiliary": 2.8513331413269043,
+          "video": 0.057731594890356064,
+          "gradient": null
+        },
+        {
+          "step": 5073,
+          "key": "episode35:frame113",
+          "action": 0.00026222283486276865,
+          "auxiliary": null,
+          "video": 0.004030162934213877,
+          "gradient": null
+        },
+        {
+          "step": 5074,
+          "key": "episode185:frame70",
+          "action": 0.0013974772300571203,
+          "auxiliary": null,
+          "video": 0.009104613214731216,
+          "gradient": null
+        },
+        {
+          "step": 5075,
+          "key": "episode30:frame138",
+          "action": 0.0018976700957864523,
+          "auxiliary": null,
+          "video": 0.012541187927126884,
+          "gradient": null
+        },
+        {
+          "step": 5076,
+          "key": "episode187:frame90",
+          "action": 0.004364056047052145,
+          "auxiliary": 2.826160430908203,
+          "video": 0.0042074560187757015,
+          "gradient": null
+        },
+        {
+          "step": 5077,
+          "key": "episode341:frame63",
+          "action": 0.0009050723747350276,
+          "auxiliary": null,
+          "video": 0.0034029558300971985,
+          "gradient": null
+        },
+        {
+          "step": 5078,
+          "key": "episode370:frame39",
+          "action": 0.0008284171344712377,
+          "auxiliary": null,
+          "video": 0.021368181332945824,
+          "gradient": null
+        },
+        {
+          "step": 5079,
+          "key": "episode377:frame71",
+          "action": 0.00047676684334874153,
+          "auxiliary": null,
+          "video": 0.005154531914740801,
+          "gradient": null
+        },
+        {
+          "step": 5080,
+          "key": "episode106:frame304",
+          "action": 0.0029978633392602205,
+          "auxiliary": 2.9541876316070557,
+          "video": 0.054214730858802795,
+          "gradient": null
+        },
+        {
+          "step": 5081,
+          "key": "episode249:frame140",
+          "action": 0.0011716651497408748,
+          "auxiliary": null,
+          "video": 0.07426600903272629,
+          "gradient": null
+        },
+        {
+          "step": 5082,
+          "key": "episode271:frame201",
+          "action": 0.002436575246974826,
+          "auxiliary": null,
+          "video": 0.1099584698677063,
+          "gradient": null
+        },
+        {
+          "step": 5083,
+          "key": "episode164:frame120",
+          "action": 0.004407043568789959,
+          "auxiliary": null,
+          "video": 0.01180501002818346,
+          "gradient": null
+        },
+        {
+          "step": 5084,
+          "key": "episode270:frame99",
+          "action": 0.0003895860572811216,
+          "auxiliary": 2.5854992866516113,
+          "video": 0.010220100171864033,
+          "gradient": null
+        },
+        {
+          "step": 5085,
+          "key": "episode318:frame223",
+          "action": 0.0010837328154593706,
+          "auxiliary": null,
+          "video": 0.016096848994493484,
+          "gradient": null
+        },
+        {
+          "step": 5086,
+          "key": "episode199:frame124",
+          "action": 0.08581669628620148,
+          "auxiliary": null,
+          "video": 0.005548060871660709,
+          "gradient": null
+        },
+        {
+          "step": 5087,
+          "key": "episode187:frame225",
+          "action": 0.0004414991126395762,
+          "auxiliary": null,
+          "video": 0.17767570912837982,
+          "gradient": null
+        },
+        {
+          "step": 5088,
+          "key": "episode335:frame220",
+          "action": 0.0007244481821544468,
+          "auxiliary": 2.6549956798553467,
+          "video": 0.004680613521486521,
+          "gradient": null
+        },
+        {
+          "step": 5089,
+          "key": "episode300:frame107",
+          "action": 0.0007134937332011759,
+          "auxiliary": null,
+          "video": 0.020110195502638817,
+          "gradient": null
+        },
+        {
+          "step": 5090,
+          "key": "episode136:frame101",
+          "action": 0.0005190251977182925,
+          "auxiliary": null,
+          "video": 0.32224276661872864,
+          "gradient": null
+        },
+        {
+          "step": 5091,
+          "key": "episode105:frame179",
+          "action": 0.005443987902253866,
+          "auxiliary": null,
+          "video": 0.007409784011542797,
+          "gradient": null
+        },
+        {
+          "step": 5092,
+          "key": "episode65:frame174",
+          "action": 0.03293466940522194,
+          "auxiliary": 2.730607509613037,
+          "video": 0.007362815085798502,
+          "gradient": null
+        },
+        {
+          "step": 5093,
+          "key": "episode217:frame230",
+          "action": 0.001377347856760025,
+          "auxiliary": null,
+          "video": 0.015306822955608368,
+          "gradient": null
+        },
+        {
+          "step": 5094,
+          "key": "episode95:frame221",
+          "action": 0.0015105123165994883,
+          "auxiliary": null,
+          "video": 0.015647469088435173,
+          "gradient": null
+        },
+        {
+          "step": 5095,
+          "key": "episode161:frame45",
+          "action": 0.0026073909830302,
+          "auxiliary": null,
+          "video": 0.034936144948005676,
+          "gradient": null
+        },
+        {
+          "step": 5096,
+          "key": "episode329:frame40",
+          "action": 0.022141460329294205,
+          "auxiliary": 2.665187358856201,
+          "video": 0.05269298702478409,
+          "gradient": null
+        },
+        {
+          "step": 5097,
+          "key": "episode23:frame405",
+          "action": 0.0027128576766699553,
+          "auxiliary": null,
+          "video": 0.01666410267353058,
+          "gradient": null
+        },
+        {
+          "step": 5098,
+          "key": "episode131:frame179",
+          "action": 0.0032593465875834227,
+          "auxiliary": null,
+          "video": 0.029351238161325455,
+          "gradient": null
+        },
+        {
+          "step": 5099,
+          "key": "episode151:frame176",
+          "action": 0.003923655953258276,
+          "auxiliary": null,
+          "video": 0.035099972039461136,
+          "gradient": null
+        },
+        {
+          "step": 5100,
+          "key": "episode151:frame76",
+          "action": 0.004780948162078857,
+          "auxiliary": 2.561765193939209,
+          "video": 0.011798703111708164,
+          "gradient": null
+        },
+        {
+          "step": 5101,
+          "key": "episode167:frame46",
+          "action": 0.0028037845622748137,
+          "auxiliary": null,
+          "video": 0.008618171326816082,
+          "gradient": null
+        },
+        {
+          "step": 5102,
+          "key": "episode220:frame132",
+          "action": 0.004551439546048641,
+          "auxiliary": null,
+          "video": 0.005031374748796225,
+          "gradient": null
+        },
+        {
+          "step": 5103,
+          "key": "episode173:frame2",
+          "action": 0.002630418399348855,
+          "auxiliary": null,
+          "video": 0.003078928915783763,
+          "gradient": null
+        },
+        {
+          "step": 5104,
+          "key": "episode198:frame66",
+          "action": 0.00047138126683421433,
+          "auxiliary": 2.6406726837158203,
+          "video": 0.014037149026989937,
+          "gradient": null
+        },
+        {
+          "step": 5105,
+          "key": "episode373:frame161",
+          "action": 0.0006918482831679285,
+          "auxiliary": null,
+          "video": 0.005499901715666056,
+          "gradient": null
+        },
+        {
+          "step": 5106,
+          "key": "episode238:frame81",
+          "action": 0.003298728261142969,
+          "auxiliary": null,
+          "video": 0.012024791911244392,
+          "gradient": null
+        },
+        {
+          "step": 5107,
+          "key": "episode179:frame105",
+          "action": 0.0022076847963035107,
+          "auxiliary": null,
+          "video": 0.12475709617137909,
+          "gradient": null
+        },
+        {
+          "step": 5108,
+          "key": "episode75:frame67",
+          "action": 0.00138759589754045,
+          "auxiliary": 3.114557981491089,
+          "video": 0.005359278526157141,
+          "gradient": null
+        },
+        {
+          "step": 5109,
+          "key": "episode31:frame40",
+          "action": 0.022997496649622917,
+          "auxiliary": null,
+          "video": 0.003702051006257534,
+          "gradient": null
+        },
+        {
+          "step": 5110,
+          "key": "episode127:frame31",
+          "action": 0.03247516229748726,
+          "auxiliary": null,
+          "video": 0.0037767263129353523,
+          "gradient": null
+        },
+        {
+          "step": 5111,
+          "key": "episode233:frame122",
+          "action": 0.0004390465619508177,
+          "auxiliary": null,
+          "video": 0.0034532241988927126,
+          "gradient": null
+        },
+        {
+          "step": 5112,
+          "key": "episode228:frame52",
+          "action": 0.00427634222432971,
+          "auxiliary": 2.6107847690582275,
+          "video": 0.09973866492509842,
+          "gradient": null
+        },
+        {
+          "step": 5113,
+          "key": "episode2:frame169",
+          "action": 0.011934654787182808,
+          "auxiliary": null,
+          "video": 0.006074117496609688,
+          "gradient": null
+        },
+        {
+          "step": 5114,
+          "key": "episode66:frame162",
+          "action": 0.006127337459474802,
+          "auxiliary": null,
+          "video": 0.0688667967915535,
+          "gradient": null
+        },
+        {
+          "step": 5115,
+          "key": "episode29:frame242",
+          "action": 0.0053056469187140465,
+          "auxiliary": null,
+          "video": 0.0252995528280735,
+          "gradient": null
+        },
+        {
+          "step": 5116,
+          "key": "episode104:frame53",
+          "action": 0.0035621251445263624,
+          "auxiliary": 2.4164366722106934,
+          "video": 0.02396431192755699,
+          "gradient": null
+        },
+        {
+          "step": 5117,
+          "key": "episode106:frame191",
+          "action": 0.00022598812938667834,
+          "auxiliary": null,
+          "video": 0.026361573487520218,
+          "gradient": null
+        },
+        {
+          "step": 5118,
+          "key": "episode122:frame93",
+          "action": 0.0013021797640249133,
+          "auxiliary": null,
+          "video": 0.0048054782673716545,
+          "gradient": null
+        },
+        {
+          "step": 5119,
+          "key": "episode15:frame148",
+          "action": 0.01276477612555027,
+          "auxiliary": null,
+          "video": 0.1580161452293396,
+          "gradient": null
+        },
+        {
+          "step": 5120,
+          "key": "episode136:frame49",
+          "action": 0.00036152545362710953,
+          "auxiliary": 2.539203405380249,
+          "video": 0.0050577945075929165,
+          "gradient": null
+        },
+        {
+          "step": 5121,
+          "key": "episode236:frame268",
+          "action": 0.0008277610177174211,
+          "auxiliary": null,
+          "video": 0.03827087953686714,
+          "gradient": null
+        },
+        {
+          "step": 5122,
+          "key": "episode1:frame57",
+          "action": 0.0007619779207743704,
+          "auxiliary": null,
+          "video": 0.007004637736827135,
+          "gradient": null
+        },
+        {
+          "step": 5123,
+          "key": "episode126:frame206",
+          "action": 0.003755767596885562,
+          "auxiliary": null,
+          "video": 0.05892151966691017,
+          "gradient": null
+        },
+        {
+          "step": 5124,
+          "key": "episode18:frame39",
+          "action": 0.00526480283588171,
+          "auxiliary": 2.768989086151123,
+          "video": 0.004488188773393631,
+          "gradient": null
+        },
+        {
+          "step": 5125,
+          "key": "episode221:frame73",
+          "action": 0.0006602728390134871,
+          "auxiliary": null,
+          "video": 0.6173791289329529,
+          "gradient": null
+        },
+        {
+          "step": 5126,
+          "key": "episode26:frame216",
+          "action": 0.0012623615330085158,
+          "auxiliary": null,
+          "video": 0.00714239152148366,
+          "gradient": null
+        },
+        {
+          "step": 5127,
+          "key": "episode270:frame447",
+          "action": 0.0007955384207889438,
+          "auxiliary": null,
+          "video": 0.5295056104660034,
+          "gradient": null
+        },
+        {
+          "step": 5128,
+          "key": "episode211:frame204",
+          "action": 0.004537911154329777,
+          "auxiliary": 2.3288707733154297,
+          "video": 0.020119205117225647,
+          "gradient": null
+        }
+      ],
+      "gradient": {
+        "raw_video_LoRA_norm": 0.0,
+        "only_current_wrist_has_direct_gradient": false
+      },
+      "validation": {
+        "actions": [
+          {
+            "key": "episode33:frame64",
+            "mae": 0.011250398975486556,
+            "first_four": 0.009377374779433012
+          },
+          {
+            "key": "episode33:frame193",
+            "mae": 0.015343177927813182,
+            "first_four": 0.012572468297245601
+          },
+          {
+            "key": "episode125:frame60",
+            "mae": 0.01017120317555964,
+            "first_four": 0.008544103087236484
+          },
+          {
+            "key": "episode125:frame180",
+            "mae": 0.009619525400921702,
+            "first_four": 0.0060884418586889906
+          },
+          {
+            "key": "episode129:frame62",
+            "mae": 0.012976324030508598,
+            "first_four": 0.011420140353341898
+          },
+          {
+            "key": "episode129:frame186",
+            "mae": 0.013641321895799289,
+            "first_four": 0.009993902989663184
+          },
+          {
+            "key": "episode257:frame74",
+            "mae": 0.011099791391946686,
+            "first_four": 0.010958007080868507
+          },
+          {
+            "key": "episode257:frame222",
+            "mae": 0.008588718230991313,
+            "first_four": 0.009733626890617112
+          },
+          {
+            "key": "episode264:frame71",
+            "mae": 0.012159247145367166,
+            "first_four": 0.01323960228667905
+          },
+          {
+            "key": "episode264:frame213",
+            "mae": 0.010297426100199422,
+            "first_four": 0.012623778854807218
+          },
+          {
+            "key": "episode346:frame68",
+            "mae": 0.014003240794409066,
+            "first_four": 0.01130426135690262
+          },
+          {
+            "key": "episode346:frame205",
+            "mae": 0.009423827830081185,
+            "first_four": 0.005805100391929348
+          },
+          {
+            "key": "episode362:frame64",
+            "mae": 0.008748933478879431,
+            "first_four": 0.008830792037770152
+          },
+          {
+            "key": "episode362:frame194",
+            "mae": 0.009218809485901147,
+            "first_four": 0.008881934142361084
+          },
+          {
+            "key": "episode19:frame62",
+            "mae": 0.009015441930387169,
+            "first_four": 0.010449626094972094
+          },
+          {
+            "key": "episode19:frame186",
+            "mae": 0.007962391013279557,
+            "first_four": 0.009487284813076258
+          },
+          {
+            "key": "episode62:frame62",
+            "mae": 0.01236557273902387,
+            "first_four": 0.012013010603065291
+          },
+          {
+            "key": "episode62:frame187",
+            "mae": 0.012056354054948315,
+            "first_four": 0.012497359712142497
+          },
+          {
+            "key": "episode152:frame56",
+            "mae": 0.011751881759361519,
+            "first_four": 0.012547222194067823
+          },
+          {
+            "key": "episode152:frame168",
+            "mae": 0.010479280957952142,
+            "first_four": 0.00951668464889129
+          },
+          {
+            "key": "episode210:frame71",
+            "mae": 0.008162879753702631,
+            "first_four": 0.008944316146274408
+          },
+          {
+            "key": "episode210:frame213",
+            "mae": 0.012667496611053744,
+            "first_four": 0.014863287874807915
+          },
+          {
+            "key": "episode252:frame57",
+            "mae": 0.006639995073783211,
+            "first_four": 0.0058100176975131035
+          },
+          {
+            "key": "episode252:frame173",
+            "mae": 0.007004646564989041,
+            "first_four": 0.00683739862870425
+          },
+          {
+            "key": "episode355:frame59",
+            "mae": 0.007420825951461059,
+            "first_four": 0.00853165732890678
+          },
+          {
+            "key": "episode355:frame177",
+            "mae": 0.008855898263088116,
+            "first_four": 0.010176135809160769
+          },
+          {
+            "key": "episode369:frame51",
+            "mae": 0.009822884683671873,
+            "first_four": 0.01115963350457605
+          },
+          {
+            "key": "episode369:frame154",
+            "mae": 0.007301852407787616,
+            "first_four": 0.005856670575061192
+          },
+          {
+            "key": "episode84:frame61",
+            "mae": 0.014775443608717373,
+            "first_four": 0.012774993820736805
+          },
+          {
+            "key": "episode84:frame184",
+            "mae": 0.020826401659481537,
+            "first_four": 0.02619978680741042
+          },
+          {
+            "key": "episode140:frame77",
+            "mae": 0.01481668920799469,
+            "first_four": 0.011157789500430226
+          },
+          {
+            "key": "episode140:frame233",
+            "mae": 0.01994735204304258,
+            "first_four": 0.02188392208578686
+          },
+          {
+            "key": "episode142:frame74",
+            "mae": 0.013147308835565733,
+            "first_four": 0.013334209400151545
+          },
+          {
+            "key": "episode142:frame224",
+            "mae": 0.01523589032391707,
+            "first_four": 0.01477298823495706
+          },
+          {
+            "key": "episode226:frame61",
+            "mae": 0.014440911162334183,
+            "first_four": 0.01115054877785345
+          },
+          {
+            "key": "episode226:frame185",
+            "mae": 0.01253298368343773,
+            "first_four": 0.011894685468481233
+          },
+          {
+            "key": "episode339:frame93",
+            "mae": 0.018148252439762775,
+            "first_four": 0.01721673885670801
+          },
+          {
+            "key": "episode339:frame279",
+            "mae": 0.019586945534683764,
+            "first_four": 0.017750226038818557
+          },
+          {
+            "key": "episode342:frame103",
+            "mae": 0.010923808833467774,
+            "first_four": 0.009066331442833567
+          },
+          {
+            "key": "episode342:frame310",
+            "mae": 0.013445600867271423,
+            "first_four": 0.014233662436405817
+          },
+          {
+            "key": "episode48:frame69",
+            "mae": 0.01234989456133917,
+            "first_four": 0.013049598744449517
+          },
+          {
+            "key": "episode48:frame207",
+            "mae": 0.01244778911738346,
+            "first_four": 0.01046514231711626
+          },
+          {
+            "key": "episode72:frame67",
+            "mae": 0.015127639014584323,
+            "first_four": 0.012853290885686874
+          },
+          {
+            "key": "episode72:frame202",
+            "mae": 0.008078121575332867,
+            "first_four": 0.005887265695491806
+          },
+          {
+            "key": "episode87:frame65",
+            "mae": 0.009019821047938118,
+            "first_four": 0.010949194276084503
+          },
+          {
+            "key": "episode87:frame196",
+            "mae": 0.007442604672784607,
+            "first_four": 0.009175638590628902
+          },
+          {
+            "key": "episode93:frame58",
+            "mae": 0.012268147307622712,
+            "first_four": 0.01225427920386816
+          },
+          {
+            "key": "episode93:frame175",
+            "mae": 0.011848342798960706,
+            "first_four": 0.010758938267827034
+          },
+          {
+            "key": "episode184:frame59",
+            "mae": 0.011935814637884809,
+            "first_four": 0.014374886949857077
+          },
+          {
+            "key": "episode184:frame178",
+            "mae": 0.014192868305447822,
+            "first_four": 0.012223728156338135
+          },
+          {
+            "key": "episode203:frame60",
+            "mae": 0.014467352710198611,
+            "first_four": 0.01379914814606309
+          },
+          {
+            "key": "episode203:frame181",
+            "mae": 0.011372995756876966,
+            "first_four": 0.009374928660690784
+          },
+          {
+            "key": "episode345:frame73",
+            "mae": 0.015243108946985254,
+            "first_four": 0.010011952448015412
+          },
+          {
+            "key": "episode345:frame220",
+            "mae": 0.012286978540942073,
+            "first_four": 0.013822722714394331
+          },
+          {
+            "key": "episode351:frame66",
+            "mae": 0.008241773250726206,
+            "first_four": 0.010742441945088407
+          },
+          {
+            "key": "episode351:frame198",
+            "mae": 0.008508646860718727,
+            "first_four": 0.008512101757029692
+          },
+          {
+            "key": "episode41:frame58",
+            "mae": 0.010879096099718785,
+            "first_four": 0.011641965868572393
+          },
+          {
+            "key": "episode41:frame176",
+            "mae": 0.013116213007985303,
+            "first_four": 0.0172494633976991
+          },
+          {
+            "key": "episode74:frame65",
+            "mae": 0.016642737260553986,
+            "first_four": 0.016828275091635685
+          },
+          {
+            "key": "episode74:frame197",
+            "mae": 0.0131565664584438,
+            "first_four": 0.011302135263880094
+          },
+          {
+            "key": "episode98:frame71",
+            "mae": 0.008862326949990043,
+            "first_four": 0.008932702282133201
+          },
+          {
+            "key": "episode98:frame213",
+            "mae": 0.00988243929653739,
+            "first_four": 0.012419734887468318
+          },
+          {
+            "key": "episode196:frame67",
+            "mae": 0.012664008070714772,
+            "first_four": 0.013266012926275531
+          },
+          {
+            "key": "episode196:frame201",
+            "mae": 0.013161008362658322,
+            "first_four": 0.01628762809559703
+          },
+          {
+            "key": "episode222:frame60",
+            "mae": 0.00969913169198359,
+            "first_four": 0.010036270832642913
+          },
+          {
+            "key": "episode222:frame181",
+            "mae": 0.011311749054584652,
+            "first_four": 0.008946963682925949
+          },
+          {
+            "key": "episode223:frame56",
+            "mae": 0.010023283646053946,
+            "first_four": 0.010642952208096782
+          },
+          {
+            "key": "episode223:frame169",
+            "mae": 0.010508894144246975,
+            "first_four": 0.010533804694811503
+          },
+          {
+            "key": "episode266:frame59",
+            "mae": 0.014518718118779361,
+            "first_four": 0.01051429845392704
+          },
+          {
+            "key": "episode266:frame179",
+            "mae": 0.013734646704203138,
+            "first_four": 0.00871904407783101
+          },
+          {
+            "key": "episode297:frame58",
+            "mae": 0.011999633337836713,
+            "first_four": 0.01047135303573062
+          },
+          {
+            "key": "episode297:frame176",
+            "mae": 0.013644517176241303,
+            "first_four": 0.009710865114660313
+          },
+          {
+            "key": "episode92:frame69",
+            "mae": 0.011248370176569248,
+            "first_four": 0.010416535893455148
+          },
+          {
+            "key": "episode92:frame209",
+            "mae": 0.01307721467067798,
+            "first_four": 0.012003581039607525
+          },
+          {
+            "key": "episode132:frame77",
+            "mae": 0.006415876909159124,
+            "first_four": 0.007011287612840533
+          },
+          {
+            "key": "episode132:frame233",
+            "mae": 0.008536836772691458,
+            "first_four": 0.005760707426816225
+          },
+          {
+            "key": "episode234:frame63",
+            "mae": 0.010235843791936835,
+            "first_four": 0.006801919390757878
+          },
+          {
+            "key": "episode234:frame190",
+            "mae": 0.030003695050254464,
+            "first_four": 0.029098312215258677
+          },
+          {
+            "key": "episode340:frame70",
+            "mae": 0.0051816399791277945,
+            "first_four": 0.00656368649409463
+          },
+          {
+            "key": "episode340:frame210",
+            "mae": 0.011984720981369415,
+            "first_four": 0.00939913645076255
+          },
+          {
+            "key": "episode350:frame69",
+            "mae": 0.01017773190930408,
+            "first_four": 0.011956104155008992
+          },
+          {
+            "key": "episode350:frame207",
+            "mae": 0.015533722005784512,
+            "first_four": 0.014672914364685615
+          },
+          {
+            "key": "episode363:frame68",
+            "mae": 0.008337846918342015,
+            "first_four": 0.0073891570791602135
+          },
+          {
+            "key": "episode363:frame205",
+            "mae": 0.013477252898155712,
+            "first_four": 0.009400735279389968
+          },
+          {
+            "key": "episode10:frame95",
+            "mae": 0.008363275749919316,
+            "first_four": 0.009350022475700825
+          },
+          {
+            "key": "episode10:frame286",
+            "mae": 0.010191644270283481,
+            "first_four": 0.009740482705334822
+          },
+          {
+            "key": "episode54:frame100",
+            "mae": 0.009965099995800605,
+            "first_four": 0.009701422803724805
+          },
+          {
+            "key": "episode54:frame300",
+            "mae": 0.013224800932221115,
+            "first_four": 0.01765163498930633
+          },
+          {
+            "key": "episode115:frame93",
+            "mae": 0.011071221810804369,
+            "first_four": 0.009966689705227813
+          },
+          {
+            "key": "episode115:frame279",
+            "mae": 0.009983055526390672,
+            "first_four": 0.009966569021344185
+          },
+          {
+            "key": "episode314:frame95",
+            "mae": 0.011715004021728722,
+            "first_four": 0.011889761857067546
+          },
+          {
+            "key": "episode314:frame286",
+            "mae": 0.016685544959424686,
+            "first_four": 0.012812308850698173
+          },
+          {
+            "key": "episode376:frame114",
+            "mae": 0.011837831099304216,
+            "first_four": 0.0095015251863515
+          },
+          {
+            "key": "episode376:frame342",
+            "mae": 0.01640743914564761,
+            "first_four": 0.015736290020868182
+          },
+          {
+            "key": "episode17:frame62",
+            "mae": 0.018482481013052166,
+            "first_four": 0.015316167613491416
+          },
+          {
+            "key": "episode17:frame186",
+            "mae": 0.01701500198881452,
+            "first_four": 0.017726280881712835
+          },
+          {
+            "key": "episode42:frame60",
+            "mae": 0.012273549276869744,
+            "first_four": 0.011635167718244096
+          },
+          {
+            "key": "episode42:frame182",
+            "mae": 0.012274515548294099,
+            "first_four": 0.011085973208537325
+          },
+          {
+            "key": "episode128:frame63",
+            "mae": 0.015106672159163281,
+            "first_four": 0.01704503157331298
+          },
+          {
+            "key": "episode128:frame189",
+            "mae": 0.014302900759503245,
+            "first_four": 0.010944788188983997
+          },
+          {
+            "key": "episode201:frame60",
+            "mae": 0.017500411563863356,
+            "first_four": 0.02451297427372386
+          },
+          {
+            "key": "episode201:frame181",
+            "mae": 0.011096700278964514,
+            "first_four": 0.010075958368058005
+          },
+          {
+            "key": "episode215:frame61",
+            "mae": 0.014655590185914965,
+            "first_four": 0.014123509701069755
+          },
+          {
+            "key": "episode215:frame184",
+            "mae": 0.009562348908123871,
+            "first_four": 0.010312315309420228
+          },
+          {
+            "key": "episode305:frame60",
+            "mae": 0.01088910837036868,
+            "first_four": 0.010043905659889182
+          },
+          {
+            "key": "episode305:frame181",
+            "mae": 0.011105511977802962,
+            "first_four": 0.014451286328646043
+          },
+          {
+            "key": "episode320:frame60",
+            "mae": 0.012891706554607177,
+            "first_four": 0.010162080036631474
+          },
+          {
+            "key": "episode320:frame182",
+            "mae": 0.014947212223584453,
+            "first_four": 0.013198342019071182
+          },
+          {
+            "key": "episode328:frame67",
+            "mae": 0.013754087788887167,
+            "first_four": 0.014455777607508935
+          },
+          {
+            "key": "episode328:frame202",
+            "mae": 0.010923420937615447,
+            "first_four": 0.013731365868200859
+          },
+          {
+            "key": "episode347:frame70",
+            "mae": 0.010608267431962304,
+            "first_four": 0.010119160569350546
+          },
+          {
+            "key": "episode347:frame210",
+            "mae": 0.016392106355245534,
+            "first_four": 0.016688579150165122
+          },
+          {
+            "key": "episode14:frame64",
+            "mae": 0.012428679920655364,
+            "first_four": 0.013477320443295563
+          },
+          {
+            "key": "episode14:frame192",
+            "mae": 0.01782589979605594,
+            "first_four": 0.020154142752289772
+          },
+          {
+            "key": "episode177:frame60",
+            "mae": 0.016680690188271303,
+            "first_four": 0.01987760669241349
+          },
+          {
+            "key": "episode177:frame182",
+            "mae": 0.014171094012757143,
+            "first_four": 0.016175183778007824
+          },
+          {
+            "key": "episode189:frame62",
+            "mae": 0.011456329220285019,
+            "first_four": 0.012951147897789875
+          },
+          {
+            "key": "episode189:frame188",
+            "mae": 0.012953457992504505,
+            "first_four": 0.01150632108328864
+          },
+          {
+            "key": "episode192:frame57",
+            "mae": 0.012993915025920918,
+            "first_four": 0.012550219311378896
+          },
+          {
+            "key": "episode192:frame171",
+            "mae": 0.010726964256415764,
+            "first_four": 0.008928613737225533
+          },
+          {
+            "key": "episode274:frame57",
+            "mae": 0.010999700214597397,
+            "first_four": 0.010598329759280508
+          },
+          {
+            "key": "episode274:frame171",
+            "mae": 0.012349864167238897,
+            "first_four": 0.014152338282049945
+          },
+          {
+            "key": "episode304:frame76",
+            "mae": 0.011132096973597072,
+            "first_four": 0.013150633826929456
+          },
+          {
+            "key": "episode304:frame228",
+            "mae": 0.013557581832477203,
+            "first_four": 0.010311265786488851
+          },
+          {
+            "key": "episode371:frame62",
+            "mae": 0.008193982920298973,
+            "first_four": 0.011306177048633495
+          },
+          {
+            "key": "episode371:frame187",
+            "mae": 0.01324812846723944,
+            "first_four": 0.014282769989222288
+          },
+          {
+            "key": "episode27:frame58",
+            "mae": 0.008513361332006752,
+            "first_four": 0.008965677038456002
+          },
+          {
+            "key": "episode27:frame174",
+            "mae": 0.009950840186017254,
+            "first_four": 0.010115071044613918
+          },
+          {
+            "key": "episode55:frame44",
+            "mae": 0.012784963982994668,
+            "first_four": 0.013418239289118597
+          },
+          {
+            "key": "episode55:frame132",
+            "mae": 0.009491819577912489,
+            "first_four": 0.012449193745851517
+          },
+          {
+            "key": "episode64:frame47",
+            "mae": 0.008771266099453593,
+            "first_four": 0.009916808320364604
+          },
+          {
+            "key": "episode64:frame141",
+            "mae": 0.013257252464730604,
+            "first_four": 0.011865113163366914
+          },
+          {
+            "key": "episode141:frame43",
+            "mae": 0.00902182821300812,
+            "first_four": 0.010800499100393305
+          },
+          {
+            "key": "episode141:frame129",
+            "mae": 0.014681257462749878,
+            "first_four": 0.013575729603568712
+          },
+          {
+            "key": "episode154:frame60",
+            "mae": 0.006965487817069516,
+            "first_four": 0.00778774267140155
+          },
+          {
+            "key": "episode154:frame182",
+            "mae": 0.010765287685596073,
+            "first_four": 0.010673088914093872
+          },
+          {
+            "key": "episode290:frame37",
+            "mae": 0.011396112657772997,
+            "first_four": 0.01213068375363946
+          },
+          {
+            "key": "episode290:frame111",
+            "mae": 0.011321180257558202,
+            "first_four": 0.014369735028594732
+          },
+          {
+            "key": "episode348:frame51",
+            "mae": 0.010937479906715453,
+            "first_four": 0.008737335292001566
+          },
+          {
+            "key": "episode348:frame155",
+            "mae": 0.013043258882438144,
+            "first_four": 0.01257775646323959
+          },
+          {
+            "key": "episode374:frame43",
+            "mae": 0.013482820824719965,
+            "first_four": 0.013545534728715817
+          },
+          {
+            "key": "episode374:frame129",
+            "mae": 0.009838885782907406,
+            "first_four": 0.00759149497995774
+          }
+        ],
+        "labels": [
+          {
+            "key": "episode33:frame30",
+            "kl": 2.518143892288208,
+            "error_tokens": 3.9441323280334473
+          },
+          {
+            "key": "episode33:frame176",
+            "kl": 2.65763521194458,
+            "error_tokens": 4.3983001708984375
+          },
+          {
+            "key": "episode125:frame36",
+            "kl": 2.469078779220581,
+            "error_tokens": 3.815868854522705
+          },
+          {
+            "key": "episode125:frame178",
+            "kl": 2.614135980606079,
+            "error_tokens": 3.9363889694213867
+          },
+          {
+            "key": "episode129:frame32",
+            "kl": 2.542339563369751,
+            "error_tokens": 4.180861473083496
+          },
+          {
+            "key": "episode129:frame181",
+            "kl": 2.834484100341797,
+            "error_tokens": 4.362579822540283
+          },
+          {
+            "key": "episode257:frame69",
+            "kl": 3.252715826034546,
+            "error_tokens": 5.478011131286621
+          },
+          {
+            "key": "episode257:frame220",
+            "kl": 3.0372328758239746,
+            "error_tokens": 5.08504056930542
+          },
+          {
+            "key": "episode264:frame32",
+            "kl": 2.906970262527466,
+            "error_tokens": 4.90117883682251
+          },
+          {
+            "key": "episode264:frame194",
+            "kl": 3.1128132343292236,
+            "error_tokens": 5.172374725341797
+          },
+          {
+            "key": "episode346:frame32",
+            "kl": 2.3235859870910645,
+            "error_tokens": 3.7242419719696045
+          },
+          {
+            "key": "episode346:frame172",
+            "kl": 2.36332368850708,
+            "error_tokens": 3.0420799255371094
+          },
+          {
+            "key": "episode362:frame36",
+            "kl": 3.480229139328003,
+            "error_tokens": 5.986932754516602
+          },
+          {
+            "key": "episode362:frame181",
+            "kl": 3.463890552520752,
+            "error_tokens": 5.804654121398926
+          },
+          {
+            "key": "episode19:frame38",
+            "kl": 2.8398141860961914,
+            "error_tokens": 5.0184006690979
+          },
+          {
+            "key": "episode19:frame193",
+            "kl": 2.4701383113861084,
+            "error_tokens": 3.9607932567596436
+          },
+          {
+            "key": "episode62:frame41",
+            "kl": 2.4984970092773438,
+            "error_tokens": 4.282376289367676
+          },
+          {
+            "key": "episode62:frame177",
+            "kl": 2.5574707984924316,
+            "error_tokens": 4.070516586303711
+          },
+          {
+            "key": "episode152:frame37",
+            "kl": 3.1784162521362305,
+            "error_tokens": 5.684826374053955
+          },
+          {
+            "key": "episode152:frame175",
+            "kl": 2.7650632858276367,
+            "error_tokens": 5.223446846008301
+          },
+          {
+            "key": "episode210:frame27",
+            "kl": 2.6142196655273438,
+            "error_tokens": 4.503730297088623
+          },
+          {
+            "key": "episode210:frame165",
+            "kl": 3.044764995574951,
+            "error_tokens": 5.548410415649414
+          },
+          {
+            "key": "episode210:frame239",
+            "kl": 2.6613287925720215,
+            "error_tokens": 4.240025520324707
+          },
+          {
+            "key": "episode252:frame45",
+            "kl": 2.816535234451294,
+            "error_tokens": 3.825129747390747
+          },
+          {
+            "key": "episode252:frame179",
+            "kl": 3.1581389904022217,
+            "error_tokens": 5.611181259155273
+          },
+          {
+            "key": "episode355:frame45",
+            "kl": 2.4189980030059814,
+            "error_tokens": 3.9438140392303467
+          },
+          {
+            "key": "episode355:frame183",
+            "kl": 2.6846628189086914,
+            "error_tokens": 4.759236812591553
+          },
+          {
+            "key": "episode369:frame29",
+            "kl": 2.787658929824829,
+            "error_tokens": 4.799400329589844
+          },
+          {
+            "key": "episode369:frame151",
+            "kl": 2.5864367485046387,
+            "error_tokens": 4.281284332275391
+          },
+          {
+            "key": "episode84:frame80",
+            "kl": 2.386655330657959,
+            "error_tokens": 3.5740816593170166
+          },
+          {
+            "key": "episode140:frame80",
+            "kl": 2.5006399154663086,
+            "error_tokens": 2.683314085006714
+          },
+          {
+            "key": "episode142:frame86",
+            "kl": 2.546309232711792,
+            "error_tokens": 2.4969935417175293
+          },
+          {
+            "key": "episode226:frame73",
+            "kl": 2.323477268218994,
+            "error_tokens": 3.0048444271087646
+          },
+          {
+            "key": "episode339:frame78",
+            "kl": 2.391887903213501,
+            "error_tokens": 2.299649715423584
+          },
+          {
+            "key": "episode342:frame88",
+            "kl": 2.7031710147857666,
+            "error_tokens": 2.379664659500122
+          },
+          {
+            "key": "episode342:frame156",
+            "kl": 2.7719664573669434,
+            "error_tokens": 2.522059440612793
+          },
+          {
+            "key": "episode48:frame49",
+            "kl": 2.574146032333374,
+            "error_tokens": 4.006293773651123
+          },
+          {
+            "key": "episode48:frame208",
+            "kl": 2.6833832263946533,
+            "error_tokens": 3.728290557861328
+          },
+          {
+            "key": "episode72:frame48",
+            "kl": 2.7280237674713135,
+            "error_tokens": 3.155351400375366
+          },
+          {
+            "key": "episode72:frame186",
+            "kl": 2.6411490440368652,
+            "error_tokens": 4.8306803703308105
+          },
+          {
+            "key": "episode87:frame38",
+            "kl": 2.5894927978515625,
+            "error_tokens": 4.274835586547852
+          },
+          {
+            "key": "episode87:frame187",
+            "kl": 2.99049973487854,
+            "error_tokens": 2.785869836807251
+          },
+          {
+            "key": "episode93:frame41",
+            "kl": 2.9149138927459717,
+            "error_tokens": 4.996401309967041
+          },
+          {
+            "key": "episode93:frame163",
+            "kl": 2.5035200119018555,
+            "error_tokens": 4.126504898071289
+          },
+          {
+            "key": "episode184:frame38",
+            "kl": 2.6506383419036865,
+            "error_tokens": 4.480241775512695
+          },
+          {
+            "key": "episode184:frame160",
+            "kl": 2.620495080947876,
+            "error_tokens": 4.464263439178467
+          },
+          {
+            "key": "episode203:frame35",
+            "kl": 2.8230912685394287,
+            "error_tokens": 3.6191086769104004
+          },
+          {
+            "key": "episode203:frame169",
+            "kl": 2.610220193862915,
+            "error_tokens": 3.043928623199463
+          },
+          {
+            "key": "episode345:frame55",
+            "kl": 2.7718756198883057,
+            "error_tokens": 4.485310077667236
+          },
+          {
+            "key": "episode345:frame199",
+            "kl": 3.5749714374542236,
+            "error_tokens": 6.212443828582764
+          },
+          {
+            "key": "episode351:frame61",
+            "kl": 2.5215141773223877,
+            "error_tokens": 4.244195938110352
+          },
+          {
+            "key": "episode351:frame186",
+            "kl": 2.9182121753692627,
+            "error_tokens": 4.309820175170898
+          },
+          {
+            "key": "episode41:frame30",
+            "kl": 2.409494638442993,
+            "error_tokens": 3.5009334087371826
+          },
+          {
+            "key": "episode41:frame155",
+            "kl": 2.2833240032196045,
+            "error_tokens": 2.863738775253296
+          },
+          {
+            "key": "episode74:frame49",
+            "kl": 2.7347986698150635,
+            "error_tokens": 4.528876304626465
+          },
+          {
+            "key": "episode74:frame177",
+            "kl": 2.371690511703491,
+            "error_tokens": 4.027424335479736
+          },
+          {
+            "key": "episode98:frame77",
+            "kl": 2.9152684211730957,
+            "error_tokens": 2.9777517318725586
+          },
+          {
+            "key": "episode98:frame199",
+            "kl": 2.254793405532837,
+            "error_tokens": 3.025472640991211
+          },
+          {
+            "key": "episode196:frame53",
+            "kl": 2.800187587738037,
+            "error_tokens": 4.622797966003418
+          },
+          {
+            "key": "episode196:frame187",
+            "kl": 2.4747846126556396,
+            "error_tokens": 3.9864630699157715
+          },
+          {
+            "key": "episode222:frame37",
+            "kl": 2.636759042739868,
+            "error_tokens": 3.526866912841797
+          },
+          {
+            "key": "episode222:frame169",
+            "kl": 2.2903778553009033,
+            "error_tokens": 3.383688449859619
+          },
+          {
+            "key": "episode223:frame36",
+            "kl": 2.7198245525360107,
+            "error_tokens": 2.9360179901123047
+          },
+          {
+            "key": "episode223:frame147",
+            "kl": 2.993497133255005,
+            "error_tokens": 5.193964004516602
+          },
+          {
+            "key": "episode266:frame40",
+            "kl": 2.7845892906188965,
+            "error_tokens": 3.466451644897461
+          },
+          {
+            "key": "episode266:frame153",
+            "kl": 2.3308515548706055,
+            "error_tokens": 3.9439141750335693
+          },
+          {
+            "key": "episode297:frame37",
+            "kl": 2.6165688037872314,
+            "error_tokens": 3.802509307861328
+          },
+          {
+            "key": "episode297:frame149",
+            "kl": 2.241431951522827,
+            "error_tokens": 3.832871437072754
+          },
+          {
+            "key": "episode92:frame49",
+            "kl": 2.8236443996429443,
+            "error_tokens": 5.199069976806641
+          },
+          {
+            "key": "episode92:frame191",
+            "kl": 2.8522112369537354,
+            "error_tokens": 4.85666036605835
+          },
+          {
+            "key": "episode132:frame51",
+            "kl": 2.540004014968872,
+            "error_tokens": 4.386717796325684
+          },
+          {
+            "key": "episode132:frame231",
+            "kl": 2.3929858207702637,
+            "error_tokens": 3.148751974105835
+          },
+          {
+            "key": "episode234:frame40",
+            "kl": 2.75724458694458,
+            "error_tokens": 4.826198101043701
+          },
+          {
+            "key": "episode234:frame176",
+            "kl": 2.615833282470703,
+            "error_tokens": 3.3420333862304688
+          },
+          {
+            "key": "episode340:frame34",
+            "kl": 2.7770185470581055,
+            "error_tokens": 4.8268585205078125
+          },
+          {
+            "key": "episode340:frame213",
+            "kl": 2.692793846130371,
+            "error_tokens": 4.463650226593018
+          },
+          {
+            "key": "episode350:frame67",
+            "kl": 2.645875930786133,
+            "error_tokens": 3.459779977798462
+          },
+          {
+            "key": "episode350:frame200",
+            "kl": 2.554168462753296,
+            "error_tokens": 3.5145187377929688
+          },
+          {
+            "key": "episode363:frame44",
+            "kl": 2.9027490615844727,
+            "error_tokens": 5.085040092468262
+          },
+          {
+            "key": "episode363:frame194",
+            "kl": 2.5151214599609375,
+            "error_tokens": 4.090984344482422
+          },
+          {
+            "key": "episode10:frame84",
+            "kl": 2.6253108978271484,
+            "error_tokens": 3.1093668937683105
+          },
+          {
+            "key": "episode10:frame271",
+            "kl": 2.363044500350952,
+            "error_tokens": 3.5192339420318604
+          },
+          {
+            "key": "episode54:frame100",
+            "kl": 2.330677032470703,
+            "error_tokens": 2.4389820098876953
+          },
+          {
+            "key": "episode54:frame291",
+            "kl": 2.516793966293335,
+            "error_tokens": 3.042294502258301
+          },
+          {
+            "key": "episode115:frame93",
+            "kl": 2.7929635047912598,
+            "error_tokens": 2.213341236114502
+          },
+          {
+            "key": "episode115:frame275",
+            "kl": 2.4678685665130615,
+            "error_tokens": 2.7614357471466064
+          },
+          {
+            "key": "episode314:frame84",
+            "kl": 2.3385870456695557,
+            "error_tokens": 3.6517415046691895
+          },
+          {
+            "key": "episode314:frame268",
+            "kl": 2.5525283813476562,
+            "error_tokens": 3.0939924716949463
+          },
+          {
+            "key": "episode376:frame104",
+            "kl": 2.5481529235839844,
+            "error_tokens": 3.8266940116882324
+          },
+          {
+            "key": "episode376:frame356",
+            "kl": 2.4636332988739014,
+            "error_tokens": 3.306464433670044
+          },
+          {
+            "key": "episode17:frame44",
+            "kl": 2.254640817642212,
+            "error_tokens": 3.821948766708374
+          },
+          {
+            "key": "episode17:frame159",
+            "kl": 2.52987003326416,
+            "error_tokens": 4.566671848297119
+          },
+          {
+            "key": "episode42:frame44",
+            "kl": 2.4411938190460205,
+            "error_tokens": 4.196080684661865
+          },
+          {
+            "key": "episode42:frame166",
+            "kl": 2.662128448486328,
+            "error_tokens": 4.530289173126221
+          },
+          {
+            "key": "episode128:frame47",
+            "kl": 2.3240206241607666,
+            "error_tokens": 4.126821994781494
+          },
+          {
+            "key": "episode128:frame179",
+            "kl": 2.7033352851867676,
+            "error_tokens": 4.594560623168945
+          },
+          {
+            "key": "episode201:frame45",
+            "kl": 2.2750582695007324,
+            "error_tokens": 3.744734048843384
+          },
+          {
+            "key": "episode201:frame170",
+            "kl": 2.3499059677124023,
+            "error_tokens": 3.247326612472534
+          },
+          {
+            "key": "episode215:frame44",
+            "kl": 2.249805212020874,
+            "error_tokens": 4.037396430969238
+          },
+          {
+            "key": "episode215:frame176",
+            "kl": 2.652531862258911,
+            "error_tokens": 4.704654693603516
+          },
+          {
+            "key": "episode305:frame36",
+            "kl": 2.2351884841918945,
+            "error_tokens": 2.8007500171661377
+          },
+          {
+            "key": "episode305:frame158",
+            "kl": 2.3804891109466553,
+            "error_tokens": 3.96104097366333
+          },
+          {
+            "key": "episode320:frame36",
+            "kl": 2.1568987369537354,
+            "error_tokens": 3.1108932495117188
+          },
+          {
+            "key": "episode320:frame160",
+            "kl": 2.7133257389068604,
+            "error_tokens": 4.744396209716797
+          },
+          {
+            "key": "episode328:frame53",
+            "kl": 2.2586286067962646,
+            "error_tokens": 3.263512134552002
+          },
+          {
+            "key": "episode328:frame184",
+            "kl": 2.704735279083252,
+            "error_tokens": 4.718620300292969
+          },
+          {
+            "key": "episode347:frame33",
+            "kl": 2.287078619003296,
+            "error_tokens": 2.652345895767212
+          },
+          {
+            "key": "episode347:frame159",
+            "kl": 2.800008535385132,
+            "error_tokens": 2.563344955444336
+          },
+          {
+            "key": "episode347:frame199",
+            "kl": 3.0771942138671875,
+            "error_tokens": 5.484329700469971
+          },
+          {
+            "key": "episode14:frame78",
+            "kl": 2.4639573097229004,
+            "error_tokens": 2.4060184955596924
+          },
+          {
+            "key": "episode177:frame63",
+            "kl": 2.4562413692474365,
+            "error_tokens": 3.6694655418395996
+          },
+          {
+            "key": "episode189:frame71",
+            "kl": 2.5087287425994873,
+            "error_tokens": 2.662421941757202
+          },
+          {
+            "key": "episode192:frame68",
+            "kl": 2.591254472732544,
+            "error_tokens": 3.037306547164917
+          },
+          {
+            "key": "episode274:frame70",
+            "kl": 2.4625368118286133,
+            "error_tokens": 2.5511021614074707
+          },
+          {
+            "key": "episode304:frame68",
+            "kl": 3.0464906692504883,
+            "error_tokens": 2.804152727127075
+          },
+          {
+            "key": "episode371:frame71",
+            "kl": 2.4154880046844482,
+            "error_tokens": 2.9261345863342285
+          },
+          {
+            "key": "episode27:frame49",
+            "kl": 2.3439180850982666,
+            "error_tokens": 2.862976312637329
+          },
+          {
+            "key": "episode55:frame57",
+            "kl": 2.2523207664489746,
+            "error_tokens": 3.735870838165283
+          },
+          {
+            "key": "episode64:frame63",
+            "kl": 2.4500410556793213,
+            "error_tokens": 3.164292335510254
+          },
+          {
+            "key": "episode141:frame37",
+            "kl": 2.1850082874298096,
+            "error_tokens": 3.2424464225769043
+          },
+          {
+            "key": "episode154:frame65",
+            "kl": 2.3578312397003174,
+            "error_tokens": 2.9145007133483887
+          },
+          {
+            "key": "episode290:frame41",
+            "kl": 2.4438140392303467,
+            "error_tokens": 3.558046340942383
+          },
+          {
+            "key": "episode348:frame61",
+            "kl": 2.484034776687622,
+            "error_tokens": 4.325018405914307
+          },
+          {
+            "key": "episode374:frame68",
+            "kl": 2.4311037063598633,
+            "error_tokens": 4.300797939300537
+          }
+        ],
+        "mae": 0.012076708136153453,
+        "first_four": 0.011870561085922585,
+        "kl": 2.615122877782391,
+        "target_error": 3.90421926013885
+      },
+      "checkpoint_roundtrip": true,
+      "train_coverage": {
+        "split": "train",
+        "unique_episodes": 119,
+        "unique_windows": 128,
+        "episodes": [
+          1,
+          2,
+          5,
+          15,
+          18,
+          22,
+          23,
+          25,
+          26,
+          29,
+          30,
+          31,
+          34,
+          35,
+          45,
+          51,
+          53,
+          65,
+          66,
+          70,
+          71,
+          73,
+          75,
+          77,
+          85,
+          89,
+          90,
+          95,
+          99,
+          101,
+          102,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          118,
+          122,
+          124,
+          126,
+          127,
+          131,
+          135,
+          136,
+          139,
+          143,
+          144,
+          145,
+          151,
+          159,
+          161,
+          164,
+          167,
+          170,
+          171,
+          172,
+          173,
+          174,
+          179,
+          185,
+          186,
+          187,
+          188,
+          198,
+          199,
+          204,
+          211,
+          214,
+          216,
+          217,
+          220,
+          221,
+          228,
+          229,
+          233,
+          235,
+          236,
+          238,
+          243,
+          245,
+          247,
+          249,
+          253,
+          254,
+          259,
+          261,
+          262,
+          263,
+          269,
+          270,
+          271,
+          275,
+          277,
+          281,
+          283,
+          286,
+          291,
+          295,
+          296,
+          300,
+          301,
+          302,
+          308,
+          309,
+          312,
+          315,
+          318,
+          323,
+          324,
+          329,
+          335,
+          338,
+          341,
+          365,
+          370,
+          373,
+          377
+        ],
+        "windows": [
+          "episode101:frame187",
+          "episode102:frame220",
+          "episode104:frame53",
+          "episode105:frame179",
+          "episode106:frame191",
+          "episode106:frame304",
+          "episode107:frame48",
+          "episode108:frame69",
+          "episode109:frame14",
+          "episode110:frame123",
+          "episode118:frame17",
+          "episode122:frame93",
+          "episode124:frame59",
+          "episode126:frame206",
+          "episode127:frame31",
+          "episode131:frame179",
+          "episode135:frame177",
+          "episode136:frame101",
+          "episode136:frame49",
+          "episode139:frame77",
+          "episode143:frame243",
+          "episode144:frame147",
+          "episode145:frame74",
+          "episode151:frame176",
+          "episode151:frame76",
+          "episode159:frame93",
+          "episode15:frame148",
+          "episode161:frame240",
+          "episode161:frame45",
+          "episode164:frame120",
+          "episode167:frame46",
+          "episode170:frame38",
+          "episode171:frame69",
+          "episode172:frame71",
+          "episode173:frame2",
+          "episode174:frame196",
+          "episode179:frame105",
+          "episode185:frame70",
+          "episode186:frame291",
+          "episode187:frame225",
+          "episode187:frame90",
+          "episode188:frame124",
+          "episode18:frame39",
+          "episode198:frame66",
+          "episode198:frame84",
+          "episode199:frame124",
+          "episode1:frame57",
+          "episode204:frame183",
+          "episode211:frame204",
+          "episode214:frame25",
+          "episode216:frame9",
+          "episode217:frame230",
+          "episode220:frame132",
+          "episode221:frame73",
+          "episode228:frame52",
+          "episode229:frame152",
+          "episode22:frame228",
+          "episode233:frame122",
+          "episode235:frame44",
+          "episode236:frame268",
+          "episode238:frame81",
+          "episode23:frame405",
+          "episode243:frame216",
+          "episode245:frame73",
+          "episode247:frame207",
+          "episode249:frame140",
+          "episode253:frame7",
+          "episode254:frame186",
+          "episode259:frame38",
+          "episode25:frame50",
+          "episode261:frame195",
+          "episode262:frame34",
+          "episode263:frame134",
+          "episode269:frame171",
+          "episode26:frame216",
+          "episode270:frame447",
+          "episode270:frame99",
+          "episode271:frame201",
+          "episode275:frame129",
+          "episode277:frame191",
+          "episode281:frame191",
+          "episode283:frame101",
+          "episode286:frame194",
+          "episode291:frame174",
+          "episode295:frame94",
+          "episode296:frame251",
+          "episode29:frame242",
+          "episode2:frame169",
+          "episode300:frame107",
+          "episode301:frame206",
+          "episode302:frame190",
+          "episode302:frame198",
+          "episode302:frame37",
+          "episode308:frame280",
+          "episode309:frame82",
+          "episode30:frame138",
+          "episode312:frame63",
+          "episode315:frame83",
+          "episode318:frame223",
+          "episode31:frame40",
+          "episode323:frame14",
+          "episode324:frame192",
+          "episode329:frame40",
+          "episode335:frame220",
+          "episode338:frame65",
+          "episode341:frame63",
+          "episode34:frame377",
+          "episode35:frame113",
+          "episode365:frame47",
+          "episode370:frame39",
+          "episode373:frame161",
+          "episode377:frame71",
+          "episode45:frame44",
+          "episode51:frame328",
+          "episode53:frame146",
+          "episode5:frame219",
+          "episode65:frame174",
+          "episode66:frame162",
+          "episode70:frame328",
+          "episode71:frame164",
+          "episode73:frame172",
+          "episode75:frame67",
+          "episode77:frame224",
+          "episode85:frame30",
+          "episode89:frame211",
+          "episode90:frame214",
+          "episode95:frame221",
+          "episode99:frame272"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 18,
+            "windows": 18
+          },
+          "1": {
+            "episodes": 8,
+            "windows": 10
+          },
+          "2": {
+            "episodes": 16,
+            "windows": 16
+          },
+          "3": {
+            "episodes": 9,
+            "windows": 9
+          },
+          "4": {
+            "episodes": 15,
+            "windows": 16
+          },
+          "5": {
+            "episodes": 10,
+            "windows": 10
+          },
+          "6": {
+            "episodes": 13,
+            "windows": 16
+          },
+          "7": {
+            "episodes": 9,
+            "windows": 9
+          },
+          "8": {
+            "episodes": 13,
+            "windows": 15
+          },
+          "9": {
+            "episodes": 8,
+            "windows": 9
+          }
+        }
+      }
+    },
+    "aligned": {
+      "updates": [
+        {
+          "step": 5001,
+          "key": "episode247:frame207",
+          "action": 0.004644251428544521,
+          "auxiliary": null,
+          "video": 1.014267921447754,
+          "gradient": null
+        },
+        {
+          "step": 5002,
+          "key": "episode108:frame69",
+          "action": 0.0010882868664339185,
+          "auxiliary": null,
+          "video": 0.004414053168147802,
+          "gradient": null
+        },
+        {
+          "step": 5003,
+          "key": "episode34:frame377",
+          "action": 0.2656944990158081,
+          "auxiliary": null,
+          "video": 0.5865907669067383,
+          "gradient": null
+        },
+        {
+          "step": 5004,
+          "key": "episode235:frame44",
+          "action": 0.00046005085459910333,
+          "auxiliary": 3.0356192588806152,
+          "video": 0.006638756487518549,
+          "gradient": {
+            "raw_video_LoRA_norm": 0.016673933055051552,
+            "only_current_wrist_has_direct_gradient": true
+          }
+        },
+        {
+          "step": 5005,
+          "key": "episode25:frame50",
+          "action": 0.00869408342987299,
+          "auxiliary": null,
+          "video": 0.012067575938999653,
+          "gradient": null
+        },
+        {
+          "step": 5006,
+          "key": "episode308:frame280",
+          "action": 0.003416616702452302,
+          "auxiliary": null,
+          "video": 1.0084763765335083,
+          "gradient": null
+        },
+        {
+          "step": 5007,
+          "key": "episode73:frame172",
+          "action": 0.0007625152356922626,
+          "auxiliary": null,
+          "video": 0.012482380494475365,
+          "gradient": null
+        },
+        {
+          "step": 5008,
+          "key": "episode85:frame30",
+          "action": 0.0006380129489116371,
+          "auxiliary": 2.9891140460968018,
+          "video": 0.01951775513589382,
+          "gradient": null
+        },
+        {
+          "step": 5009,
+          "key": "episode90:frame214",
+          "action": 0.034484829753637314,
+          "auxiliary": null,
+          "video": 0.06996805965900421,
+          "gradient": null
+        },
+        {
+          "step": 5010,
+          "key": "episode229:frame152",
+          "action": 0.0018911836668848991,
+          "auxiliary": null,
+          "video": 0.14644551277160645,
+          "gradient": null
+        },
+        {
+          "step": 5011,
+          "key": "episode323:frame14",
+          "action": 0.001670525991357863,
+          "auxiliary": null,
+          "video": 0.005092895124107599,
+          "gradient": null
+        },
+        {
+          "step": 5012,
+          "key": "episode170:frame38",
+          "action": 0.0006960462778806686,
+          "auxiliary": 3.014224052429199,
+          "video": 0.014596539549529552,
+          "gradient": null
+        },
+        {
+          "step": 5013,
+          "key": "episode365:frame47",
+          "action": 0.004194584675133228,
+          "auxiliary": null,
+          "video": 0.13306839764118195,
+          "gradient": null
+        },
+        {
+          "step": 5014,
+          "key": "episode253:frame7",
+          "action": 0.012025625444948673,
+          "auxiliary": null,
+          "video": 0.1329973042011261,
+          "gradient": null
+        },
+        {
+          "step": 5015,
+          "key": "episode275:frame129",
+          "action": 0.004432428162544966,
+          "auxiliary": null,
+          "video": 0.015041954815387726,
+          "gradient": null
+        },
+        {
+          "step": 5016,
+          "key": "episode302:frame198",
+          "action": 0.027927160263061523,
+          "auxiliary": 3.064249277114868,
+          "video": 0.07292559742927551,
+          "gradient": null
+        },
+        {
+          "step": 5017,
+          "key": "episode51:frame328",
+          "action": 0.0012561747571453452,
+          "auxiliary": null,
+          "video": 0.04014139249920845,
+          "gradient": null
+        },
+        {
+          "step": 5018,
+          "key": "episode172:frame71",
+          "action": 0.0027691770810633898,
+          "auxiliary": null,
+          "video": 0.07231934368610382,
+          "gradient": null
+        },
+        {
+          "step": 5019,
+          "key": "episode262:frame34",
+          "action": 0.0013953886227682233,
+          "auxiliary": null,
+          "video": 0.12629248201847076,
+          "gradient": null
+        },
+        {
+          "step": 5020,
+          "key": "episode302:frame37",
+          "action": 0.0039354185573756695,
+          "auxiliary": 2.945734977722168,
+          "video": 0.8436346054077148,
+          "gradient": null
+        },
+        {
+          "step": 5021,
+          "key": "episode295:frame94",
+          "action": 0.001008080318570137,
+          "auxiliary": null,
+          "video": 0.005111955106258392,
+          "gradient": null
+        },
+        {
+          "step": 5022,
+          "key": "episode5:frame219",
+          "action": 0.011801468208432198,
+          "auxiliary": null,
+          "video": 0.004625037312507629,
+          "gradient": null
+        },
+        {
+          "step": 5023,
+          "key": "episode269:frame171",
+          "action": 0.0014227256178855896,
+          "auxiliary": null,
+          "video": 0.009392468258738518,
+          "gradient": null
+        },
+        {
+          "step": 5024,
+          "key": "episode302:frame190",
+          "action": 0.0011223269393667579,
+          "auxiliary": 2.8762121200561523,
+          "video": 0.2991507053375244,
+          "gradient": null
+        },
+        {
+          "step": 5025,
+          "key": "episode174:frame196",
+          "action": 0.005179713014513254,
+          "auxiliary": null,
+          "video": 0.007930153049528599,
+          "gradient": null
+        },
+        {
+          "step": 5026,
+          "key": "episode71:frame164",
+          "action": 0.0004856164159718901,
+          "auxiliary": null,
+          "video": 0.022578924894332886,
+          "gradient": null
+        },
+        {
+          "step": 5027,
+          "key": "episode214:frame25",
+          "action": 0.0012229817220941186,
+          "auxiliary": null,
+          "video": 0.05493634566664696,
+          "gradient": null
+        },
+        {
+          "step": 5028,
+          "key": "episode245:frame73",
+          "action": 0.0008062463020905852,
+          "auxiliary": 2.936427593231201,
+          "video": 0.00864738505333662,
+          "gradient": null
+        },
+        {
+          "step": 5029,
+          "key": "episode144:frame147",
+          "action": 0.0006194912712089717,
+          "auxiliary": null,
+          "video": 0.2802204191684723,
+          "gradient": null
+        },
+        {
+          "step": 5030,
+          "key": "episode159:frame93",
+          "action": 0.0009901007870212197,
+          "auxiliary": null,
+          "video": 0.023766500875353813,
+          "gradient": null
+        },
+        {
+          "step": 5031,
+          "key": "episode22:frame228",
+          "action": 0.00037342749419622123,
+          "auxiliary": null,
+          "video": 0.12818798422813416,
+          "gradient": null
+        },
+        {
+          "step": 5032,
+          "key": "episode145:frame74",
+          "action": 0.0040909056551754475,
+          "auxiliary": 2.9838457107543945,
+          "video": 0.05812093988060951,
+          "gradient": null
+        },
+        {
+          "step": 5033,
+          "key": "episode99:frame272",
+          "action": 0.004854670725762844,
+          "auxiliary": null,
+          "video": 0.12639641761779785,
+          "gradient": null
+        },
+        {
+          "step": 5034,
+          "key": "episode277:frame191",
+          "action": 0.012838959693908691,
+          "auxiliary": null,
+          "video": 0.010542384348809719,
+          "gradient": null
+        },
+        {
+          "step": 5035,
+          "key": "episode124:frame59",
+          "action": 0.07382441312074661,
+          "auxiliary": null,
+          "video": 0.008110086433589458,
+          "gradient": null
+        },
+        {
+          "step": 5036,
+          "key": "episode312:frame63",
+          "action": 0.0012591920094564557,
+          "auxiliary": 2.929093360900879,
+          "video": 0.004858981817960739,
+          "gradient": null
+        },
+        {
+          "step": 5037,
+          "key": "episode143:frame243",
+          "action": 0.0012066203635185957,
+          "auxiliary": null,
+          "video": 0.004300523549318314,
+          "gradient": null
+        },
+        {
+          "step": 5038,
+          "key": "episode296:frame251",
+          "action": 0.000346943037584424,
+          "auxiliary": null,
+          "video": null,
+          "gradient": null
+        },
+        {
+          "step": 5039,
+          "key": "episode89:frame211",
+          "action": 0.31386855244636536,
+          "auxiliary": null,
+          "video": 0.058137446641922,
+          "gradient": null
+        },
+        {
+          "step": 5040,
+          "key": "episode45:frame44",
+          "action": 0.005273260176181793,
+          "auxiliary": 3.015291213989258,
+          "video": 0.006567665841430426,
+          "gradient": null
+        },
+        {
+          "step": 5041,
+          "key": "episode107:frame48",
+          "action": 0.002625414403155446,
+          "auxiliary": null,
+          "video": 0.004852221347391605,
+          "gradient": null
+        },
+        {
+          "step": 5042,
+          "key": "episode110:frame123",
+          "action": 0.0012172636343166232,
+          "auxiliary": null,
+          "video": 0.005555712152272463,
+          "gradient": null
+        },
+        {
+          "step": 5043,
+          "key": "episode139:frame77",
+          "action": 0.0005165031179785728,
+          "auxiliary": null,
+          "video": 0.022372333332896233,
+          "gradient": null
+        },
+        {
+          "step": 5044,
+          "key": "episode259:frame38",
+          "action": 0.0006293007172644138,
+          "auxiliary": 2.902343273162842,
+          "video": 0.009701527655124664,
+          "gradient": null
+        },
+        {
+          "step": 5045,
+          "key": "episode188:frame124",
+          "action": 0.004094989504665136,
+          "auxiliary": null,
+          "video": 0.007224689703434706,
+          "gradient": null
+        },
+        {
+          "step": 5046,
+          "key": "episode118:frame17",
+          "action": 0.003008082741871476,
+          "auxiliary": null,
+          "video": 0.003825534600764513,
+          "gradient": null
+        },
+        {
+          "step": 5047,
+          "key": "episode283:frame101",
+          "action": 0.0007486211252398789,
+          "auxiliary": null,
+          "video": 0.01147797703742981,
+          "gradient": null
+        },
+        {
+          "step": 5048,
+          "key": "episode243:frame216",
+          "action": 0.0015220463974401355,
+          "auxiliary": 3.001797914505005,
+          "video": 0.01212949026376009,
+          "gradient": null
+        },
+        {
+          "step": 5049,
+          "key": "episode338:frame65",
+          "action": 0.007583641447126865,
+          "auxiliary": null,
+          "video": 0.018517008051276207,
+          "gradient": null
+        },
+        {
+          "step": 5050,
+          "key": "episode109:frame14",
+          "action": 0.00026174652157351375,
+          "auxiliary": null,
+          "video": 0.0038123149424791336,
+          "gradient": null
+        },
+        {
+          "step": 5051,
+          "key": "episode315:frame83",
+          "action": 0.0025996603071689606,
+          "auxiliary": null,
+          "video": 0.0035195627715438604,
+          "gradient": null
+        },
+        {
+          "step": 5052,
+          "key": "episode161:frame240",
+          "action": 0.002224832074716687,
+          "auxiliary": 2.7687556743621826,
+          "video": 0.0943523570895195,
+          "gradient": null
+        },
+        {
+          "step": 5053,
+          "key": "episode324:frame192",
+          "action": 0.0012280562659725547,
+          "auxiliary": null,
+          "video": 0.04343400523066521,
+          "gradient": null
+        },
+        {
+          "step": 5054,
+          "key": "episode263:frame134",
+          "action": 0.026911627501249313,
+          "auxiliary": null,
+          "video": 0.0442170612514019,
+          "gradient": null
+        },
+        {
+          "step": 5055,
+          "key": "episode281:frame191",
+          "action": 0.004826829768717289,
+          "auxiliary": null,
+          "video": 0.007281923666596413,
+          "gradient": null
+        },
+        {
+          "step": 5056,
+          "key": "episode286:frame194",
+          "action": 0.0009896211558952928,
+          "auxiliary": 2.7294552326202393,
+          "video": 0.0571218878030777,
+          "gradient": null
+        },
+        {
+          "step": 5057,
+          "key": "episode204:frame183",
+          "action": 0.012789309956133366,
+          "auxiliary": null,
+          "video": 0.021989643573760986,
+          "gradient": null
+        },
+        {
+          "step": 5058,
+          "key": "episode53:frame146",
+          "action": 0.002726771170273423,
+          "auxiliary": null,
+          "video": 0.0036935245152562857,
+          "gradient": null
+        },
+        {
+          "step": 5059,
+          "key": "episode198:frame84",
+          "action": 0.0005572865484282374,
+          "auxiliary": null,
+          "video": 0.012482704594731331,
+          "gradient": null
+        },
+        {
+          "step": 5060,
+          "key": "episode135:frame177",
+          "action": 0.0021328027360141277,
+          "auxiliary": 2.7414145469665527,
+          "video": 0.014053845778107643,
+          "gradient": null
+        },
+        {
+          "step": 5061,
+          "key": "episode301:frame206",
+          "action": 0.0006616716855205595,
+          "auxiliary": null,
+          "video": 0.011235645972192287,
+          "gradient": null
+        },
+        {
+          "step": 5062,
+          "key": "episode216:frame9",
+          "action": 0.0005955063970759511,
+          "auxiliary": null,
+          "video": 0.005483987275511026,
+          "gradient": null
+        },
+        {
+          "step": 5063,
+          "key": "episode186:frame291",
+          "action": 0.08422660827636719,
+          "auxiliary": null,
+          "video": 0.13476818799972534,
+          "gradient": null
+        },
+        {
+          "step": 5064,
+          "key": "episode291:frame174",
+          "action": 0.02878113090991974,
+          "auxiliary": 2.857301950454712,
+          "video": 0.005732538644224405,
+          "gradient": null
+        },
+        {
+          "step": 5065,
+          "key": "episode171:frame69",
+          "action": 0.0015622313367202878,
+          "auxiliary": null,
+          "video": 0.7332745790481567,
+          "gradient": null
+        },
+        {
+          "step": 5066,
+          "key": "episode102:frame220",
+          "action": 0.0005219517042860389,
+          "auxiliary": null,
+          "video": 0.007988628931343555,
+          "gradient": null
+        },
+        {
+          "step": 5067,
+          "key": "episode70:frame328",
+          "action": 0.0015492333332076669,
+          "auxiliary": null,
+          "video": 0.2593696415424347,
+          "gradient": null
+        },
+        {
+          "step": 5068,
+          "key": "episode77:frame224",
+          "action": 0.0012084048939868808,
+          "auxiliary": 2.7864935398101807,
+          "video": 0.004278397187590599,
+          "gradient": null
+        },
+        {
+          "step": 5069,
+          "key": "episode254:frame186",
+          "action": 0.00922362320125103,
+          "auxiliary": null,
+          "video": 0.013653852045536041,
+          "gradient": null
+        },
+        {
+          "step": 5070,
+          "key": "episode261:frame195",
+          "action": 0.0012071853270754218,
+          "auxiliary": null,
+          "video": null,
+          "gradient": null
+        },
+        {
+          "step": 5071,
+          "key": "episode309:frame82",
+          "action": 0.02991645224392414,
+          "auxiliary": null,
+          "video": 0.004088893532752991,
+          "gradient": null
+        },
+        {
+          "step": 5072,
+          "key": "episode101:frame187",
+          "action": 0.000685395672917366,
+          "auxiliary": 2.85077166557312,
+          "video": 0.05784064158797264,
+          "gradient": null
+        },
+        {
+          "step": 5073,
+          "key": "episode35:frame113",
+          "action": 0.00026132288621738553,
+          "auxiliary": null,
+          "video": 0.004009963013231754,
+          "gradient": null
+        },
+        {
+          "step": 5074,
+          "key": "episode185:frame70",
+          "action": 0.0014247519429773092,
+          "auxiliary": null,
+          "video": 0.009113730862736702,
+          "gradient": null
+        },
+        {
+          "step": 5075,
+          "key": "episode30:frame138",
+          "action": 0.001943899318575859,
+          "auxiliary": null,
+          "video": 0.012585164979100227,
+          "gradient": null
+        },
+        {
+          "step": 5076,
+          "key": "episode187:frame90",
+          "action": 0.004010762553662062,
+          "auxiliary": 2.8256285190582275,
+          "video": 0.004247287753969431,
+          "gradient": null
+        },
+        {
+          "step": 5077,
+          "key": "episode341:frame63",
+          "action": 0.0008971418137662113,
+          "auxiliary": null,
+          "video": 0.0034058187156915665,
+          "gradient": null
+        },
+        {
+          "step": 5078,
+          "key": "episode370:frame39",
+          "action": 0.0008413238683715463,
+          "auxiliary": null,
+          "video": 0.021340489387512207,
+          "gradient": null
+        },
+        {
+          "step": 5079,
+          "key": "episode377:frame71",
+          "action": 0.00045797735219821334,
+          "auxiliary": null,
+          "video": 0.005139325745403767,
+          "gradient": null
+        },
+        {
+          "step": 5080,
+          "key": "episode106:frame304",
+          "action": 0.003031583735719323,
+          "auxiliary": 2.954101324081421,
+          "video": 0.054238639771938324,
+          "gradient": null
+        },
+        {
+          "step": 5081,
+          "key": "episode249:frame140",
+          "action": 0.0011901649413630366,
+          "auxiliary": null,
+          "video": 0.0742441937327385,
+          "gradient": null
+        },
+        {
+          "step": 5082,
+          "key": "episode271:frame201",
+          "action": 0.002421971643343568,
+          "auxiliary": null,
+          "video": 0.10991977155208588,
+          "gradient": null
+        },
+        {
+          "step": 5083,
+          "key": "episode164:frame120",
+          "action": 0.004367192275822163,
+          "auxiliary": null,
+          "video": 0.011756889522075653,
+          "gradient": null
+        },
+        {
+          "step": 5084,
+          "key": "episode270:frame99",
+          "action": 0.0003825815219897777,
+          "auxiliary": 2.5849454402923584,
+          "video": 0.01026653777807951,
+          "gradient": null
+        },
+        {
+          "step": 5085,
+          "key": "episode318:frame223",
+          "action": 0.0010960602667182684,
+          "auxiliary": null,
+          "video": 0.01612517610192299,
+          "gradient": null
+        },
+        {
+          "step": 5086,
+          "key": "episode199:frame124",
+          "action": 0.08497560769319534,
+          "auxiliary": null,
+          "video": 0.00556109007447958,
+          "gradient": null
+        },
+        {
+          "step": 5087,
+          "key": "episode187:frame225",
+          "action": 0.00044005922973155975,
+          "auxiliary": null,
+          "video": 0.17772619426250458,
+          "gradient": null
+        },
+        {
+          "step": 5088,
+          "key": "episode335:frame220",
+          "action": 0.0007278540288098156,
+          "auxiliary": 2.654201030731201,
+          "video": 0.004693975206464529,
+          "gradient": null
+        },
+        {
+          "step": 5089,
+          "key": "episode300:frame107",
+          "action": 0.0007132451864890754,
+          "auxiliary": null,
+          "video": 0.020138155668973923,
+          "gradient": null
+        },
+        {
+          "step": 5090,
+          "key": "episode136:frame101",
+          "action": 0.0005186197231523693,
+          "auxiliary": null,
+          "video": 0.32190752029418945,
+          "gradient": null
+        },
+        {
+          "step": 5091,
+          "key": "episode105:frame179",
+          "action": 0.005382790695875883,
+          "auxiliary": null,
+          "video": 0.00740814907476306,
+          "gradient": null
+        },
+        {
+          "step": 5092,
+          "key": "episode65:frame174",
+          "action": 0.03297533467411995,
+          "auxiliary": 2.729822874069214,
+          "video": 0.007370877079665661,
+          "gradient": null
+        },
+        {
+          "step": 5093,
+          "key": "episode217:frame230",
+          "action": 0.0013701556017622352,
+          "auxiliary": null,
+          "video": 0.015410661697387695,
+          "gradient": null
+        },
+        {
+          "step": 5094,
+          "key": "episode95:frame221",
+          "action": 0.0015408372273668647,
+          "auxiliary": null,
+          "video": 0.015646427869796753,
+          "gradient": null
+        },
+        {
+          "step": 5095,
+          "key": "episode161:frame45",
+          "action": 0.0026437104679644108,
+          "auxiliary": null,
+          "video": 0.03500334918498993,
+          "gradient": null
+        },
+        {
+          "step": 5096,
+          "key": "episode329:frame40",
+          "action": 0.02197609841823578,
+          "auxiliary": 2.6654038429260254,
+          "video": 0.052559684962034225,
+          "gradient": null
+        },
+        {
+          "step": 5097,
+          "key": "episode23:frame405",
+          "action": 0.002699417993426323,
+          "auxiliary": null,
+          "video": 0.016661537811160088,
+          "gradient": null
+        },
+        {
+          "step": 5098,
+          "key": "episode131:frame179",
+          "action": 0.003282073652371764,
+          "auxiliary": null,
+          "video": 0.029329270124435425,
+          "gradient": null
+        },
+        {
+          "step": 5099,
+          "key": "episode151:frame176",
+          "action": 0.004006152506917715,
+          "auxiliary": null,
+          "video": 0.035083357244729996,
+          "gradient": null
+        },
+        {
+          "step": 5100,
+          "key": "episode151:frame76",
+          "action": 0.004784802906215191,
+          "auxiliary": 2.5601718425750732,
+          "video": 0.011786882765591145,
+          "gradient": null
+        },
+        {
+          "step": 5101,
+          "key": "episode167:frame46",
+          "action": 0.002756201196461916,
+          "auxiliary": null,
+          "video": 0.008610117249190807,
+          "gradient": null
+        },
+        {
+          "step": 5102,
+          "key": "episode220:frame132",
+          "action": 0.004643565509468317,
+          "auxiliary": null,
+          "video": 0.0050261602737009525,
+          "gradient": null
+        },
+        {
+          "step": 5103,
+          "key": "episode173:frame2",
+          "action": 0.0026396492030471563,
+          "auxiliary": null,
+          "video": 0.003076105611398816,
+          "gradient": null
+        },
+        {
+          "step": 5104,
+          "key": "episode198:frame66",
+          "action": 0.00045470098848454654,
+          "auxiliary": 2.640852451324463,
+          "video": 0.014042391441762447,
+          "gradient": null
+        },
+        {
+          "step": 5105,
+          "key": "episode373:frame161",
+          "action": 0.0007017984753474593,
+          "auxiliary": null,
+          "video": 0.005485924892127514,
+          "gradient": null
+        },
+        {
+          "step": 5106,
+          "key": "episode238:frame81",
+          "action": 0.0032838943880051374,
+          "auxiliary": null,
+          "video": 0.012032901868224144,
+          "gradient": null
+        },
+        {
+          "step": 5107,
+          "key": "episode179:frame105",
+          "action": 0.0022292707581073046,
+          "auxiliary": null,
+          "video": 0.1248830035328865,
+          "gradient": null
+        },
+        {
+          "step": 5108,
+          "key": "episode75:frame67",
+          "action": 0.0014716841978952289,
+          "auxiliary": 3.115452289581299,
+          "video": 0.005342638120055199,
+          "gradient": null
+        },
+        {
+          "step": 5109,
+          "key": "episode31:frame40",
+          "action": 0.023240234702825546,
+          "auxiliary": null,
+          "video": 0.003707133699208498,
+          "gradient": null
+        },
+        {
+          "step": 5110,
+          "key": "episode127:frame31",
+          "action": 0.03183474764227867,
+          "auxiliary": null,
+          "video": 0.0037632733583450317,
+          "gradient": null
+        },
+        {
+          "step": 5111,
+          "key": "episode233:frame122",
+          "action": 0.00042765532271005213,
+          "auxiliary": null,
+          "video": 0.003441659966483712,
+          "gradient": null
+        },
+        {
+          "step": 5112,
+          "key": "episode228:frame52",
+          "action": 0.004232773091644049,
+          "auxiliary": 2.610569715499878,
+          "video": 0.09977179020643234,
+          "gradient": null
+        },
+        {
+          "step": 5113,
+          "key": "episode2:frame169",
+          "action": 0.011741322465240955,
+          "auxiliary": null,
+          "video": 0.006060670129954815,
+          "gradient": null
+        },
+        {
+          "step": 5114,
+          "key": "episode66:frame162",
+          "action": 0.0061938161961734295,
+          "auxiliary": null,
+          "video": 0.06895961612462997,
+          "gradient": null
+        },
+        {
+          "step": 5115,
+          "key": "episode29:frame242",
+          "action": 0.005355243105441332,
+          "auxiliary": null,
+          "video": 0.025264088064432144,
+          "gradient": null
+        },
+        {
+          "step": 5116,
+          "key": "episode104:frame53",
+          "action": 0.0036328372079879045,
+          "auxiliary": 2.4163403511047363,
+          "video": 0.023977192118763924,
+          "gradient": null
+        },
+        {
+          "step": 5117,
+          "key": "episode106:frame191",
+          "action": 0.00022094581800047308,
+          "auxiliary": null,
+          "video": 0.02626875974237919,
+          "gradient": null
+        },
+        {
+          "step": 5118,
+          "key": "episode122:frame93",
+          "action": 0.0012814103392884135,
+          "auxiliary": null,
+          "video": 0.004801565781235695,
+          "gradient": null
+        },
+        {
+          "step": 5119,
+          "key": "episode15:frame148",
+          "action": 0.012950840406119823,
+          "auxiliary": null,
+          "video": 0.15794259309768677,
+          "gradient": null
+        },
+        {
+          "step": 5120,
+          "key": "episode136:frame49",
+          "action": 0.00036995907430537045,
+          "auxiliary": 2.538740396499634,
+          "video": 0.005045272875577211,
+          "gradient": null
+        },
+        {
+          "step": 5121,
+          "key": "episode236:frame268",
+          "action": 0.0008137617260217667,
+          "auxiliary": null,
+          "video": 0.03829550743103027,
+          "gradient": null
+        },
+        {
+          "step": 5122,
+          "key": "episode1:frame57",
+          "action": 0.0007606582366861403,
+          "auxiliary": null,
+          "video": 0.006991900969296694,
+          "gradient": null
+        },
+        {
+          "step": 5123,
+          "key": "episode126:frame206",
+          "action": 0.003815416945144534,
+          "auxiliary": null,
+          "video": 0.05889429897069931,
+          "gradient": null
+        },
+        {
+          "step": 5124,
+          "key": "episode18:frame39",
+          "action": 0.0051815747283399105,
+          "auxiliary": 2.7683804035186768,
+          "video": 0.0044971792958676815,
+          "gradient": null
+        },
+        {
+          "step": 5125,
+          "key": "episode221:frame73",
+          "action": 0.0006527747609652579,
+          "auxiliary": null,
+          "video": 0.6171133518218994,
+          "gradient": null
+        },
+        {
+          "step": 5126,
+          "key": "episode26:frame216",
+          "action": 0.0012731124879792333,
+          "auxiliary": null,
+          "video": 0.0072133648209273815,
+          "gradient": null
+        },
+        {
+          "step": 5127,
+          "key": "episode270:frame447",
+          "action": 0.0007675027591176331,
+          "auxiliary": null,
+          "video": 0.5292853713035583,
+          "gradient": null
+        },
+        {
+          "step": 5128,
+          "key": "episode211:frame204",
+          "action": 0.00466720387339592,
+          "auxiliary": 2.3298022747039795,
+          "video": 0.020077824592590332,
+          "gradient": null
+        }
+      ],
+      "gradient": {
+        "raw_video_LoRA_norm": 0.016673933055051552,
+        "only_current_wrist_has_direct_gradient": true
+      },
+      "validation": {
+        "actions": [
+          {
+            "key": "episode33:frame64",
+            "mae": 0.011463538045063615,
+            "first_four": 0.010089451602349678
+          },
+          {
+            "key": "episode33:frame193",
+            "mae": 0.015333005401771516,
+            "first_four": 0.012226602411828935
+          },
+          {
+            "key": "episode125:frame60",
+            "mae": 0.009909139558052024,
+            "first_four": 0.008416685741394758
+          },
+          {
+            "key": "episode125:frame180",
+            "mae": 0.009585193125531077,
+            "first_four": 0.006235943486293157
+          },
+          {
+            "key": "episode129:frame62",
+            "mae": 0.013212094238648811,
+            "first_four": 0.01185099066545566
+          },
+          {
+            "key": "episode129:frame186",
+            "mae": 0.013559941687465956,
+            "first_four": 0.009434414057371518
+          },
+          {
+            "key": "episode257:frame74",
+            "mae": 0.011087075734394602,
+            "first_four": 0.010790160401181007
+          },
+          {
+            "key": "episode257:frame222",
+            "mae": 0.008649753387241313,
+            "first_four": 0.00977431699478378
+          },
+          {
+            "key": "episode264:frame71",
+            "mae": 0.012044099237148961,
+            "first_four": 0.013008203784314295
+          },
+          {
+            "key": "episode264:frame213",
+            "mae": 0.009895611321553588,
+            "first_four": 0.01215584265689055
+          },
+          {
+            "key": "episode346:frame68",
+            "mae": 0.013783259918758025,
+            "first_four": 0.010742229293100536
+          },
+          {
+            "key": "episode346:frame205",
+            "mae": 0.009468732479338845,
+            "first_four": 0.005625774851068854
+          },
+          {
+            "key": "episode362:frame64",
+            "mae": 0.008898978237994015,
+            "first_four": 0.008927431035165986
+          },
+          {
+            "key": "episode362:frame194",
+            "mae": 0.009127256751526147,
+            "first_four": 0.008637793517361084
+          },
+          {
+            "key": "episode19:frame62",
+            "mae": 0.008993825312548628,
+            "first_four": 0.010210571732992927
+          },
+          {
+            "key": "episode19:frame186",
+            "mae": 0.008145598927512765,
+            "first_four": 0.009601725731045008
+          },
+          {
+            "key": "episode62:frame62",
+            "mae": 0.012117953546597468,
+            "first_four": 0.011680532634879151
+          },
+          {
+            "key": "episode62:frame187",
+            "mae": 0.012296689295908436,
+            "first_four": 0.012873761802135656
+          },
+          {
+            "key": "episode152:frame56",
+            "mae": 0.011622817835207874,
+            "first_four": 0.012605714218807407
+          },
+          {
+            "key": "episode152:frame168",
+            "mae": 0.010453849642847976,
+            "first_four": 0.009526857174932957
+          },
+          {
+            "key": "episode210:frame71",
+            "mae": 0.007785542615844558,
+            "first_four": 0.008304082788527012
+          },
+          {
+            "key": "episode210:frame213",
+            "mae": 0.0129216352943331,
+            "first_four": 0.015269839980949959
+          },
+          {
+            "key": "episode252:frame57",
+            "mae": 0.006534468348642501,
+            "first_four": 0.0057108355686068535
+          },
+          {
+            "key": "episode252:frame173",
+            "mae": 0.007062530125646542,
+            "first_four": 0.007014200906269252
+          },
+          {
+            "key": "episode355:frame59",
+            "mae": 0.007139352640175882,
+            "first_four": 0.00801285850078178
+          },
+          {
+            "key": "episode355:frame177",
+            "mae": 0.00885772955371067,
+            "first_four": 0.010008289129473269
+          },
+          {
+            "key": "episode369:frame51",
+            "mae": 0.009895073281465253,
+            "first_four": 0.011036981891569061
+          },
+          {
+            "key": "episode369:frame154",
+            "mae": 0.007031504608069857,
+            "first_four": 0.00556742165160055
+          },
+          {
+            "key": "episode84:frame61",
+            "mae": 0.01463522989070043,
+            "first_four": 0.012698016905536255
+          },
+          {
+            "key": "episode84:frame184",
+            "mae": 0.02071577543877841,
+            "first_four": 0.0264261255118375
+          },
+          {
+            "key": "episode140:frame77",
+            "mae": 0.014791257892890522,
+            "first_four": 0.01123916970876356
+          },
+          {
+            "key": "episode140:frame233",
+            "mae": 0.020115208035955828,
+            "first_four": 0.021975493446613353
+          },
+          {
+            "key": "episode142:frame74",
+            "mae": 0.012798422981480448,
+            "first_four": 0.013043338733647639
+          },
+          {
+            "key": "episode142:frame224",
+            "mae": 0.015320860159893831,
+            "first_four": 0.01500187007089456
+          },
+          {
+            "key": "episode226:frame61",
+            "mae": 0.014616154716350138,
+            "first_four": 0.011556984779114524
+          },
+          {
+            "key": "episode226:frame185",
+            "mae": 0.012450657251368588,
+            "first_four": 0.011589509687231233
+          },
+          {
+            "key": "episode339:frame93",
+            "mae": 0.01829796114664835,
+            "first_four": 0.017536501322562497
+          },
+          {
+            "key": "episode339:frame279",
+            "mae": 0.018994395892756682,
+            "first_four": 0.016743145960693557
+          },
+          {
+            "key": "episode342:frame103",
+            "mae": 0.010896851701545529,
+            "first_four": 0.009079047100385651
+          },
+          {
+            "key": "episode342:frame310",
+            "mae": 0.012670313318570455,
+            "first_four": 0.013948831707239151
+          },
+          {
+            "key": "episode48:frame69",
+            "mae": 0.01233463577227667,
+            "first_four": 0.013283566843407849
+          },
+          {
+            "key": "episode48:frame207",
+            "mae": 0.012587661350456377,
+            "first_four": 0.010439711002012094
+          },
+          {
+            "key": "episode72:frame67",
+            "mae": 0.015024642188412448,
+            "first_four": 0.012759195019801458
+          },
+          {
+            "key": "episode72:frame202",
+            "mae": 0.008060319654759951,
+            "first_four": 0.005805885487158473
+          },
+          {
+            "key": "episode87:frame65",
+            "mae": 0.009002644976135343,
+            "first_four": 0.010782599293937286
+          },
+          {
+            "key": "episode87:frame196",
+            "mae": 0.007433269095296661,
+            "first_four": 0.009399200712020198
+          },
+          {
+            "key": "episode93:frame58",
+            "mae": 0.01226622940400072,
+            "first_four": 0.01231531436011816
+          },
+          {
+            "key": "episode93:frame175",
+            "mae": 0.011792393905731538,
+            "first_four": 0.010596177851160368
+          },
+          {
+            "key": "episode184:frame59",
+            "mae": 0.011785760565544479,
+            "first_four": 0.01391201838850975
+          },
+          {
+            "key": "episode184:frame178",
+            "mae": 0.014215153612894937,
+            "first_four": 0.012503472622483969
+          },
+          {
+            "key": "episode203:frame60",
+            "mae": 0.014635208703111857,
+            "first_four": 0.013890719506889582
+          },
+          {
+            "key": "episode203:frame181",
+            "mae": 0.011637481433960298,
+            "first_four": 0.00990390001485745
+          },
+          {
+            "key": "episode345:frame73",
+            "mae": 0.015201147277063379,
+            "first_four": 0.010039945521081487
+          },
+          {
+            "key": "episode345:frame220",
+            "mae": 0.01212375370475153,
+            "first_four": 0.013794589322060347
+          },
+          {
+            "key": "episode351:frame66",
+            "mae": 0.008077051003056113,
+            "first_four": 0.010494377658081552
+          },
+          {
+            "key": "episode351:frame198",
+            "mae": 0.008541698257128397,
+            "first_four": 0.008623980917036533
+          },
+          {
+            "key": "episode41:frame58",
+            "mae": 0.010667769073431069,
+            "first_four": 0.011641471646726131
+          },
+          {
+            "key": "episode41:frame176",
+            "mae": 0.013189963821787387,
+            "first_four": 0.0171731694523866
+          },
+          {
+            "key": "episode74:frame65",
+            "mae": 0.01657629794984435,
+            "first_four": 0.016919827826010685
+          },
+          {
+            "key": "episode74:frame197",
+            "mae": 0.013319061137735844,
+            "first_four": 0.01138298399746418
+          },
+          {
+            "key": "episode98:frame71",
+            "mae": 0.0090848584077321,
+            "first_four": 0.009286212463242313
+          },
+          {
+            "key": "episode98:frame213",
+            "mae": 0.00977562777309989,
+            "first_four": 0.011982316267676651
+          },
+          {
+            "key": "episode196:frame67",
+            "mae": 0.012977990283009907,
+            "first_four": 0.013840963986391822
+          },
+          {
+            "key": "episode196:frame201",
+            "mae": 0.013481442932970822,
+            "first_four": 0.01691832471018036
+          },
+          {
+            "key": "episode222:frame60",
+            "mae": 0.009754046196273217,
+            "first_four": 0.010036154106880227
+          },
+          {
+            "key": "episode222:frame181",
+            "mae": 0.011409848520997912,
+            "first_four": 0.008817641782419136
+          },
+          {
+            "key": "episode223:frame56",
+            "mae": 0.010165582284874594,
+            "first_four": 0.010591856126363078
+          },
+          {
+            "key": "episode223:frame169",
+            "mae": 0.010346133727580309,
+            "first_four": 0.01045242448647817
+          },
+          {
+            "key": "episode266:frame59",
+            "mae": 0.014109909728479883,
+            "first_four": 0.009654720003406206
+          },
+          {
+            "key": "episode266:frame179",
+            "mae": 0.013887234594828138,
+            "first_four": 0.008678353973664343
+          },
+          {
+            "key": "episode297:frame58",
+            "mae": 0.011684285030545047,
+            "first_four": 0.010308592619063953
+          },
+          {
+            "key": "episode297:frame176",
+            "mae": 0.013628299745808667,
+            "first_four": 0.009881880774628371
+          },
+          {
+            "key": "episode92:frame69",
+            "mae": 0.011152661259984598,
+            "first_four": 0.010386018315330148
+          },
+          {
+            "key": "episode92:frame209",
+            "mae": 0.01335909559080998,
+            "first_four": 0.012715657862524191
+          },
+          {
+            "key": "episode132:frame77",
+            "mae": 0.006639672482075791,
+            "first_four": 0.007377498550340533
+          },
+          {
+            "key": "episode132:frame233",
+            "mae": 0.008694510926337292,
+            "first_four": 0.005913295317441225
+          },
+          {
+            "key": "episode234:frame63",
+            "mae": 0.010078160325065255,
+            "first_four": 0.006649312873681386
+          },
+          {
+            "key": "episode234:frame190",
+            "mae": 0.029744295636191964,
+            "first_four": 0.028660893595467012
+          },
+          {
+            "key": "episode340:frame70",
+            "mae": 0.005572635699839641,
+            "first_four": 0.00674806849565357
+          },
+          {
+            "key": "episode340:frame210",
+            "mae": 0.011950401938520372,
+            "first_four": 0.009378791398679217
+          },
+          {
+            "key": "episode350:frame69",
+            "mae": 0.010348630222627738,
+            "first_four": 0.011870654687906304
+          },
+          {
+            "key": "episode350:frame207",
+            "mae": 0.015706654948492844,
+            "first_four": 0.014469463843852282
+          },
+          {
+            "key": "episode363:frame68",
+            "mae": 0.008756201365031302,
+            "first_four": 0.007869808934628963
+          },
+          {
+            "key": "episode363:frame205",
+            "mae": 0.013478637464383306,
+            "first_four": 0.009471942961681634
+          },
+          {
+            "key": "episode10:frame95",
+            "mae": 0.008284362615086138,
+            "first_four": 0.009351294041456034
+          },
+          {
+            "key": "episode10:frame286",
+            "mae": 0.01056606590282172,
+            "first_four": 0.010121952431897322
+          },
+          {
+            "key": "episode54:frame100",
+            "mae": 0.010181266174186021,
+            "first_four": 0.010026943637058139
+          },
+          {
+            "key": "episode54:frame300",
+            "mae": 0.013068411576872071,
+            "first_four": 0.017092146057014663
+          },
+          {
+            "key": "episode115:frame93",
+            "mae": 0.01100127246172633,
+            "first_four": 0.010170140226061145
+          },
+          {
+            "key": "episode115:frame279",
+            "mae": 0.010006365288669864,
+            "first_four": 0.009972498441735903
+          },
+          {
+            "key": "episode314:frame95",
+            "mae": 0.011856147820556847,
+            "first_four": 0.011910106909150878
+          },
+          {
+            "key": "episode314:frame286",
+            "mae": 0.016299624752718955,
+            "first_four": 0.012650819999786714
+          },
+          {
+            "key": "episode376:frame114",
+            "mae": 0.011982358703486776,
+            "first_four": 0.009704975707184834
+          },
+          {
+            "key": "episode376:frame342",
+            "mae": 0.01657275200705044,
+            "first_four": 0.01617370864065985
+          },
+          {
+            "key": "episode17:frame62",
+            "mae": 0.018621690144451957,
+            "first_four": 0.015625103454415996
+          },
+          {
+            "key": "episode17:frame186",
+            "mae": 0.016804523086951424,
+            "first_four": 0.017256367796411116
+          },
+          {
+            "key": "episode42:frame60",
+            "mae": 0.012532948690932244,
+            "first_four": 0.011528356194806596
+          },
+          {
+            "key": "episode42:frame182",
+            "mae": 0.012424560307408683,
+            "first_four": 0.010796056216349825
+          },
+          {
+            "key": "episode128:frame63",
+            "mae": 0.01481817884875151,
+            "first_four": 0.016305284535822768
+          },
+          {
+            "key": "episode128:frame189",
+            "mae": 0.014465661176169911,
+            "first_four": 0.011351689230650663
+          },
+          {
+            "key": "episode201:frame60",
+            "mae": 0.01783483335748315,
+            "first_four": 0.02442905093388011
+          },
+          {
+            "key": "episode201:frame181",
+            "mae": 0.010985674288046235,
+            "first_four": 0.010037011854971448
+          },
+          {
+            "key": "episode215:frame61",
+            "mae": 0.014552535307302605,
+            "first_four": 0.014039470256345036
+          },
+          {
+            "key": "episode215:frame184",
+            "mae": 0.0093767096210892,
+            "first_four": 0.01011396967805922
+          },
+          {
+            "key": "episode305:frame60",
+            "mae": 0.010848839534446597,
+            "first_four": 0.010070179511482516
+          },
+          {
+            "key": "episode305:frame181",
+            "mae": 0.010907496655515084,
+            "first_four": 0.014228188626778623
+          },
+          {
+            "key": "episode320:frame60",
+            "mae": 0.012681898204997802,
+            "first_four": 0.010037466592621058
+          },
+          {
+            "key": "episode320:frame182",
+            "mae": 0.014807419152930379,
+            "first_four": 0.013010308612138033
+          },
+          {
+            "key": "episode328:frame67",
+            "mae": 0.013756071505971098,
+            "first_four": 0.014536038986989297
+          },
+          {
+            "key": "episode328:frame202",
+            "mae": 0.010661056813357087,
+            "first_four": 0.01384750676030914
+          },
+          {
+            "key": "episode347:frame70",
+            "mae": 0.010828453625435941,
+            "first_four": 0.010370922750250125
+          },
+          {
+            "key": "episode347:frame210",
+            "mae": 0.016590470613058034,
+            "first_four": 0.016841167040790122
+          },
+          {
+            "key": "episode14:frame64",
+            "mae": 0.012524338002549484,
+            "first_four": 0.013132035858385885
+          },
+          {
+            "key": "episode14:frame192",
+            "mae": 0.01800900526480594,
+            "first_four": 0.020123625174164772
+          },
+          {
+            "key": "episode177:frame60",
+            "mae": 0.016421290774208803,
+            "first_four": 0.019409670494496822
+          },
+          {
+            "key": "episode177:frame182",
+            "mae": 0.013893161279459795,
+            "first_four": 0.015870007996757824
+          },
+          {
+            "key": "episode189:frame62",
+            "mae": 0.011489375649640957,
+            "first_four": 0.01296637812629342
+          },
+          {
+            "key": "episode189:frame188",
+            "mae": 0.013299323877921173,
+            "first_four": 0.01190304959891364
+          },
+          {
+            "key": "episode192:frame57",
+            "mae": 0.013049863919150084,
+            "first_four": 0.012214525952003896
+          },
+          {
+            "key": "episode192:frame171",
+            "mae": 0.010669370026638111,
+            "first_four": 0.008861416950821877
+          },
+          {
+            "key": "episode274:frame57",
+            "mae": 0.0110514640546171,
+            "first_four": 0.01067970996761384
+          },
+          {
+            "key": "episode274:frame171",
+            "mae": 0.01252597602433525,
+            "first_four": 0.014138351058742652
+          },
+          {
+            "key": "episode304:frame76",
+            "mae": 0.011506238898922069,
+            "first_four": 0.013618570024846122
+          },
+          {
+            "key": "episode304:frame228",
+            "mae": 0.013431675712733218,
+            "first_four": 0.00996842235326767
+          },
+          {
+            "key": "episode371:frame62",
+            "mae": 0.008010877451548973,
+            "first_four": 0.0109653709611545
+          },
+          {
+            "key": "episode371:frame187",
+            "mae": 0.013187783731458088,
+            "first_four": 0.014289237093180418
+          },
+          {
+            "key": "episode27:frame58",
+            "mae": 0.008425969902115563,
+            "first_four": 0.00893007319731017
+          },
+          {
+            "key": "episode27:frame174",
+            "mae": 0.010401008611855408,
+            "first_four": 0.01056266219044725
+          },
+          {
+            "key": "episode55:frame44",
+            "mae": 0.012657566505367868,
+            "first_four": 0.013370555573298285
+          },
+          {
+            "key": "episode55:frame132",
+            "mae": 0.009569280159970125,
+            "first_four": 0.012617059051990509
+          },
+          {
+            "key": "episode64:frame47",
+            "mae": 0.008688338653882965,
+            "first_four": 0.009765136851153025
+          },
+          {
+            "key": "episode64:frame141",
+            "mae": 0.013221791426379545,
+            "first_four": 0.011590740565831462
+          },
+          {
+            "key": "episode141:frame43",
+            "mae": 0.009155339512896413,
+            "first_four": 0.01092512496203805
+          },
+          {
+            "key": "episode141:frame129",
+            "mae": 0.014732410044719776,
+            "first_four": 0.01364048384130001
+          },
+          {
+            "key": "episode154:frame60",
+            "mae": 0.006756513932486996,
+            "first_four": 0.007747052567234884
+          },
+          {
+            "key": "episode154:frame182",
+            "mae": 0.01070426184257182,
+            "first_four": 0.010551037228045365
+          },
+          {
+            "key": "episode290:frame37",
+            "mae": 0.011281671739804247,
+            "first_four": 0.011662747555722794
+          },
+          {
+            "key": "episode290:frame111",
+            "mae": 0.011443250570058202,
+            "first_four": 0.014471460289011398
+          },
+          {
+            "key": "episode348:frame51",
+            "mae": 0.01074037398211658,
+            "first_four": 0.008655955083668232
+          },
+          {
+            "key": "episode348:frame155",
+            "mae": 0.012768600679313144,
+            "first_four": 0.012557411411156258
+          },
+          {
+            "key": "episode374:frame43",
+            "mae": 0.013309887882011632,
+            "first_four": 0.013403119364132484
+          },
+          {
+            "key": "episode374:frame129",
+            "mae": 0.00967900874093175,
+            "first_four": 0.007281913422048092
+          }
+        ],
+        "labels": [
+          {
+            "key": "episode33:frame30",
+            "kl": 2.5168075561523438,
+            "error_tokens": 3.9425010681152344
+          },
+          {
+            "key": "episode33:frame176",
+            "kl": 2.6574866771698,
+            "error_tokens": 4.398009300231934
+          },
+          {
+            "key": "episode125:frame36",
+            "kl": 2.4678802490234375,
+            "error_tokens": 3.8148553371429443
+          },
+          {
+            "key": "episode125:frame178",
+            "kl": 2.6139655113220215,
+            "error_tokens": 3.9356930255889893
+          },
+          {
+            "key": "episode129:frame32",
+            "kl": 2.543464422225952,
+            "error_tokens": 4.1802520751953125
+          },
+          {
+            "key": "episode129:frame181",
+            "kl": 2.8349664211273193,
+            "error_tokens": 4.3623785972595215
+          },
+          {
+            "key": "episode257:frame69",
+            "kl": 3.252223014831543,
+            "error_tokens": 5.477259159088135
+          },
+          {
+            "key": "episode257:frame220",
+            "kl": 3.0371246337890625,
+            "error_tokens": 5.08371639251709
+          },
+          {
+            "key": "episode264:frame32",
+            "kl": 2.9070000648498535,
+            "error_tokens": 4.901242733001709
+          },
+          {
+            "key": "episode264:frame194",
+            "kl": 3.1119565963745117,
+            "error_tokens": 5.171914577484131
+          },
+          {
+            "key": "episode346:frame32",
+            "kl": 2.322173833847046,
+            "error_tokens": 3.722686529159546
+          },
+          {
+            "key": "episode346:frame172",
+            "kl": 2.3633079528808594,
+            "error_tokens": 3.041065216064453
+          },
+          {
+            "key": "episode362:frame36",
+            "kl": 3.4795029163360596,
+            "error_tokens": 5.986387252807617
+          },
+          {
+            "key": "episode362:frame181",
+            "kl": 3.464095115661621,
+            "error_tokens": 5.803823947906494
+          },
+          {
+            "key": "episode19:frame38",
+            "kl": 2.839315176010132,
+            "error_tokens": 5.017289161682129
+          },
+          {
+            "key": "episode19:frame193",
+            "kl": 2.4692981243133545,
+            "error_tokens": 3.9590725898742676
+          },
+          {
+            "key": "episode62:frame41",
+            "kl": 2.4979755878448486,
+            "error_tokens": 4.281252861022949
+          },
+          {
+            "key": "episode62:frame177",
+            "kl": 2.5560197830200195,
+            "error_tokens": 4.069138050079346
+          },
+          {
+            "key": "episode152:frame37",
+            "kl": 3.178530693054199,
+            "error_tokens": 5.684833526611328
+          },
+          {
+            "key": "episode152:frame175",
+            "kl": 2.7649166584014893,
+            "error_tokens": 5.222067832946777
+          },
+          {
+            "key": "episode210:frame27",
+            "kl": 2.612260103225708,
+            "error_tokens": 4.502437114715576
+          },
+          {
+            "key": "episode210:frame165",
+            "kl": 3.043516159057617,
+            "error_tokens": 5.547632217407227
+          },
+          {
+            "key": "episode210:frame239",
+            "kl": 2.6608400344848633,
+            "error_tokens": 4.239175796508789
+          },
+          {
+            "key": "episode252:frame45",
+            "kl": 2.815809965133667,
+            "error_tokens": 3.824162483215332
+          },
+          {
+            "key": "episode252:frame179",
+            "kl": 3.1587905883789062,
+            "error_tokens": 5.610373020172119
+          },
+          {
+            "key": "episode355:frame45",
+            "kl": 2.418513536453247,
+            "error_tokens": 3.9435102939605713
+          },
+          {
+            "key": "episode355:frame183",
+            "kl": 2.68542218208313,
+            "error_tokens": 4.7591471672058105
+          },
+          {
+            "key": "episode369:frame29",
+            "kl": 2.7875640392303467,
+            "error_tokens": 4.798436641693115
+          },
+          {
+            "key": "episode369:frame151",
+            "kl": 2.5857443809509277,
+            "error_tokens": 4.2802910804748535
+          },
+          {
+            "key": "episode84:frame80",
+            "kl": 2.3856163024902344,
+            "error_tokens": 3.573061466217041
+          },
+          {
+            "key": "episode140:frame80",
+            "kl": 2.500582456588745,
+            "error_tokens": 2.6830573081970215
+          },
+          {
+            "key": "episode142:frame86",
+            "kl": 2.5454678535461426,
+            "error_tokens": 2.4969377517700195
+          },
+          {
+            "key": "episode226:frame73",
+            "kl": 2.3233377933502197,
+            "error_tokens": 3.0046534538269043
+          },
+          {
+            "key": "episode339:frame78",
+            "kl": 2.391207218170166,
+            "error_tokens": 2.2985737323760986
+          },
+          {
+            "key": "episode342:frame88",
+            "kl": 2.7032904624938965,
+            "error_tokens": 2.37835431098938
+          },
+          {
+            "key": "episode342:frame156",
+            "kl": 2.7717232704162598,
+            "error_tokens": 2.5218043327331543
+          },
+          {
+            "key": "episode48:frame49",
+            "kl": 2.5746171474456787,
+            "error_tokens": 4.006117820739746
+          },
+          {
+            "key": "episode48:frame208",
+            "kl": 2.683795928955078,
+            "error_tokens": 3.7285404205322266
+          },
+          {
+            "key": "episode72:frame48",
+            "kl": 2.7279937267303467,
+            "error_tokens": 3.15470814704895
+          },
+          {
+            "key": "episode72:frame186",
+            "kl": 2.6412017345428467,
+            "error_tokens": 4.83054256439209
+          },
+          {
+            "key": "episode87:frame38",
+            "kl": 2.588481903076172,
+            "error_tokens": 4.273791313171387
+          },
+          {
+            "key": "episode87:frame187",
+            "kl": 2.991515874862671,
+            "error_tokens": 2.785454511642456
+          },
+          {
+            "key": "episode93:frame41",
+            "kl": 2.915306806564331,
+            "error_tokens": 4.996452331542969
+          },
+          {
+            "key": "episode93:frame163",
+            "kl": 2.503034830093384,
+            "error_tokens": 4.125510215759277
+          },
+          {
+            "key": "episode184:frame38",
+            "kl": 2.651097297668457,
+            "error_tokens": 4.4799485206604
+          },
+          {
+            "key": "episode184:frame160",
+            "kl": 2.6213343143463135,
+            "error_tokens": 4.464129447937012
+          },
+          {
+            "key": "episode203:frame35",
+            "kl": 2.823206663131714,
+            "error_tokens": 3.6184401512145996
+          },
+          {
+            "key": "episode203:frame169",
+            "kl": 2.610361337661743,
+            "error_tokens": 3.0434584617614746
+          },
+          {
+            "key": "episode345:frame55",
+            "kl": 2.770670175552368,
+            "error_tokens": 4.484429836273193
+          },
+          {
+            "key": "episode345:frame199",
+            "kl": 3.5748212337493896,
+            "error_tokens": 6.212423801422119
+          },
+          {
+            "key": "episode351:frame61",
+            "kl": 2.5218029022216797,
+            "error_tokens": 4.243864059448242
+          },
+          {
+            "key": "episode351:frame186",
+            "kl": 2.918306350708008,
+            "error_tokens": 4.309662342071533
+          },
+          {
+            "key": "episode41:frame30",
+            "kl": 2.409167766571045,
+            "error_tokens": 3.5002126693725586
+          },
+          {
+            "key": "episode41:frame155",
+            "kl": 2.283069610595703,
+            "error_tokens": 2.8629560470581055
+          },
+          {
+            "key": "episode74:frame49",
+            "kl": 2.7357144355773926,
+            "error_tokens": 4.528135299682617
+          },
+          {
+            "key": "episode74:frame177",
+            "kl": 2.3721821308135986,
+            "error_tokens": 4.026095390319824
+          },
+          {
+            "key": "episode98:frame77",
+            "kl": 2.9158096313476562,
+            "error_tokens": 2.977490186691284
+          },
+          {
+            "key": "episode98:frame199",
+            "kl": 2.255194664001465,
+            "error_tokens": 3.0249412059783936
+          },
+          {
+            "key": "episode196:frame53",
+            "kl": 2.8004262447357178,
+            "error_tokens": 4.6221466064453125
+          },
+          {
+            "key": "episode196:frame187",
+            "kl": 2.473590135574341,
+            "error_tokens": 3.98522686958313
+          },
+          {
+            "key": "episode222:frame37",
+            "kl": 2.636596202850342,
+            "error_tokens": 3.5263619422912598
+          },
+          {
+            "key": "episode222:frame169",
+            "kl": 2.2902114391326904,
+            "error_tokens": 3.382981538772583
+          },
+          {
+            "key": "episode223:frame36",
+            "kl": 2.719222068786621,
+            "error_tokens": 2.9352829456329346
+          },
+          {
+            "key": "episode223:frame147",
+            "kl": 2.9940271377563477,
+            "error_tokens": 5.193057537078857
+          },
+          {
+            "key": "episode266:frame40",
+            "kl": 2.783754587173462,
+            "error_tokens": 3.464991331100464
+          },
+          {
+            "key": "episode266:frame153",
+            "kl": 2.329508066177368,
+            "error_tokens": 3.9430270195007324
+          },
+          {
+            "key": "episode297:frame37",
+            "kl": 2.616586685180664,
+            "error_tokens": 3.801541805267334
+          },
+          {
+            "key": "episode297:frame149",
+            "kl": 2.2407240867614746,
+            "error_tokens": 3.831930637359619
+          },
+          {
+            "key": "episode92:frame49",
+            "kl": 2.824354887008667,
+            "error_tokens": 5.198925495147705
+          },
+          {
+            "key": "episode92:frame191",
+            "kl": 2.8511810302734375,
+            "error_tokens": 4.856125354766846
+          },
+          {
+            "key": "episode132:frame51",
+            "kl": 2.5398519039154053,
+            "error_tokens": 4.3860368728637695
+          },
+          {
+            "key": "episode132:frame231",
+            "kl": 2.391378164291382,
+            "error_tokens": 3.1479690074920654
+          },
+          {
+            "key": "episode234:frame40",
+            "kl": 2.7571609020233154,
+            "error_tokens": 4.826569080352783
+          },
+          {
+            "key": "episode234:frame176",
+            "kl": 2.614349603652954,
+            "error_tokens": 3.3411529064178467
+          },
+          {
+            "key": "episode340:frame34",
+            "kl": 2.7774269580841064,
+            "error_tokens": 4.826911926269531
+          },
+          {
+            "key": "episode340:frame213",
+            "kl": 2.692662000656128,
+            "error_tokens": 4.462881088256836
+          },
+          {
+            "key": "episode350:frame67",
+            "kl": 2.6452584266662598,
+            "error_tokens": 3.4597244262695312
+          },
+          {
+            "key": "episode350:frame200",
+            "kl": 2.554469585418701,
+            "error_tokens": 3.51401686668396
+          },
+          {
+            "key": "episode363:frame44",
+            "kl": 2.9027435779571533,
+            "error_tokens": 5.083961486816406
+          },
+          {
+            "key": "episode363:frame194",
+            "kl": 2.514960289001465,
+            "error_tokens": 4.090010643005371
+          },
+          {
+            "key": "episode10:frame84",
+            "kl": 2.625415563583374,
+            "error_tokens": 3.108471393585205
+          },
+          {
+            "key": "episode10:frame271",
+            "kl": 2.3636958599090576,
+            "error_tokens": 3.5190653800964355
+          },
+          {
+            "key": "episode54:frame100",
+            "kl": 2.3300201892852783,
+            "error_tokens": 2.43752121925354
+          },
+          {
+            "key": "episode54:frame291",
+            "kl": 2.5160675048828125,
+            "error_tokens": 3.0411665439605713
+          },
+          {
+            "key": "episode115:frame93",
+            "kl": 2.792109727859497,
+            "error_tokens": 2.2127227783203125
+          },
+          {
+            "key": "episode115:frame275",
+            "kl": 2.4686386585235596,
+            "error_tokens": 2.760883092880249
+          },
+          {
+            "key": "episode314:frame84",
+            "kl": 2.3392233848571777,
+            "error_tokens": 3.6506943702697754
+          },
+          {
+            "key": "episode314:frame268",
+            "kl": 2.553251028060913,
+            "error_tokens": 3.093982696533203
+          },
+          {
+            "key": "episode376:frame104",
+            "kl": 2.547618865966797,
+            "error_tokens": 3.8266239166259766
+          },
+          {
+            "key": "episode376:frame356",
+            "kl": 2.4633026123046875,
+            "error_tokens": 3.3054211139678955
+          },
+          {
+            "key": "episode17:frame44",
+            "kl": 2.2539005279541016,
+            "error_tokens": 3.820340156555176
+          },
+          {
+            "key": "episode17:frame159",
+            "kl": 2.530341148376465,
+            "error_tokens": 4.566458225250244
+          },
+          {
+            "key": "episode42:frame44",
+            "kl": 2.4404683113098145,
+            "error_tokens": 4.195709705352783
+          },
+          {
+            "key": "episode42:frame166",
+            "kl": 2.6620876789093018,
+            "error_tokens": 4.529480457305908
+          },
+          {
+            "key": "episode128:frame47",
+            "kl": 2.3247039318084717,
+            "error_tokens": 4.125999450683594
+          },
+          {
+            "key": "episode128:frame179",
+            "kl": 2.703646421432495,
+            "error_tokens": 4.593986988067627
+          },
+          {
+            "key": "episode201:frame45",
+            "kl": 2.2740304470062256,
+            "error_tokens": 3.7431907653808594
+          },
+          {
+            "key": "episode201:frame170",
+            "kl": 2.3490681648254395,
+            "error_tokens": 3.24718976020813
+          },
+          {
+            "key": "episode215:frame44",
+            "kl": 2.2500476837158203,
+            "error_tokens": 4.037353992462158
+          },
+          {
+            "key": "episode215:frame176",
+            "kl": 2.6521248817443848,
+            "error_tokens": 4.702512741088867
+          },
+          {
+            "key": "episode305:frame36",
+            "kl": 2.2345311641693115,
+            "error_tokens": 2.799151659011841
+          },
+          {
+            "key": "episode305:frame158",
+            "kl": 2.3803815841674805,
+            "error_tokens": 3.960503339767456
+          },
+          {
+            "key": "episode320:frame36",
+            "kl": 2.156545400619507,
+            "error_tokens": 3.110316753387451
+          },
+          {
+            "key": "episode320:frame160",
+            "kl": 2.7132883071899414,
+            "error_tokens": 4.744333744049072
+          },
+          {
+            "key": "episode328:frame53",
+            "kl": 2.25803542137146,
+            "error_tokens": 3.2622833251953125
+          },
+          {
+            "key": "episode328:frame184",
+            "kl": 2.704361915588379,
+            "error_tokens": 4.71814489364624
+          },
+          {
+            "key": "episode347:frame33",
+            "kl": 2.2873175144195557,
+            "error_tokens": 2.65191912651062
+          },
+          {
+            "key": "episode347:frame159",
+            "kl": 2.800144910812378,
+            "error_tokens": 2.562960386276245
+          },
+          {
+            "key": "episode347:frame199",
+            "kl": 3.0763046741485596,
+            "error_tokens": 5.483598709106445
+          },
+          {
+            "key": "episode14:frame78",
+            "kl": 2.46476149559021,
+            "error_tokens": 2.405012607574463
+          },
+          {
+            "key": "episode177:frame63",
+            "kl": 2.4551546573638916,
+            "error_tokens": 3.668687105178833
+          },
+          {
+            "key": "episode189:frame71",
+            "kl": 2.5074386596679688,
+            "error_tokens": 2.661953926086426
+          },
+          {
+            "key": "episode192:frame68",
+            "kl": 2.592479705810547,
+            "error_tokens": 3.0363614559173584
+          },
+          {
+            "key": "episode274:frame70",
+            "kl": 2.4625065326690674,
+            "error_tokens": 2.5510854721069336
+          },
+          {
+            "key": "episode304:frame68",
+            "kl": 3.0470385551452637,
+            "error_tokens": 2.8035266399383545
+          },
+          {
+            "key": "episode371:frame71",
+            "kl": 2.4146666526794434,
+            "error_tokens": 2.9245095252990723
+          },
+          {
+            "key": "episode27:frame49",
+            "kl": 2.3434274196624756,
+            "error_tokens": 2.8626816272735596
+          },
+          {
+            "key": "episode55:frame57",
+            "kl": 2.2521378993988037,
+            "error_tokens": 3.7354447841644287
+          },
+          {
+            "key": "episode64:frame63",
+            "kl": 2.4508605003356934,
+            "error_tokens": 3.1653220653533936
+          },
+          {
+            "key": "episode141:frame37",
+            "kl": 2.1839137077331543,
+            "error_tokens": 3.241656541824341
+          },
+          {
+            "key": "episode154:frame65",
+            "kl": 2.3593909740448,
+            "error_tokens": 2.9148621559143066
+          },
+          {
+            "key": "episode290:frame41",
+            "kl": 2.4436745643615723,
+            "error_tokens": 3.5583925247192383
+          },
+          {
+            "key": "episode348:frame61",
+            "kl": 2.482370376586914,
+            "error_tokens": 4.323825359344482
+          },
+          {
+            "key": "episode374:frame68",
+            "kl": 2.4316599369049072,
+            "error_tokens": 4.299996852874756
+          }
+        ],
+        "mae": 0.01206592229327341,
+        "first_four": 0.011839944609975664,
+        "kl": 2.6149111524704964,
+        "target_error": 3.9035523456911885
+      },
+      "checkpoint_roundtrip": true,
+      "train_coverage": {
+        "split": "train",
+        "unique_episodes": 119,
+        "unique_windows": 128,
+        "episodes": [
+          1,
+          2,
+          5,
+          15,
+          18,
+          22,
+          23,
+          25,
+          26,
+          29,
+          30,
+          31,
+          34,
+          35,
+          45,
+          51,
+          53,
+          65,
+          66,
+          70,
+          71,
+          73,
+          75,
+          77,
+          85,
+          89,
+          90,
+          95,
+          99,
+          101,
+          102,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          118,
+          122,
+          124,
+          126,
+          127,
+          131,
+          135,
+          136,
+          139,
+          143,
+          144,
+          145,
+          151,
+          159,
+          161,
+          164,
+          167,
+          170,
+          171,
+          172,
+          173,
+          174,
+          179,
+          185,
+          186,
+          187,
+          188,
+          198,
+          199,
+          204,
+          211,
+          214,
+          216,
+          217,
+          220,
+          221,
+          228,
+          229,
+          233,
+          235,
+          236,
+          238,
+          243,
+          245,
+          247,
+          249,
+          253,
+          254,
+          259,
+          261,
+          262,
+          263,
+          269,
+          270,
+          271,
+          275,
+          277,
+          281,
+          283,
+          286,
+          291,
+          295,
+          296,
+          300,
+          301,
+          302,
+          308,
+          309,
+          312,
+          315,
+          318,
+          323,
+          324,
+          329,
+          335,
+          338,
+          341,
+          365,
+          370,
+          373,
+          377
+        ],
+        "windows": [
+          "episode101:frame187",
+          "episode102:frame220",
+          "episode104:frame53",
+          "episode105:frame179",
+          "episode106:frame191",
+          "episode106:frame304",
+          "episode107:frame48",
+          "episode108:frame69",
+          "episode109:frame14",
+          "episode110:frame123",
+          "episode118:frame17",
+          "episode122:frame93",
+          "episode124:frame59",
+          "episode126:frame206",
+          "episode127:frame31",
+          "episode131:frame179",
+          "episode135:frame177",
+          "episode136:frame101",
+          "episode136:frame49",
+          "episode139:frame77",
+          "episode143:frame243",
+          "episode144:frame147",
+          "episode145:frame74",
+          "episode151:frame176",
+          "episode151:frame76",
+          "episode159:frame93",
+          "episode15:frame148",
+          "episode161:frame240",
+          "episode161:frame45",
+          "episode164:frame120",
+          "episode167:frame46",
+          "episode170:frame38",
+          "episode171:frame69",
+          "episode172:frame71",
+          "episode173:frame2",
+          "episode174:frame196",
+          "episode179:frame105",
+          "episode185:frame70",
+          "episode186:frame291",
+          "episode187:frame225",
+          "episode187:frame90",
+          "episode188:frame124",
+          "episode18:frame39",
+          "episode198:frame66",
+          "episode198:frame84",
+          "episode199:frame124",
+          "episode1:frame57",
+          "episode204:frame183",
+          "episode211:frame204",
+          "episode214:frame25",
+          "episode216:frame9",
+          "episode217:frame230",
+          "episode220:frame132",
+          "episode221:frame73",
+          "episode228:frame52",
+          "episode229:frame152",
+          "episode22:frame228",
+          "episode233:frame122",
+          "episode235:frame44",
+          "episode236:frame268",
+          "episode238:frame81",
+          "episode23:frame405",
+          "episode243:frame216",
+          "episode245:frame73",
+          "episode247:frame207",
+          "episode249:frame140",
+          "episode253:frame7",
+          "episode254:frame186",
+          "episode259:frame38",
+          "episode25:frame50",
+          "episode261:frame195",
+          "episode262:frame34",
+          "episode263:frame134",
+          "episode269:frame171",
+          "episode26:frame216",
+          "episode270:frame447",
+          "episode270:frame99",
+          "episode271:frame201",
+          "episode275:frame129",
+          "episode277:frame191",
+          "episode281:frame191",
+          "episode283:frame101",
+          "episode286:frame194",
+          "episode291:frame174",
+          "episode295:frame94",
+          "episode296:frame251",
+          "episode29:frame242",
+          "episode2:frame169",
+          "episode300:frame107",
+          "episode301:frame206",
+          "episode302:frame190",
+          "episode302:frame198",
+          "episode302:frame37",
+          "episode308:frame280",
+          "episode309:frame82",
+          "episode30:frame138",
+          "episode312:frame63",
+          "episode315:frame83",
+          "episode318:frame223",
+          "episode31:frame40",
+          "episode323:frame14",
+          "episode324:frame192",
+          "episode329:frame40",
+          "episode335:frame220",
+          "episode338:frame65",
+          "episode341:frame63",
+          "episode34:frame377",
+          "episode35:frame113",
+          "episode365:frame47",
+          "episode370:frame39",
+          "episode373:frame161",
+          "episode377:frame71",
+          "episode45:frame44",
+          "episode51:frame328",
+          "episode53:frame146",
+          "episode5:frame219",
+          "episode65:frame174",
+          "episode66:frame162",
+          "episode70:frame328",
+          "episode71:frame164",
+          "episode73:frame172",
+          "episode75:frame67",
+          "episode77:frame224",
+          "episode85:frame30",
+          "episode89:frame211",
+          "episode90:frame214",
+          "episode95:frame221",
+          "episode99:frame272"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 18,
+            "windows": 18
+          },
+          "1": {
+            "episodes": 8,
+            "windows": 10
+          },
+          "2": {
+            "episodes": 16,
+            "windows": 16
+          },
+          "3": {
+            "episodes": 9,
+            "windows": 9
+          },
+          "4": {
+            "episodes": 15,
+            "windows": 16
+          },
+          "5": {
+            "episodes": 10,
+            "windows": 10
+          },
+          "6": {
+            "episodes": 13,
+            "windows": 16
+          },
+          "7": {
+            "episodes": 9,
+            "windows": 9
+          },
+          "8": {
+            "episodes": 13,
+            "windows": 15
+          },
+          "9": {
+            "episodes": 8,
+            "windows": 9
+          }
+        }
+      }
+    }
+  },
+  "plus_frames": 0,
+  "rollouts": 0,
+  "persistent_checkpoints": 0,
+  "retained_updates": 256
+}

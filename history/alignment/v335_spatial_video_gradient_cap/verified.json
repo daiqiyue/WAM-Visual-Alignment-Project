@@ -1,0 +1,199 @@
+{
+  "utc": "2026-11-22T03:50:09.872041+00:00",
+  "plan": "77948e8f03bf17c17a03f09a9200cf52fb0128a10cbe08a96429a25b23ff2f7d",
+  "actual_updates": 5000,
+  "updated_clean_episodes": 308,
+  "isolated_clean_validation_episodes": 71,
+  "complete_restore": true,
+  "only_original_clean": true,
+  "no_teacher_in_policy": true,
+  "training_job": "7233342",
+  "smoke_job": "7233341",
+  "point": {
+    "step": 15000,
+    "receipt": {
+      "path": "/path/to/Conv_AI/alignment/v335_spatial_video_gradient_cap/GPU_7233342_full/checkpoint_15000.pt.gz",
+      "bytes": 91016941,
+      "sha256": "e6acacf98e5b724607c54bdef25e33a7dbf79db74f1973c045426d3b2e57798f",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98519253,
+      "uncompressed_sha256": "2992679e750499bda124ce7ac93da863289e61fb4745a10267d4cc7a2556c0db",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    },
+    "fingerprint": "62e94cdd5202a0b5cfa270db8d26623c60909e7b70caa5b8cff620fa3957376b",
+    "full_restore_exact": true
+  },
+  "matched_point": {
+    "step": 15000,
+    "receipt": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v216_contact_direct/training/matched_native/checkpoint_15000.pt.gz",
+      "bytes": 91019328,
+      "sha256": "235cd63ff35a030d7435355271bf48a504afe188598f2db43e41b44943a1f3ec",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98525525,
+      "uncompressed_sha256": "1f2883cf4540a32461cf469436dfdf0c197fdbc1e16ff5aa9c8245c44609134f",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    },
+    "fingerprint": "209110ac1796144e58351d85e5215c87cfbd23b8094709f9927f12b061a69be9",
+    "full_restore_exact": true,
+    "validation": "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/validation_15000.json",
+    "validation_sha256": "d36748df897baf9ba97c21c8c416eed5bf600dc7b770312be085296aab43e5e3"
+  },
+  "no_new_rollouts": true,
+  "first_auxiliary_gradient": {
+    "video_lora": 0.004225557204335928,
+    "current_cells": [
+      [
+        196,
+        196
+      ],
+      [
+        196,
+        196
+      ],
+      [
+        196,
+        196
+      ],
+      [
+        196,
+        196
+      ],
+      [
+        196,
+        196
+      ],
+      [
+        196,
+        196
+      ],
+      [
+        196,
+        196
+      ],
+      [
+        196,
+        196
+      ]
+    ],
+    "future_direct_zero": true,
+    "video_lora_before_cap": 0.07383619993925095,
+    "native_action_video": 0.016902228817343712,
+    "cap": 0.05722880115461689
+  },
+  "metrics_vs_matched": {
+    "mae": {
+      "candidate": 0.01250606040972309,
+      "reference": 0.012061008645549248,
+      "delta95": [
+        0.0002794380396204667,
+        0.0006122283117916095
+      ]
+    },
+    "first_four": {
+      "candidate": 0.012420901020874318,
+      "reference": 0.012053789378097663,
+      "delta95": [
+        0.00014102492137348089,
+        0.000601932607848236
+      ]
+    },
+    "spatial": {
+      "candidate": 0.26590656373702304,
+      "reference": 0.4298855169138438,
+      "delta95": [
+        -0.172993624732423,
+        -0.15538470973588633
+      ]
+    }
+  },
+  "curves_vs_initial": {
+    "10750": {
+      "mae": {
+        "candidate": 0.011927027398390539,
+        "reference": 0.012050627030928494,
+        "delta95": [
+          -0.00022983322742903633,
+          -1.806012454058449e-05
+        ]
+      },
+      "first_four": {
+        "candidate": 0.011874589893305313,
+        "reference": 0.012054461746881314,
+        "delta95": [
+          -0.0003031548276835203,
+          -5.920454386796344e-05
+        ]
+      },
+      "spatial": {
+        "candidate": 0.3787054180259436,
+        "reference": 0.4289915364393046,
+        "delta95": [
+          -0.05250635353297415,
+          -0.04806098684038915
+        ]
+      }
+    },
+    "12500": {
+      "mae": {
+        "candidate": 0.01218086507988076,
+        "reference": 0.012050627030928494,
+        "delta95": [
+          2.3579414676665506e-05,
+          0.00023874958610555508
+        ]
+      },
+      "first_four": {
+        "candidate": 0.012118195571318793,
+        "reference": 0.012054461746881314,
+        "delta95": [
+          -7.896401999938293e-05,
+          0.0002087112701667539
+        ]
+      },
+      "spatial": {
+        "candidate": 0.2832402769528644,
+        "reference": 0.4289915364393046,
+        "delta95": [
+          -0.1540932614461217,
+          -0.13772071186505572
+        ]
+      }
+    },
+    "15000": {
+      "mae": {
+        "candidate": 0.01250606040972309,
+        "reference": 0.012050627030928494,
+        "delta95": [
+          0.00029134788890442334,
+          0.0006229703410820937
+        ]
+      },
+      "first_four": {
+        "candidate": 0.012420901020874318,
+        "reference": 0.012054461746881314,
+        "delta95": [
+          0.0001380498135284641,
+          0.0006071770661571334
+        ]
+      },
+      "spatial": {
+        "candidate": 0.26590656373702304,
+        "reference": 0.4289915364393046,
+        "delta95": [
+          -0.1719500501758196,
+          -0.15456756904563854
+        ]
+      }
+    }
+  },
+  "sources": {
+    "/path/to/Conv_AI/alignment/v335_spatial_video_gradient_cap/GPU_7233342_full/completed.json": "e4c4db506d7a0673434e4534176c824c12a31b8977f2420f4dd508504863a10d",
+    "/path/to/Conv_AI/alignment/v335_spatial_video_gradient_cap/GPU_7233342_full/updates.jsonl": "4906d93896e406ef4974971c1f1c4dc253549c1004337645dc3a4de9b0506b4a",
+    "/path/to/Conv_AI/alignment/v335_spatial_video_gradient_cap/GPU_7233342_full/validation_15000.json": "7c3e923551b578828605223ea5a5779c575306c01ba435a97a978110199f0ad8",
+    "/path/to/Conv_AI/alignment/v335_spatial_video_gradient_cap/GPU_7233342_full/matched_validation_15000.json": "aa307b6a041c802c6a9a93df2efbaa51ef6ced86fda0c9368f4ef0b33e354aed",
+    "/path/to/Conv_AI/alignment/v335_spatial_video_gradient_cap/GPU_7233342_full/initial.json": "5a8862566584b98f4cc46a8c93b55a226ae5583f347e0f75c01e1a68748c816d"
+  }
+}

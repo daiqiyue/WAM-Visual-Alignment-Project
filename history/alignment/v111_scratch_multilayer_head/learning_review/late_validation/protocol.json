@@ -1,0 +1,9 @@
+{
+  "purpose": "Locate the already observed late aggregate validation regression before considering any more training; do not select a new deployment checkpoint",
+  "steps": [5000, 10000, 15000, 20000],
+  "pairs": [[10000, 15000], [10000, 20000], [5000, 20000]],
+  "levels": ["all 142 windows", "all 71 episodes", "all 10 tasks"],
+  "metrics": ["mean action FM", "paired absolute and relative change", "counts improved/worsened/unchanged", "mean and median group changes", "each group's contribution to the aggregate mean change"],
+  "selection": "Retain every paired group and all three comparisons. No success-based filtering or new checkpoint selection.",
+  "constraints": "Read existing JSON only; no model loading, training, simulator or additional GPU computation. This is descriptive validation analysis, not independent control evidence or a causal overfitting test."
+}

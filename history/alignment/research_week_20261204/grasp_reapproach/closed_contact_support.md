@@ -1,0 +1,7 @@
+# Contact support during clean carrying
+
+The existing contact readout used verified contact-onset frames and selected earlier clean frames for its two classes. The controller needs to decide during an ongoing closed-gripper segment. Inventory observations in that phase using all 308 original clean training demonstrations and the 71 original clean validation demonstrations.
+
+Use the original raw observation and state pairing checked by the archived grasp-label work. Every eight executed steps after at least sixteen closed actions, label the intended article for the clean demonstration closure. Only closures with one unambiguous intended article qualify. Tag carrying with the existing donor-stage rule and keep approach windows separate. A held item has bilateral contact in the last three states. An unheld item has no bilateral contact in the last eight. Keep transient and state-mismatch counts. The full original demonstration defines its donor schedule and its ground truth labels. Any eventual classifier will receive only observations and commands available at its decision.
+
+Only qualify a carry-specific alignment experiment if at least 15 independent training episodes and 5 independent clean validation episodes contain verified unheld windows in the carrying phase. Multiple windows from one demonstration do not meet this requirement. Keep the original training and validation split. This inventory uses no OOD or rendered images and fits no model.

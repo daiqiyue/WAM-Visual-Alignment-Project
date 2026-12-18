@@ -1,0 +1,13 @@
+# v25 coefficient3x: independent one-factor calibration
+
+Only feature gradient-reversal strength changes: parent maximum0.1 becomes0.3, with the same1000-update ramp. Domain-head CE weight1, both learning rates1e-5, separate clipping1,336 policy tensors plus6 auxiliary tensors, native action expert, video/action LoRA/readers, data and5000 endpoint remain unchanged. Every phase starts independently from released C0; C0 previously saw libero_all, post-training uses LIBERO-10 only. No weak-model or other-method trained weights are inherited.
+
+The decision uses the completed500-step20-window/40-pair gradient audit, not a control result. At fixed weak weights, auxiliary/main video gradient medians were4.28% background and11.36% optics, with much smaller reader ratios. A3x coefficient probes whether a larger regularizer is useful; it does not establish why control fails or guarantee improvement.
+
+CPU6940633 qualified the signed plan. H1006940678 completed both independent16-update tests (452 GPU seconds), followed by CPU6940679. The additional ZERO test exercises the actual joint CE/action graph, not the earlier task-only delegation: feature gradients at the two classifier inputs are exactly0; all336 policy parameters, policy optimizer, RNG,16 task records and native action sampling reproduce the completed augmentation-only baseline. The positive3x run confirms the same C0 forward/classifier gradient as1x, correct feature reversal, strict342-parameter/two-optimizer next-update restore and exact native sampling after classifier removal.
+
+Fresh-C0 full5000 job6940680 is RUNNING. CPU6940681 will admit actual completion. Evaluation dispatch6940912 then submits exactly40 fixed exposed development cases in four native shards. Primary controls are the80 already completed v21 augmentation/Uniform Memory cases, reused at their actual canonical metadata routes. No final/reserved cases are used and all real520-step failures remain results.
+
+The fixed single-factor comparison against parent1x uses all40 cases after BOTH strict reports. Four-setting video sheets use all40 cases and fixed preaction0/64/128/192/256/384; missing frames stay blank. AI viewing is a separate future step, never inferred from extraction. New closed-loop success rates are currently unavailable.
+
+Code/evidence entry:evidence/current_state.json, evidence/plan.json, evidence/smoke_admission.json, monitoring/evidence/milestone00500/learning_progress.md. Training/evaluation/assets/checkpoints are on shared storage. Code is in personal scratch. The unrun cloned cost-report writer was corrected in analysis/report_revision1; old source and its canceled zero-elapsed CPU job are preserved. Actual smoke cost is read from its own proof, not the parent's831s.

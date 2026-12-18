@@ -1,0 +1,116 @@
+{
+  "state": "v21_CPU_all_visits_qualified_GPU_parity_paired_smoke_running_full5000_pending_gates",
+  "checked_UTC": "2026-11-10T04:28:57.904657+00:00",
+  "objective": "\u5e2e\u6211\u5c1d\u8bd5\u591a\u79cdalignment\u65b9\u6cd5\uff0c\u76f4\u5230libero plus ood\u6d4b\u8bd5\u7684\u6210\u7ee9\u597d\u7684\u591a\uff0c\u63a5\u8fd1clear\u7684\u6210\u7ee9",
+  "goal_achieved": false,
+  "active_execution_directory": "/path/to/Conv_AI/alignment/v21",
+  "training_plan_sha256": "5810b394a6831ac24f8a63febe1bda6891bf065b2c9239e5be529b7cd1bd5def",
+  "CPU_qualification_plan_sha256": "ce5d19097c2ab30c5c36361e189a96081a7fdc5e213f314860d29a37a15c9999",
+  "source_files": 280,
+  "selected_next_method": "one-factor optical+paired-support-background coverage, matched no-alignment/Memory0.1 pair",
+  "primary_parent": "v16 fixed5000 optical+photometric aug/memory pair; v20 is negative diagnosis only",
+  "jobs": {
+    "state": "submitted_smoke_then_gated_independent5000_not_completed",
+    "checked_UTC": "2026-11-10T04:21:06.408655+00:00",
+    "plan_sha256": "5810b394a6831ac24f8a63febe1bda6891bf065b2c9239e5be529b7cd1bd5def",
+    "full": {
+      "native_official_aug": {
+        "GPU": "6916208",
+        "CPU": "6916209"
+      },
+      "native_official_memory": {
+        "GPU": "6916210",
+        "CPU": "6916211"
+      }
+    },
+    "new_completed_updates": 0,
+    "new_policy_rollouts": 0,
+    "GPU_smoke": "6916206",
+    "CPU_smoke": "6916207",
+    "submitted_UTC": "2026-11-10T04:21:06.642879+00:00"
+  },
+  "observed_own_jobs": {
+    "6916210": {
+      "name": "v21-full5000-native_official_memory",
+      "state": "PENDING",
+      "elapsed": "0:00",
+      "reason": "(Dependency)"
+    },
+    "6916208": {
+      "name": "v21-full5000-native_official_aug",
+      "state": "PENDING",
+      "elapsed": "0:00",
+      "reason": "(Dependency)"
+    },
+    "6916206": {
+      "name": "v21-oldParity-and-paired-smoke16",
+      "state": "RUNNING",
+      "elapsed": "7:45",
+      "reason": "compute-node"
+    },
+    "6916211": {
+      "name": "v21-CPU-training-admission",
+      "state": "PENDING",
+      "elapsed": "0:00",
+      "reason": "(Dependency)"
+    },
+    "6916209": {
+      "name": "v21-CPU-training-admission",
+      "state": "PENDING",
+      "elapsed": "0:00",
+      "reason": "(Dependency)"
+    },
+    "6916207": {
+      "name": "v21-CPU-training-admission",
+      "state": "PENDING",
+      "elapsed": "0:00",
+      "reason": "(Dependency)"
+    }
+  },
+  "CPU_data_qualification": "6915905_COMPLETED284sec_passed5000_plus1",
+  "training_branch_counts": {
+    "native_support_surface_background": 2509,
+    "official_external_optical": 2491
+  },
+  "branch_unique_windows": {
+    "native_support_surface_background": 1519,
+    "official_external_optical": 1546
+  },
+  "train_episodes": 308,
+  "validation_episodes": 71,
+  "unique_training_windows": 1987,
+  "actual_GPU_health": {
+    "passed": true,
+    "checked_UTC": "2026-11-10T04:21:42.743840+00:00",
+    "GPU_job": "6916206",
+    "GPU": "NVIDIA H100 80GB HBM3",
+    "measured_matrix_sum": 32768.0,
+    "model_loaded": false,
+    "optimizer_updates": 0
+  },
+  "actual_new_full_updates": 0,
+  "actual_new_admitted_rollouts": 0,
+  "new_success_rate": null,
+  "full_training_completed": false,
+  "CPU_smoke_admission": "pending_not_run",
+  "full_models": "pending_dependencies_no_inheritance_from_smoke",
+  "user_GPU_hour_soft_cap": null,
+  "resource_constraints": "Actual ece/coe-ice/coe-gpu H100 allocations;QOS50;1H1008CPU96G per model;smoke1h/full4h;seven known bad nodes excluded. Do not modify WAM_Steering_new jobs.",
+  "previous_v20": {
+    "status": "completed_negative40new40old",
+    "clean": "10/10_vs9/10",
+    "OOD": "18/30_vs21/30",
+    "whole_GPU_seconds": 15702,
+    "all40_AI_contact_sheets_reviewed": true,
+    "human_reviews": 0,
+    "full_video_playbacks": 0,
+    "review_report": "/path/to/Conv_AI/alignment/v20/retry1/diagnostics/all_case_videos/review_findings.md",
+    "completed_report": "/path/to/Conv_AI/alignment/v20/retry1/completed_findings.md"
+  },
+  "original_v14_v15_background_readout_negatives": "retained_not_reclassified_as_success_or_matched5000_controls",
+  "previous_goal_turn": "progress: v20 actual controlled40 completed negative,142 validation complete and5of40 sheets reviewed",
+  "current_goal_turn": "progress: remaining35 actual sheets reviewed andnotes saved; nextcoverage factor selected withmatched controls. CPUall5001data qualification284sec passed,no-op/optical pixels exact,labels/state/future unchanged.280-source training contract frozen; actual H100smoke6916206 running andhealthpassed,full2queuedonlyafteractualCPUgates.",
+  "new_method_has_verified_control_benefit": false,
+  "final_or_reserved": "not_run",
+  "next": "Monitor SAME smoke6916206; keep old no-op16 parity vs original Aug336/optimizer/native actions and new paired16 gradient/input/no-leak/restore tests. ActualCPU6916207 must COMPLETED andpassed before two freshC0 full5000 jobs6916208/6916210. Never restart just for observation timeout. Then freeze native80-new+80-old factorial control evaluation/source protocol and142 endpoint diagnostics without rerunning originalmodels. Select no extra teacher/head/LR/weight/horizon changes. New control scores unavailable; goal remains active."
+}

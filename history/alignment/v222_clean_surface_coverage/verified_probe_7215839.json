@@ -1,0 +1,131 @@
+{
+  "utc": "2026-11-21T08:53:27.247572+00:00",
+  "job": "7215839",
+  "gpu_allocated_seconds": 382,
+  "checkpoint": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+  "original_training_episodes": 20,
+  "independent_validation_episodes": 56,
+  "validation_tasks": {
+    "0": 6,
+    "1": 6,
+    "2": 4,
+    "3": 6,
+    "4": 6,
+    "5": 6,
+    "6": 4,
+    "7": 6,
+    "8": 6,
+    "9": 6
+  },
+  "validation": {
+    "native": {
+      "mean_mae": 0.011358705086855653,
+      "mean_mae_change": 0.0,
+      "worse_episodes": 0
+    },
+    "first_surface": {
+      "mean_mae": 0.01133238941305795,
+      "mean_mae_change": -2.6315673797701615e-05,
+      "worse_episodes": 22,
+      "median_prefix_xyz_rms": 0.0011424602995093918,
+      "episodes_with_gripper_changes": 0
+    },
+    "all_surface": {
+      "mean_mae": 0.011462677564633764,
+      "mean_mae_change": 0.00010397247777811059,
+      "worse_episodes": 26,
+      "median_prefix_xyz_rms": 0.0020491392732970995,
+      "episodes_with_gripper_changes": 0
+    },
+    "all_control": {
+      "mean_mae": 0.015764645204962152,
+      "mean_mae_change": 0.004405940118106498,
+      "worse_episodes": 51,
+      "median_prefix_xyz_rms": 0.010776686509000447,
+      "episodes_with_gripper_changes": 0
+    }
+  },
+  "validation_by_camera": {
+    "wrist_image": {
+      "native": {
+        "mean_mae": 0.011819619448856213,
+        "mean_mae_change": 0.0,
+        "worse_episodes": 0
+      },
+      "first_surface": {
+        "mean_mae": 0.01176323243072104,
+        "mean_mae_change": -5.638701813517188e-05,
+        "worse_episodes": 8,
+        "median_prefix_xyz_rms": 0.0011113013939667968,
+        "episodes_with_gripper_changes": 0
+      },
+      "all_surface": {
+        "mean_mae": 0.012040128087998406,
+        "mean_mae_change": 0.0002205086391421945,
+        "worse_episodes": 14,
+        "median_prefix_xyz_rms": 0.003291580569284931,
+        "episodes_with_gripper_changes": 0
+      },
+      "all_control": {
+        "mean_mae": 0.016708491681995275,
+        "mean_mae_change": 0.004888872233139063,
+        "worse_episodes": 24,
+        "median_prefix_xyz_rms": 0.012693613092255132,
+        "episodes_with_gripper_changes": 0
+      }
+    },
+    "image": {
+      "native": {
+        "mean_mae": 0.010897790724855094,
+        "mean_mae_change": 0.0,
+        "worse_episodes": 0
+      },
+      "first_surface": {
+        "mean_mae": 0.010901546395394862,
+        "mean_mae_change": 3.755670539768648e-06,
+        "worse_episodes": 14,
+        "median_prefix_xyz_rms": 0.0011557904443402162,
+        "episodes_with_gripper_changes": 0
+      },
+      "all_surface": {
+        "mean_mae": 0.01088522704126912,
+        "mean_mae_change": -1.2563683585973327e-05,
+        "worse_episodes": 12,
+        "median_prefix_xyz_rms": 0.0017025381978402131,
+        "episodes_with_gripper_changes": 0
+      },
+      "all_control": {
+        "mean_mae": 0.014820798727929027,
+        "mean_mae_change": 0.003923008003073933,
+        "worse_episodes": 27,
+        "median_prefix_xyz_rms": 0.010285183590563197,
+        "episodes_with_gripper_changes": 0
+      }
+    }
+  },
+  "gradients": {
+    "median_ratio": 0.04361920269872549,
+    "median_cosine": -0.050590459505514385,
+    "negative_cosine": 12,
+    "by_task": {
+      "0": 2,
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 2
+    }
+  },
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v222_clean_surface_coverage/probe_submission.json": "f3fa69afecda31561ee3d6a1bde9ce1e2fae99e749b62efe4bb6cc1208fc4dab",
+    "/path/to/Conv_AI/alignment/v222_clean_surface_coverage/PROBE_7215839/completed.json": "d9349ff41d56ddce1f043014b1f63317289b452a3c1a5d599d7fb16897ca9172",
+    "/path/to/Conv_AI/alignment/v222_clean_surface_coverage/PROBE_7215839/selected.json": "fb09c3ea9c149395bc96c75e7bdbf9dc15772101514450c4ed498d26a89c4151",
+    "/path/to/Conv_AI/alignment/v222_clean_surface_coverage/verified.json": "a3c4e2f50e911547d3c70010ec6f398efc28463b716ce0835f7ea406eacd4c84"
+  },
+  "policy_updates": 0,
+  "new_scored_rollouts": 0
+}

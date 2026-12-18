@@ -1,0 +1,147 @@
+{
+  "status": "completed",
+  "utc": "2026-11-15T13:18:35.443636+00:00",
+  "job": "7082855",
+  "plan_sha256": "ec1f6fbb5b1c53d668e832bf92317199b16e34f36f57dec197faec669a185021",
+  "models": [
+    {
+      "arm": "semantic_control",
+      "checkpoint_sha256": "49ade6c610e75d44e6a30833e71cf171c0f722ac106f45abbc1471bc1fc37c12",
+      "strict_contract": {
+        "arm": "semantic_control",
+        "strict_restored_tensors": 529,
+        "checkpoint_step": 512,
+        "label_teacher_absent": true,
+        "online_encoder_retained": false,
+        "alignment_projector_retained": true,
+        "projector_is_action_input": true,
+        "action_initialization": "fresh native full head with shared768-coordinate memory",
+        "original_normalization": true,
+        "future_labels_accepted": false,
+        "action_cross_layers": 8,
+        "memory_layers": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+        ],
+        "required_projector_tensor_count": 4
+      },
+      "native_physical_equals_policy": true,
+      "IPC_equivalence": {
+        "passed": true,
+        "bitwise_equal_physical_actions": true,
+        "shape": [
+          8,
+          7
+        ],
+        "source": "training current observation, no formal image or future teacher",
+        "action_sha256": "08966349c20a23e8a431a2ab44d38bb5c9a234297e109b7022e02b6332a7aabb",
+        "policy_weights_and_core_code_unchanged": true
+      },
+      "head_unchanged": true,
+      "projector_unchanged": true,
+      "reset_after_probe": {
+        "counter": 0,
+        "action_chunk_index": 0,
+        "reference_cache_entries_after": 0,
+        "entries_cleared": 0,
+        "RNG_seed": 7,
+        "immutable_prompt_cache": "keyed by instruction and frozen text weights; reused, never future-dependent"
+      }
+    },
+    {
+      "arm": "semantic_theia",
+      "checkpoint_sha256": "b647b62b00cd1d7b3ae34aaec727243b31771faeddad6cf44ed39fbe9212cfb5",
+      "strict_contract": {
+        "arm": "semantic_theia",
+        "strict_restored_tensors": 529,
+        "checkpoint_step": 512,
+        "label_teacher_absent": true,
+        "online_encoder_retained": false,
+        "alignment_projector_retained": true,
+        "projector_is_action_input": true,
+        "action_initialization": "fresh native full head with shared768-coordinate memory",
+        "original_normalization": true,
+        "future_labels_accepted": false,
+        "action_cross_layers": 8,
+        "memory_layers": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+        ],
+        "required_projector_tensor_count": 4
+      },
+      "native_physical_equals_policy": true,
+      "IPC_equivalence": {
+        "passed": true,
+        "bitwise_equal_physical_actions": true,
+        "shape": [
+          8,
+          7
+        ],
+        "source": "training current observation, no formal image or future teacher",
+        "action_sha256": "9af1e783bb329a7bfe8d5aa61fd3fad868812b722d9d8fe5393061898fe12c05",
+        "policy_weights_and_core_code_unchanged": true
+      },
+      "head_unchanged": true,
+      "projector_unchanged": true,
+      "reset_after_probe": {
+        "counter": 0,
+        "action_chunk_index": 0,
+        "reference_cache_entries_after": 0,
+        "entries_cleared": 0,
+        "RNG_seed": 7,
+        "immutable_prompt_cache": "keyed by instruction and frozen text weights; reused, never future-dependent"
+      }
+    }
+  ],
+  "updates": 0,
+  "new_rollouts": 0,
+  "actual_projector_retained": true,
+  "teacher_absent": true,
+  "actual_policy_and_IPC_bitwise_native": true,
+  "exact_routing": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ]
+}

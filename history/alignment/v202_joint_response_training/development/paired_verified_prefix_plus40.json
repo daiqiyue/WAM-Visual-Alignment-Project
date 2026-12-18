@@ -1,0 +1,737 @@
+{
+  "utc": "2026-11-21T06:08:43.370024+00:00",
+  "scope": "consecutive fixed exposed development cases",
+  "full_protocol": false,
+  "protocol": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+  "metrics": {
+    "Clean": {
+      "trials": 20,
+      "successes": {
+        "joint_response": 20,
+        "native": 20,
+        "wrist_v184": 20
+      },
+      "versus_native": {
+        "wins": [],
+        "losses": [],
+        "delta_wins": 0
+      },
+      "versus_wrist_v184": {
+        "wins": [],
+        "losses": [],
+        "delta_wins": 0
+      }
+    },
+    "Light Conditions": {
+      "trials": 16,
+      "successes": {
+        "joint_response": 14,
+        "native": 12,
+        "wrist_v184": 14
+      },
+      "versus_native": {
+        "wins": [
+          "plus_t03_c0_v0_i08",
+          "plus_t03_c0_v1_i08"
+        ],
+        "losses": [],
+        "delta_wins": 2
+      },
+      "versus_wrist_v184": {
+        "wins": [],
+        "losses": [],
+        "delta_wins": 0
+      }
+    },
+    "Plus": {
+      "trials": 40,
+      "successes": {
+        "joint_response": 27,
+        "native": 25,
+        "wrist_v184": 29
+      },
+      "versus_native": {
+        "wins": [
+          "plus_t02_c2_v0_i07",
+          "plus_t02_c2_v0_i08",
+          "plus_t03_c0_v0_i08",
+          "plus_t03_c0_v1_i08"
+        ],
+        "losses": [
+          "plus_t01_c1_v0_i07",
+          "plus_t02_c1_v1_i07"
+        ],
+        "delta_wins": 2
+      },
+      "versus_wrist_v184": {
+        "wins": [
+          "plus_t02_c2_v0_i07"
+        ],
+        "losses": [
+          "plus_t01_c1_v0_i07",
+          "plus_t02_c2_v1_i07",
+          "plus_t02_c2_v1_i08"
+        ],
+        "delta_wins": -2
+      }
+    },
+    "Background Textures": {
+      "trials": 12,
+      "successes": {
+        "joint_response": 7,
+        "native": 9,
+        "wrist_v184": 8
+      },
+      "versus_native": {
+        "wins": [],
+        "losses": [
+          "plus_t01_c1_v0_i07",
+          "plus_t02_c1_v1_i07"
+        ],
+        "delta_wins": -2
+      },
+      "versus_wrist_v184": {
+        "wins": [],
+        "losses": [
+          "plus_t01_c1_v0_i07"
+        ],
+        "delta_wins": -1
+      }
+    },
+    "Sensor Noise": {
+      "trials": 12,
+      "successes": {
+        "joint_response": 6,
+        "native": 4,
+        "wrist_v184": 7
+      },
+      "versus_native": {
+        "wins": [
+          "plus_t02_c2_v0_i07",
+          "plus_t02_c2_v0_i08"
+        ],
+        "losses": [],
+        "delta_wins": 2
+      },
+      "versus_wrist_v184": {
+        "wins": [
+          "plus_t02_c2_v0_i07"
+        ],
+        "losses": [
+          "plus_t02_c2_v1_i07",
+          "plus_t02_c2_v1_i08"
+        ],
+        "delta_wins": -1
+      }
+    }
+  },
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_paired_10k_clean20_plus120.json": "d9207cc13111f3da9db675a586c73242ec049546932df0e66371cebc3a0cc3b7",
+    "/path/to/Conv_AI/alignment/v202_joint_response_training/development/plan.json": "6868c0d2e24aacd0ebf4d68051b8d83ba03a66745fb24d08022cebcfa486ccf3",
+    "/path/to/Conv_AI/alignment/v202_joint_response_training/development/verified_shard0.json": "7f1dc5098e5b84d91c53a72bfef8de69a3a77888ea6f5b0896cc5e01fd803dc0",
+    "/path/to/Conv_AI/alignment/v202_joint_response_training/development/verified_shard1.json": "161c5f44fbba8e66f7648865d32a066e6a9f00355492006a4453d1a0ba739807",
+    "/path/to/Conv_AI/alignment/v202_joint_response_training/development/verified_shard2.json": "c3b607b6f6e49c20d6c4d4bc5df2bab556a1e298f122b9f5c449c529a5fd0480"
+  },
+  "rows": [
+    {
+      "case_id": "clean_t00_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t00_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t00_i07/metadata.json"
+    },
+    {
+      "case_id": "clean_t00_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t00_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t00_i08/metadata.json"
+    },
+    {
+      "case_id": "clean_t01_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t01_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t01_i07/metadata.json"
+    },
+    {
+      "case_id": "clean_t01_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t01_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t01_i08/metadata.json"
+    },
+    {
+      "case_id": "clean_t02_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t02_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t02_i07/metadata.json"
+    },
+    {
+      "case_id": "clean_t02_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t02_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t02_i08/metadata.json"
+    },
+    {
+      "case_id": "clean_t03_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t03_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t03_i07/metadata.json"
+    },
+    {
+      "case_id": "clean_t03_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t03_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t03_i08/metadata.json"
+    },
+    {
+      "case_id": "clean_t04_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t04_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t04_i07/metadata.json"
+    },
+    {
+      "case_id": "clean_t04_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t04_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t04_i08/metadata.json"
+    },
+    {
+      "case_id": "clean_t05_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t05_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t05_i07/metadata.json"
+    },
+    {
+      "case_id": "clean_t05_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t05_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t05_i08/metadata.json"
+    },
+    {
+      "case_id": "clean_t06_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t06_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t06_i07/metadata.json"
+    },
+    {
+      "case_id": "clean_t06_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t06_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t06_i08/metadata.json"
+    },
+    {
+      "case_id": "clean_t07_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t07_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t07_i07/metadata.json"
+    },
+    {
+      "case_id": "clean_t07_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t07_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t07_i08/metadata.json"
+    },
+    {
+      "case_id": "clean_t08_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t08_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t08_i07/metadata.json"
+    },
+    {
+      "case_id": "clean_t08_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t08_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t08_i08/metadata.json"
+    },
+    {
+      "case_id": "clean_t09_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t09_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t09_i07/metadata.json"
+    },
+    {
+      "case_id": "clean_t09_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t09_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/clean/clean_t09_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c0_v0_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c0_v0_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c0_v0_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c0_v0_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c0_v0_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c0_v0_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c0_v1_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c0_v1_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c0_v1_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c0_v1_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c0_v1_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c0_v1_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c1_v0_i07",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c1_v0_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c1_v0_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c1_v0_i08",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c1_v0_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c1_v0_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c1_v1_i07",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c1_v1_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c1_v1_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c1_v1_i08",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c1_v1_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c1_v1_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c2_v0_i07",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 0,
+      "native": 0,
+      "wrist_v184": 0,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c2_v0_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c2_v0_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c2_v0_i08",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 0,
+      "native": 0,
+      "wrist_v184": 0,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c2_v0_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c2_v0_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c2_v1_i07",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c2_v1_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c2_v1_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t00_c2_v1_i08",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c2_v1_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t00_c2_v1_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c0_v0_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c0_v0_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c0_v0_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c0_v0_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c0_v0_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c0_v0_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c0_v1_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c0_v1_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c0_v1_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c0_v1_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c0_v1_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c0_v1_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i07",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 0,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c1_v0_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c1_v0_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i08",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c1_v0_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c1_v0_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c1_v1_i07",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c1_v1_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c1_v1_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c1_v1_i08",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c1_v1_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c1_v1_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c2_v0_i07",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 0,
+      "native": 0,
+      "wrist_v184": 0,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c2_v0_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c2_v0_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c2_v0_i08",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 0,
+      "native": 0,
+      "wrist_v184": 0,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c2_v0_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c2_v0_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c2_v1_i07",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c2_v1_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c2_v1_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t01_c2_v1_i08",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c2_v1_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t01_c2_v1_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c0_v0_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 0,
+      "native": 0,
+      "wrist_v184": 0,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c0_v0_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c0_v0_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c0_v0_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 0,
+      "native": 0,
+      "wrist_v184": 0,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c0_v0_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c0_v0_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c0_v1_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c0_v1_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c0_v1_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c0_v1_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c0_v1_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c0_v1_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c1_v0_i07",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 0,
+      "native": 0,
+      "wrist_v184": 0,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c1_v0_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c1_v0_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c1_v0_i08",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 0,
+      "native": 0,
+      "wrist_v184": 0,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c1_v0_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c1_v0_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c1_v1_i07",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 0,
+      "native": 1,
+      "wrist_v184": 0,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c1_v1_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c1_v1_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c1_v1_i08",
+      "suite": "plus",
+      "category": "Background Textures",
+      "joint_response": 0,
+      "native": 0,
+      "wrist_v184": 0,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c1_v1_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c1_v1_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c2_v0_i07",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 1,
+      "native": 0,
+      "wrist_v184": 0,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c2_v0_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c2_v0_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c2_v0_i08",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 1,
+      "native": 0,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c2_v0_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c2_v0_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i07",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 0,
+      "native": 0,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c2_v1_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c2_v1_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i08",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "joint_response": 0,
+      "native": 0,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c2_v1_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t02_c2_v1_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t03_c0_v0_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t03_c0_v0_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 0,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t03_c0_v0_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t03_c0_v0_i08/metadata.json"
+    },
+    {
+      "case_id": "plus_t03_c0_v1_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 1,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t03_c0_v1_i07/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t03_c0_v1_i07/metadata.json"
+    },
+    {
+      "case_id": "plus_t03_c0_v1_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "joint_response": 1,
+      "native": 0,
+      "wrist_v184": 1,
+      "video": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t03_c0_v1_i08/simulator_rollout.mp4",
+      "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v202_joint_response_training/evaluation/rollouts/plus/plus_t03_c0_v1_i08/metadata.json"
+    }
+  ]
+}

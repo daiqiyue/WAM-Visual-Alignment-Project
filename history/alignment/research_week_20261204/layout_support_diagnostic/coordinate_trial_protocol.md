@@ -1,0 +1,7 @@
+# Two closed-loop checks of wider-grid coordinates
+
+Use both object-layout cases where the archived 19-by-19 two-view margin crossed its original clean-calibrated threshold. The selection uses the threshold and category alone. This includes the case with an inaccurate proposal and the case whose proposal beats the original geometric support bound. Both cases are already exposed. The larger confirmation panel is untouched.
+
+For each case, first rerun the original order-zero retrieval route and demand exact agreement with its archived first observation, routed actor, complete action digest, and outcome. Then run a single coordinate intervention. Recompute the same proposal from live current images. For the indicated landmark, use its proposed XY when retargeting the reference path. Feed the original visual estimates to the demonstration selector, and require the same donor identity. Retain landmark height, the appearance route, source action sequence, pose feedback, native continuation, limits, and seed. Simulator landmark truth is available in the diagnostic report and never enters this policy.
+
+Report both cases and the first executed action that differs. The four rollout budget covers two replays and two interventions. Success changes are local mechanism evidence. This experiment cannot estimate an average deployment benefit or justify selecting a new threshold from these cases.

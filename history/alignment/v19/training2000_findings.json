@@ -1,0 +1,209 @@
+{
+  "state": "completed_CPU_actual2000_progress",
+  "CPU_job": "6908754",
+  "CPU_seconds": 40,
+  "source": "/path/to/Conv_AI/alignment/v19/monitoring/milestone2000_CPU_6908754/summary.json",
+  "AI_image_reviews": 1,
+  "human_reviews": 0,
+  "new_valid_rollouts": 0,
+  "new_success_rate": null,
+  "fixed5000_and40_development_unchanged": true,
+  "goal_achieved": false,
+  "measured_progress": {
+    "status": "completed_CPU_existing_milestone_progress",
+    "CPU_job": "6908754",
+    "checked_UTC": "2026-11-09T22:03:47.415397+00:00",
+    "training_plan_sha256": "c3afc1210e43e38e88255d9ea3273787fb2c5a1d1c058d9dd593c4bc11bd5d01",
+    "analysis_code_sha256": "6e36c140ff9c81411766e3ed7079ba778d289a62a987d3f80cb02b55ac76b461",
+    "milestone": 2000,
+    "actual_validation_steps": [
+      0,
+      500,
+      1000,
+      2000
+    ],
+    "raw_rows": 6000,
+    "new_training_rows": 2000,
+    "reused_training_rows": 4000,
+    "validation_windows": 20,
+    "independent_validation_episodes": 10,
+    "coverage": [
+      {
+        "setting": "Memory",
+        "updates": 2000,
+        "episodes": 308,
+        "windows": 1987,
+        "clipped_norm_gt1": 266,
+        "median_global_norm": 0.24749139696359634
+      },
+      {
+        "setting": "Theia 1.74",
+        "updates": 2000,
+        "episodes": 308,
+        "windows": 1987,
+        "clipped_norm_gt1": 1810,
+        "median_global_norm": 1.3107287287712097
+      },
+      {
+        "setting": "Theia 0.174",
+        "updates": 2000,
+        "episodes": 308,
+        "windows": 1987,
+        "clipped_norm_gt1": 270,
+        "median_global_norm": 0.2793075442314148
+      }
+    ],
+    "final_measured_values": [
+      {
+        "setting": "Memory",
+        "step": 2000,
+        "mean_action_loss": 0.026793638704111798,
+        "mean_official_optical_action_loss": 0.05611741049215198,
+        "mean_background_action_loss": 0.3289604211691767,
+        "mean_video_loss": 0.13251771656796335,
+        "mean_alignment_loss": 0.07802340281195938,
+        "mean_semantic_loss": null
+      },
+      {
+        "setting": "Theia 1.74",
+        "step": 2000,
+        "mean_action_loss": 0.02846729860175401,
+        "mean_official_optical_action_loss": 0.05712021989747882,
+        "mean_background_action_loss": 0.3118486974388361,
+        "mean_video_loss": 0.13327204501256346,
+        "mean_alignment_loss": 0.0641415196005255,
+        "mean_semantic_loss": 0.5015536591410636
+      },
+      {
+        "setting": "Theia 0.174",
+        "step": 2000,
+        "mean_action_loss": 0.02710786969983019,
+        "mean_official_optical_action_loss": 0.05584500315599143,
+        "mean_background_action_loss": 0.3268439191393554,
+        "mean_video_loss": 0.13258079560473562,
+        "mean_alignment_loss": 0.07624204643070698,
+        "mean_semantic_loss": 0.5050879210233689
+      }
+    ],
+    "matched_comparisons": [
+      {
+        "control": "Memory",
+        "method": "Theia 0.174",
+        "metric": "mean_action_loss",
+        "method_value": 0.02710786969983019,
+        "control_value": 0.026793638704111798,
+        "change_percent": 1.1727820890193863
+      },
+      {
+        "control": "Memory",
+        "method": "Theia 0.174",
+        "metric": "mean_official_optical_action_loss",
+        "method_value": 0.05584500315599143,
+        "control_value": 0.05611741049215198,
+        "change_percent": -0.4854239241823932
+      },
+      {
+        "control": "Memory",
+        "method": "Theia 0.174",
+        "metric": "mean_background_action_loss",
+        "method_value": 0.3268439191393554,
+        "control_value": 0.3289604211691767,
+        "change_percent": -0.6433910870793813
+      },
+      {
+        "control": "Memory",
+        "method": "Theia 0.174",
+        "metric": "mean_video_loss",
+        "method_value": 0.13258079560473562,
+        "control_value": 0.13251771656796335,
+        "change_percent": 0.04760045555110004
+      },
+      {
+        "control": "Memory",
+        "method": "Theia 0.174",
+        "metric": "mean_alignment_loss",
+        "method_value": 0.07624204643070698,
+        "control_value": 0.07802340281195938,
+        "change_percent": -2.2831052185016465
+      },
+      {
+        "control": "Memory",
+        "method": "Theia 0.174",
+        "metric": "mean_semantic_loss",
+        "method_value": 0.5050879210233689,
+        "control_value": null,
+        "change_percent": null
+      },
+      {
+        "control": "Theia 1.74",
+        "method": "Theia 0.174",
+        "metric": "mean_action_loss",
+        "method_value": 0.02710786969983019,
+        "control_value": 0.02846729860175401,
+        "change_percent": -4.775405355252282
+      },
+      {
+        "control": "Theia 1.74",
+        "method": "Theia 0.174",
+        "metric": "mean_official_optical_action_loss",
+        "method_value": 0.05584500315599143,
+        "control_value": 0.05712021989747882,
+        "change_percent": -2.232513711915307
+      },
+      {
+        "control": "Theia 1.74",
+        "method": "Theia 0.174",
+        "metric": "mean_background_action_loss",
+        "method_value": 0.3268439191393554,
+        "control_value": 0.3118486974388361,
+        "change_percent": 4.808492651620067
+      },
+      {
+        "control": "Theia 1.74",
+        "method": "Theia 0.174",
+        "metric": "mean_video_loss",
+        "method_value": 0.13258079560473562,
+        "control_value": 0.13327204501256346,
+        "change_percent": -0.5186754714859076
+      },
+      {
+        "control": "Theia 1.74",
+        "method": "Theia 0.174",
+        "metric": "mean_alignment_loss",
+        "method_value": 0.07624204643070698,
+        "control_value": 0.0641415196005255,
+        "change_percent": 18.865357268651838
+      },
+      {
+        "control": "Theia 1.74",
+        "method": "Theia 0.174",
+        "metric": "mean_semantic_loss",
+        "method_value": 0.5050879210233689,
+        "control_value": 0.5015536591410636,
+        "change_percent": 0.704662764968722
+      }
+    ],
+    "validation_files_sha256": {
+      "/path/to/Conv_AI/alignment/v16/outputs/native5000_attempt0/native_official_memory/seed0/validation_00000.json": "045c32f0b55e48c97c143f001ce88e72e3c323b9417e5dc153c2c1cecb58450b",
+      "/path/to/Conv_AI/alignment/v16/outputs/native5000_attempt0/native_official_memory/seed0/validation_00500.json": "7cb9997ad6695da245d44980d1a770c30a2b9d89f5dc0409b0da3dbb1c243264",
+      "/path/to/Conv_AI/alignment/v16/outputs/native5000_attempt0/native_official_memory/seed0/validation_01000.json": "afe63a0b1b091539d2324e0d2333faf589b567cd7638e6dc564bd0bfeaa1b6ba",
+      "/path/to/Conv_AI/alignment/v16/outputs/native5000_attempt0/native_official_memory/seed0/validation_02000.json": "11fde944b942dcbdd71562d1594bd421722b16aaeb07e95ae1e8e8ad03b71502",
+      "/path/to/Conv_AI/alignment/v18/outputs/theia5000_attempt0/native_memory_theia_current/seed0/validation_00000.json": "903cbe4ff0680f59f39729bd3989fb7485bba9f31fd445af001bd837b030cdcf",
+      "/path/to/Conv_AI/alignment/v18/outputs/theia5000_attempt0/native_memory_theia_current/seed0/validation_00500.json": "875b421dca72148e071160edade5da65f8016ad058911849854a8f9ad67ff6d6",
+      "/path/to/Conv_AI/alignment/v18/outputs/theia5000_attempt0/native_memory_theia_current/seed0/validation_01000.json": "1a3be0180a84cd876fb20ecb085da0ee7d96456c76043585ac8a6da35c255e11",
+      "/path/to/Conv_AI/alignment/v18/outputs/theia5000_attempt0/native_memory_theia_current/seed0/validation_02000.json": "cecae803d2b7a91afeb1d651ac6956d40c38e003413c511d117fb04542a2e2bb",
+      "/path/to/Conv_AI/alignment/v19/outputs/theia5000_attempt0/native_memory_theia_current/seed0/validation_00000.json": "903cbe4ff0680f59f39729bd3989fb7485bba9f31fd445af001bd837b030cdcf",
+      "/path/to/Conv_AI/alignment/v19/outputs/theia5000_attempt0/native_memory_theia_current/seed0/validation_00500.json": "c0b885f78a74ce6166e4634730914d0ed6930dbb09db8bc4896859d9f7b04664",
+      "/path/to/Conv_AI/alignment/v19/outputs/theia5000_attempt0/native_memory_theia_current/seed0/validation_01000.json": "e9fc3a8d5b4b788d39ef1c5cdb6fe894613a01bb24a0a454916fb0dea441b8d1",
+      "/path/to/Conv_AI/alignment/v19/outputs/theia5000_attempt0/native_memory_theia_current/seed0/validation_02000.json": "c94feac885a6576ab8f157ed604ca15575e85976934a0b6d5a8d9bd5e910f7be"
+    },
+    "figures": "/path/to/shared/assets/cosmos_visual_alignment/figures/v19_weight_tenth/step2000_CPU_6908754",
+    "AI_image_review": "pending actual inspection",
+    "human_reviews": 0,
+    "new_GPU_jobs": 0,
+    "new_validation_computation": 0,
+    "new_rollouts": 0,
+    "final5000_selection_unchanged": true,
+    "limits": "Early measured validation only, not convergence or control gains. Missing Theia baseline metrics are unavailable, not zero. Lines connect actual points; all raw values retained. Original final5000 and40 development cases remain fixed."
+  }
+}

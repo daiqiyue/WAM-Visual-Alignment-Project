@@ -1,0 +1,5 @@
+最新执行入口为layout_v3，已完成诊断；修复共享参数别名和API batch维，仅作用于新诊断，不修改旧policy。实测不支持自动准入策略训练，见findings.md。
+
+---
+
+Newexplicitrelative-depth hypothesis, notS-VAM orAGRAreproduction. ExistingSVAMusedDA3stage0hidden3072features; thisdiagnosticusesall4pinnedanyviewstages+pretrainedDualDPTdepthhead tooutputrelative depth. Metric/camera/GSbranches notloaded, no fullnestedAPI equivalenceclaim. Official504RGBprocessing,camerasindependent;0/+2jointdepthscale normalizedbysequence-logmedian. Futurepolicyalignmentnotimplemented/admitted; anylaterauxiliaryheadmustbackproptoactualaction-readvideoLoRA, labelsneverpolicyinput.

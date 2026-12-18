@@ -1,0 +1,12 @@
+version: v230
+data: original_clean_libero10
+target: world_vertical_difference_metres
+axis_calibration: validated_original_wrist_rgb_orientation_and_kinematics
+feature_source: archived_current_native_first_action_reader
+split: episode_level
+shared_writes: 0
+stages:
+  geometry_preflight: {status: completed}
+  independent_clean_readout: {job: 7218554, status: completed, train_pairs: 7067, validation_pairs: 1317}
+  policy_updates: {status: not_run}
+  scored_rollouts: {status: not_run}

@@ -1,0 +1,132 @@
+{
+  "utc": "2026-11-22T12:11:01.333066+00:00",
+  "job": "7240216",
+  "plan": "5eb2ff48991f6b150b0d5eb9f89a2e9379a9ffe0e7c577093565e02442c38949",
+  "source_sha256": "998dd5919571891734e708f74365bff7c529e068c4c9d3f0cea719188481af01",
+  "groups": {
+    "Clean": {
+      "cases": 20,
+      "gating_changes": 5,
+      "matched_clean_physics": 20,
+      "ungated_native_exact": 15,
+      "gated_native_exact": 20,
+      "median_first_four_vs_clean": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errors_order": [
+        "native",
+        "ungated",
+        "gated"
+      ]
+    },
+    "Light Conditions": {
+      "cases": 40,
+      "gating_changes": 26,
+      "matched_clean_physics": 40,
+      "ungated_native_exact": 4,
+      "gated_native_exact": 26,
+      "median_first_four_vs_clean": [
+        0.019911228774686485,
+        0.020482887622980415,
+        0.01972338523151371
+      ],
+      "errors_order": [
+        "native",
+        "ungated",
+        "gated"
+      ]
+    },
+    "Background Textures": {
+      "cases": 40,
+      "gating_changes": 27,
+      "matched_clean_physics": 40,
+      "ungated_native_exact": 0,
+      "gated_native_exact": 1,
+      "median_first_four_vs_clean": [
+        0.0680736765467581,
+        0.059462123039259004,
+        0.05925171328399366
+      ],
+      "errors_order": [
+        "native",
+        "ungated",
+        "gated"
+      ]
+    },
+    "Sensor Noise": {
+      "cases": 40,
+      "gating_changes": 27,
+      "matched_clean_physics": 40,
+      "ungated_native_exact": 0,
+      "gated_native_exact": 10,
+      "median_first_four_vs_clean": [
+        0.03429373930544436,
+        0.029315532223636226,
+        0.031086145417727536
+      ],
+      "errors_order": [
+        "native",
+        "ungated",
+        "gated"
+      ]
+    }
+  },
+  "motivating_cases": [
+    {
+      "case": "plus_t05_c0_v0_i07",
+      "category": "Light Conditions",
+      "task": 5,
+      "source_seed": 7,
+      "original_counts": [
+        16,
+        0,
+        0
+      ],
+      "gated_counts": [
+        0,
+        0,
+        0
+      ],
+      "physical_clean_match": true,
+      "ungated_matches_native": false,
+      "gated_matches_native": true,
+      "differs_from_ungated": true,
+      "errors": [
+        0.019804672355476775,
+        0.020863534567555162,
+        0.019804672355476775
+      ],
+      "first_four_gated_vs_ungated": 0.0021993309486998862
+    },
+    {
+      "case": "plus_t05_c0_v1_i07",
+      "category": "Light Conditions",
+      "task": 5,
+      "source_seed": 7,
+      "original_counts": [
+        16,
+        0,
+        0
+      ],
+      "gated_counts": [
+        0,
+        0,
+        0
+      ],
+      "physical_clean_match": true,
+      "ungated_matches_native": false,
+      "gated_matches_native": true,
+      "differs_from_ungated": true,
+      "errors": [
+        0.019642098107550646,
+        0.020608476107467754,
+        0.019642098107550646
+      ],
+      "first_four_gated_vs_ungated": 0.0020364910606443997
+    }
+  ],
+  "new_rollouts": 0,
+  "optimizer_updates": 0
+}

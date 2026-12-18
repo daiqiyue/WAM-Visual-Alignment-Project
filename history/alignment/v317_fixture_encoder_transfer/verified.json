@@ -1,0 +1,1710 @@
+{
+  "utc": "2026-11-21T23:05:26.658059+00:00",
+  "plan": "1247fb2e12d1880637429e5269f2b1c2006c13d7083762776d14d6e341a41e12",
+  "fit_clean_only": true,
+  "new_policy_updates": 0,
+  "new_policy_scores": 0,
+  "target_order": [
+    "pending Brier",
+    "gap MAE"
+  ],
+  "same_baseline_and_physics": true,
+  "evidence": {
+    "/path/to/Conv_AI/alignment/v317_fixture_encoder_transfer/GPU_7231491_t3/completed.json": "f673b68063c8731de9e32a697a90a30ecbbc247fdcfac52440e906ba130bed48",
+    "/path/to/Conv_AI/alignment/v317_fixture_encoder_transfer/GPU_7231453_t9/completed.json": "fc28e75c341c41d23d7d1bf4c89c7f753dc0dd86e2017a11d794e63e2084e3df"
+  },
+  "results": {
+    "3": {
+      "Clean": {
+        "cases": 2,
+        "windows": 26,
+        "values": {
+          "proprio_time": [
+            0.29647147513859995,
+            0.09168740781861107
+          ],
+          "memory": [
+            0.32020166880439777,
+            0.06989062375601568
+          ],
+          "dino": [
+            0.26237261764224895,
+            0.08672681245464664
+          ],
+          "shape_resize128": [
+            0.14944496948910296,
+            0.0661419206363388
+          ]
+        },
+        "delta95": {},
+        "false": {
+          "proprio_time": 9,
+          "memory": 11,
+          "dino": 12,
+          "shape_resize128": 4
+        }
+      },
+      "OOD": {
+        "cases": 12,
+        "windows": 258,
+        "values": {
+          "proprio_time": [
+            0.3098162309688684,
+            0.11661569215963911
+          ],
+          "memory": [
+            0.4520678496861504,
+            0.2204526017366345
+          ],
+          "dino": [
+            0.33125174490301873,
+            0.1313933132429649
+          ],
+          "shape_resize128": [
+            0.3250646871396591,
+            0.23404040236826698
+          ]
+        },
+        "delta95": {
+          "memory": [
+            [
+              0.09599629613999933,
+              0.1875237595381342
+            ],
+            [
+              0.0416252692593121,
+              0.17053335165397251
+            ]
+          ],
+          "dino": [
+            [
+              -0.06467810318837826,
+              0.11511778542578512
+            ],
+            [
+              -0.004990959293956907,
+              0.03204899008215095
+            ]
+          ],
+          "shape_resize128": [
+            [
+              -0.08612387005781832,
+              0.12633764164660657
+            ],
+            [
+              0.04876894666992814,
+              0.17770356450732955
+            ]
+          ]
+        },
+        "false": {
+          "proprio_time": 93,
+          "memory": 162,
+          "dino": 109,
+          "shape_resize128": 118
+        }
+      },
+      "Light Conditions": {
+        "cases": 4,
+        "windows": 62,
+        "values": {
+          "proprio_time": [
+            0.27592760994952664,
+            0.09626434818826624
+          ],
+          "memory": [
+            0.4571458987683279,
+            0.11051679738467768
+          ],
+          "dino": [
+            0.24873617604687304,
+            0.11760776785750242
+          ],
+          "shape_resize128": [
+            0.22161513481504455,
+            0.3145447934722232
+          ]
+        },
+        "delta95": {
+          "memory": [
+            [
+              0.12147050299545538,
+              0.24142183723650568
+            ],
+            [
+              -0.02254788731318825,
+              0.07073129872501716
+            ]
+          ],
+          "dino": [
+            [
+              -0.12263372804164473,
+              0.1319043025756503
+            ],
+            [
+              0.0028307796946626593,
+              0.038614279578604985
+            ]
+          ],
+          "shape_resize128": [
+            [
+              -0.09865152915094369,
+              -0.018661994790843864
+            ],
+            [
+              0.14992038328837956,
+              0.27773552529827467
+            ]
+          ]
+        },
+        "false": {
+          "proprio_time": 18,
+          "memory": 32,
+          "dino": 10,
+          "shape_resize128": 18
+        }
+      },
+      "Background Textures": {
+        "cases": 4,
+        "windows": 107,
+        "values": {
+          "proprio_time": [
+            0.38786397680860435,
+            0.12086314920089301
+          ],
+          "memory": [
+            0.5020396203616504,
+            0.31657035374822073
+          ],
+          "dino": [
+            0.3085684575042088,
+            0.11966052205040681
+          ],
+          "shape_resize128": [
+            0.32530989294413415,
+            0.12289325481221251
+          ]
+        },
+        "delta95": {
+          "memory": [
+            [
+              0.028157270653827976,
+              0.20019401645226392
+            ],
+            [
+              0.1160346177004645,
+              0.2994254958465288
+            ]
+          ],
+          "dino": [
+            [
+              -0.17259977440314822,
+              0.0034936327876738393
+            ],
+            [
+              -0.04896779824989635,
+              0.044300302531408445
+            ]
+          ],
+          "shape_resize128": [
+            [
+              -0.24017379371900643,
+              0.115065625990066
+            ],
+            [
+              -0.11569526642469884,
+              0.07072143759835825
+            ]
+          ]
+        },
+        "false": {
+          "proprio_time": 48,
+          "memory": 73,
+          "dino": 37,
+          "shape_resize128": 45
+        }
+      },
+      "Sensor Noise": {
+        "cases": 4,
+        "windows": 89,
+        "values": {
+          "proprio_time": [
+            0.2656571061484744,
+            0.13271957908975804
+          ],
+          "memory": [
+            0.3970180299284729,
+            0.23427065407700504
+          ],
+          "dino": [
+            0.43645060115797424,
+            0.1569116498209855
+          ],
+          "shape_resize128": [
+            0.42826903365979874,
+            0.2646831588203652
+          ]
+        },
+        "delta95": {
+          "memory": [
+            [
+              0.05893190158458672,
+              0.2098678227135905
+            ],
+            [
+              -0.0038077178411134935,
+              0.20690986781560752
+            ]
+          ],
+          "dino": [
+            [
+              0.04591686972353748,
+              0.29567012029546225
+            ],
+            [
+              0.005198375952744038,
+              0.04414907416602922
+            ]
+          ],
+          "shape_resize128": [
+            [
+              -0.023539785365439145,
+              0.3487636403880879
+            ],
+            [
+              0.10978481539289006,
+              0.15414234406832422
+            ]
+          ]
+        },
+        "false": {
+          "proprio_time": 27,
+          "memory": 57,
+          "dino": 62,
+          "shape_resize128": 55
+        }
+      }
+    },
+    "9": {
+      "Clean": {
+        "cases": 2,
+        "windows": 31,
+        "values": {
+          "proprio_time": [
+            0.5512056966587442,
+            0.10568825299311374
+          ],
+          "memory": [
+            0.42506812343286504,
+            0.2064658828190536
+          ],
+          "dino": [
+            0.2969484108469157,
+            0.26151743922940607
+          ],
+          "shape_resize128": [
+            0.4796741298202841,
+            0.07209686746442603
+          ]
+        },
+        "delta95": {},
+        "false": {
+          "proprio_time": 15,
+          "memory": 13,
+          "dino": 10,
+          "shape_resize128": 15
+        }
+      },
+      "OOD": {
+        "cases": 12,
+        "windows": 359,
+        "values": {
+          "proprio_time": [
+            0.778892807973584,
+            0.19568796004233058
+          ],
+          "memory": [
+            0.5032342447452859,
+            0.2622285182621942
+          ],
+          "dino": [
+            0.22310402180194747,
+            0.4619644136984093
+          ],
+          "shape_resize128": [
+            0.6831651536599422,
+            0.12478689958492285
+          ]
+        },
+        "delta95": {
+          "memory": [
+            [
+              -0.46870629584348394,
+              -0.08943787268828264
+            ],
+            [
+              -0.02267382565037551,
+              0.1587395867663501
+            ]
+          ],
+          "dino": [
+            [
+              -0.7140306148543575,
+              -0.3962845006877534
+            ],
+            [
+              0.17246024930963055,
+              0.3591151449584195
+            ]
+          ],
+          "shape_resize128": [
+            [
+              -0.17376703073254893,
+              -0.026295565323047648
+            ],
+            [
+              -0.11073772058072295,
+              -0.029079281226774896
+            ]
+          ]
+        },
+        "false": {
+          "proprio_time": 331,
+          "memory": 213,
+          "dino": 129,
+          "shape_resize128": 320
+        }
+      },
+      "Light Conditions": {
+        "cases": 4,
+        "windows": 103,
+        "values": {
+          "proprio_time": [
+            0.5415434887368313,
+            0.2310947523032554
+          ],
+          "memory": [
+            0.372341893980193,
+            0.30965845049944685
+          ],
+          "dino": [
+            0.2160776232119296,
+            0.40096626480384184
+          ],
+          "shape_resize128": [
+            0.3680940559159588,
+            0.16451339230277617
+          ]
+        },
+        "delta95": {
+          "memory": [
+            [
+              -0.24189263340841136,
+              -0.09651055610486531
+            ],
+            [
+              -0.007748539552293612,
+              0.16487593594467653
+            ]
+          ],
+          "dino": [
+            [
+              -0.36271755269911077,
+              -0.2853109128573386
+            ],
+            [
+              0.06697823638441816,
+              0.2462164629330163
+            ]
+          ],
+          "shape_resize128": [
+            [
+              -0.28388120585117466,
+              -0.11366008063493
+            ],
+            [
+              -0.11297529861743807,
+              -0.011327567697147073
+            ]
+          ]
+        },
+        "false": {
+          "proprio_time": 75,
+          "memory": 47,
+          "dino": 34,
+          "shape_resize128": 68
+        }
+      },
+      "Background Textures": {
+        "cases": 4,
+        "windows": 128,
+        "values": {
+          "proprio_time": [
+            0.8832429003135154,
+            0.17347125380180747
+          ],
+          "memory": [
+            0.8845699252365016,
+            0.11155570964237124
+          ],
+          "dino": [
+            0.36443530225796006,
+            0.439162688008916
+          ],
+          "shape_resize128": [
+            0.9224344580776702,
+            0.09654978673119857
+          ]
+        },
+        "delta95": {
+          "memory": [
+            [
+              -0.22998342208035416,
+              0.23263747192632683
+            ],
+            [
+              -0.16957016321088958,
+              0.014796756641148635
+            ]
+          ],
+          "dino": [
+            [
+              -0.8188418067383106,
+              -0.21877338937279994
+            ],
+            [
+              0.07283121325944583,
+              0.45855165515477136
+            ]
+          ],
+          "shape_resize128": [
+            [
+              -0.0020688776320514357,
+              0.08045199316036145
+            ],
+            [
+              -0.17078047438463168,
+              0.01962662697802906
+            ]
+          ]
+        },
+        "false": {
+          "proprio_time": 128,
+          "memory": 125,
+          "dino": 81,
+          "shape_resize128": 128
+        }
+      },
+      "Sensor Noise": {
+        "cases": 4,
+        "windows": 128,
+        "values": {
+          "proprio_time": [
+            0.9118920348704054,
+            0.18249787402192888
+          ],
+          "memory": [
+            0.2527909150191632,
+            0.36547139464476436
+          ],
+          "dino": [
+            0.08879913993595273,
+            0.5457642882824699
+          ],
+          "shape_resize128": [
+            0.7589669469861975,
+            0.1132975197207938
+          ]
+        },
+        "delta95": {
+          "memory": [
+            [
+              -0.8513227374871746,
+              -0.4724685900725942
+            ],
+            [
+              -0.01131392047706863,
+              0.36048284297562977
+            ]
+          ],
+          "dino": [
+            [
+              -0.9262147702794382,
+              -0.7152422882598531
+            ],
+            [
+              0.2213217248002555,
+              0.47138884891869115
+            ]
+          ],
+          "shape_resize128": [
+            [
+              -0.27088009579332983,
+              -0.059471304391337715
+            ],
+            [
+              -0.10866698906526506,
+              -0.03102746258709306
+            ]
+          ]
+        },
+        "false": {
+          "proprio_time": 128,
+          "memory": 41,
+          "dino": 14,
+          "shape_resize128": 124
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "task": 3,
+      "case_id": "clean_t03_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "windows": 13,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.2776792574399878,
+            0.10539551095153929
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 4
+        },
+        "memory": {
+          "values": [
+            0.3482025608404262,
+            0.07442215387955861
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 6
+        },
+        "dino": {
+          "values": [
+            0.2567818674251333,
+            0.07719254324717949
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 5
+        },
+        "shape_resize128": {
+          "values": [
+            0.18356582245391587,
+            0.07150082044100953
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 2
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "clean_t03_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "windows": 13,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.3152636928372121,
+            0.07797930468568283
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 5
+        },
+        "memory": {
+          "values": [
+            0.2922007767683693,
+            0.06535909363247275
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 5
+        },
+        "dino": {
+          "values": [
+            0.26796336785936453,
+            0.0962610816621138
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 7
+        },
+        "shape_resize128": {
+          "values": [
+            0.11532411652429003,
+            0.060783020831668054
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 2
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c0_v0_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "windows": 22,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.24746048373379353,
+            0.12153757169933165
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 4
+        },
+        "memory": {
+          "values": [
+            0.34905009218088995,
+            0.21936125174109514
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 8
+        },
+        "dino": {
+          "values": [
+            0.46043941996953086,
+            0.11648098334125961
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 3
+        },
+        "shape_resize128": {
+          "values": [
+            0.23734268115309257,
+            0.2320348712517087
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 5
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c0_v0_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "windows": 15,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.30333167538285966,
+            0.08673882392130569
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 6
+        },
+        "memory": {
+          "values": [
+            0.48444486202339193,
+            0.08643254150133835
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 8
+        },
+        "dino": {
+          "values": [
+            0.1920120769782489,
+            0.13199869148744064
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 2
+        },
+        "shape_resize128": {
+          "values": [
+            0.2761254883818729,
+            0.2938922549082072
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 6
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c0_v1_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "windows": 12,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.23582593621303005,
+            0.09618236556688169
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 4
+        },
+        "memory": {
+          "values": [
+            0.49758443059225316,
+            0.06622060995595314
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 8
+        },
+        "dino": {
+          "values": [
+            0.15934872044996787,
+            0.11485988118289675
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 3
+        },
+        "shape_resize128": {
+          "values": [
+            0.17836666845771876,
+            0.3643720000632687
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 3
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c0_v1_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "windows": 13,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.3170923444684233,
+            0.08059863156554595
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 4
+        },
+        "memory": {
+          "values": [
+            0.4975042102767767,
+            0.0700527863403241
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 8
+        },
+        "dino": {
+          "values": [
+            0.18314448678974463,
+            0.10709151541841268
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 2
+        },
+        "shape_resize128": {
+          "values": [
+            0.19462570126749398,
+            0.3678800476657083
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 4
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c1_v0_i07",
+      "suite": "plus",
+      "category": "Background Textures",
+      "windows": 22,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.3452780825257014,
+            0.09606199734040732
+          ],
+          "negative_windows": 10,
+          "false_trigger_windows": 7
+        },
+        "memory": {
+          "values": [
+            0.37486132259951127,
+            0.2893896356370397
+          ],
+          "negative_windows": 10,
+          "false_trigger_windows": 10
+        },
+        "dino": {
+          "values": [
+            0.3737188197262114,
+            0.08823430522254848
+          ],
+          "negative_windows": 10,
+          "false_trigger_windows": 2
+        },
+        "shape_resize128": {
+          "values": [
+            0.10061675371054685,
+            0.14489187990360294
+          ],
+          "negative_windows": 10,
+          "false_trigger_windows": 2
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c1_v0_i08",
+      "suite": "plus",
+      "category": "Background Textures",
+      "windows": 21,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.33371351453537995,
+            0.09294424325103198
+          ],
+          "negative_windows": 11,
+          "false_trigger_windows": 8
+        },
+        "memory": {
+          "values": [
+            0.36044481576922605,
+            0.21835039316189855
+          ],
+          "negative_windows": 11,
+          "false_trigger_windows": 11
+        },
+        "dino": {
+          "values": [
+            0.2675003623907901,
+            0.10289116390294939
+          ],
+          "negative_windows": 11,
+          "false_trigger_windows": 2
+        },
+        "shape_resize128": {
+          "values": [
+            0.09802725591252172,
+            0.17096286586111112
+          ],
+          "negative_windows": 11,
+          "false_trigger_windows": 1
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c1_v1_i07",
+      "suite": "plus",
+      "category": "Background Textures",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.5226144958929475,
+            0.0739342445829943
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 19
+        },
+        "memory": {
+          "values": [
+            0.7420733780505263,
+            0.4313661890747438
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 31
+        },
+        "dino": {
+          "values": [
+            0.31455251407027984,
+            0.13561054533082517
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 19
+        },
+        "shape_resize128": {
+          "values": [
+            0.7165908619581899,
+            0.1272326533403968
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 26
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c1_v1_i08",
+      "suite": "plus",
+      "category": "Background Textures",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.3498498142803885,
+            0.22051211162913847
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 14
+        },
+        "memory": {
+          "values": [
+            0.5307789650273376,
+            0.3271751971192009
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 21
+        },
+        "dino": {
+          "values": [
+            0.2785021338295539,
+            0.1519060737453042
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 14
+        },
+        "shape_resize128": {
+          "values": [
+            0.38600470019527816,
+            0.04848562014373919
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 16
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c2_v0_i07",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "windows": 12,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.26156774039747266,
+            0.09502382038972519
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 4
+        },
+        "memory": {
+          "values": [
+            0.34200121917866944,
+            0.09065773857531108
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 6
+        },
+        "dino": {
+          "values": [
+            0.30953660188454346,
+            0.11731342187230398
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 8
+        },
+        "shape_resize128": {
+          "values": [
+            0.24311327455306211,
+            0.24774796681964886
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 3
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c2_v0_i08",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "windows": 13,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.33657799863279225,
+            0.11694682436547085
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 5
+        },
+        "memory": {
+          "values": [
+            0.3740083230207689,
+            0.11369747049765798
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 6
+        },
+        "dino": {
+          "values": [
+            0.3804428765927964,
+            0.11582201808004976
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 6
+        },
+        "shape_resize128": {
+          "values": [
+            0.3079528937463245,
+            0.2362372256284101
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 3
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c2_v1_i07",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.2575969409752764,
+            0.11915849145524612
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 13
+        },
+        "memory": {
+          "values": [
+            0.5106095449996648,
+            0.31657657781114085
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 26
+        },
+        "dino": {
+          "values": [
+            0.5468424769015345,
+            0.17059405651575882
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 27
+        },
+        "shape_resize128": {
+          "values": [
+            0.5336547397963474,
+            0.27471903316197094
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 23
+        }
+      }
+    },
+    {
+      "task": 3,
+      "case_id": "plus_t03_c2_v1_i08",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.20688574458835615,
+            0.19974918014859
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 5
+        },
+        "memory": {
+          "values": [
+            0.36145303251478833,
+            0.4161508294239103
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 19
+        },
+        "dino": {
+          "values": [
+            0.5089804492530225,
+            0.22391710281582944
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 21
+        },
+        "shape_resize128": {
+          "values": [
+            0.628355226543461,
+            0.3000284096714309
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 26
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "clean_t09_i07",
+      "suite": "clean",
+      "category": "Clean",
+      "windows": 15,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.5315742599695449,
+            0.09685672780048786
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 7
+        },
+        "memory": {
+          "values": [
+            0.3873512032815008,
+            0.16982896272228218
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 6
+        },
+        "dino": {
+          "values": [
+            0.3626245240013821,
+            0.35570322657960457
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 5
+        },
+        "shape_resize128": {
+          "values": [
+            0.47213449172352867,
+            0.04828211759554392
+          ],
+          "negative_windows": 8,
+          "false_trigger_windows": 7
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "clean_t09_i08",
+      "suite": "clean",
+      "category": "Clean",
+      "windows": 16,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.5708371333479435,
+            0.1145197781857396
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 8
+        },
+        "memory": {
+          "values": [
+            0.4627850435842293,
+            0.24310280291582503
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 7
+        },
+        "dino": {
+          "values": [
+            0.23127229769244934,
+            0.1673316518792076
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 5
+        },
+        "shape_resize128": {
+          "values": [
+            0.48721376791703963,
+            0.09591161733330814
+          ],
+          "negative_windows": 9,
+          "false_trigger_windows": 8
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c0_v0_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "windows": 18,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.5442653663115523,
+            0.18153900653980912
+          ],
+          "negative_windows": 11,
+          "false_trigger_windows": 9
+        },
+        "memory": {
+          "values": [
+            0.3090552693973785,
+            0.22066760542234054
+          ],
+          "negative_windows": 11,
+          "false_trigger_windows": 7
+        },
+        "dino": {
+          "values": [
+            0.16929588639818477,
+            0.42020731694420616
+          ],
+          "negative_windows": 11,
+          "false_trigger_windows": 4
+        },
+        "shape_resize128": {
+          "values": [
+            0.20389387314385615,
+            0.20048542818211082
+          ],
+          "negative_windows": 11,
+          "false_trigger_windows": 6
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c0_v0_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.6445325136904729,
+            0.15570670972961742
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 28
+        },
+        "memory": {
+          "values": [
+            0.5153501067655581,
+            0.10108103174249877
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 25
+        },
+        "dino": {
+          "values": [
+            0.3185707426341325,
+            0.1654549214407093
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 20
+        },
+        "shape_resize128": {
+          "values": [
+            0.5301221697888627,
+            0.09638544532027492
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 30
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c0_v1_i07",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.4759087654080708,
+            0.4040557655459025
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 25
+        },
+        "memory": {
+          "values": [
+            0.22733359550542193,
+            0.5551928490351248
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 8
+        },
+        "dino": {
+          "values": [
+            0.20575304525834298,
+            0.5813606779711237
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 9
+        },
+        "shape_resize128": {
+          "values": [
+            0.362998948039821,
+            0.28025470402651975
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 25
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c0_v1_i08",
+      "suite": "plus",
+      "category": "Light Conditions",
+      "windows": 21,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.5014673095372293,
+            0.1830775273976926
+          ],
+          "negative_windows": 14,
+          "false_trigger_windows": 13
+        },
+        "memory": {
+          "values": [
+            0.43762860425241346,
+            0.3616923157978234
+          ],
+          "negative_windows": 14,
+          "false_trigger_windows": 7
+        },
+        "dino": {
+          "values": [
+            0.17069081855705823,
+            0.43684214285932815
+          ],
+          "negative_windows": 14,
+          "false_trigger_windows": 1
+        },
+        "shape_resize128": {
+          "values": [
+            0.3753612326912951,
+            0.08092799168219919
+          ],
+          "negative_windows": 14,
+          "false_trigger_windows": 7
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c1_v0_i07",
+      "suite": "plus",
+      "category": "Background Textures",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            1.0,
+            0.11562328815415672
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "memory": {
+          "values": [
+            0.8874325579480633,
+            0.12420265941544903
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "dino": {
+          "values": [
+            0.17382945264319527,
+            0.6455975222430851
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 8
+        },
+        "shape_resize128": {
+          "values": [
+            0.994108789842612,
+            0.07394585804410084
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c1_v0_i08",
+      "suite": "plus",
+      "category": "Background Textures",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.9982465451067148,
+            0.07735490333747122
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "memory": {
+          "values": [
+            0.6508471429979432,
+            0.09836904535847618
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 29
+        },
+        "dino": {
+          "values": [
+            0.1867334789868984,
+            0.4644839795580855
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 12
+        },
+        "shape_resize128": {
+          "values": [
+            1.0,
+            0.1529074139343548
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c1_v1_i07",
+      "suite": "plus",
+      "category": "Background Textures",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.8024707848411013,
+            0.24550705363977104
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "memory": {
+          "values": [
+            1.0,
+            0.016553712271487497
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "dino": {
+          "values": [
+            0.4738031056688148,
+            0.35265226305732444
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 29
+        },
+        "shape_resize128": {
+          "values": [
+            0.8716018930174588,
+            0.09735602976123653
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c1_v1_i08",
+      "suite": "plus",
+      "category": "Background Textures",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.732254271306245,
+            0.2553997700758309
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "memory": {
+          "values": [
+            1.0,
+            0.2070974215240723
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "dino": {
+          "values": [
+            0.6233751717329317,
+            0.2939169871771692
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "shape_resize128": {
+          "values": [
+            0.8240271494506104,
+            0.061989845185102116
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c2_v0_i07",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.8903814471659008,
+            0.13275582114015205
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "memory": {
+          "values": [
+            0.3229112195399735,
+            0.33268477953639447
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 13
+        },
+        "dino": {
+          "values": [
+            0.09830253840870888,
+            0.5235288560114528
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 5
+        },
+        "shape_resize128": {
+          "values": [
+            0.789340057024621,
+            0.04852150516410059
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c2_v0_i08",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            1.0,
+            0.19639278472088395
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "memory": {
+          "values": [
+            0.6165598253572038,
+            0.11466457128604497
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 27
+        },
+        "dino": {
+          "values": [
+            0.13643565622905887,
+            0.3570203167032072
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 4
+        },
+        "shape_resize128": {
+          "values": [
+            0.972640373076427,
+            0.15326135662273205
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c2_v1_i07",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            0.7571866923157206,
+            0.22533770540037873
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "memory": {
+          "values": [
+            0.017632855953732502,
+            0.639456722586669
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 0
+        },
+        "dino": {
+          "values": [
+            0.09138508922623004,
+            0.7235984923348666
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 5
+        },
+        "shape_resize128": {
+          "values": [
+            0.6013803555210886,
+            0.09482552934607594
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 28
+        }
+      }
+    },
+    {
+      "task": 9,
+      "case_id": "plus_t09_c2_v1_i08",
+      "suite": "plus",
+      "category": "Sensor Noise",
+      "windows": 32,
+      "metrics": {
+        "proprio_time": {
+          "values": [
+            1.0,
+            0.17550518482630081
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        },
+        "memory": {
+          "values": [
+            0.05405975922574299,
+            0.37507950516994915
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 1
+        },
+        "dino": {
+          "values": [
+            0.029073275879813096,
+            0.578909488080353
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 0
+        },
+        "shape_resize128": {
+          "values": [
+            0.6725070023226535,
+            0.1565816877502666
+          ],
+          "negative_windows": 32,
+          "false_trigger_windows": 32
+        }
+      }
+    }
+  ]
+}

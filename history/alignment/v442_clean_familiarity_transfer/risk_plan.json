@@ -1,0 +1,15 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v442_clean_familiarity_transfer/plan.json": "d54835432b4c24025ca911de674727e39a8aa8a2e2ef02ad7ec30eaef4887ea5",
+    "/path/to/Conv_AI/alignment/v398_texture_rank_routing/archived_routing_readback.json": "a14026d030ee7b1d6bffee528be9e457ae7b6f4022dcbf7b316f5347aa29d508",
+    "/path/to/Conv_AI/alignment/v442_clean_familiarity_transfer/risk_readback.py": "2c38d1c21526dd8b56d6bef17758bdac96df8a2f5ccd8736e7136f058a925c68"
+  },
+  "cutoff": 0.8387631177902222,
+  "rule": "If the similarity is strictly below the locked cutoff, route entire episode to v119, otherwise v184.",
+  "protocol": "Archived paired rollouts only. Both source checkpoints used the same initial observation and the original rollout suite.",
+  "rankings": "Failure higher risk iff similarity lower. Count ties as one-half. Report overall and within each perturbation.",
+  "conditions": "The router only reads the first observation. Case outcome and perturbation family enter reporting only.",
+  "fit": false,
+  "new_rollouts": 0,
+  "updates": 0
+}

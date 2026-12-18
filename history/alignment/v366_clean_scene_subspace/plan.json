@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-22T07:21:09.840103+00:00",
+  "ranks": [
+    1,
+    2
+  ],
+  "clean_only": true,
+  "features": "Frozen original first action-memory wrist current pooled object representations",
+  "design": "Equal episode mean within object/scene cell, then equal scene means per object",
+  "candidate": "Scene residual directions after preserving clean object centroid span",
+  "controls": [
+    "native",
+    "object-span-preserving total variance projection"
+  ],
+  "evaluation": "Cosine nearest object prototype using training exemplars outside the query scene",
+  "screen": "Advance only if mean episode-weighted accuracy gains >= 2 pp vs native, mean margin gains > 0 vs both native and rank-matched control",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v360_cross_scene_object_identity/plan.json": "0a41fed7130066c5c3ff4e69abc975768cfdc0ea4ea9491b16948f6a358858d9",
+    "/path/to/Conv_AI/alignment/v362_native_scene_invariance/verified_references.json": "38ce39cf490a80e25735ad46ae8e1dbe0b977da4dadeaa7f7c17a1f718800a83",
+    "/path/to/Conv_AI/alignment/v362_native_scene_invariance/GPU_7235644_references/completed.json": "95222b5651f4b7c929841dc5dad780b1b56ccd6c701b58ea0507621a889d76d9",
+    "/path/to/Conv_AI/alignment/v362_native_scene_invariance/GPU_7235644_references/train.npz": "28026a81c3d243c73e14609ed7a01ca43fb0e5100a4dfbc28b093fcdf365b28f",
+    "/path/to/Conv_AI/alignment/v362_native_scene_invariance/GPU_7235644_references/validation.npz": "4446abe7adf8eabef8f235fa30c31d69067b014d8045beef063564d19d440db1",
+    "/path/to/Conv_AI/alignment/v366_clean_scene_subspace/probe.py": "b255780ec968e7922c33b98244aad23fcb30f890ee68ef393cebcf411ab673f8"
+  }
+}

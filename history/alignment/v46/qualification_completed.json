@@ -1,0 +1,87 @@
+{
+  "status": "completed_GPU_and_independentCPU_qualification",
+  "utc": "2026-11-15T22:49:45.282819+00:00",
+  "arms": {
+    "semantic_control": {
+      "proof": "alignment/v46/semantic_control_20016_continuation_verified.json",
+      "proof_sha256": "03942d755108d77b67b65cef16791d3cc5424b57f95106f47a328b20092d1a95",
+      "checkpoint_sha256": "bb53c5276482ca26d6826de4d5c770ee2befd14c5f0199f80254679791ef316d",
+      "main_updates": 16,
+      "next_update_restore_probes": 2,
+      "parameters_optimizer_RNG_exact": true,
+      "native_sampler_exact": true,
+      "teacher_labels_absent": true,
+      "P_retained": true,
+      "source20000_validation_exact": true,
+      "validation_points": [
+        {
+          "step": 20000,
+          "action_FM": 0.10908971557682248,
+          "alignment_cosine_loss": null
+        },
+        {
+          "step": 20016,
+          "action_FM": 0.12809087810906725,
+          "alignment_cosine_loss": null
+        }
+      ],
+      "qualification_action_FM_relative_change": 0.17417922882807302
+    },
+    "semantic_theia": {
+      "proof": "alignment/v46/semantic_theia_20016_continuation_verified.json",
+      "proof_sha256": "f6a3d2df31733803df634a6f5b6728ade5e32dd647bc9f164c29171c63040fa6",
+      "checkpoint_sha256": "843a698c63731db41c33bde0df71a9546f3a6c2140019cff01eff95d5476182a",
+      "main_updates": 16,
+      "next_update_restore_probes": 2,
+      "parameters_optimizer_RNG_exact": true,
+      "native_sampler_exact": true,
+      "teacher_labels_absent": true,
+      "P_retained": true,
+      "source20000_validation_exact": true,
+      "validation_points": [
+        {
+          "step": 20000,
+          "action_FM": 0.10147855500362708,
+          "alignment_cosine_loss": 0.5690881844977258
+        },
+        {
+          "step": 20016,
+          "action_FM": 0.11866071455600397,
+          "alignment_cosine_loss": 0.5690087180742076
+        }
+      ],
+      "qualification_action_FM_relative_change": 0.16931813378464788
+    }
+  },
+  "allocated_GPU_seconds": 1083,
+  "allocated_GPU_hours": 0.30083333333333334,
+  "GPU_scheduler": {
+    "7094776": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 592
+    },
+    "7094784": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 491
+    }
+  },
+  "CPU_scheduler": {
+    "7094777": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 36
+    },
+    "7094785": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 68
+    }
+  },
+  "main_initialization": "Own original20000, notqualification20016; first16 must reproducequalifiedupdates",
+  "main30000": "pending actualMaxGRESRunMinsPerUser; no GPUrestart or otherprojectchange",
+  "new_closedloop_rollouts": 0,
+  "OOD_success": null,
+  "interpretation": "Qualification proves correctness/restorability, not validation improvement. Both16-update qualificationFMrebound retained. Originalclean50kadmissionunchanged; no claim of convergence or OODbenefit."
+}

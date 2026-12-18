@@ -1,0 +1,204 @@
+stage: clean_teacher_augmented_student_H17
+state: completed_training2000_control40_and_fixed_readout
+parent: ../v10/completed_findings.md
+matching_controls: [v8_augmentation_only2000, v8_memory_consistency2000]
+initialization: independent_original_C0
+C0_prior: libero_all
+posttraining: LIBERO_10_only
+teacher: same_frozen_Theia
+teacher_layer: 17
+teacher_targets: clean_real_RGB_offsets0_2_original_future_mask
+student_alignment: augmented_H17_actually_read_by_action
+augmentation: exact_v8_photometric_noise_function
+action_objective: half_clean_plus_half_augmented_FM
+video_objective: original_clean_FM
+LR: 0.00001
+alignment_weight: 0.1
+smoke: completed_6867859_16_control_replay_and16_teacher_updates
+full: completed_6868084_independent_C0_fixed2000_3795_GPU_seconds
+new_development_evaluation: completed_6868936_40_valid_clean9of10_OOD18of30
+formal_or_heldout: not_run
+resources:
+  cohort_max_GPU_seconds: 18000
+  caps: {smoke: 900, training: 7200, evaluation: 3600}
+  previous_v10_actual_GPU_seconds: 4885
+  actual_new_GPU_seconds: 6852
+  actual_v10_v11_GPU_seconds_including_failed_readout: 11737
+  failed_readout_GPU_seconds: 408
+  corrected_readout_GPU_seconds: 349
+storage:
+  code_logs: personal_scratch
+  checkpoint_assets: authorized_team_shared_storage
+
+execution:
+  smoke_job: 6867859
+  source_files_frozen: 101
+  smoke_state: completed_verified_0_0
+  full_training: completed_6868084_0_0
+  new_rollout_success_rate: {clean: '9/10', OOD: '18/30'}
+  corrected_readout: completed_6869480_0_0_all_original_aggregates_reproduced
+  latest_review: ../reviews/20261108_completed/review.md
+  decision: no_unchanged_Theia_extension_no_SVAM_expansion_no_new_training_submitted
+  max_v10_plus_v11_GPU_seconds: 16585
+
+latest_actual_execution:
+  full_job: 6868084
+  full_state: running_verified_scontrol_and_sacct
+  CPU_pipeline_preflight: 6868148
+  full_estimated_GPU_seconds: 5025.915579364882
+  v10_actual_plus_v11_smoke_actual_and_remaining_max_GPU_seconds: 16384
+  new_success_rate: null
+
+evaluation_pipeline_actual:
+  CPU_preflight: completed_6868148_15_seconds_0_0
+  old_controls_audited: 80
+  old_paired_starts: 40
+  new_rollouts_executed: 0
+  frozen_new_pipeline_sources: 13
+  CPU_terminal_gate: pending_6868174_afterany_6868084
+  auto_submission: fixed40_only_if_complete_restore_finite_sources_budget_pass
+
+paired_effect_analysis:
+  protocol: diagnostics/analysis_protocol.json
+  protocol_identity: 24f926855d4d45940329a7547cd051e1243060d9be0dcad043f49ebedffed284
+  fixed_before_new_rollout_outcomes: true
+  historical_CPU_check: completed_6868263_2_seconds_0_0
+  future_CPU_queue: pending_6868279_afterany_6868174
+  tasks_are_clusters: true
+  new_GPU_jobs: 0
+  latest_actual_training_updates: 388
+  latest_actual_training_episodes: 307
+  new_success_rate: null
+
+latest_full_episode_coverage:
+  checked_UTC: 2026-11-08T06:47:26.667150+00:00
+  training_job: 6868084
+  state: running_not_completed
+  actual_committed_updates: 446
+  actual_train_episodes: 308
+  actual_unique_windows: 446
+  episode_level_train_split_verified: true
+  validation_points_available: [0]
+  coverage_evidence: evidence/coverage_snapshot_0446.json
+  new_success_rate: null
+
+fixed1000_CPU_monitor:
+  job: 6868427
+  state: submitted_not_completed_time_delayed
+  protocol: monitoring/protocol1000.json
+  training_updates_at_latest_check: 608
+  training_state: running_verified_live
+  final_endpoint: 2000
+  checkpoint_selection: false
+  new_GPU_jobs: 0
+  new_success_rate: null
+
+actual1000_validation:
+  CPU_job: 6868427
+  state: completed_0_0
+  actual_CPU_seconds: 116
+  validation_windows: 20
+  validation_episodes: 10
+  action_clean_FM: 0.003483037807745859
+  action_augmented_FM: 0.03811607564566657
+  Theia_augmented_1_cosine: 0.631079176068306
+  clean_readout_1_cosine: 0.6586654990911484
+  trained_first1000_episodes: 308
+  trained_first1000_windows: 999
+  checkpoint_sha256: a597aef57d15c8829dc882e58fed9bc88e97042e00f678c98dd4d7325632a8db
+  parameter_finite_CPU_check: passed
+  final_endpoint: 2000
+  checkpoint_reselection: false
+  new_success_rate: null
+  latest_actual_training_updates: 1162
+
+additional_evidence:
+  teacher_cache_reference_CPU: completed_6868761_11_seconds_0_0
+  teacher_reference_all20_windows: true
+  teacher_reference_new_features: 0
+  teacher_cache_required_files: 7934
+  all_cache_payloads_predate_full_admission: true
+  cold_teacher_encoding_cost: unavailable_as_separate_measurement
+  native_projector_time_view_readout: readout/protocol.json
+  readout_state: planned_after_primary_evaluation
+  readout_checkpoints: [0, 1000, 2000]
+  readout_GPU_cap_seconds: 900
+  maximum_v10_plus_v11_with_readout_GPU_seconds: 17284
+  extra_rollouts: 0
+
+actual_training2000_completion:
+  job: 6868084
+  state: COMPLETED_0_0
+  allocated_GPU_seconds: 3795
+  updates: 2000
+  train_episodes: 308
+  distinct_windows: 1987
+  video_FM_updates: 1940
+  exact_restore_and_repeat_inference: passed
+  CPU_finite_endpoint_gate: running_6868174_at_last_query
+  primary_new_success_rate: null
+  endpoint_checkpoint_sha256: 9728660271aa8500375c8b343d1b54e847f713e36e7fec9bb8a3204506c0c8dd
+  completed_v10_plus_v11_GPU_seconds: 9379
+  max_with_remaining_eval_and_readout_GPU_seconds: 13879
+
+latest_primary_evaluation:
+  job: 6868936
+  state: RUNNING_verified_scontrol_sacct
+  cases: 40
+  source_files_frozen: 114
+  plan_identity: 3566f6d9d6e946f370bf6fc689cdb26726a68526bb9367726927a9e8db677842
+  checkpoint_sha256: 9728660271aa8500375c8b343d1b54e847f713e36e7fec9bb8a3204506c0c8dd
+  CPU_endpoint_gate: completed_6868174_91_seconds_0_0
+  CPU_completed_curves: completed_6868925_15_seconds_0_0
+  CPU_summary: pending_6868937
+  CPU_task_cluster_analysis: pending_6868943
+  supplementary_readout: pending_6868944_after_primary_eval
+  new_success_rate: null
+
+actual_complete_clean10:
+  checked_UTC: 2026-11-08T07:51:21.831128+00:00
+  successes: 9
+  trials: 10
+  both_control_clean_successes: [9, 9]
+  clean_success_label_flips: 0
+  exact_clean_initial_pairs: 20
+  CPU_live_prefix_audit: completed_6869009_2_seconds_0_0
+  CPU_clean_audit: completed_6869090_3_seconds_0_0
+  primary_job: 6868936
+  completed_total_trials_at_snapshot: 32
+  full_OOD_success_rate: null
+
+readout_failure_and_repair:
+  failed_job: 6868944
+  failed_GPU_seconds: 408
+  affected_scope: supplementary_readout_only
+  no_completed_readout_stage: true
+  original_training_and40_rollouts_unchanged: true
+  repaired_package: readout_retry
+  original_indices_and_seed_rules_reused: true
+  CPU_preflight: submitted_not_completed
+  GPU_retry: not_submitted
+  spent_v10_v11_including_failure_GPU_seconds: 11388
+  max_with_repaired_attempt_GPU_seconds: 12288
+  repair_is_not_a_method_contribution: true
+
+latest_full_control_and_repair:
+  checked_UTC: 2026-11-08T08:28:57.122346+00:00
+  valid_new_trials: 40
+  clean: 9/10
+  OOD: 18/30
+  matched_noalign_OOD: 17/30
+  matched_self_consistency_OOD: 19/30
+  policy_failures520: 13
+  rollout_infrastructure_errors: 0
+  extra_credible_OOD_gain: not_demonstrated
+  supplementary_failure_job: 6868944
+  supplementary_failure_GPU_seconds: 408
+  CPU_sampler_repro_and_fix: completed_6869422_97seconds_0_0
+  repaired_readout_job: 6869480
+  repaired_readout_state: RUNNING_verified
+  repaired_readout_sources: 108
+  repaired_readout_GPU_cap_seconds: 900
+  completed_v10_v11_including_failure_GPU_seconds: 11388
+  max_with_repaired_attempt_GPU_seconds: 12288
+  project_goal_achieved: false

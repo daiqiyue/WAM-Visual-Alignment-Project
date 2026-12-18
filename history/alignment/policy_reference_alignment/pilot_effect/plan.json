@@ -1,0 +1,92 @@
+{
+  "created_utc": "2026-11-24T16:40:23.096111+00:00",
+  "points": {
+    "common": {
+      "step": 10000,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/training/checkpoint_10000.pt.gz",
+        "bytes": 90760512,
+        "sha256": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98544981,
+        "uncompressed_sha256": "881fb6b7d65d6afbc436079f49932b4329b1f9f2fef830b2abe18683337f7a44",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8"
+    },
+    "native16": {
+      "step": 10016,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/native_kv_weight_followup/qualification/matched_native/checkpoint_10016.pt.gz",
+        "bytes": 90740328,
+        "sha256": "1e8795a45f9afb9c873799068a8b66c72af0d6367bf60b01c4ab439484ce4654",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98376149,
+        "uncompressed_sha256": "ba7eccc61575dead05c0e178afae744901f9c3260d9d19f609115de274d5b061",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "fingerprint": "2a4fc1f56df1632438245c8f29922476110f63a6bf1b92548a478358c1f60a0b"
+    },
+    "reference_control": {
+      "step": 10016,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/policy_reference_alignment/qualification/reference_control/checkpoint_10016.pt.gz",
+        "bytes": 90749115,
+        "sha256": "8a19ad7b1c1a1a36594be4a24a7af9442594f9bbe244a0dc47b3432e1ec87285",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98390933,
+        "uncompressed_sha256": "ef19dfa14d15cf618b59d0db363790945dd187b22ca3c511d440c1e6d19cbcab",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "fingerprint": "6c9bdc17f831d68c1ed921c49bfe5a78b3f800bba9bbf950b922b53eaae2266e"
+    },
+    "reference_and_KV": {
+      "step": 10016,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/policy_reference_alignment/qualification/reference_and_KV/checkpoint_10016.pt.gz",
+        "bytes": 90745743,
+        "sha256": "da352b9c7b99266986e6c8cc3f1f333ca764e046485a42f657de52c7917e6a64",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98390933,
+        "uncompressed_sha256": "0351ebdbe88fbb7b06359050b68d9779d1bde52f0c197931a5426dbae934f492",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "fingerprint": "f561f39b6bd7fbaf547b56721ae39cb2acab0f2b02fb59e0afdeea21613cf01b"
+    }
+  },
+  "sources": {
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/pilot_effect/readback.py": "872b9f4b33ba1b29d6389f0bb763c486917f5c6c8792f0176661839ceb85f6c0",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/pilot_effect/CPU.sbatch": "ebefad5f7d8cab0d19b1fd800f95f22564c5e05441461255ed4f1ffff1a19525",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/CONFIG_LOCK.json": "4cea17fec64c3d6260f91395e035e81ad678f34e15d2ac75c483a125bb8c7965",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/qualification_verified.json": "521b915723d833c2bb852dfb1b208e57c5229a8ed501f3c508322d2071f69520",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/qualification/GPU_7273783/completed.json": "bde2fe7abe6f559964c0cea71a75711ceaca78a8e00f81deb1812b0a384fd3f8",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/checkpoint_effect.py": "51800e28962a5aa01bc6c9ff54537a858b1927d14716eeb81d79a7ea0e06c63f"
+  },
+  "parameter_counts": {
+    "video_lora": 3440640,
+    "bridge": 4244480,
+    "action_query_lora": 196608,
+    "action_value_lora": 278528
+  },
+  "contrasts": [
+    [
+      "reference_control",
+      "native16"
+    ],
+    [
+      "reference_and_KV",
+      "reference_control"
+    ],
+    [
+      "reference_and_KV",
+      "native16"
+    ]
+  ],
+  "selection": "All four fixed common/16-step states, all336 trainable tensors; no outcome-dependent selection.",
+  "scope": "Raw FP32 parameter trajectory differences after16 updates, including ordinary-loss/AdamW interactions. Not isolated anchor gradients, effective LoRA weights, BF16 features, sampled actions, convergence or control benefit.",
+  "identity_sha256": "f3f1576772d8501ab9780d2101d29c29cd501fb8e60c790cbc2bc8f4ffec7a7d"
+}

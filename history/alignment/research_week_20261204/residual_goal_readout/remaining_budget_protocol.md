@@ -1,0 +1,5 @@
+# Distinguish the 60-command approach cutoff from failure to reach the target
+
+In the staged approach, all five eligible starts exhausted the 60-command allowance and kept earlier progress. Four were still at the horizontal command limit. This follow-up allocates the already unused steps before the fixed original fragment. It retains the simulator start, archived prefix, selected target and donor, open gripper, waypoints, gains, limits, tolerances, and success criteria. Each trial still has a total horizon of at most 520 commands and reserves the whole original donor fragment before entering.
+
+Require exact reproduction of the first 60 previously executed approach commands on every eligible case. Run the same eight starts. Report the five that can spend additional steps and keep the three unavailable cases in the table. Record failed approach, lost goals, execution of the original fragment and any resulting goal change even if every case fails. This test uses simulator locations for physical diagnostics. It supplies no new training targets and yields no official policy scores.

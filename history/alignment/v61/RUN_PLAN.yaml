@@ -1,0 +1,61 @@
+{
+  "status": "completed_CPU_readonly_probe_reviewed_no_policy_admission",
+  "updated_utc": "2026-11-16T13:46:54.989603+00:00",
+  "job": 7112792,
+  "plan_sha256": "d13d01ccf9a95cb9895fb9eca77980393beec6b96d62098824109e75bdc89e53",
+  "clean_training_episodes": 10,
+  "windows": 20,
+  "images": 40,
+  "new_GPU_compute": 0,
+  "new_training_updates": 0,
+  "new_rollouts": 0,
+  "policy_training_admitted": false,
+  "asset_reserve_bytes": 1800000000,
+  "conditional_fixed_inflight_bytes": 393602328983,
+  "shared_cap_bytes": 400000000000,
+  "actual_storage": {
+    "utc": "2026-11-16T13:40:13.055967+00:00",
+    "used_bytes": 373129008128,
+    "anticipated_bytes": 20000000,
+    "cap_bytes": 400000000000,
+    "passed": true,
+    "implementation": "safe_storage atomic-rename retry"
+  },
+  "actual_CPU_seconds": 329,
+  "per_view": {
+    "image": {
+      "images": 20,
+      "correct_instruction_top1": 2,
+      "mean_rank": 5.5,
+      "raw_entropy_over_log196": 0.9889747053384781,
+      "raw_TV_from_uniform": 0.12687359936535358,
+      "raw_top20_mass": 0.15522231459617614,
+      "contrast_entropy_over_log196": 0.9934270352125167,
+      "contrast_TV_from_uniform": 0.09263659715652466,
+      "contrast_top20_mass": 0.14689294919371604
+    },
+    "wrist_image": {
+      "images": 20,
+      "correct_instruction_top1": 3,
+      "mean_rank": 5.25,
+      "raw_entropy_over_log196": 0.9943357914686203,
+      "raw_TV_from_uniform": 0.09097531624138355,
+      "raw_top20_mass": 0.14028118550777435,
+      "contrast_entropy_over_log196": 0.997114509344101,
+      "contrast_TV_from_uniform": 0.06172627331689,
+      "contrast_top20_mass": 0.12907403856515884
+    }
+  },
+  "report": "findings.md",
+  "actual_CLIP_control": {
+    "status": "completed_CPU_reviewed",
+    "job": 7112945,
+    "report": "actual_clip_control_v1/findings.md"
+  },
+  "next_readonly_teacher_CSA": {
+    "job": 7113404,
+    "status": "completed_CPU_reviewed",
+    "entry": "../v62/plan.json",
+    "report": "../v62/findings.md"
+  }
+}

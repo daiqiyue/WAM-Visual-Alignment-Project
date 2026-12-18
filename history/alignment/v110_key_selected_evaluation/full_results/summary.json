@@ -1,0 +1,575 @@
+{
+  "status": "completed_full_action_key_selected_development_CPU_verified",
+  "utc": "2026-11-20T10:55:37.259345+00:00",
+  "CPU_job": "7191874",
+  "execution_plan_sha256": "b9795d527bf5fb5198705eca16094478e6af57cd12a05d44786f2fe05acab7ef",
+  "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+  "valid_rollouts": 420,
+  "rates": [
+    {
+      "arm": "none",
+      "category": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "rate": 1.0
+    },
+    {
+      "arm": "current",
+      "category": "Clean",
+      "successes": 19,
+      "trials": 20,
+      "rate": 0.95
+    },
+    {
+      "arm": "future",
+      "category": "Clean",
+      "successes": 19,
+      "trials": 20,
+      "rate": 0.95
+    },
+    {
+      "arm": "none",
+      "category": "Light Conditions",
+      "successes": 36,
+      "trials": 40,
+      "rate": 0.9
+    },
+    {
+      "arm": "current",
+      "category": "Light Conditions",
+      "successes": 33,
+      "trials": 40,
+      "rate": 0.825
+    },
+    {
+      "arm": "future",
+      "category": "Light Conditions",
+      "successes": 35,
+      "trials": 40,
+      "rate": 0.875
+    },
+    {
+      "arm": "none",
+      "category": "Background Textures",
+      "successes": 11,
+      "trials": 40,
+      "rate": 0.275
+    },
+    {
+      "arm": "current",
+      "category": "Background Textures",
+      "successes": 10,
+      "trials": 40,
+      "rate": 0.25
+    },
+    {
+      "arm": "future",
+      "category": "Background Textures",
+      "successes": 11,
+      "trials": 40,
+      "rate": 0.275
+    },
+    {
+      "arm": "none",
+      "category": "Sensor Noise",
+      "successes": 21,
+      "trials": 40,
+      "rate": 0.525
+    },
+    {
+      "arm": "current",
+      "category": "Sensor Noise",
+      "successes": 20,
+      "trials": 40,
+      "rate": 0.5
+    },
+    {
+      "arm": "future",
+      "category": "Sensor Noise",
+      "successes": 20,
+      "trials": 40,
+      "rate": 0.5
+    },
+    {
+      "arm": "none",
+      "category": "OOD",
+      "successes": 68,
+      "trials": 120,
+      "rate": 0.5666666666666667
+    },
+    {
+      "arm": "current",
+      "category": "OOD",
+      "successes": 63,
+      "trials": 120,
+      "rate": 0.525
+    },
+    {
+      "arm": "future",
+      "category": "OOD",
+      "successes": 66,
+      "trials": 120,
+      "rate": 0.55
+    }
+  ],
+  "contrasts": [
+    {
+      "arm": "current",
+      "reference_arm": "none",
+      "cases": 20,
+      "wins": [],
+      "losses": [
+        "clean_t02_i08"
+      ],
+      "net_percentage_points": -5.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        -15.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "none",
+      "cases": 20,
+      "wins": [],
+      "losses": [
+        "clean_t02_i08"
+      ],
+      "net_percentage_points": -5.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        -15.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "current",
+      "cases": 20,
+      "wins": [],
+      "losses": [],
+      "net_percentage_points": 0.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "current",
+      "reference_arm": "none",
+      "cases": 40,
+      "wins": [],
+      "losses": [
+        "plus_t03_c0_v0_i08",
+        "plus_t03_c0_v1_i08",
+        "plus_t09_c0_v0_i07"
+      ],
+      "net_percentage_points": -7.5,
+      "category": "Light Conditions",
+      "task_bootstrap_descriptive95_pp": [
+        -17.5,
+        0.0
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "none",
+      "cases": 40,
+      "wins": [
+        "plus_t09_c0_v0_i08",
+        "plus_t09_c0_v1_i07"
+      ],
+      "losses": [
+        "plus_t03_c0_v1_i08",
+        "plus_t05_c0_v1_i07",
+        "plus_t09_c0_v1_i08"
+      ],
+      "net_percentage_points": -2.5,
+      "category": "Light Conditions",
+      "task_bootstrap_descriptive95_pp": [
+        -10.0,
+        5.0
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "current",
+      "cases": 40,
+      "wins": [
+        "plus_t03_c0_v0_i08",
+        "plus_t09_c0_v0_i07",
+        "plus_t09_c0_v0_i08",
+        "plus_t09_c0_v1_i07"
+      ],
+      "losses": [
+        "plus_t05_c0_v1_i07",
+        "plus_t09_c0_v1_i08"
+      ],
+      "net_percentage_points": 5.0,
+      "category": "Light Conditions",
+      "task_bootstrap_descriptive95_pp": [
+        -5.0,
+        17.5
+      ]
+    },
+    {
+      "arm": "current",
+      "reference_arm": "none",
+      "cases": 40,
+      "wins": [
+        "plus_t03_c1_v0_i07"
+      ],
+      "losses": [
+        "plus_t03_c1_v0_i08",
+        "plus_t05_c1_v0_i08"
+      ],
+      "net_percentage_points": -2.5,
+      "category": "Background Textures",
+      "task_bootstrap_descriptive95_pp": [
+        -7.5,
+        0.0
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "none",
+      "cases": 40,
+      "wins": [
+        "plus_t03_c1_v0_i07"
+      ],
+      "losses": [
+        "plus_t05_c1_v0_i08"
+      ],
+      "net_percentage_points": 0.0,
+      "category": "Background Textures",
+      "task_bootstrap_descriptive95_pp": [
+        -7.5,
+        7.5
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "current",
+      "cases": 40,
+      "wins": [
+        "plus_t03_c1_v0_i08"
+      ],
+      "losses": [],
+      "net_percentage_points": 2.5,
+      "category": "Background Textures",
+      "task_bootstrap_descriptive95_pp": [
+        0.0,
+        7.5
+      ]
+    },
+    {
+      "arm": "current",
+      "reference_arm": "none",
+      "cases": 40,
+      "wins": [],
+      "losses": [
+        "plus_t02_c2_v0_i08"
+      ],
+      "net_percentage_points": -2.5,
+      "category": "Sensor Noise",
+      "task_bootstrap_descriptive95_pp": [
+        -7.5,
+        0.0
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "none",
+      "cases": 40,
+      "wins": [
+        "plus_t08_c2_v1_i08"
+      ],
+      "losses": [
+        "plus_t05_c2_v0_i07",
+        "plus_t05_c2_v1_i07"
+      ],
+      "net_percentage_points": -2.5,
+      "category": "Sensor Noise",
+      "task_bootstrap_descriptive95_pp": [
+        -15.0,
+        7.5
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "current",
+      "cases": 40,
+      "wins": [
+        "plus_t02_c2_v0_i08",
+        "plus_t08_c2_v1_i08"
+      ],
+      "losses": [
+        "plus_t05_c2_v0_i07",
+        "plus_t05_c2_v1_i07"
+      ],
+      "net_percentage_points": 0.0,
+      "category": "Sensor Noise",
+      "task_bootstrap_descriptive95_pp": [
+        -12.5,
+        10.0
+      ]
+    },
+    {
+      "arm": "current",
+      "reference_arm": "none",
+      "cases": 120,
+      "wins": [
+        "plus_t03_c1_v0_i07"
+      ],
+      "losses": [
+        "plus_t02_c2_v0_i08",
+        "plus_t03_c0_v0_i08",
+        "plus_t03_c0_v1_i08",
+        "plus_t03_c1_v0_i08",
+        "plus_t05_c1_v0_i08",
+        "plus_t09_c0_v0_i07"
+      ],
+      "net_percentage_points": -4.166666666666667,
+      "category": "OOD",
+      "task_bootstrap_descriptive95_pp": [
+        -7.5,
+        -0.8333333333333334
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "none",
+      "cases": 120,
+      "wins": [
+        "plus_t03_c1_v0_i07",
+        "plus_t08_c2_v1_i08",
+        "plus_t09_c0_v0_i08",
+        "plus_t09_c0_v1_i07"
+      ],
+      "losses": [
+        "plus_t03_c0_v1_i08",
+        "plus_t05_c0_v1_i07",
+        "plus_t05_c1_v0_i08",
+        "plus_t05_c2_v0_i07",
+        "plus_t05_c2_v1_i07",
+        "plus_t09_c0_v1_i08"
+      ],
+      "net_percentage_points": -1.6666666666666667,
+      "category": "OOD",
+      "task_bootstrap_descriptive95_pp": [
+        -9.166666666666666,
+        3.3333333333333335
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "current",
+      "cases": 120,
+      "wins": [
+        "plus_t02_c2_v0_i08",
+        "plus_t03_c0_v0_i08",
+        "plus_t03_c1_v0_i08",
+        "plus_t08_c2_v1_i08",
+        "plus_t09_c0_v0_i07",
+        "plus_t09_c0_v0_i08",
+        "plus_t09_c0_v1_i07"
+      ],
+      "losses": [
+        "plus_t05_c0_v1_i07",
+        "plus_t05_c2_v0_i07",
+        "plus_t05_c2_v1_i07",
+        "plus_t09_c0_v1_i08"
+      ],
+      "net_percentage_points": 2.5,
+      "category": "OOD",
+      "task_bootstrap_descriptive95_pp": [
+        -5.0,
+        9.166666666666664
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "arm": "none",
+      "shard": 0,
+      "GPU_job": "7187551",
+      "status_sha256": "fc17c8ac22e0002ae01cb9f8b205057a70285137caf1ae5c173427b445b60edc",
+      "inference_sha256": "69978cda2b03398845061512d1163b800e07e62442414b87d435ab4818c73fc8",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "none",
+      "shard": 1,
+      "GPU_job": "7188098",
+      "status_sha256": "efed7e0dc0d484f2530b22b045798fee7329c5914aa795d0a7a7fdc4469f0225",
+      "inference_sha256": "69978cda2b03398845061512d1163b800e07e62442414b87d435ab4818c73fc8",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "none",
+      "shard": 2,
+      "GPU_job": "7189148",
+      "status_sha256": "ec0a713210970e1f9cdb0d3fbd917b15fcc7ddee220eb073aaba7075794bee5b",
+      "inference_sha256": "69978cda2b03398845061512d1163b800e07e62442414b87d435ab4818c73fc8",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "none",
+      "shard": 3,
+      "GPU_job": "7190317",
+      "status_sha256": "5fab1a311e8c5efa80fc9bec10140719b7db4b486d562a6481bf0120d1b411f9",
+      "inference_sha256": "69978cda2b03398845061512d1163b800e07e62442414b87d435ab4818c73fc8",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "none",
+      "shard": 4,
+      "GPU_job": "7190539",
+      "status_sha256": "f37a5cefc26c3cea07b9358b1f9a6179704dd93c361633b684957fedfd75ea66",
+      "inference_sha256": "69978cda2b03398845061512d1163b800e07e62442414b87d435ab4818c73fc8",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "none",
+      "shard": 5,
+      "GPU_job": "7190840",
+      "status_sha256": "7650a75dc23c6441794c0cb7248fc1d82a27926dd2f94f07a2629a4d5600cbd5",
+      "inference_sha256": "69978cda2b03398845061512d1163b800e07e62442414b87d435ab4818c73fc8",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "none",
+      "shard": 6,
+      "GPU_job": "7191382",
+      "status_sha256": "1f7ce97558923cf5eebf03adefbec105d5c2cbb3626f044dabd4a7e0a13f7ebf",
+      "inference_sha256": "69978cda2b03398845061512d1163b800e07e62442414b87d435ab4818c73fc8",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "current",
+      "shard": 0,
+      "GPU_job": "7187552",
+      "status_sha256": "48ecab7bb699b601e87739d2c6055b0f3b261d2c3b646b65d0891703a17c74e2",
+      "inference_sha256": "d14f4e33c0fbe66b3a65c84b4347bffbf407c86be3807714fbbf21e1c4af0013",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "current",
+      "shard": 1,
+      "GPU_job": "7188547",
+      "status_sha256": "e72b27452dccd4a1ce2fce9e530c71f0682e41c6f9b6fe1f8711e3ba054cc3a7",
+      "inference_sha256": "d14f4e33c0fbe66b3a65c84b4347bffbf407c86be3807714fbbf21e1c4af0013",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "current",
+      "shard": 2,
+      "GPU_job": "7189318",
+      "status_sha256": "5ca686e6a116aee4929f22b85957f3503af88cd97333c6825a697ff7b29cc0c9",
+      "inference_sha256": "d14f4e33c0fbe66b3a65c84b4347bffbf407c86be3807714fbbf21e1c4af0013",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "current",
+      "shard": 3,
+      "GPU_job": "7190375",
+      "status_sha256": "4b80d7bede62b28b25a8a6f1a9c0b7226ba3426212fbb32396aeb62b6d3f92cf",
+      "inference_sha256": "d14f4e33c0fbe66b3a65c84b4347bffbf407c86be3807714fbbf21e1c4af0013",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "current",
+      "shard": 4,
+      "GPU_job": "7190695",
+      "status_sha256": "7212493833a472f7ce04c7a7c9daff42d8092a0d5bb74d73b564490c015dfaf1",
+      "inference_sha256": "d14f4e33c0fbe66b3a65c84b4347bffbf407c86be3807714fbbf21e1c4af0013",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "current",
+      "shard": 5,
+      "GPU_job": "7190881",
+      "status_sha256": "b9ae5c63c2ce2ef327f4df06f10ed208f7a0f1b9bc788ce5735383d3e9f1a2e4",
+      "inference_sha256": "d14f4e33c0fbe66b3a65c84b4347bffbf407c86be3807714fbbf21e1c4af0013",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "current",
+      "shard": 6,
+      "GPU_job": "7191582",
+      "status_sha256": "07f5f06d39c5226076c4c00d56a19a08045eb1a0b2b4d2f929f465de9241df2e",
+      "inference_sha256": "d14f4e33c0fbe66b3a65c84b4347bffbf407c86be3807714fbbf21e1c4af0013",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "future",
+      "shard": 0,
+      "GPU_job": "7178048",
+      "status_sha256": "b47284a9c6febfaf50f422f772349ba6690af573abdc47d09e64e96a92ffb96e",
+      "inference_sha256": "cf4338f7b56655585dc2f01a86e859c0ef64f9f03dc11e5b2352400265f16f25",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "future",
+      "shard": 1,
+      "GPU_job": "7188569",
+      "status_sha256": "f05091d4d18c1874ac67f890b0d8731e67435e3bce30852b8f122f8d6e3c4b50",
+      "inference_sha256": "cf4338f7b56655585dc2f01a86e859c0ef64f9f03dc11e5b2352400265f16f25",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "future",
+      "shard": 2,
+      "GPU_job": "7189990",
+      "status_sha256": "282df5d80e46af3ff5fc98cb0e39445a04bf2f2f4c811e40054c1b5c35084536",
+      "inference_sha256": "cf4338f7b56655585dc2f01a86e859c0ef64f9f03dc11e5b2352400265f16f25",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "future",
+      "shard": 3,
+      "GPU_job": "7190501",
+      "status_sha256": "ce1b6d6d85cba4adf021f339176f5fe23a5c9f9fcaa196fe8d04aa3fc3222b0b",
+      "inference_sha256": "cf4338f7b56655585dc2f01a86e859c0ef64f9f03dc11e5b2352400265f16f25",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "future",
+      "shard": 4,
+      "GPU_job": "7190699",
+      "status_sha256": "e005b89920c6b10bb61b18916782d95c9cfd4547a8c76cd464f69c6a67a4c8ef",
+      "inference_sha256": "cf4338f7b56655585dc2f01a86e859c0ef64f9f03dc11e5b2352400265f16f25",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "future",
+      "shard": 5,
+      "GPU_job": "7191129",
+      "status_sha256": "50a0626f629031b79f043abca7774baf8d47e8d97676e9a867cfb0bd784f3dd2",
+      "inference_sha256": "cf4338f7b56655585dc2f01a86e859c0ef64f9f03dc11e5b2352400265f16f25",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "future",
+      "shard": 6,
+      "GPU_job": "7191623",
+      "status_sha256": "83671136081b1bb0882e177bc2ed8e763bd999cd67922d12119cb950ad1b3b60",
+      "inference_sha256": "cf4338f7b56655585dc2f01a86e859c0ef64f9f03dc11e5b2352400265f16f25",
+      "peak_allocated_bytes": 22000140800
+    }
+  ],
+  "selected_checkpoint_steps": {
+    "none": 20000,
+    "current": 5000,
+    "future": 5000
+  },
+  "full_training_budget_steps": 20000,
+  "new_training_updates": 0,
+  "online_teacher": false,
+  "automatic_OOD_admission": false,
+  "rollout_timing_available": 420,
+  "missing_timing_rule": "Unavailable timing never imputed or used to rerun a valid success/step-limit failure",
+  "scope": "Single training seed0, exposedLIBERO10/Long devsubset, not fullPlus/unseenfinal; descriptive10taskbootstrap, not universal significance."
+}

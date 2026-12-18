@@ -1,0 +1,1 @@
+同RGB SHA/文字向量的实际冻结CLIP视觉encoder/官方固定processor对照；比较的是完整读出路径，不是纯translator消融。patch后LN/投影是探索性空间读出，没有GT mask或policy评测，数值/图像变化不等于控制收益。

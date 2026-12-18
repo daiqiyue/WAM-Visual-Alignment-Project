@@ -1,0 +1,135 @@
+{
+  "utc": "2026-11-22T05:54:50.129319+00:00",
+  "only_existing_clean_validation": true,
+  "optimizer_updates_added": 0,
+  "new_closed_loop_results": 0,
+  "sources": {
+    "alignment/v358_wrist_location_response/plan.json": "ba89d5b9e957f892a6fc7fea87d5c7ba9fe1dd0c648e147cbc94767a3e68bd26",
+    "alignment/v358_wrist_location_response/GPU_7235412_full/validation_7500.json": "45d98589ad1699252e3a3fa548f9ce097475bf56a39572cf880c7402e93c01a7",
+    "alignment/v184_query_free_wrist_policy/production/GPU_7205171/validation_7500.json": "c4c1fd4f41abde5ce1532c4b0136e82399ee7d51135e55f5d007d87be0746540",
+    "alignment/v202_joint_response_training/production/GPU_7208744/validation_7500.json": "52a8b57d8215c05d8a4bffe04d68abdb72763faf4f56dab2d95bbd3420ac1513",
+    "alignment/v362_native_scene_invariance/plan.json": "d28008505041c2687923ddeabe97647e7ddccf9633f3215d275225e3d071385f",
+    "alignment/v362_native_scene_invariance/cross_scene/plan.json": "4f6e04e2377b599da3171b32b2cf44cce0a604b595ca3e8f0e8687c7f894eb71",
+    "alignment/v362_native_scene_invariance/cross_scene/GPU_7235743_full/validation_10750.json": "dd067316e1ee2de9238fd2850f6406a03f7fdf3410bfea9414945f2f2fdb6ed1",
+    "alignment/v362_native_scene_invariance/cross_scene/GPU_7235743_full/checkpoint_10750_receipt.json": "4135391284d9b137f40713068f5c7ff139d059f01c94893ed36ac4195122633f",
+    "alignment/v362_native_scene_invariance/same_scene/plan.json": "b6cfb178c8d06c862bcde088993233a7fb95d119216e2b46ab6194978c4f5724",
+    "alignment/v362_native_scene_invariance/same_scene/GPU_7235748_full/validation_10750.json": "63854b36ffc8151373f6442489a97d7ad365d8932f204df94f4c79d6550a68bd",
+    "alignment/v362_native_scene_invariance/same_scene/GPU_7235748_full/checkpoint_10750_receipt.json": "2f8e9cc7ba76b18d712d0f5cf7a316fd137728674d596a7ba194a0d43c6bf0be"
+  },
+  "wrist_location_response": {
+    "step": 7500,
+    "verified_updates": 2500,
+    "train_episode_coverage_in_prefix": 308,
+    "common_aux_points": 625,
+    "clean_validation": 142,
+    "controls": {
+      "location": {
+        "n": 142,
+        "episodes": 71,
+        "left": 0.011978561830438538,
+        "right": 0.011957148065000221,
+        "episode_equal_difference": 2.14137654383165e-05,
+        "episode_percentile95": [
+          -1.0921137228153355e-05,
+          5.4307751936352736e-05
+        ]
+      },
+      "response": {
+        "n": 142,
+        "episodes": 71,
+        "left": 0.011978561830438538,
+        "right": 0.011994295235818356,
+        "episode_equal_difference": -1.5733405379818838e-05,
+        "episode_percentile95": [
+          -4.7014668494235534e-05,
+          1.4715845764400526e-05
+        ]
+      }
+    },
+    "aux_validation_counts": {
+      "location": 233,
+      "response": 876
+    },
+    "update_proof": {
+      "path": "alignment/v358_wrist_location_response/GPU_7235412_full/updates.jsonl",
+      "rows": 2500,
+      "sha256": "b46178cc0a4d7604757c462f2b00acea714ef735137722fcf69514966a7b3bef"
+    }
+  },
+  "scene_consistency": {
+    "step": 10750,
+    "verified_updates_each": 750,
+    "paired_auxiliary_slots": 187,
+    "action": {
+      "mae": {
+        "n": 142,
+        "episodes": 71,
+        "left": 0.011988091746499837,
+        "right": 0.012009303776961052,
+        "episode_equal_difference": -2.12120304612154e-05,
+        "episode_percentile95": [
+          -5.8291284826544845e-05,
+          1.562179157514759e-05
+        ]
+      },
+      "first_four": {
+        "n": 142,
+        "episodes": 71,
+        "left": 0.012000099066657204,
+        "right": 0.012033040721950224,
+        "episode_equal_difference": -3.294165529301956e-05,
+        "episode_percentile95": [
+          -8.500180892567602e-05,
+          1.9463430652875858e-05
+        ]
+      }
+    },
+    "held_cross_scene_signed_margin": {
+      "n": 37,
+      "episodes": 28,
+      "left": 0.208837881533278,
+      "right": 0.20862558574692622,
+      "episode_equal_difference": 0.00019666379583733424,
+      "episode_percentile95": [
+        -1.0805969525660788e-05,
+        0.00042817951180040836
+      ],
+      "cross_scene_median": 0.20763875544071198,
+      "same_scene_median": 0.207248717546463
+    },
+    "update_proofs": {
+      "cross_scene": {
+        "path": "alignment/v362_native_scene_invariance/cross_scene/GPU_7235743_full/updates.jsonl",
+        "rows": 750,
+        "sha256": "1adf1c0d4a3473991850f5d1e7160ecb5b10ff4185c8dc1b46397d1a5c441bf6"
+      },
+      "same_scene": {
+        "path": "alignment/v362_native_scene_invariance/same_scene/GPU_7235748_full/updates.jsonl",
+        "rows": 750,
+        "sha256": "47782d037039b402b6d0091ba8f1d7b748b6ae00f9d59fe5db49944ecf6b98d3"
+      }
+    },
+    "checkpoint_receipts": {
+      "cross_scene": {
+        "path": "/path/to/Conv_AI/alignment/v362_native_scene_invariance/cross_scene/GPU_7235743_full/checkpoint_10750.pt.gz",
+        "bytes": 90766857,
+        "sha256": "4e73e2f7ec47b4a8ac89d4b19f3b38ab4ab8442452839d1496861e53782a1fa7",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98402069,
+        "uncompressed_sha256": "6da9a6e84f72dd1cfddb7b1ade23708ffbc0ec5520f3ec19afe54d801b63b8fb",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "same_scene": {
+        "path": "/path/to/Conv_AI/alignment/v362_native_scene_invariance/same_scene/GPU_7235748_full/checkpoint_10750.pt.gz",
+        "bytes": 90765560,
+        "sha256": "6a612db257e9d0c4fbca5abedc26aff128247d0932e26af2f0a37c55ffd33c15",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98402069,
+        "uncompressed_sha256": "794979e80759eda9cc2ee8212de33ce687c856eb7425721020c791c27be26139",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      }
+    }
+  }
+}

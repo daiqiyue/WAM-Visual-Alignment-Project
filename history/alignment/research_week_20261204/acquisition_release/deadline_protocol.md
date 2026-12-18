@@ -1,0 +1,5 @@
+# Is failure to acquire actionable during an episode?
+
+Fit one deadline per task in the original clean instruction space before reading the new per-policy physical replay. Median time from the original pregrasp onset to the physical first acquisition comes from the 228 fitting episodes. Add a single upper residual across the 80 clean calibration episodes: the 77th order statistic (ceil(81*0.95)). Round up to the next eight-step replan. Bound the minimum at zero. Use no OOD labels or successes to set deadlines. The prior detector's threshold shares this clean calibration set, so held-out measurements are empirical and no independent calibration guarantee is claimed.
+
+Issue one warning on the first eligible replan if no positive acquisition declaration through that replan. A latched acquisition never reopens. Count warnings on subsequently failed versus successful trials separately. Mark failure to acquire the verified first target separately from failing the whole task. Record time available before termination, and clean validation alerts. No new corrective action or deployment result is implied by a warning.

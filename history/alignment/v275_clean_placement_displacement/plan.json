@@ -1,0 +1,128 @@
+{
+  "utc": "2026-11-21T18:03:20.813544+00:00",
+  "clean_only": true,
+  "original_registration": "0a6e578555de5f25e623ed49bec708d5d74c09c854a8214ad77d6e3830c2dcd9",
+  "inputs": "original LIBERO-10 clean only",
+  "future_placement_only_label": true,
+  "tasks": {
+    "0": {
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+      "episodes": 37,
+      "splits": {
+        "train": 30,
+        "validation": 7
+      }
+    },
+    "1": {
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl",
+      "episodes": 30,
+      "splits": {
+        "train": 24,
+        "validation": 6
+      }
+    },
+    "2": {
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.bddl",
+      "episodes": 29,
+      "splits": {
+        "train": 25,
+        "validation": 4
+      }
+    },
+    "3": {
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl",
+      "episodes": 34,
+      "splits": {
+        "train": 27,
+        "validation": 7
+      }
+    },
+    "4": {
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+      "episodes": 43,
+      "splits": {
+        "train": 35,
+        "validation": 8
+      }
+    },
+    "5": {
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+      "episodes": 33,
+      "splits": {
+        "train": 27,
+        "validation": 6
+      }
+    },
+    "6": {
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+      "episodes": 27,
+      "splits": {
+        "validation": 4,
+        "train": 23
+      }
+    },
+    "7": {
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+      "episodes": 49,
+      "splits": {
+        "train": 40,
+        "validation": 9
+      }
+    },
+    "8": {
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it.bddl",
+      "episodes": 29,
+      "splits": {
+        "validation": 7,
+        "train": 22
+      }
+    },
+    "9": {
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl",
+      "episodes": 32,
+      "splits": {
+        "validation": 6,
+        "train": 26
+      }
+    }
+  },
+  "leads": [
+    [
+      8,
+      15
+    ],
+    [
+      16,
+      31
+    ],
+    [
+      32,
+      48
+    ]
+  ],
+  "settle": 6,
+  "tolerance_m": 0.006,
+  "min_travel_m": 0.02,
+  "endpoint": "stable official In/On, no finger contact, verified pose and external view",
+  "current": "same verified object carried with bilateral contact, not yet within destination predicate",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v275_clean_placement_displacement/labels.py": "d917ee4d0bd2e688f4abaf3be33596023d4386dba7fbe8ed479b208d616fe6c6",
+    "/path/to/Conv_AI/alignment/v275_clean_placement_displacement/REPLAY_CPU.sbatch": "f42690e850f85870ef49994ff498aa26a57347f50564c305fc05ae7de51f7c42",
+    "/path/to/Conv_AI/alignment/v275_clean_placement_displacement/AUDIT_CPU.sbatch": "d7f85027a919b8aae61cedaac700d832e66e551c0157b775da37186a0ecaa6e3",
+    "/path/to/Conv_AI/alignment/v201_clean_foreground_support/plan.json": "a1e07649477aed133df41d54c81f209f59dd9cb5e00515353ee34b52681c2887",
+    "/path/to/Conv_AI/alignment/v201_clean_foreground_support/verified.json": "6cc5ab8c89b91467641d1c193f1549653297f213bf1d9d5531ccb7dbeaf43d2a",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/alignment/v212_clean_bilateral_grasp_targets/labels.py": "0d66217a20f481b714b06e0ca5ff43666eef25ef76ef7d094b658417f4e9e1a2",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl": "dbc9464b424cdc9b771b92d0b8a8c185b1b539f6a4133b323dc858bcf8f6a9c2",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.bddl": "456d145f92be049f445fc77673dc583d9d17ea7afe92f6ffcb2fd1fa5565d420",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl": "491835cc2eb6956f7ce3d1ee4e266377116168fe453e6529fe105e3b0333635d",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl": "ae1299a707d3e810096ad648948c517de40474bcdacca93a15e17d191e34454a",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it.bddl": "5255fe54d7f25fad4dee8fa30a30033d8cb908f1708d953c91ab609264fb4fb8",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl": "07ca32c940d70c065e870452ef9c63e6dfa1d8506e6a86cf9b3763f652ba2d9f"
+  },
+  "identity_sha256": "9a29dd803ab5de9069182b397b39f4ac27067a4ad67215cdf46c0b47745ee322"
+}

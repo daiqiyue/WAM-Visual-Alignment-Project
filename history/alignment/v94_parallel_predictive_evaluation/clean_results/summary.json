@@ -1,0 +1,114 @@
+{
+  "status": "completed_all60_fixed5000_clean_development_verified",
+  "utc": "2026-11-19T04:13:51.569075+00:00",
+  "CPU_job": "7166400",
+  "plan_sha256": "813bc8acdcb924999857b5795d4bc0df83f9006d91e4a27efe5d1c98daae8b02",
+  "execution_plan_sha256": "f411fa8cdbc21ee542d535373fbf9cfb02f73ead23a8a8c05e97e9f3ab2d24b3",
+  "protocol_sha256": "3da63ce374306af5913140790583274f393c64ddffb6f9ef1616f57967f105db",
+  "provenance": {
+    "none": {
+      "checkpoint_sha256": "585f38a6598b9c46aca2d1155c651816d34bde23850f24f4c2791639f734fefe",
+      "status_sha256": "51d2097b82c2b57baae50abfb650ce9de712dcf91872af582fd325f4543fef09",
+      "inference_contract_sha256": "8824f99365daba2e04e7dafa55b57c31cebbfa627fced2079e19fae16e2485f7",
+      "GPU_job": "7164499"
+    },
+    "current": {
+      "checkpoint_sha256": "117bb87183ab4944b160ba87cdd8704bfa067a7a4305e5e50ba0e82471f4c3a9",
+      "status_sha256": "2f49a09c9b2db7828b413cb6f7c6840e12286ecf80454a4594e6f2cc0e60f8d5",
+      "inference_contract_sha256": "c3895682068daffe74b98ead75a750445649782b1908d142d5ec0d97e3703f86",
+      "GPU_job": "7164500"
+    },
+    "future": {
+      "checkpoint_sha256": "e278410855f63e2b08fff024be55a60ee6c22e58dd2f0bbbf9e332e9494b6a1a",
+      "status_sha256": "015034c5fe9244228377015660fc77fc687023595115ca233d36eb0b7977e447",
+      "inference_contract_sha256": "3ddb004087d822df2bb4259124752539b76d08bc8908c61a396dbe9506d76589",
+      "GPU_job": "7166395"
+    }
+  },
+  "counts": [
+    {
+      "arm": "none",
+      "successes": 19,
+      "trials": 20,
+      "rate": 0.95
+    },
+    {
+      "arm": "current",
+      "successes": 19,
+      "trials": 20,
+      "rate": 0.95
+    },
+    {
+      "arm": "future",
+      "successes": 20,
+      "trials": 20,
+      "rate": 1.0
+    }
+  ],
+  "contrasts": [
+    {
+      "arm": "current",
+      "reference_arm": "none",
+      "cases": 20,
+      "wins": [],
+      "losses": [],
+      "net_percentage_points": 0.0
+    },
+    {
+      "arm": "future",
+      "reference_arm": "none",
+      "cases": 20,
+      "wins": [
+        "clean_t02_i08"
+      ],
+      "losses": [],
+      "net_percentage_points": 5.0
+    },
+    {
+      "arm": "future",
+      "reference_arm": "current",
+      "cases": 20,
+      "wins": [
+        "clean_t02_i08"
+      ],
+      "losses": [],
+      "net_percentage_points": 5.0
+    }
+  ],
+  "valid_rollouts": 60,
+  "new_training_updates": 0,
+  "scope": "One seed;20 previously exposed LIBERO10/Long clean development cases. No new OOD result or unseen-final claim.",
+  "historical_native7500_clean": [
+    {
+      "arm": "none",
+      "category": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "rate": 1.0,
+      "wins_vs_none": [],
+      "losses_vs_none": []
+    },
+    {
+      "arm": "current",
+      "category": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "rate": 1.0,
+      "wins_vs_none": [],
+      "losses_vs_none": []
+    },
+    {
+      "arm": "future",
+      "category": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "rate": 1.0,
+      "wins_vs_none": [],
+      "losses_vs_none": []
+    }
+  ],
+  "historical_reference_is_different_architecture_budget": true,
+  "all3_match_historical_clean_count": false,
+  "OOD_admission_written": false,
+  "automatic_training": false
+}

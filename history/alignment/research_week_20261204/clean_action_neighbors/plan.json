@@ -1,0 +1,14 @@
+{
+  "question": "Which frozen clean features retrieve a different clean training episode with similar subsequent expert actions? Can learning an action-informed metric improve the neighborhood?",
+  "scope": "No validation fitting, no Plus. Query each of 142 held-out clean windows against all same-task same-quarter-phase training windows, one candidate per training episode. Fix top-1 (no K tuning), mean action error of selected real neighbor vs expert, within-pool rank and Spearman over full pool, oracle and uniformly random bank comparator; eight steps six continuous normalized commands. Compare context/proprio, native visual K/V, teacher means and original ridge teachers. Add 48D action metric by fitting same ridge to actual next-eight clean commands from teacher alone or native alone, plus teacher with within-task and phase shuffled clean training labels. Use predictions for both bank and validation distances; future actions are clean training targets or heldout metrics only. Same task/phase candidate set is privileged offline and never passed to a deployed policy. All evaluation cases in this diagnostic are clean. No teacher choice or policy change before full development endpoints. No weight by action innovation.",
+  "ridge": 1.0,
+  "shuffle_seed": 4991,
+  "sources": {
+    "alignment/research_week_20261204/clean_action_neighbors/measure.py": "0eca8ca050b400df8e618c9c8da3fc8d0ea4e46f1f4fea6be3d8a302b47e3835",
+    "alignment/research_week_20261204/clean_action_neighbors/CPU.sbatch": "4113052774c492224af371a6ddd5629a509d74e942e255eebdcac0a7b8ca6abd",
+    "alignment/research_week_20261204/clean_cross_view/measure.py": "85580867410d7f57175f5357ef6b89405aa70547249b6c52abea607466ef792c",
+    "alignment/research_week_20261204/clean_action_information/plan.json": "3aaad5553b91b9e9afa6937a16cc18e6003e93cf6ab321c716318caf2b4d0434",
+    "alignment/research_week_20261204/clean_action_information/CPU_7541608/receipt.json": "f4bff6d8b8738dbe7f047c529b63bbd50f3c1d7057bb9506ec666a9d09201ae6",
+    "alignment/research_week_20261204/clean_action_information/probe.py": "0da112171d0967c96973e47eef39d9098885214c7fadf79740d9d9048995a21e"
+  }
+}

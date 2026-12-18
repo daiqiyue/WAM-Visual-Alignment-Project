@@ -1,0 +1,107 @@
+{
+  "utc": "2026-11-22T03:47:27.662575+00:00",
+  "source_replay": "8034140e2b295eb3621f1a48af2dc531c194e14adf8801407ecb53f45e4c6de4",
+  "arms": {
+    "common_10k": {
+      "point": {
+        "step": 10000,
+        "receipt": {
+          "path": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/training/checkpoint_10000.pt.gz",
+          "bytes": 90760512,
+          "sha256": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+          "format": "gzip_of_original_torch_serialization",
+          "uncompressed_bytes": 98544981,
+          "uncompressed_sha256": "881fb6b7d65d6afbc436079f49932b4329b1f9f2fef830b2abe18683337f7a44",
+          "exact_training_resume_available": true,
+          "tensor_or_optimizer_precision_changed": false
+        },
+        "full_restore_exact": true,
+        "fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8",
+        "validation": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/GPU_7205171/validation_10000.json",
+        "validation_sha256": "3b7999d8ea7b806b8747de68b2cab896e70becfc0bd19eccc9b51147eec85b75"
+      },
+      "training_plan": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/plan.json"
+    },
+    "matched_native": {
+      "point": {
+        "step": 15000,
+        "receipt": {
+          "path": "/path/to/shared/assets/cosmos_visual_alignment/v216_contact_direct/training/matched_native/checkpoint_15000.pt.gz",
+          "bytes": 91019328,
+          "sha256": "235cd63ff35a030d7435355271bf48a504afe188598f2db43e41b44943a1f3ec",
+          "format": "gzip_of_original_torch_serialization",
+          "uncompressed_bytes": 98525525,
+          "uncompressed_sha256": "1f2883cf4540a32461cf469436dfdf0c197fdbc1e16ff5aa9c8245c44609134f",
+          "exact_training_resume_available": true,
+          "tensor_or_optimizer_precision_changed": false
+        },
+        "fingerprint": "209110ac1796144e58351d85e5215c87cfbd23b8094709f9927f12b061a69be9",
+        "full_restore_exact": true,
+        "validation": "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/validation_15000.json",
+        "validation_sha256": "d36748df897baf9ba97c21c8c416eed5bf600dc7b770312be085296aab43e5e3"
+      },
+      "training_plan": "/path/to/Conv_AI/alignment/v216_contact_direct/production/plan.json"
+    },
+    "spatial_v2": {
+      "point": {
+        "step": 15000,
+        "receipt": {
+          "path": "/path/to/Conv_AI/alignment/v331_current_spatial_edges/GPU_7233041_full/checkpoint_15000.pt.gz",
+          "bytes": 90824753,
+          "sha256": "cb085b49bdb1ecf194d43de18bbfd23a2f7d97b8956f05316bf36473823766f1",
+          "format": "gzip_of_original_torch_serialization",
+          "uncompressed_bytes": 98517717,
+          "uncompressed_sha256": "4535b05c61b1db15836d9bef6099eb161e2f3226c0fe8dc0fe432210c569c068",
+          "exact_training_resume_available": true,
+          "tensor_or_optimizer_precision_changed": false
+        },
+        "fingerprint": "d7955299254c2cb42272881d67a5077d13655d98cf0cabe27a23409a733c681e",
+        "full_restore_exact": true
+      },
+      "training_plan": "/path/to/Conv_AI/alignment/v331_current_spatial_edges/plan.json"
+    },
+    "spatial_v3": {
+      "point": {
+        "step": 15000,
+        "receipt": {
+          "path": "/path/to/Conv_AI/alignment/v333_dinov3_spatial_edges/GPU_7233232_full/checkpoint_15000.pt.gz",
+          "bytes": 90868088,
+          "sha256": "84103176213075dd9ea2e9e472dce1c5e29b551d5d69403d5ec1381fec4d9dab",
+          "format": "gzip_of_original_torch_serialization",
+          "uncompressed_bytes": 98519189,
+          "uncompressed_sha256": "9ea9f0bea7d54641a2d40553cc7c6fcd030fdc25782c711ca52eac35d93daf77",
+          "exact_training_resume_available": true,
+          "tensor_or_optimizer_precision_changed": false
+        },
+        "fingerprint": "3efdeae4e9ca6169e19f3252176fe935611a5409916f8b50c2a2a3c01ab07442",
+        "full_restore_exact": true
+      },
+      "training_plan": "/path/to/Conv_AI/alignment/v333_dinov3_spatial_edges/plan.json"
+    }
+  },
+  "old_background_development_only": true,
+  "training_updates": 0,
+  "new_closed_loop_rollouts": 0,
+  "action_metrics": [
+    "translation_rms",
+    "rotation_rms",
+    "gripper_fraction_changed"
+  ],
+  "effects_paired_by_task": true,
+  "sources": {
+    "/path/to/Conv_AI/alignment/v353_pregrasp_rotation_transfer/probe.py": "91c114bb35bbe7ecc65fa630a60a416787f70139884738a45eb10bfa7284c04c",
+    "/path/to/Conv_AI/alignment/v353_pregrasp_rotation_transfer/GPU.sbatch": "7e8434f8e93b88538298f75661cd5fcb7c1727cedd4423ce944eb73c4b9d0959",
+    "/path/to/Conv_AI/alignment/v353_pregrasp_rotation_transfer/CPU.sbatch": "8e86427f9c39afa6126e839ff760ad6b1e8c4ff9b9443479bb006c088e566f8c",
+    "/path/to/Conv_AI/alignment/v337_spatial_pregrasp_transfer/plan.json": "c896dc21905910d33cd22d896a7c303cc73a0e70952e10ca65e4f6733ec372b0",
+    "/path/to/Conv_AI/alignment/v337_spatial_pregrasp_transfer/probe.py": "6b92646162b4a0d216de276af02fb4a601ef52aa96d45cab918c6d3f4a8b497b",
+    "/path/to/Conv_AI/alignment/v337_spatial_pregrasp_transfer/verified.json": "69a45a4e5079a65312f120cf23f118e4020d37fb654cf2ba09cea44d41e1ca15",
+    "/path/to/Conv_AI/alignment/v251_pregrasp_action_causality/GPU_7222482/completed.json": "e3406248f61b1cec14b54ab8087a02f34d2fe1610bea17bb0a7a317357ea94ec",
+    "/path/to/Conv_AI/alignment/v331_current_spatial_edges/plan.json": "485612b5e6e4f7c802f33c77920946ebc73ea9b91222f154f6e4024699f49b55",
+    "/path/to/Conv_AI/alignment/v331_current_spatial_edges/verified.json": "17a033d98d0e851503b6dd82d1c019bbb21af0e9a68dd9c743cf58dec01ad7f6",
+    "/path/to/Conv_AI/alignment/v333_dinov3_spatial_edges/verified.json": "16af943763beb15fa8a12f4e42da081a696ef68fdec19636b75638833c43e9f0",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/plan.json": "524419c0692d82cd15e8e1bb9608085b4c19f16e895af8293670d5a294b58259",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/plan.json": "25258da9829cd127ca926272f77f2a47d5c217ccfa3c720c4efc8e755ae4f0cf",
+    "/path/to/Conv_AI/alignment/v333_dinov3_spatial_edges/plan.json": "dfdbc0731b5a2fd56117e1ee8deec7f95ee0ae151b6df0d7a4b58bbba5c12163"
+  },
+  "identity_sha256": "b0e50089e37b61d6fb57e7a91038c6bce820955ae8a59961b78a1033ba3fc44f"
+}

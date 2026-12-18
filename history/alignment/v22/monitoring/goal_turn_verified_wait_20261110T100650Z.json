@@ -1,0 +1,42 @@
+{
+  "classification": "verified_wait",
+  "checked_UTC": "2026-11-10T10:06:50.575750+00:00",
+  "previous_goal_turn": "progress: actual2000 coverage and heldout split verified; actual2500 validation and checkpoint recorded",
+  "verified_actual_handle": {
+    "GPU_job": "6923618",
+    "last_sacct_observation": {
+      "UTC": "2026-11-10T10:06:40.137037+00:00",
+      "GPU_job": "6923618",
+      "observer": "CPU only; no experiment submission, cancellation or restart",
+      "observation_log": "/path/to/Conv_AI/alignment/v22/monitoring/watch_GPU6923618_20261110T100037Z.jsonl",
+      "GPU_state": "RUNNING",
+      "GPU_elapsed_seconds": 4721,
+      "exit_code": "0:0",
+      "actual_updates": 2985,
+      "full5000_CPU_admitted": false,
+      "new_rollouts_completed": 0,
+      "validation_steps": [
+        0,
+        500,
+        1000,
+        2000,
+        2500
+      ]
+    }
+  },
+  "observer_exec_session": 23066,
+  "observer_log": "alignment/v22/monitoring/watch_GPU6923618_20261110T100037Z.jsonl",
+  "observer_scope": "Low-CPU status reader only; scientific sources/models unchanged, no GPU submissions or restarts",
+  "latest_existing_validation_steps": [
+    0,
+    500,
+    1000,
+    2000,
+    2500
+  ],
+  "actual_updates_snapshot": 2985,
+  "current_new_control_rollouts": 0,
+  "new_success_rate": null,
+  "goal_achieved": false,
+  "next": "Keep following SAME live GPU6923618 and observer23066. Do not create another watcher. If observer session expires, query original Slurm job, never infer training stopped. Actual full5000 CPU6923619 gates already queued four10case native controls/one142 endpoint/final curves. No new method/seed/extension until actual paired outcomes."
+}

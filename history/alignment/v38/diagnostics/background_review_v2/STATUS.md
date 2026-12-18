@@ -1,0 +1,1 @@
+CPU7095388 COMPLETED0:0/198s; all10BGpairedcontact sheets generated and actuallyAIviewed. Bothmodels0/10 true520steplimits. Visual observations and limits preserved; nothuman/fullvideo review; no causal/robustgainclaim; no newGPU/training/rollout. FirstCPUfieldfailure preserved. See findings.md/visual_review.json.

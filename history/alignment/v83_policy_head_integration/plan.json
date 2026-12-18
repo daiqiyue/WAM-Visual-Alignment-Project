@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "purpose": "Full-policy integration without optimizer update or rollout",
+  "interfaces": [
+    "learned32",
+    "native784_residual8"
+  ],
+  "initializations": [
+    "reference",
+    "random"
+  ],
+  "head_seed": 82200,
+  "validation_indices": [
+    0,
+    1,
+    14,
+    15
+  ],
+  "validation_sample_keys": {
+    "0": "episode33:frame64",
+    "1": "episode33:frame193",
+    "14": "episode19:frame62",
+    "15": "episode19:frame186"
+  },
+  "train_index": 0,
+  "train_sample_key": "episode190:frame12",
+  "optimizer_updates": 0,
+  "new_rollouts": 0,
+  "training_admitted": false,
+  "optimizer": "AdamW lr1e-5 betas(.9,.95) wd1e-8; constructed only, step forbidden",
+  "checkpoint_check": "whole trainable policy and EMPTY step0 optimizer state in RAM; no persistent checkpoint",
+  "sources": {
+    "alignment/src/runtime.py": "baaa74996c6c2c02f14557903f80e13f67fd3e2da5ade40dc245582456ad464c",
+    "alignment/v3/runtime.py": "7146242bd9e8e6efde04935f3b5551cc47abc5225c4ba4608073d6693e8211ab",
+    "alignment/v6/checkpoint.py": "6285c3a9bcc558e8e5cd0c1f6b72b0182dbd119e33eaa338240029e5f3df122e",
+    "alignment/v6/data.py": "44b5e13900a0756f5809733b8fb1aaa0559fb447788bdb4ec782ee5f96b38c08",
+    "alignment/v6/readout.py": "135b4bbcb6c7237108f46983100cfa017b4e862fb55360f40092fd9bc8463645",
+    "alignment/v6/runtime.py": "b83ef184f2b1ae2a629d4d205bb9c19b6f828fd65900e6fbdcd412c41c724918",
+    "alignment/v66_arps/state.py": "2be0c25946d71374ea4da8a5d3b77979008ded950a6022b26de80802aac502aa",
+    "alignment/v67_arps/runtime.py": "54d4cb24b2fd5caf0ed72df277d50d160516da101ae95c518fdec47dabefa56e",
+    "alignment/v67_arps/utils.py": "30b332e1473506b2d3325e214a0053271e2cdc4661ad40fa564954bf9bc7a6e0",
+    "alignment/v68_interface_audit/probe.py": "c0081285a400a2ce4c8b595efb9b4a44608dbd0aac86c0588d7bf543a77c74d0",
+    "alignment/v7/readout.py": "9067b4ba91d0263e0a3bc608afa5a3ac816c684472853983a6ceed4b0ae8da37",
+    "alignment/v7/runtime.py": "0b33228262152a253d7e2a9cba62aa3bd23033d7b615f4e10576bbbca3c871a9",
+    "alignment/v72_native_anchor/core.py": "1f34e6590dad380187a200ed6a6d61f3002df147ed78975d1fb4433ea2ad9a3d",
+    "alignment/v81_video_mode_audit/probe.py": "fb37a350ab45fb645afc0eb91a27499c099005f503c59f1bde3c2390a6aa1703",
+    "alignment/v82_action_head_contract/CPU.sbatch": "fb15ffc31ca8b354697f48ead2a87f934da412b7c15300e8b37120418670e79f",
+    "alignment/v82_action_head_contract/CPU_architecture_completed.json": "1f54788c7dcaeeb55d4452c47c2a88c7b23d6fc0bd8c7e39636dbfc9ea8b4b99",
+    "alignment/v82_action_head_contract/CPU_fixture_completed.json": "78870046d501862cc8e235a9e577b1fdc59adbe82ca87080dbc942e00e5c3961",
+    "alignment/v82_action_head_contract/CPU_policy_shape_contract.json": "fa7605ae213e39c6819b3aa2f955281f39e6552fc7369444e56e5da96328c8ff",
+    "alignment/v82_action_head_contract/GPU.sbatch": "d8449b8dbb348dc6b9fa9a0c2ce09f20447e7b2642a7d8c6e64288d929e4ba6c",
+    "alignment/v82_action_head_contract/__init__.py": "f44c2775c7516ca038ea8b5d7645bfebd64dac2f98fd256e3102cc1023c8b37d",
+    "alignment/v82_action_head_contract/head.py": "2f0869a9039ee25f90f3c6a36b33b3fb2e4dcd9c0f7c97beb0041c73070ac74a",
+    "alignment/v82_action_head_contract/probe_gpu.py": "ed2f31990f6ae398f82963bbe68784d16983513f9abe9c76dc64426dc174dafb",
+    "alignment/v82_action_head_contract/test_cpu.py": "02d8c9c2db622fe1c8252454bf4fff697e7a9dcb381aa3d39a4d71214cafa271",
+    "alignment/v82_action_head_contract/verify_GPU.sbatch": "6dafe77a5f48f2ccb822de2337ba9957295aec857dda0fd2db563fa5ede4fb98",
+    "alignment/v82_action_head_contract/verify_gpu.py": "e68528162fa530d3ba814eebd05b5b11b64dced2d6019607b9d2b6089b98f793",
+    "alignment/v83_policy_head_integration/CPU.sbatch": "e4c332b2e298673e25116d53c593d2cbe9605f14511049a8dc3247196b863fc8",
+    "alignment/v83_policy_head_integration/GPU.sbatch": "c57c6169f337290e452aeb61516403cc2cb193eaab9178ef6cb888236ae0aabc",
+    "alignment/v83_policy_head_integration/__init__.py": "d0ccb5e6280cc91b6884e7eee53569a0912b683069d744698041befe8b62f330",
+    "alignment/v83_policy_head_integration/checkpoint.py": "d3b94a20b538e7a86ca851933cb1aff749f11c6948cfa89c6ab080c8ba6f3698",
+    "alignment/v83_policy_head_integration/integration.py": "21040f762b51e7961bddefea7ee70c65bc3d6e525f71e796221707bc3d26e072",
+    "alignment/v83_policy_head_integration/probe.py": "a8d5a8659865d1d47d1610792657eee0804195e468db826c8e80aee48a849149",
+    "alignment/v83_policy_head_integration/test_cpu.py": "e5bc2cd4df1c5a411ddb28829c55468332137915fd6742aa3c2cb08659436fd4",
+    "alignment/v83_policy_head_integration/verify.py": "514bef6d870db9faa7a02ecb6e6a7bed3d78f4d7004247fe4adde976de584012",
+    "alignment/v83_policy_head_integration/verify.sbatch": "1a4b27a2ec08a8aca6aaeeecef3de6bc9acee2b17dca8dcee313109513a1ce8b",
+    "phase1/vendor/DiT4DiT/DiT4DiT/model/modules/action_model/ActionDiT.py": "052c2fa7cb35fdcad26eff2f0c28df3ee1d3627c65eb229f9c0d6f23c02800b8",
+    "phase1/vendor/DiT4DiT/DiT4DiT/model/modules/action_model/flow_matching_head/cross_attention_dit.py": "8ac2ab966e09aecaf888ca0e021ed1d8652e02cd84613dbcfba641e0da25570f"
+  },
+  "constructor_global_seed": 0,
+  "identity_sha256": "9c2261e1bac566f3d80d99b027051f3f403f5b72279865805c69e83a7b8b3e79"
+}

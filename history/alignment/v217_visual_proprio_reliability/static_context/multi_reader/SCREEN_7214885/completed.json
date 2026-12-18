@@ -1,0 +1,2444 @@
+{
+  "utc": "2026-11-21T07:37:39.334426+00:00",
+  "device": {
+    "node": "compute-node",
+    "model": "NVIDIA L40S",
+    "gib": 44.472412109375,
+    "partition": "coc-gpu",
+    "qos": "coc-ice",
+    "script": "SCREEN_COC_GPU.sbatch"
+  },
+  "sources": {
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/static_context/GPU_7214582_s0/completed.json": "191a315037f313303e39c83a40b6fe3f5a122164792ccf5abeae8db3fd54f509",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/static_context/GPU_7214581_s1/completed.json": "5487638cad9ab5b1ddbcd7da2217262be5bbcca2730216d1333a6f11de751e65"
+  },
+  "plan": "f74a3f4ebc9c25fb554daa74625339c2392d7b091870e404df17a01d8ad09ada",
+  "screen_plan": "b9af76aee1705443fd5f9455f3b5b2438a060f04c0935483c189df30290a9da1",
+  "coverage": {
+    "train_image_labeled": 56,
+    "train_wrist_image_labeled": 53,
+    "validation_image_labeled": 18,
+    "validation_wrist_image_labeled": 16,
+    "train_image_eligible": 22,
+    "train_wrist_image_eligible": 21,
+    "validation_image_eligible": 4,
+    "validation_wrist_image_eligible": 4
+  },
+  "rejected_labels": [
+    {
+      "task": 0,
+      "episode": 257,
+      "split": "validation",
+      "frame": 80,
+      "view": "wrist_image"
+    },
+    {
+      "task": 0,
+      "episode": 257,
+      "split": "validation",
+      "frame": 272,
+      "view": "image"
+    },
+    {
+      "task": 0,
+      "episode": 257,
+      "split": "validation",
+      "frame": 272,
+      "view": "wrist_image"
+    },
+    {
+      "task": 2,
+      "episode": 140,
+      "split": "validation",
+      "frame": 120,
+      "view": "image"
+    },
+    {
+      "task": 2,
+      "episode": 140,
+      "split": "validation",
+      "frame": 120,
+      "view": "wrist_image"
+    },
+    {
+      "task": 4,
+      "episode": 331,
+      "split": "train",
+      "frame": 248,
+      "view": "image"
+    },
+    {
+      "task": 4,
+      "episode": 331,
+      "split": "train",
+      "frame": 248,
+      "view": "wrist_image"
+    },
+    {
+      "task": 4,
+      "episode": 98,
+      "split": "validation",
+      "frame": 128,
+      "view": "wrist_image"
+    },
+    {
+      "task": 4,
+      "episode": 98,
+      "split": "validation",
+      "frame": 272,
+      "view": "image"
+    },
+    {
+      "task": 4,
+      "episode": 98,
+      "split": "validation",
+      "frame": 272,
+      "view": "wrist_image"
+    },
+    {
+      "task": 6,
+      "episode": 10,
+      "reason": "expert replay did not meet the original endpoint assertion"
+    },
+    {
+      "task": 8,
+      "episode": 353,
+      "split": "train",
+      "frame": 96,
+      "view": "image"
+    },
+    {
+      "task": 8,
+      "episode": 353,
+      "split": "train",
+      "frame": 96,
+      "view": "wrist_image"
+    },
+    {
+      "task": 8,
+      "episode": 353,
+      "split": "train",
+      "frame": 144,
+      "view": "image"
+    },
+    {
+      "task": 8,
+      "episode": 353,
+      "split": "train",
+      "frame": 144,
+      "view": "wrist_image"
+    },
+    {
+      "task": 8,
+      "episode": 371,
+      "reason": "expert replay did not meet the original endpoint assertion"
+    },
+    {
+      "task": 1,
+      "episode": 356,
+      "split": "train",
+      "frame": 64,
+      "view": "wrist_image"
+    },
+    {
+      "task": 1,
+      "episode": 356,
+      "split": "train",
+      "frame": 168,
+      "view": "wrist_image"
+    },
+    {
+      "task": 5,
+      "episode": 92,
+      "split": "validation",
+      "frame": 264,
+      "view": "image"
+    },
+    {
+      "task": 5,
+      "episode": 92,
+      "split": "validation",
+      "frame": 264,
+      "view": "wrist_image"
+    },
+    {
+      "task": 7,
+      "episode": 326,
+      "split": "train",
+      "frame": 208,
+      "view": "image"
+    },
+    {
+      "task": 7,
+      "episode": 326,
+      "split": "train",
+      "frame": 208,
+      "view": "wrist_image"
+    },
+    {
+      "task": 9,
+      "episode": 27,
+      "split": "validation",
+      "frame": 192,
+      "view": "image"
+    },
+    {
+      "task": 9,
+      "episode": 27,
+      "split": "validation",
+      "frame": 192,
+      "view": "wrist_image"
+    }
+  ],
+  "training_updates": 0,
+  "new_rollouts": 0,
+  "shared_writes": 0,
+  "rows": [
+    {
+      "task": 3,
+      "episode": 87,
+      "split": "validation",
+      "frame": 8,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.009143570341014614,
+          0.007572089515936871
+        ],
+        "work_surface_replace": [
+          0.009278837494396916,
+          0.007161064577909808
+        ],
+        "low_work_surface_coverage_replace": [
+          0.014764670107979327,
+          0.009505978669039905
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196394,
+            196394,
+            196394,
+            196394
+          ],
+          "first_four_XYZ_RMS": 0.0021163835917175594,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196453,
+            196453,
+            196453,
+            196453
+          ],
+          "first_four_XYZ_RMS": 0.013748358937939539,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 87,
+      "split": "validation",
+      "frame": 8,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.009143570341014614,
+          0.007572089515936871
+        ],
+        "work_surface_replace": [
+          0.00908890477148816,
+          0.007905263259696463
+        ],
+        "low_work_surface_coverage_replace": [
+          0.009324063760383675,
+          0.008808233348342279
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196354,
+            196354,
+            196354,
+            196354
+          ],
+          "first_four_XYZ_RMS": 0.0037194765502162217,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196441,
+            196441,
+            196441,
+            196441
+          ],
+          "first_four_XYZ_RMS": 0.008692991187209904,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 87,
+      "split": "validation",
+      "frame": 16,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.007408112927805632,
+          0.010366457514464855
+        ],
+        "work_surface_replace": [
+          0.0073042321600951254,
+          0.009983502638836702
+        ],
+        "low_work_surface_coverage_replace": [
+          0.013663272703221688,
+          0.014034845245381197
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196394,
+            196394,
+            196394,
+            196394
+          ],
+          "first_four_XYZ_RMS": 0.003920053887532083,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196456,
+            196456,
+            196456,
+            196456
+          ],
+          "first_four_XYZ_RMS": 0.018816629873716482,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 87,
+      "split": "validation",
+      "frame": 16,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.007408112927805632,
+          0.010366457514464855
+        ],
+        "work_surface_replace": [
+          0.008656303417713692,
+          0.010760788184901079
+        ],
+        "low_work_surface_coverage_replace": [
+          0.012444596951051304,
+          0.016411615225176018
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196395,
+            196395,
+            196395,
+            196395
+          ],
+          "first_four_XYZ_RMS": 0.003709486627546148,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196365,
+            196365,
+            196365,
+            196365
+          ],
+          "first_four_XYZ_RMS": 0.02313254565130454,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 8,
+      "episode": 97,
+      "split": "train",
+      "frame": 16,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.010018190601840615,
+          0.011846432307114204
+        ],
+        "work_surface_replace": [
+          0.009760378782326976,
+          0.011409013687322537
+        ],
+        "low_work_surface_coverage_replace": [
+          0.009858760594700774,
+          0.010059938300400972
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196383,
+            196383,
+            196383,
+            196383
+          ],
+          "first_four_XYZ_RMS": 0.0012760718295042213,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196479,
+            196479,
+            196479,
+            196479
+          ],
+          "first_four_XYZ_RMS": 0.00334335964004323,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 8,
+      "episode": 97,
+      "split": "train",
+      "frame": 16,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.010018190601840615,
+          0.011846432307114204
+        ],
+        "work_surface_replace": [
+          0.012597189207250873,
+          0.01501305199538668
+        ],
+        "low_work_surface_coverage_replace": [
+          0.010848319080347816,
+          0.01177153286213676
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196339,
+            196339,
+            196339,
+            196339
+          ],
+          "first_four_XYZ_RMS": 0.005077919474440752,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196424,
+            196424,
+            196424,
+            196424
+          ],
+          "first_four_XYZ_RMS": 0.003776116779761448,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 8,
+      "episode": 97,
+      "split": "train",
+      "frame": 80,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.009856158498829851,
+          0.009631606827800473
+        ],
+        "work_surface_replace": [
+          0.009347881442712,
+          0.009822211305921277
+        ],
+        "low_work_surface_coverage_replace": [
+          0.014528951821072647,
+          0.016822361076871555
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196405,
+            196405,
+            196405,
+            196405
+          ],
+          "first_four_XYZ_RMS": 0.0022706262496083266,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196494,
+            196494,
+            196494,
+            196494
+          ],
+          "first_four_XYZ_RMS": 0.014239197493534564,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 8,
+      "episode": 97,
+      "split": "train",
+      "frame": 80,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.009856158498829851,
+          0.009631606827800473
+        ],
+        "work_surface_replace": [
+          0.009731545054819435,
+          0.00996221392415464
+        ],
+        "low_work_surface_coverage_replace": [
+          0.01017963927006349,
+          0.01028339883002142
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196362,
+            196362,
+            196362,
+            196362
+          ],
+          "first_four_XYZ_RMS": 0.0013218627845000212,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196428,
+            196428,
+            196428,
+            196428
+          ],
+          "first_four_XYZ_RMS": 0.0031300863766641797,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 8,
+      "episode": 97,
+      "split": "train",
+      "frame": 128,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.011543776655647283,
+          0.008909612040345868
+        ],
+        "work_surface_replace": [
+          0.011642768484307453,
+          0.008721039708082875
+        ],
+        "low_work_surface_coverage_replace": [
+          0.019173827284248546,
+          0.01378454927665492
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196382,
+            196382,
+            196382,
+            196382
+          ],
+          "first_four_XYZ_RMS": 0.0009888825528576446,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196498,
+            196498,
+            196498,
+            196498
+          ],
+          "first_four_XYZ_RMS": 0.010579029711572029,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 8,
+      "episode": 97,
+      "split": "train",
+      "frame": 128,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.011543776655647283,
+          0.008909612040345868
+        ],
+        "work_surface_replace": [
+          0.011128212761832401,
+          0.008184510981664062
+        ],
+        "low_work_surface_coverage_replace": [
+          0.014194718377742296,
+          0.008970960120980939
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196362,
+            196362,
+            196362,
+            196362
+          ],
+          "first_four_XYZ_RMS": 0.0021143198334581024,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196437,
+            196437,
+            196437,
+            196437
+          ],
+          "first_four_XYZ_RMS": 0.00542921352376013,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 126,
+      "split": "train",
+      "frame": 0,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.013184011060123643,
+          0.012603574277212223
+        ],
+        "work_surface_replace": [
+          0.013586843463902673,
+          0.012324091823150715
+        ],
+        "low_work_surface_coverage_replace": [
+          0.020135302795097232,
+          0.024580645840615034
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196376,
+            196376,
+            196376,
+            196376
+          ],
+          "first_four_XYZ_RMS": 0.00514517678835674,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196433,
+            196433,
+            196433,
+            196433
+          ],
+          "first_four_XYZ_RMS": 0.026276591745421445,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 126,
+      "split": "train",
+      "frame": 0,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.013184011060123643,
+          0.012603574277212223
+        ],
+        "work_surface_replace": [
+          0.013056224289660653,
+          0.01427574036642909
+        ],
+        "low_work_surface_coverage_replace": [
+          0.04301778327984115,
+          0.0465814385873576
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196341,
+            196341,
+            196341,
+            196341
+          ],
+          "first_four_XYZ_RMS": 0.002943008655088182,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196400,
+            196400,
+            196400,
+            196400
+          ],
+          "first_four_XYZ_RMS": 0.060490081669166126,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 126,
+      "split": "train",
+      "frame": 64,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.01605882045502464,
+          0.018063507896537583
+        ],
+        "work_surface_replace": [
+          0.015855146222747862,
+          0.018327559810131788
+        ],
+        "low_work_surface_coverage_replace": [
+          0.01746666644855092,
+          0.019866561672339838
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196416,
+            196416,
+            196416,
+            196416
+          ],
+          "first_four_XYZ_RMS": 0.0034761919402754265,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196494,
+            196494,
+            196494,
+            196494
+          ],
+          "first_four_XYZ_RMS": 0.006484536548118829,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 126,
+      "split": "train",
+      "frame": 64,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.01605882045502464,
+          0.018063507896537583
+        ],
+        "work_surface_replace": [
+          0.016964707795220118,
+          0.018198267401506502
+        ],
+        "low_work_surface_coverage_replace": [
+          0.016177071530061465,
+          0.01704133627936244
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196356,
+            196356,
+            196356,
+            196356
+          ],
+          "first_four_XYZ_RMS": 0.0014232450947706322,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196351,
+            196351,
+            196351,
+            196351
+          ],
+          "first_four_XYZ_RMS": 0.009280304687216167,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 126,
+      "split": "train",
+      "frame": 112,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.015351024402965171,
+          0.014131167796828473
+        ],
+        "work_surface_replace": [
+          0.01605736761606143,
+          0.015254954855966693
+        ],
+        "low_work_surface_coverage_replace": [
+          0.01722919764870312,
+          0.018242818196692195
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196404,
+            196404,
+            196404,
+            196404
+          ],
+          "first_four_XYZ_RMS": 0.003341767884617251,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196484,
+            196484,
+            196484,
+            196484
+          ],
+          "first_four_XYZ_RMS": 0.0050531421562445,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 126,
+      "split": "train",
+      "frame": 112,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.015351024402965171,
+          0.014131167796828473
+        ],
+        "work_surface_replace": [
+          0.01602301461874352,
+          0.014978030589797223
+        ],
+        "low_work_surface_coverage_replace": [
+          0.031921355892942906,
+          0.0317021283650926
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196334,
+            196334,
+            196334,
+            196334
+          ],
+          "first_four_XYZ_RMS": 0.002892747466095542,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196334,
+            196334,
+            196334,
+            196334
+          ],
+          "first_four_XYZ_RMS": 0.03754557526019954,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 140,
+      "split": "validation",
+      "frame": 0,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.018219969686469994,
+          0.013596179206312323
+        ],
+        "work_surface_replace": [
+          0.018296263631782494,
+          0.01381997477922899
+        ],
+        "low_work_surface_coverage_replace": [
+          0.022732029887265526,
+          0.014887116005411372
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196391,
+            196391,
+            196391,
+            196391
+          ],
+          "first_four_XYZ_RMS": 0.001192969953240348,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196450,
+            196450,
+            196450,
+            196450
+          ],
+          "first_four_XYZ_RMS": 0.01916456174483857,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 140,
+      "split": "validation",
+      "frame": 0,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.018219969686469994,
+          0.013596179206312323
+        ],
+        "work_surface_replace": [
+          0.01828841739431179,
+          0.014657318524162596
+        ],
+        "low_work_surface_coverage_replace": [
+          0.029319142287325423,
+          0.014364582728982592
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196397,
+            196397,
+            196397,
+            196397
+          ],
+          "first_four_XYZ_RMS": 0.004617044576136839,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196421,
+            196421,
+            196421,
+            196421
+          ],
+          "first_four_XYZ_RMS": 0.010166794433773734,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 140,
+      "split": "validation",
+      "frame": 80,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.01390828894606481,
+          0.016025331104174256
+        ],
+        "work_surface_replace": [
+          0.014157515834085643,
+          0.016177918994799256
+        ],
+        "low_work_surface_coverage_replace": [
+          0.02015810184335957,
+          0.01940047205425799
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196386,
+            196386,
+            196386,
+            196386
+          ],
+          "first_four_XYZ_RMS": 0.002919178233292998,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196487,
+            196487,
+            196487,
+            196487
+          ],
+          "first_four_XYZ_RMS": 0.01545136052270731,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 140,
+      "split": "validation",
+      "frame": 80,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.01390828894606481,
+          0.016025331104174256
+        ],
+        "work_surface_replace": [
+          0.014625946835925182,
+          0.01668130257166922
+        ],
+        "low_work_surface_coverage_replace": [
+          0.017825646442361176,
+          0.021207923302426934
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196275,
+            196275,
+            196275,
+            196275
+          ],
+          "first_four_XYZ_RMS": 0.007276378794901345,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196433,
+            196433,
+            196433,
+            196433
+          ],
+          "first_four_XYZ_RMS": 0.01844925792430666,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 173,
+      "split": "train",
+      "frame": 0,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.013511895085684955,
+          0.01562723272945732
+        ],
+        "work_surface_replace": [
+          0.013468979741446674,
+          0.015510884462855756
+        ],
+        "low_work_surface_coverage_replace": [
+          0.014665523117097715,
+          0.01619498683915784
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196404,
+            196404,
+            196404,
+            196404
+          ],
+          "first_four_XYZ_RMS": 0.001756643433351213,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196443,
+            196443,
+            196443,
+            196443
+          ],
+          "first_four_XYZ_RMS": 0.002460954448460292,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 173,
+      "split": "train",
+      "frame": 0,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.013511895085684955,
+          0.01562723272945732
+        ],
+        "work_surface_replace": [
+          0.013421931808503965,
+          0.015269286969366172
+        ],
+        "low_work_surface_coverage_replace": [
+          0.020092656447862584,
+          0.02107963846841206
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196344,
+            196344,
+            196344,
+            196344
+          ],
+          "first_four_XYZ_RMS": 0.0013961540380149312,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196403,
+            196403,
+            196403,
+            196403
+          ],
+          "first_four_XYZ_RMS": 0.028949547208399547,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 173,
+      "split": "train",
+      "frame": 72,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.010962079579864318,
+          0.009274907410144806
+        ],
+        "work_surface_replace": [
+          0.011155357574655985,
+          0.009915776550769806
+        ],
+        "low_work_surface_coverage_replace": [
+          0.015973435084257897,
+          0.016644796977440517
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196395,
+            196395,
+            196395,
+            196395
+          ],
+          "first_four_XYZ_RMS": 0.003767870552022017,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196471,
+            196471,
+            196471,
+            196471
+          ],
+          "first_four_XYZ_RMS": 0.01937851192386131,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 173,
+      "split": "train",
+      "frame": 72,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.010962079579864318,
+          0.009274907410144806
+        ],
+        "work_surface_replace": [
+          0.011053632314239318,
+          0.009376632670561472
+        ],
+        "low_work_surface_coverage_replace": [
+          0.012499343594148135,
+          0.012044259657462439
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196322,
+            196322,
+            196322,
+            196322
+          ],
+          "first_four_XYZ_RMS": 0.0025246264812888025,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196349,
+            196349,
+            196349,
+            196349
+          ],
+          "first_four_XYZ_RMS": 0.015260314865119933,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 173,
+      "split": "train",
+      "frame": 120,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.018162578829408933,
+          0.021444992899584275
+        ],
+        "work_surface_replace": [
+          0.018169130373280495,
+          0.02185189394125094
+        ],
+        "low_work_surface_coverage_replace": [
+          0.018760474806185812,
+          0.02051051484886557
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196398,
+            196398,
+            196398,
+            196398
+          ],
+          "first_four_XYZ_RMS": 0.001910397953117205,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196488,
+            196488,
+            196488,
+            196488
+          ],
+          "first_four_XYZ_RMS": 0.02550774850296942,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 2,
+      "episode": 173,
+      "split": "train",
+      "frame": 120,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.018162578829408933,
+          0.021444992899584275
+        ],
+        "work_surface_replace": [
+          0.0178370579960756,
+          0.020712571024584275
+        ],
+        "low_work_surface_coverage_replace": [
+          0.026460888931372512,
+          0.03131440937674294
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196270,
+            196270,
+            196270,
+            196270
+          ],
+          "first_four_XYZ_RMS": 0.005717466429197752,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196413,
+            196413,
+            196413,
+            196413
+          ],
+          "first_four_XYZ_RMS": 0.01601300683369637,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 6,
+      "episode": 194,
+      "split": "train",
+      "frame": 8,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.010640087367695136,
+          0.006610523104124392
+        ],
+        "work_surface_replace": [
+          0.010688091768921973,
+          0.0066969895754785584
+        ],
+        "low_work_surface_coverage_replace": [
+          0.011437487812751593,
+          0.008790098955311501
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196412,
+            196412,
+            196412,
+            196412
+          ],
+          "first_four_XYZ_RMS": 0.000724541470078376,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196432,
+            196432,
+            196432,
+            196432
+          ],
+          "first_four_XYZ_RMS": 0.00418622833964435,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 6,
+      "episode": 194,
+      "split": "train",
+      "frame": 8,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.010640087367695136,
+          0.006610523104124392
+        ],
+        "work_surface_replace": [
+          0.010618419837555848,
+          0.0066664719973535584
+        ],
+        "low_work_surface_coverage_replace": [
+          0.013870619998973174,
+          0.006534229158811892
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196418,
+            196418,
+            196418,
+            196418
+          ],
+          "first_four_XYZ_RMS": 0.0009805701396199762,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196374,
+            196374,
+            196374,
+            196374
+          ],
+          "first_four_XYZ_RMS": 0.002804970011621737,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 6,
+      "episode": 194,
+      "split": "train",
+      "frame": 216,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.012805779469393505,
+          0.014890017230451727
+        ],
+        "work_surface_replace": [
+          0.013360040771658532,
+          0.015320821752538905
+        ],
+        "low_work_surface_coverage_replace": [
+          0.017585216327764403,
+          0.024201497212440398
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196433,
+            196433,
+            196433,
+            196433
+          ],
+          "first_four_XYZ_RMS": 0.002039704038283516,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196478,
+            196478,
+            196478,
+            196478
+          ],
+          "first_four_XYZ_RMS": 0.02687829169493659,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 6,
+      "episode": 194,
+      "split": "train",
+      "frame": 216,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.012805779469393505,
+          0.014890017230451727
+        ],
+        "work_surface_replace": [
+          0.012960274708651317,
+          0.01509603734787864
+        ],
+        "low_work_surface_coverage_replace": [
+          0.014695547448354773,
+          0.01412302210034492
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196319,
+            196319,
+            196319,
+            196319
+          ],
+          "first_four_XYZ_RMS": 0.0020482473386625364,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196414,
+            196414,
+            196414,
+            196414
+          ],
+          "first_four_XYZ_RMS": 0.04430198960951544,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 6,
+      "episode": 194,
+      "split": "train",
+      "frame": 456,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.015616800771870961,
+          0.011933280155062675
+        ],
+        "work_surface_replace": [
+          0.016312688259252656,
+          0.012330583917597929
+        ],
+        "low_work_surface_coverage_replace": [
+          0.022132188838440925,
+          0.020355631597340107
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196422,
+            196422,
+            196422,
+            196422
+          ],
+          "first_four_XYZ_RMS": 0.002273508365745749,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196482,
+            196482,
+            196482,
+            196482
+          ],
+          "first_four_XYZ_RMS": 0.01637105231529022,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 6,
+      "episode": 204,
+      "split": "train",
+      "frame": 24,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.010709940256977765,
+          0.011126847695171213
+        ],
+        "work_surface_replace": [
+          0.010688358408515342,
+          0.010910751055538034
+        ],
+        "low_work_surface_coverage_replace": [
+          0.008713270881950544,
+          0.007431985723087564
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196435,
+            196435,
+            196435,
+            196435
+          ],
+          "first_four_XYZ_RMS": 0.001247090991079523,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196475,
+            196475,
+            196475,
+            196475
+          ],
+          "first_four_XYZ_RMS": 0.010087746754633144,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 6,
+      "episode": 204,
+      "split": "train",
+      "frame": 24,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.010709940256977765,
+          0.011126847695171213
+        ],
+        "work_surface_replace": [
+          0.011821375960911004,
+          0.014688074346243715
+        ],
+        "low_work_surface_coverage_replace": [
+          0.012607101773028262,
+          0.015303308522561565
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196385,
+            196385,
+            196385,
+            196385
+          ],
+          "first_four_XYZ_RMS": 0.005251932169924575,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196401,
+            196401,
+            196401,
+            196401
+          ],
+          "first_four_XYZ_RMS": 0.004847330576860139,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 6,
+      "episode": 204,
+      "split": "train",
+      "frame": 160,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.009912508714478463,
+          0.012630174402147532
+        ],
+        "work_surface_replace": [
+          0.010047193015149483,
+          0.013077765547980865
+        ],
+        "low_work_surface_coverage_replace": [
+          0.011197852611076087,
+          0.014171287262191376
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196368,
+            196368,
+            196368,
+            196368
+          ],
+          "first_four_XYZ_RMS": 0.0023191351552689613,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196455,
+            196455,
+            196455,
+            196455
+          ],
+          "first_four_XYZ_RMS": 0.007554256466361427,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 6,
+      "episode": 204,
+      "split": "train",
+      "frame": 160,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.009912508714478463,
+          0.012630174402147532
+        ],
+        "work_surface_replace": [
+          0.009448149105689177,
+          0.011718901339918375
+        ],
+        "low_work_surface_coverage_replace": [
+          0.011531360622029752,
+          0.013253087643533945
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196349,
+            196349,
+            196349,
+            196349
+          ],
+          "first_four_XYZ_RMS": 0.0024509244391188066,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196461,
+            196461,
+            196461,
+            196461
+          ],
+          "first_four_XYZ_RMS": 0.007897805355595418,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 6,
+      "episode": 204,
+      "split": "train",
+      "frame": 264,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.010272317536873743,
+          0.007687222697616865
+        ],
+        "work_surface_replace": [
+          0.010290119457446659,
+          0.008304607608200362
+        ],
+        "low_work_surface_coverage_replace": [
+          0.012679465784458444,
+          0.009755935616946468
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196411,
+            196411,
+            196411,
+            196411
+          ],
+          "first_four_XYZ_RMS": 0.004060637283144418,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196452,
+            196452,
+            196452,
+            196452
+          ],
+          "first_four_XYZ_RMS": 0.00922462896215333,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 6,
+      "episode": 204,
+      "split": "train",
+      "frame": 264,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.010272317536873743,
+          0.007687222697616865
+        ],
+        "work_surface_replace": [
+          0.01142829995175513,
+          0.00926167938935881
+        ],
+        "low_work_surface_coverage_replace": [
+          0.023086726946833853,
+          0.022682205327631284
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196346,
+            196346,
+            196346,
+            196346
+          ],
+          "first_four_XYZ_RMS": 0.007457708763609511,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196269,
+            196269,
+            196269,
+            196269
+          ],
+          "first_four_XYZ_RMS": 0.027381768363168055,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 218,
+      "split": "train",
+      "frame": 0,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.016088159919794027,
+          0.02107168819444875
+        ],
+        "work_surface_replace": [
+          0.016309412361200277,
+          0.021547253786896665
+        ],
+        "low_work_surface_coverage_replace": [
+          0.017753879432954516,
+          0.022052023947859805
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196413,
+            196413,
+            196413,
+            196413
+          ],
+          "first_four_XYZ_RMS": 0.0010173072402904714,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196451,
+            196451,
+            196451,
+            196451
+          ],
+          "first_four_XYZ_RMS": 0.015270038272815792,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 218,
+      "split": "train",
+      "frame": 0,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.016088159919794027,
+          0.02107168819444875
+        ],
+        "work_surface_replace": [
+          0.016011932214799646,
+          0.0212015468471994
+        ],
+        "low_work_surface_coverage_replace": [
+          0.024645529735911016,
+          0.029724337082977097
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196421,
+            196421,
+            196421,
+            196421
+          ],
+          "first_four_XYZ_RMS": 0.0014633230422070795,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196446,
+            196446,
+            196446,
+            196446
+          ],
+          "first_four_XYZ_RMS": 0.01405478797795541,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 218,
+      "split": "train",
+      "frame": 16,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.014364955442336699,
+          0.009230779871965447
+        ],
+        "work_surface_replace": [
+          0.015520554462758204,
+          0.009385402391975125
+        ],
+        "low_work_surface_coverage_replace": [
+          0.020036210732844967,
+          0.010293782766287526
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196401,
+            196401,
+            196401,
+            196401
+          ],
+          "first_four_XYZ_RMS": 0.0011819407184470877,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196478,
+            196478,
+            196478,
+            196478
+          ],
+          "first_four_XYZ_RMS": 0.005643689577913492,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 218,
+      "split": "train",
+      "frame": 16,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.014364955442336699,
+          0.009230779871965447
+        ],
+        "work_surface_replace": [
+          0.01581052950738619,
+          0.009161722923939427
+        ],
+        "low_work_surface_coverage_replace": [
+          0.01803001028019935,
+          0.012278256084149083
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196410,
+            196410,
+            196410,
+            196410
+          ],
+          "first_four_XYZ_RMS": 0.004844515340084089,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196440,
+            196440,
+            196440,
+            196440
+          ],
+          "first_four_XYZ_RMS": 0.01056168364298841,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 218,
+      "split": "train",
+      "frame": 24,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.011217419252110025,
+          0.013552429843305921
+        ],
+        "work_surface_replace": [
+          0.01127910939976573,
+          0.013330725400010124
+        ],
+        "low_work_surface_coverage_replace": [
+          0.018002869367289048,
+          0.01774874212181506
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196408,
+            196408,
+            196408,
+            196408
+          ],
+          "first_four_XYZ_RMS": 0.0021018947317437606,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196457,
+            196457,
+            196457,
+            196457
+          ],
+          "first_four_XYZ_RMS": 0.014810264299472149,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 218,
+      "split": "train",
+      "frame": 24,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.011217419252110025,
+          0.013552429843305921
+        ],
+        "work_surface_replace": [
+          0.009979646264885863,
+          0.012074905515570814
+        ],
+        "low_work_surface_coverage_replace": [
+          0.011456136514122287,
+          0.013172353064874187
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196397,
+            196397,
+            196397,
+            196397
+          ],
+          "first_four_XYZ_RMS": 0.008299136700126294,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196412,
+            196412,
+            196412,
+            196412
+          ],
+          "first_four_XYZ_RMS": 0.0024375288691094892,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 259,
+      "split": "train",
+      "frame": 0,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.011924139810920073,
+          0.006572934886207804
+        ],
+        "work_surface_replace": [
+          0.012779742522980087,
+          0.0066768811957444996
+        ],
+        "low_work_surface_coverage_replace": [
+          0.008314300760199936,
+          0.006689623318379745
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196402,
+            196402,
+            196402,
+            196402
+          ],
+          "first_four_XYZ_RMS": 0.001863109626078551,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196452,
+            196452,
+            196452,
+            196452
+          ],
+          "first_four_XYZ_RMS": 0.004914703939704846,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 259,
+      "split": "train",
+      "frame": 0,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.011924139810920073,
+          0.006572934886207804
+        ],
+        "work_surface_replace": [
+          0.0076142809945546714,
+          0.006598366201311971
+        ],
+        "low_work_surface_coverage_replace": [
+          0.016166940559439052,
+          0.008433199477925276
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196406,
+            196406,
+            196406,
+            196406
+          ],
+          "first_four_XYZ_RMS": 0.001545482120827046,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196385,
+            196385,
+            196385,
+            196385
+          ],
+          "first_four_XYZ_RMS": 0.009002180408595148,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 259,
+      "split": "train",
+      "frame": 16,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.008822653714256981,
+          0.007341250777244568
+        ],
+        "work_surface_replace": [
+          0.009025982852714757,
+          0.007719436660408974
+        ],
+        "low_work_surface_coverage_replace": [
+          0.01341671337528775,
+          0.009825071940819422
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196423,
+            196423,
+            196423,
+            196423
+          ],
+          "first_four_XYZ_RMS": 0.0024222576700420446,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196458,
+            196458,
+            196458,
+            196458
+          ],
+          "first_four_XYZ_RMS": 0.01025039749058055,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 259,
+      "split": "train",
+      "frame": 16,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.008822653714256981,
+          0.007341250777244568
+        ],
+        "work_surface_replace": [
+          0.008544876511829594,
+          0.006721094250679016
+        ],
+        "low_work_surface_coverage_replace": [
+          0.008807466016151011,
+          0.007189866776267688
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196392,
+            196392,
+            196392,
+            196392
+          ],
+          "first_four_XYZ_RMS": 0.003981930038665737,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196343,
+            196343,
+            196343,
+            196343
+          ],
+          "first_four_XYZ_RMS": 0.004138902584844618,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 259,
+      "split": "train",
+      "frame": 24,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.009029231005115435,
+          0.011535738866465787
+        ],
+        "work_surface_replace": [
+          0.009611799663010364,
+          0.01297906223529329
+        ],
+        "low_work_surface_coverage_replace": [
+          0.016807129693916067,
+          0.01921930439615001
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196434,
+            196434,
+            196434,
+            196434
+          ],
+          "first_four_XYZ_RMS": 0.003397437145723315,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196447,
+            196447,
+            196447,
+            196447
+          ],
+          "first_four_XYZ_RMS": 0.028987984670292094,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 3,
+      "episode": 259,
+      "split": "train",
+      "frame": 24,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.009029231005115435,
+          0.011535738866465787
+        ],
+        "work_surface_replace": [
+          0.009287040651543066,
+          0.010771624084251622
+        ],
+        "low_work_surface_coverage_replace": [
+          0.008865116134984419,
+          0.011158646976885697
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196460,
+            196460,
+            196460,
+            196460
+          ],
+          "first_four_XYZ_RMS": 0.0039311746301233675,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196441,
+            196441,
+            196441,
+            196441
+          ],
+          "first_four_XYZ_RMS": 0.005958259174551219,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 8,
+      "episode": 353,
+      "split": "train",
+      "frame": 0,
+      "view": "image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.016227982298005372,
+          0.01379649453641226
+        ],
+        "work_surface_replace": [
+          0.016150416786937665,
+          0.014203395578078926
+        ],
+        "low_work_surface_coverage_replace": [
+          0.021737749785340082,
+          0.02308764506597072
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196422,
+            196422,
+            196422,
+            196422
+          ],
+          "first_four_XYZ_RMS": 0.001373291015625,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196478,
+            196478,
+            196478,
+            196478
+          ],
+          "first_four_XYZ_RMS": 0.018749256463879996,
+          "gripper_steps_changed": 0
+        }
+      }
+    },
+    {
+      "task": 8,
+      "episode": 353,
+      "split": "train",
+      "frame": 0,
+      "view": "wrist_image",
+      "cells": 32,
+      "normalized_continuous_MAE": {
+        "native": [
+          0.016227982298005372,
+          0.01379649453641226
+        ],
+        "work_surface_replace": [
+          0.014892068439318487,
+          0.011988125159405172
+        ],
+        "low_work_surface_coverage_replace": [
+          0.015762765251565725,
+          0.012951103233111402
+        ]
+      },
+      "interventions": {
+        "work_surface_replace": {
+          "changed_projection_elements": [
+            196381,
+            196381,
+            196381,
+            196381
+          ],
+          "first_four_XYZ_RMS": 0.002722836207150956,
+          "gripper_steps_changed": 0
+        },
+        "low_work_surface_coverage_replace": {
+          "changed_projection_elements": [
+            196434,
+            196434,
+            196434,
+            196434
+          ],
+          "first_four_XYZ_RMS": 0.012130062516356007,
+          "gripper_steps_changed": 0
+        }
+      }
+    }
+  ],
+  "checkpoint": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+  "status": "completed_mechanistic_screen"
+}

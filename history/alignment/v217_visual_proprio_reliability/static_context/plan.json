@@ -1,0 +1,1337 @@
+{
+  "tasks": [
+    {
+      "task": 0,
+      "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+      "settings": {
+        "seed": 0,
+        "warmup_steps": 10,
+        "source_image_rotation_degrees": 180,
+        "no_op_motion_norm": 0.0001
+      },
+      "admission": {
+        "max_position_metres": 0.002,
+        "max_rotation_radians": 0.02,
+        "max_gripper_metres": 0.002,
+        "maximum_each_camera_sample_pixel_mae": 4.0
+      },
+      "cases": [
+        {
+          "replay": {
+            "episode": 88,
+            "split": "train",
+            "raw_demo": "demo_10",
+            "clean_steps": 269,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000088.parquet",
+            "parquet_sha256": "e78337eb66d23fe919c9c3fc1685c7afce18e9957d2e8bdd59b8c1eb7e0b10b1",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000088.mp4",
+                "sha256": "0b5a5b57a43239799ea4b0e5974866db909b650ac3231e6801420ff42878b4c4"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000088.mp4",
+                "sha256": "89bfb89b2fbeed6b7f46f280945f8a3e829b4265bf463472b975f669e90ff05b"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t00_7202439/t00_reset_88.npz",
+            "source_input_sha256": "1d8211e997b00fd48d1811f13a1b7ddf95406ecb86760c9b853b9728af4bb56c"
+          },
+          "frames": {
+            "16": [
+              "image",
+              "wrist_image"
+            ],
+            "160": [
+              "image",
+              "wrist_image"
+            ],
+            "256": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t00_7202420/episode_88.json",
+          "registration_sha256": "a05d22fd173006fc5ab96a5fd0f839daa45ffbf196c4be918b5fa5119e14b6a6"
+        },
+        {
+          "replay": {
+            "episode": 190,
+            "split": "train",
+            "raw_demo": "demo_14",
+            "clean_steps": 233,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000190.parquet",
+            "parquet_sha256": "4335afce8d3a83ca0490f39ed1112cee03c24066e564809291155bfd3e030bcc",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000190.mp4",
+                "sha256": "2eee73c84e6274d7aec710425458a052234364f26dbf04ca5ecba0cf98c07eaa"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000190.mp4",
+                "sha256": "1515e074b3e674a070b41b94b9c6bd2c7656fe0c407f0669330ff3f96dd0e3d2"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t00_7202439/t00_reset_190.npz",
+            "source_input_sha256": "b72c555f35bd059daa36ad888874251e0c79e9cf0305e8de87660e70a4aba683"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "104": [
+              "image",
+              "wrist_image"
+            ],
+            "216": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t00_7202420/episode_190.json",
+          "registration_sha256": "db9b14b30ebca9829f5197525a818ba4e90c066e1381641bacb93c159568918c"
+        },
+        {
+          "replay": {
+            "episode": 257,
+            "split": "validation",
+            "raw_demo": "demo_2",
+            "clean_steps": 298,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000257.parquet",
+            "parquet_sha256": "264ffcfd686d80f77c87832a66f385749170255b107f8c1a326b7862230dfc6c",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000257.mp4",
+                "sha256": "b303dbaa7cab393903f01813cee89a9afb5bcdbefd64195ee835e737151f43f5"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000257.mp4",
+                "sha256": "f85a001be55d42735f3e4d8d35b1e8ffd0bb27c42fdce1d6929e784dcb154ead"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t00_7202439/t00_reset_257.npz",
+            "source_input_sha256": "f0406c86a61002ef1b46fc2b7c0174e0add11681f53cc671278eed4ac897b1bf"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "80": [
+              "image",
+              "wrist_image"
+            ],
+            "272": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t00_7202420/episode_257.json",
+          "registration_sha256": "71869bfb0ff893d3a9bb53462059ecbd0cf2f1d3992173f02b17ffb4da51cd44"
+        }
+      ]
+    },
+    {
+      "task": 1,
+      "bddl": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+      "settings": {
+        "seed": 0,
+        "warmup_steps": 10,
+        "source_image_rotation_degrees": 180,
+        "no_op_motion_norm": 0.0001
+      },
+      "admission": {
+        "max_position_metres": 0.002,
+        "max_rotation_radians": 0.02,
+        "max_gripper_metres": 0.002,
+        "maximum_each_camera_sample_pixel_mae": 4.0
+      },
+      "cases": [
+        {
+          "replay": {
+            "episode": 356,
+            "split": "train",
+            "raw_demo": "demo_43",
+            "clean_steps": 342,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000356.parquet",
+            "parquet_sha256": "e9eae52bb58b051ff4a426c2b1dbbb259606c663e1a956777d826e8eb4d36f35",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000356.mp4",
+                "sha256": "8bf2a2cfdf70d9cbf47b1162b9f3253a881ed306b2a63dc8fef57040e03b3a72"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000356.mp4",
+                "sha256": "0080e91788edd37503caabca0de029fdb8e0f8fa9240be017ffe74c1734ea372"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t01_7202440/t01_reset_356.npz",
+            "source_input_sha256": "6c9a34b46c4cd7cec487434f7e245955cd392c90b5a839908dccfb99891f9ba2"
+          },
+          "frames": {
+            "8": [
+              "image",
+              "wrist_image"
+            ],
+            "64": [
+              "image",
+              "wrist_image"
+            ],
+            "168": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t01_7202421/episode_356.json",
+          "registration_sha256": "54768d360320b1290ae32bf794bd3a7d71701f2a83c795c668dc39d9a92c6539"
+        },
+        {
+          "replay": {
+            "episode": 224,
+            "split": "train",
+            "raw_demo": "demo_36",
+            "clean_steps": 235,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000224.parquet",
+            "parquet_sha256": "fabd9a3d459af1e6d08cc9d39373c4ad787cd7ba5480ce555c437cc18f034af0",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000224.mp4",
+                "sha256": "b389fe55ecc72113ea91004689fc14e77b88d1ebce051f883ef80b6cb05b45cd"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000224.mp4",
+                "sha256": "f3045cb019aca8d904668d73cb61ce7364faf1ae1ca80e22b0d007ea886680fa"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t01_7202440/t01_reset_224.npz",
+            "source_input_sha256": "3f1623aa770037de592f98a33a147b2559a205c9f8da2e47751e0259b748543e"
+          },
+          "frames": {
+            "8": [
+              "image",
+              "wrist_image"
+            ],
+            "96": [
+              "image",
+              "wrist_image"
+            ],
+            "216": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t01_7202421/episode_224.json",
+          "registration_sha256": "66e8d66b8c3697b4f785b6e28e670ef8dc3a8135468588be2ce3536e249ff1e7"
+        },
+        {
+          "replay": {
+            "episode": 62,
+            "split": "validation",
+            "raw_demo": "demo_41",
+            "clean_steps": 251,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000062.parquet",
+            "parquet_sha256": "57020880b3807f04453137abf155334e1eec0968a7b7e4c15379bd21cc60e9b0",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000062.mp4",
+                "sha256": "8c68f68ee924c08dbc3c975d76faa296c4f57606906570e60cfd64b010dd4468"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000062.mp4",
+                "sha256": "12c82686c249b4ce6b00a9c30f28dfad8a68a105a3b47c73e7c4e43c1bc159d3"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t01_7202440/t01_reset_62.npz",
+            "source_input_sha256": "ad6f9fd620aee95c8ab1732097c7dfc452bc4737a748df7dc9a4d4600df5d2fc"
+          },
+          "frames": {
+            "56": [
+              "image",
+              "wrist_image"
+            ],
+            "160": [
+              "image",
+              "wrist_image"
+            ],
+            "232": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t01_7202421/episode_62.json",
+          "registration_sha256": "61ceef7901e0b8f3a0f341895a5a3c59841d47a6c5e5c6825c30f7ac829401c2"
+        }
+      ]
+    },
+    {
+      "task": 2,
+      "bddl": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "settings": {
+        "seed": 0,
+        "warmup_steps": 10,
+        "source_image_rotation_degrees": 180,
+        "no_op_motion_norm": 0.0001
+      },
+      "admission": {
+        "max_position_metres": 0.002,
+        "max_rotation_radians": 0.02,
+        "max_gripper_metres": 0.002,
+        "maximum_each_camera_sample_pixel_mae": 4.0
+      },
+      "cases": [
+        {
+          "replay": {
+            "episode": 173,
+            "split": "train",
+            "raw_demo": "demo_9",
+            "clean_steps": 300,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000173.parquet",
+            "parquet_sha256": "966496fe81404b5a6eb752e828c6f53a25bef4707227966048b1681bdf438264",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000173.mp4",
+                "sha256": "837dbde766d8dc1f30eac02eea558dc44e0b15ef61102b03cae7dce7272f0a89"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000173.mp4",
+                "sha256": "a679c89d133ba51180d615f276ce119af533767209d4ca5e800257fd46b22caa"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t02_7202441/t02_reset_173.npz",
+            "source_input_sha256": "6349eb2b51070bc3f48508b7ed1b8da18db296872e96f0515356b90bd5acc148"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "72": [
+              "image",
+              "wrist_image"
+            ],
+            "120": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t02_7202422/episode_173.json",
+          "registration_sha256": "7bc1c6ffd1f6129be17da270867e6e51e6f9564d9aa5f98f5ab9d0f00292844a"
+        },
+        {
+          "replay": {
+            "episode": 126,
+            "split": "train",
+            "raw_demo": "demo_5",
+            "clean_steps": 293,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000126.parquet",
+            "parquet_sha256": "52a3f1bf736a8c3c192ec253ede716c961a3cd6f98137251680880ba585fe1f3",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000126.mp4",
+                "sha256": "2f2b63006e56b962243c32b51f77354332d4c5f161630b92188747d6a697b8ac"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000126.mp4",
+                "sha256": "235ff01a735a5bce9e087e3504de427fe79c6cb35e86461c5fbbbff465d362ad"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t02_7202441/t02_reset_126.npz",
+            "source_input_sha256": "2806b56a85d416baa19f0a869fe481a32f0c80f1ea463425398a4e42c42b42b9"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "64": [
+              "image",
+              "wrist_image"
+            ],
+            "112": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t02_7202422/episode_126.json",
+          "registration_sha256": "117ed316f0296da94356b02cb0aa6137bb5bf2d2736702c5e774b927aebcdf1f"
+        },
+        {
+          "replay": {
+            "episode": 140,
+            "split": "validation",
+            "raw_demo": "demo_15",
+            "clean_steps": 312,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000140.parquet",
+            "parquet_sha256": "3984deb56c203d750d89dd4b452d9094de781ca1e6288b4e90aeb02e9820143d",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000140.mp4",
+                "sha256": "19fd9c27f1e1d5d5fbfee30177afb71273b2dbca17343b57691255312149bb02"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000140.mp4",
+                "sha256": "8cf2258bf21989a232f5cd475b84721bf3322f8dfd78cd44830f989cdc23f64a"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t02_7202441/t02_reset_140.npz",
+            "source_input_sha256": "82417a9ecab916402627da1ffe9470590936f5afc09f0d2cf84c8959cb7cb188"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "80": [
+              "image",
+              "wrist_image"
+            ],
+            "120": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t02_7202422/episode_140.json",
+          "registration_sha256": "9e90e2b0281af54e9f6ba46b7e972bbc6bf78c02634206c6ec8fb40c82d814ab"
+        }
+      ]
+    },
+    {
+      "task": 3,
+      "bddl": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+      "settings": {
+        "seed": 0,
+        "warmup_steps": 10,
+        "source_image_rotation_degrees": 180,
+        "no_op_motion_norm": 0.0001
+      },
+      "admission": {
+        "max_position_metres": 0.002,
+        "max_rotation_radians": 0.02,
+        "max_gripper_metres": 0.002,
+        "maximum_each_camera_sample_pixel_mae": 4.0
+      },
+      "cases": [
+        {
+          "replay": {
+            "episode": 218,
+            "split": "train",
+            "raw_demo": "demo_4",
+            "clean_steps": 245,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000218.parquet",
+            "parquet_sha256": "3b973366de28174cd328e98a0fafa9e15b214282f93d5fee41a16c54c2c9ac7f",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000218.mp4",
+                "sha256": "8ded3e55a1d30fba6c88212fad9b71c3fd4518499233ee7d4fe8aa264a15e489"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000218.mp4",
+                "sha256": "1566dae20b8262b8d21b699e29395077a1212762b06d4f370ecb548066699b28"
+              }
+            },
+            "source_input": "alignment/v165_clean_transport_registration/CPU_7201820/moka_reset_218.npz",
+            "source_input_sha256": "4e267bcbbc64fbbf9c6dd060d487882495177c0c77cae4f28352e5e3c2ce47f3"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "16": [
+              "image",
+              "wrist_image"
+            ],
+            "24": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v165_clean_transport_registration/moka_7201821/episode_218.json",
+          "registration_sha256": "e625ab01cf6c4b9d9d6d28596309852a030f2a82dca4514d270dc4bf9518d6da"
+        },
+        {
+          "replay": {
+            "episode": 259,
+            "split": "train",
+            "raw_demo": "demo_14",
+            "clean_steps": 228,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000259.parquet",
+            "parquet_sha256": "de9e09a471d8050a5624f016f765c61fba7514829990b59de37c4e3bae0eec37",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000259.mp4",
+                "sha256": "c11a5751444371331df5b24ab76b85212e2979636d803afd2e0f59a002bd0804"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000259.mp4",
+                "sha256": "8800f488e8cc6f71cdfdf66d6fc531f92c54f54edf55da1403c60cb064f91786"
+              }
+            },
+            "source_input": "alignment/v165_clean_transport_registration/CPU_7201820/moka_reset_259.npz",
+            "source_input_sha256": "d0e174dbcca96597a61f0d808c5489fdccbf754633f27137502f173aefdaf5b8"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "16": [
+              "image",
+              "wrist_image"
+            ],
+            "24": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v165_clean_transport_registration/moka_7201821/episode_259.json",
+          "registration_sha256": "5422eb5ccae708145f2162bd59677365e663eb51def704f0a996a21be49eed05"
+        },
+        {
+          "replay": {
+            "episode": 87,
+            "split": "validation",
+            "raw_demo": "demo_46",
+            "clean_steps": 263,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000087.parquet",
+            "parquet_sha256": "0f679dcee0fc2a0614ef5d75ba909f0b18f4d67ac47f88d56e734964d8188f57",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000087.mp4",
+                "sha256": "9998ba8ac528948af028379ae4e84b26e84794b0480a1089a11cd8d8fe0fc9fb"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000087.mp4",
+                "sha256": "c21504967e6bd19cf970a1166e7a377b35ae1fad723cbf0026997fa2cf6f4e93"
+              }
+            },
+            "source_input": "alignment/v165_clean_transport_registration/CPU_7201820/moka_reset_87.npz",
+            "source_input_sha256": "651525824a1541f936f774ca1754c8e8d9cdaca8cf324d43fdd38197f488c825"
+          },
+          "frames": {
+            "8": [
+              "image",
+              "wrist_image"
+            ],
+            "16": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v165_clean_transport_registration/moka_7201821/episode_87.json",
+          "registration_sha256": "ac4ddc4fd4712b5e9d667430fd4901f66110d988396d1804039cc35443ad55c8"
+        }
+      ]
+    },
+    {
+      "task": 4,
+      "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+      "settings": {
+        "seed": 0,
+        "warmup_steps": 10,
+        "source_image_rotation_degrees": 180,
+        "no_op_motion_norm": 0.0001
+      },
+      "admission": {
+        "max_position_metres": 0.002,
+        "max_rotation_radians": 0.02,
+        "max_gripper_metres": 0.002,
+        "maximum_each_camera_sample_pixel_mae": 4.0
+      },
+      "cases": [
+        {
+          "replay": {
+            "episode": 208,
+            "split": "train",
+            "raw_demo": "demo_47",
+            "clean_steps": 250,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000208.parquet",
+            "parquet_sha256": "74fbe66f8c52a13c587a85d843dc70e1a5916338a240561e34b6a4805c885c87",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000208.mp4",
+                "sha256": "513a98c8d89c4bcb64a79036f07b5d1ffe50fa26f8ea061dd3f6bdb2b1e62259"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000208.mp4",
+                "sha256": "d231a61dce48c7b770a604712ec14c663df37af4147af24cbd14c349cd6b34ee"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t04_7202445/t04_reset_208.npz",
+            "source_input_sha256": "87d86e7315ef23c60bf3405aa2c92f9e7a3458da973099c1e0b2ec257f205d3e"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "96": [
+              "image",
+              "wrist_image"
+            ],
+            "192": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t04_7202423/episode_208.json",
+          "registration_sha256": "6a08f708e0d604cb28b6d4e5b25688f456c7c964ee21f371c79f825f685a1dbf"
+        },
+        {
+          "replay": {
+            "episode": 331,
+            "split": "train",
+            "raw_demo": "demo_22",
+            "clean_steps": 267,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000331.parquet",
+            "parquet_sha256": "0a477e81a41e47030e4dfd420778a63a24921eb379bacbd6a15a6827d70a9dab",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000331.mp4",
+                "sha256": "8263b2661c700d05b40f04fda80ff159ae12e48da0f8c1a0f5294fa331b9e9ad"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000331.mp4",
+                "sha256": "6db1d24534ef924a545223859aca35b74570bdc96485f2e7718cfaeae0a513fc"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t04_7202445/t04_reset_331.npz",
+            "source_input_sha256": "c234fc9c3f88f3891156e1a838a14231c16d625f9ed7084c1ee46da93fbeda7d"
+          },
+          "frames": {
+            "32": [
+              "image",
+              "wrist_image"
+            ],
+            "176": [
+              "image",
+              "wrist_image"
+            ],
+            "248": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t04_7202423/episode_331.json",
+          "registration_sha256": "101b81cc88e118fcff1488503c199706260c3f8735e528897f2107c753769d08"
+        },
+        {
+          "replay": {
+            "episode": 98,
+            "split": "validation",
+            "raw_demo": "demo_18",
+            "clean_steps": 285,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000098.parquet",
+            "parquet_sha256": "e52df955ecfac95106600a5d721e6caef5d25afb016e62dc73a68824c756b9a3",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000098.mp4",
+                "sha256": "281dee3095e35bd7be2ced845451a885033d970a555f77be06664827102c7ffc"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000098.mp4",
+                "sha256": "9bb2a2325b27e208fc5ee84e51ef0571373fc8687a0a900402d55bab66c99a16"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t04_7202445/t04_reset_98.npz",
+            "source_input_sha256": "aa245a1afef440850ad6c89419ee3b76908c4cf2841f9b089c4a301f88fe98bd"
+          },
+          "frames": {
+            "24": [
+              "image",
+              "wrist_image"
+            ],
+            "128": [
+              "image",
+              "wrist_image"
+            ],
+            "272": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t04_7202423/episode_98.json",
+          "registration_sha256": "35dee77ab1c50327543b33983cf8f77496706a3dde8f0c3dd78b007a3bd2a438"
+        }
+      ]
+    },
+    {
+      "task": 5,
+      "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "settings": {
+        "seed": 0,
+        "warmup_steps": 10,
+        "source_image_rotation_degrees": 180,
+        "no_op_motion_norm": 0.0001
+      },
+      "admission": {
+        "max_position_metres": 0.002,
+        "max_rotation_radians": 0.02,
+        "max_gripper_metres": 0.002,
+        "maximum_each_camera_sample_pixel_mae": 4.0
+      },
+      "cases": [
+        {
+          "replay": {
+            "episode": 101,
+            "split": "train",
+            "raw_demo": "demo_17",
+            "clean_steps": 278,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000101.parquet",
+            "parquet_sha256": "0eb90666f8a6b7e4aa5c90883fdd0e45aac17c051490a630c4b8c891837fd18f",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000101.mp4",
+                "sha256": "552b52722ddc64d6f84e4844b1b76e794838f9ee4f51d88acbb1047217ba4e1d"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000101.mp4",
+                "sha256": "dda1a1922320562268d4bbb76a94db11f9e46ffa41175e1114ceda351bc726f1"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t05_7202446/t05_reset_101.npz",
+            "source_input_sha256": "b6f6bdfd141126c065ab2807ec6e6d74949c6453a36efc3f2b66e6d3251032ed"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "128": [
+              "image",
+              "wrist_image"
+            ],
+            "248": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t05_7202424/episode_101.json",
+          "registration_sha256": "e37fb0cbb8e845694da8b28d141a78d57ddca5547123f51163cff8861b0d6c1f"
+        },
+        {
+          "replay": {
+            "episode": 181,
+            "split": "train",
+            "raw_demo": "demo_6",
+            "clean_steps": 261,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000181.parquet",
+            "parquet_sha256": "055b0ba33d691d12607f38248f0dfa2512a671488d548c5f87f2b4c26a683958",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000181.mp4",
+                "sha256": "66a138fb4767a92c42fe138e49770cfc40d5f97aff3e7a5bc6fbb2e75b6b8969"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000181.mp4",
+                "sha256": "75cb63c5900599759ec87170473e3fa328f9cde3d435b11c8c8c77ee06ccc963"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t05_7202446/t05_reset_181.npz",
+            "source_input_sha256": "eadee3cdae1bc19a16b83662ea04290f54fa95884ce52f7a6b456ce5c74abf43"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "152": [
+              "image",
+              "wrist_image"
+            ],
+            "240": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t05_7202424/episode_181.json",
+          "registration_sha256": "65b4de0248d980ff4558c392b1c5c6e2d22ae505d94d5511fb76011946ccd046"
+        },
+        {
+          "replay": {
+            "episode": 92,
+            "split": "validation",
+            "raw_demo": "demo_31",
+            "clean_steps": 280,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000092.parquet",
+            "parquet_sha256": "440da2320b1a4a8359e309126f04371b454fdd7a229eb06954e7483263c42018",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000092.mp4",
+                "sha256": "222927eaea0d8b0d5c23d4664c693aa51337599241c4da9caa91e84ba9ebe641"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000092.mp4",
+                "sha256": "b54ff3d13ba2352c4ca0fa12b560ce16b89a58c98c5e98ae6fd110df67afb5ff"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t05_7202446/t05_reset_92.npz",
+            "source_input_sha256": "c636c8005e0d98b4d9caef550e44ba7d725f2938b2d0889e7ba41b9e3e665993"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "152": [
+              "image",
+              "wrist_image"
+            ],
+            "264": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t05_7202424/episode_92.json",
+          "registration_sha256": "83a4884308602e8c2975fa297e9a644a5e0c09db114eb563f8e08e17aecf6de1"
+        }
+      ]
+    },
+    {
+      "task": 6,
+      "bddl": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "settings": {
+        "seed": 0,
+        "warmup_steps": 10,
+        "source_image_rotation_degrees": 180,
+        "no_op_motion_norm": 0.0001
+      },
+      "admission": {
+        "max_position_metres": 0.002,
+        "max_rotation_radians": 0.02,
+        "max_gripper_metres": 0.002,
+        "maximum_each_camera_sample_pixel_mae": 4.0
+      },
+      "cases": [
+        {
+          "replay": {
+            "episode": 204,
+            "split": "train",
+            "raw_demo": "demo_39",
+            "clean_steps": 398,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000204.parquet",
+            "parquet_sha256": "b1fe6d42e150c7d2f3530bc51d850793d1c0babfa8fb534f5e23effb15665996",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000204.mp4",
+                "sha256": "01e081ca75645e1c962db73a5fc0235c9339fb00a54f1b5cb40207dd145d37ed"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000204.mp4",
+                "sha256": "871c5fd32b51454d765ea6349fb995b77e27ad512ec3d39fa0b4f748d5301003"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t06_7202447/t06_reset_204.npz",
+            "source_input_sha256": "f4e13663e3d9a372b02845f942dd4c63a9df8349daf8b9e1c0fafe8d12b93b42"
+          },
+          "frames": {
+            "24": [
+              "image",
+              "wrist_image"
+            ],
+            "160": [
+              "image",
+              "wrist_image"
+            ],
+            "264": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t06_7202425/episode_204.json",
+          "registration_sha256": "eead0bf8dc16c3fa550e71135e86f9a66660cc2489cad44f7966f3bd60742be0"
+        },
+        {
+          "replay": {
+            "episode": 194,
+            "split": "train",
+            "raw_demo": "demo_31",
+            "clean_steps": 466,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000194.parquet",
+            "parquet_sha256": "bc675c3b32da9e502d6a979bf5c08bbdb1ca47d3ffce7f5e78f2c69a6a9baac0",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000194.mp4",
+                "sha256": "cfe8dce8b3f23ebec39e7ba5d871a7e84e6ebbd0694ad5c117c3fb44a0bbe866"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000194.mp4",
+                "sha256": "6d7af8891b775d90205dd89c64051885613e15f27a9c243ad353802cf2c9379f"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t06_7202447/t06_reset_194.npz",
+            "source_input_sha256": "da69a35ed6e35e76b18d8b40ae72bc55dfc9d18a73abea4baa734c9170df011f"
+          },
+          "frames": {
+            "8": [
+              "image",
+              "wrist_image"
+            ],
+            "216": [
+              "image",
+              "wrist_image"
+            ],
+            "456": [
+              "image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t06_7202425/episode_194.json",
+          "registration_sha256": "210c1f2005393ef0589029ee324e9b240c377849c85f00663ec4eaef68aecbb9"
+        },
+        {
+          "replay": {
+            "episode": 10,
+            "split": "validation",
+            "raw_demo": "demo_24",
+            "clean_steps": 383,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000010.parquet",
+            "parquet_sha256": "690e333e374dc9ff9b363dc433b5e8fd12c73f00131334d7f8c9cffcd583ea95",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000010.mp4",
+                "sha256": "e1f1d1f702f1887980df476082c7fe8b1e62e9fb751fb915b519bf04f1b512f1"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000010.mp4",
+                "sha256": "794928ec1fd9f2c31a36b5144a7cf373535d43ab4cd6cf58b06adc92276e33a1"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t06_7202447/t06_reset_10.npz",
+            "source_input_sha256": "5ac5d5cf6410a9b782de3a098c314cca89cd5e674d2cc1b65d89fbbb26199126"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "136": [
+              "image",
+              "wrist_image"
+            ],
+            "288": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t06_7202425/episode_10.json",
+          "registration_sha256": "ab9ad9904c60521e3da542be06d70af38368ed7b685893341af112db8fdb7589"
+        }
+      ]
+    },
+    {
+      "task": 7,
+      "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+      "settings": {
+        "seed": 0,
+        "warmup_steps": 10,
+        "source_image_rotation_degrees": 180,
+        "no_op_motion_norm": 0.0001
+      },
+      "admission": {
+        "max_position_metres": 0.002,
+        "max_rotation_radians": 0.02,
+        "max_gripper_metres": 0.002,
+        "maximum_each_camera_sample_pixel_mae": 4.0
+      },
+      "cases": [
+        {
+          "replay": {
+            "episode": 326,
+            "split": "train",
+            "raw_demo": "demo_25",
+            "clean_steps": 244,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000326.parquet",
+            "parquet_sha256": "5f30c68c1bd274f9724c798c26eac566c0ed46c046abd08288a1db76bac5e23f",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000326.mp4",
+                "sha256": "6f7f4bf36ce24dc4ea10b1001ffc54cf32e5b3b25d3d9122b6a64b628dce0cd7"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000326.mp4",
+                "sha256": "492034703a794c9037ba06ffcd7e0539540f41a88ec69a322eaa9c4d8e4a10f1"
+              }
+            },
+            "source_input": "alignment/v165_clean_transport_registration/CPU_7201820/basket_reset_326.npz",
+            "source_input_sha256": "277289f24378422bb4b5dd05490d8ff0ff18c7369ad2da052f9096bd95e97612"
+          },
+          "frames": {
+            "8": [
+              "image",
+              "wrist_image"
+            ],
+            "96": [
+              "image",
+              "wrist_image"
+            ],
+            "208": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v165_clean_transport_registration/basket_7201822/episode_326.json",
+          "registration_sha256": "4dc1d01ad1dbbc92980bd825173510dfb5be76245a9af75b1579b1ff951c891c"
+        },
+        {
+          "replay": {
+            "episode": 251,
+            "split": "train",
+            "raw_demo": "demo_31",
+            "clean_steps": 234,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000251.parquet",
+            "parquet_sha256": "724f1b0e610d4c15b1e24883b1ac7d804ba3d617ff85c3de8b21d76861e85b51",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000251.mp4",
+                "sha256": "b69c4d2d22e64c5c1800ce8e1d8360c91c4c221d3343668ec4eccfe2727c8286"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000251.mp4",
+                "sha256": "fa43375cf714a8cd08ed03bf589bfaba47a1a73ec1be65d462ed176472f17b47"
+              }
+            },
+            "source_input": "alignment/v165_clean_transport_registration/CPU_7201820/basket_reset_251.npz",
+            "source_input_sha256": "8348953f81c9ab3c904c7eba66db7d2e945e8a252fc5bb84db585966fe30572d"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "88": [
+              "image",
+              "wrist_image"
+            ],
+            "216": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v165_clean_transport_registration/basket_7201822/episode_251.json",
+          "registration_sha256": "3023e5668525d489c203e7846b2ddee034986e118a33e06859a16d2750c8bcc0"
+        },
+        {
+          "replay": {
+            "episode": 17,
+            "split": "validation",
+            "raw_demo": "demo_30",
+            "clean_steps": 249,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000017.parquet",
+            "parquet_sha256": "d2ff3e7261c177a322ca44766bf08a75e86cd78a207151f183584e39d7e71f1c",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000017.mp4",
+                "sha256": "d856d01c54c6b7f28a5bed02a6b77ea05e366f9a2f7300049941d991e36d5531"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000017.mp4",
+                "sha256": "74aa813a6231d0c7da0dae2284e8eaa866987906fc051376de8e8855485e4ea7"
+              }
+            },
+            "source_input": "alignment/v165_clean_transport_registration/CPU_7201820/basket_reset_17.npz",
+            "source_input_sha256": "b18a0c9005b57a7a35445f70b4b766125f3d77cbb232268bbbb9916bfb42a489"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "88": [
+              "image",
+              "wrist_image"
+            ],
+            "184": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v165_clean_transport_registration/basket_7201822/episode_17.json",
+          "registration_sha256": "be6e9e220d4a8f37bbc3b34b835be320e541b98e58b1ae8e1fcf6eb09e51162a"
+        }
+      ]
+    },
+    {
+      "task": 8,
+      "bddl": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+      "settings": {
+        "seed": 0,
+        "warmup_steps": 10,
+        "source_image_rotation_degrees": 180,
+        "no_op_motion_norm": 0.0001
+      },
+      "admission": {
+        "max_position_metres": 0.002,
+        "max_rotation_radians": 0.02,
+        "max_gripper_metres": 0.002,
+        "maximum_each_camera_sample_pixel_mae": 4.0
+      },
+      "cases": [
+        {
+          "replay": {
+            "episode": 353,
+            "split": "train",
+            "raw_demo": "demo_44",
+            "clean_steps": 261,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000353.parquet",
+            "parquet_sha256": "d4bebb43264e30d5b843259b48da0e9071788f60b13eb2fe7c7c769d2fe72cc5",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000353.mp4",
+                "sha256": "367597b2e9ebd933872ed509c2b31a983156ef04f12f10dae42220ad17e747e0"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000353.mp4",
+                "sha256": "77d2ea0e63b81df13b88b40daa69e933f4bb3ef728e3bf7584fededec455637e"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t08_7202482/t08_reset_353.npz",
+            "source_input_sha256": "40d56cd4aeeecb68bdc4cb96c5a5f1251e941c14abc0c4bb06b1d65a7244c552"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "96": [
+              "image",
+              "wrist_image"
+            ],
+            "144": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t08_7202426/episode_353.json",
+          "registration_sha256": "8fde6d9ed493d9a81311c2cc03025939a14f1b745bc42099e979f8e44602fe5e"
+        },
+        {
+          "replay": {
+            "episode": 97,
+            "split": "train",
+            "raw_demo": "demo_15",
+            "clean_steps": 249,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000097.parquet",
+            "parquet_sha256": "50766ce2d34b381d90afe256ccb1ea1c4acc2b6d7db33a58602aacecc7258259",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000097.mp4",
+                "sha256": "62a7a848b7d07458fd6b6b2b283a9fab1b7e65aaea88896797cfb903de756d86"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000097.mp4",
+                "sha256": "5740d9d57a1d00b9297608842a2e4bae49a524e0c5e28c913ff604ede71aef28"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t08_7202482/t08_reset_97.npz",
+            "source_input_sha256": "3efd2052ca9c06143eb849508e4ec9731bc71804654debc8e6f8daf60efe9f23"
+          },
+          "frames": {
+            "16": [
+              "image",
+              "wrist_image"
+            ],
+            "80": [
+              "image",
+              "wrist_image"
+            ],
+            "128": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t08_7202426/episode_97.json",
+          "registration_sha256": "97ca5cc885f66eaa35dcde56a4b9b73485da0daea368f06bd1efafa02bce0d21"
+        },
+        {
+          "replay": {
+            "episode": 371,
+            "split": "validation",
+            "raw_demo": "demo_46",
+            "clean_steps": 251,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000371.parquet",
+            "parquet_sha256": "44a3a39b1da4f34e073f3b459778bdde106f1a41580b7aa834f10fae513cafea",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000371.mp4",
+                "sha256": "6b7addae79245d6552bccaef82660e493ef97a2725b662348147ce972d85befd"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000371.mp4",
+                "sha256": "8f42800cd108344ef5edf5f23a55b091ef399d5d9df27fd5a60932cf3aa924af"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t08_7202482/t08_reset_371.npz",
+            "source_input_sha256": "955b3b353394e04183e804aa4f300e20f83f6df9efeee6001e74c93f76d84288"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "56": [
+              "image",
+              "wrist_image"
+            ],
+            "120": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t08_7202426/episode_371.json",
+          "registration_sha256": "e541e65ea72e04c71dc4d6fa5f44ed56c3a49c6ea39360723e70d4d56649d0ea"
+        }
+      ]
+    },
+    {
+      "task": 9,
+      "bddl": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+      "settings": {
+        "seed": 0,
+        "warmup_steps": 10,
+        "source_image_rotation_degrees": 180,
+        "no_op_motion_norm": 0.0001
+      },
+      "admission": {
+        "max_position_metres": 0.002,
+        "max_rotation_radians": 0.02,
+        "max_gripper_metres": 0.002,
+        "maximum_each_camera_sample_pixel_mae": 4.0
+      },
+      "cases": [
+        {
+          "replay": {
+            "episode": 364,
+            "split": "train",
+            "raw_demo": "demo_44",
+            "clean_steps": 174,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000364.parquet",
+            "parquet_sha256": "7d8736b02930d4db23eae5dcb562cfce1ed45f3208bec6194a246922ef960eb3",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000364.mp4",
+                "sha256": "9ebee2179458f9b586576e838e67ad9ceb6d9237184d78212b7492c658c11ce1"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000364.mp4",
+                "sha256": "9b9bc82c6bfc0564fce7d4f977a0ed4e155b18edb366818338c0f44537f35dc7"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t09_7202417/t09_reset_364.npz",
+            "source_input_sha256": "e97aa0436616b5711134bb9f22bc13f3632543ffc16e8ed24cd75397bb309e39"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "64": [
+              "image",
+              "wrist_image"
+            ],
+            "152": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t09_7202418/episode_364.json",
+          "registration_sha256": "a5ddd57b9d14b50e616a28f5f56980212dd46ffc45540acf627b59be2feba0ed"
+        },
+        {
+          "replay": {
+            "episode": 133,
+            "split": "train",
+            "raw_demo": "demo_22",
+            "clean_steps": 181,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000133.parquet",
+            "parquet_sha256": "3e5c798f7eeb76ba5a534c10a8cb41f973f99d62064d9565073287facb38c2f3",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000133.mp4",
+                "sha256": "0f986de3dbac64c41484193de61704b828f7429539d6747cd9d642dd98446c17"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000133.mp4",
+                "sha256": "26dfd8e336b99dd47a4255033ccb41d49303d97251ccb47b0a3eac738c4bc820"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t09_7202417/t09_reset_133.npz",
+            "source_input_sha256": "77448e236eff6190d92b5dc07ec0b58598055174295e91459822bb4ed74599e4"
+          },
+          "frames": {
+            "8": [
+              "image",
+              "wrist_image"
+            ],
+            "80": [
+              "image",
+              "wrist_image"
+            ],
+            "128": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t09_7202418/episode_133.json",
+          "registration_sha256": "71f3f2506acce4487f639266060d3a2d25f71d9b5eb585ef3d357fde5b2d08f6"
+        },
+        {
+          "replay": {
+            "episode": 27,
+            "split": "validation",
+            "raw_demo": "demo_0",
+            "clean_steps": 234,
+            "original_parquet": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000027.parquet",
+            "parquet_sha256": "792452673eb64202ac2f01acb339646d6b5f1f309ec2cb2e57aefd66d0357977",
+            "existing_videos": {
+              "image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000027.mp4",
+                "sha256": "1740bae53d2fb4b44cf90742f475d988918383a99b50f30e49b91d93e5b09268"
+              },
+              "wrist_image": {
+                "path": "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000027.mp4",
+                "sha256": "77ad17d684e49930fc906efef4044f8f06c9e8a4226012f44f5d455ad70345d6"
+              }
+            },
+            "source_input": "alignment/v169_clean_object_coverage/CPU_t09_7202417/t09_reset_27.npz",
+            "source_input_sha256": "1146524e9d6e707a1a413ba9eb47e00acc0ea937f0d6070e97d60f1249f95782"
+          },
+          "frames": {
+            "0": [
+              "image",
+              "wrist_image"
+            ],
+            "64": [
+              "image",
+              "wrist_image"
+            ],
+            "192": [
+              "image",
+              "wrist_image"
+            ]
+          },
+          "registration": "/path/to/Conv_AI/alignment/v169_clean_object_coverage/t09_7202418/episode_27.json",
+          "registration_sha256": "2586c430438f34d85213ec5fbb2952067b67fde67444e4cd4a5515268586ccf2"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/static_context_labels.py": "7fe93dd6fcaf2c75dfaba3543a4a5d1b17647ffcd76c50266638ffb7175b05be",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/static_context/LABEL_GPU.sbatch": "9f500d0dfdf4cb89320f8f164cf863351116214b9e9d4953f0c4c5f6a263486c",
+    "/path/to/Conv_AI/alignment/v201_clean_foreground_support/plan.json": "a1e07649477aed133df41d54c81f209f59dd9cb5e00515353ee34b52681c2887",
+    "/path/to/Conv_AI/alignment/v201_clean_foreground_support/verified.json": "6cc5ab8c89b91467641d1c193f1549653297f213bf1d9d5531ccb7dbeaf43d2a",
+    "/path/to/Conv_AI/alignment/v164_clean_object_registration/probe.py": "28ddae037a3fa2fad2ce4e8e74f3d6829570170d5a4399b7fd26f614a5c103f2"
+  },
+  "ground_truth_only": true,
+  "original_clean_only": true,
+  "writable_team_data_bytes": 0,
+  "policy_updates": 0,
+  "new_policy_rollouts": 0,
+  "output_surfaces": [
+    "room",
+    "work_surface"
+  ],
+  "utc": "2026-11-21T07:16:51.301900+00:00",
+  "identity_sha256": "f74a3f4ebc9c25fb554daa74625339c2392d7b091870e404df17a01d8ad09ada"
+}

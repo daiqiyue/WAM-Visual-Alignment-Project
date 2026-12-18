@@ -1,0 +1,46 @@
+{
+  "utc": "2026-11-15T13:42:58.097695+00:00",
+  "scope": "same142 heldout windows,2cameras; all prelocked500/5000points retained; teacher references differ from student references",
+  "summary": [
+    {
+      "teacher_repeat_current_cosine": 0.9477492167916096,
+      "student_repeat_current_cosine_to_true_future": 0.27449633086651143,
+      "student_future_cosine_to_true_future": 0.15977596465340801,
+      "student_future_current_cosine": 0.31699529856863157,
+      "step": 500,
+      "camera": "external",
+      "student_future_over_student_repeat": -0.11472036621310341
+    },
+    {
+      "teacher_repeat_current_cosine": 0.8149627778731602,
+      "student_repeat_current_cosine_to_true_future": 0.2824694501682067,
+      "student_future_cosine_to_true_future": 0.13903222023181513,
+      "student_future_current_cosine": 0.3015896594020682,
+      "step": 500,
+      "camera": "wrist",
+      "student_future_over_student_repeat": -0.14343722993639155
+    },
+    {
+      "teacher_repeat_current_cosine": 0.9477492167916096,
+      "student_repeat_current_cosine_to_true_future": 0.6032432724892254,
+      "student_future_cosine_to_true_future": 0.57101832372202,
+      "student_future_current_cosine": 0.9009105017487432,
+      "step": 5000,
+      "camera": "external",
+      "student_future_over_student_repeat": -0.032224948767205386
+    },
+    {
+      "teacher_repeat_current_cosine": 0.8149627778731602,
+      "student_repeat_current_cosine_to_true_future": 0.5733695145643932,
+      "student_future_cosine_to_true_future": 0.5500323636011338,
+      "student_future_current_cosine": 0.9006307632990287,
+      "step": 5000,
+      "camera": "wrist",
+      "student_future_over_student_repeat": -0.02333715096325939
+    }
+  ],
+  "new_updates": 0,
+  "new_rollouts": 0,
+  "interpretation": "future readout vs current-student repetition is an offline fitting comparison; oracle current teacher reference requires onlineencoder and is not an available-free student input; none establishes control gain",
+  "decision": "Keep preplanned20k training; no teacher/architecture/LR/weight change based on these metrics."
+}

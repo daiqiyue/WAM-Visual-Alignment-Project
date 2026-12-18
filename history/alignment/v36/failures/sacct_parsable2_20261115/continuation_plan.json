@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-11-15T05:56:15.852365+00:00",
+  "sources": {
+    "alignment/v36/inference.py": "d3dae6b0cb312a1ff63c2b1fdc2026ba8bcd587556e970850bac228b9132525a",
+    "alignment/v36/review_pilot.py": "2d5f2f0b0f93a8affa4d7ce1105d87e1046ca7ccbf1a3705bb122e2043daec9d",
+    "alignment/v36/prepare_evaluation.py": "6b3dd64bfd41afd4bd5bf5b400fda3b836a1979a8278ee969e75ce93f8189523",
+    "alignment/v36/evaluate.py": "1292d0e4bd3d66a7ae74e2b61094b1deb5e094199cbd1a5ab4381f5a78f29f3d",
+    "alignment/v36/evaluate.sbatch": "ce074895b666b74b4dcdb7bafa54b315317700e78b9a9f1c00c4a8b3e42d9ab2",
+    "alignment/v36/submit_evaluation.py": "9380417d1e07382aa23d28b2607524c13e4ef27ed2e529bc1e73dc1e5b787a7b",
+    "alignment/v36/analyze_evaluation.py": "7bf4096b65b32ec3441a79b2f51184e55522c5af5e1b0766593635e19765648f",
+    "alignment/v36/finish_pilot.py": "447f9a5675017447082a750d236820e13f6a9fd22e4802505cd9d126119c313c",
+    "alignment/v36/finish_pilot.sbatch": "fc067eeac456a1c24b7d1905fc19932edaad654a7b6014bf9e4df091082f96e7",
+    "alignment/v36/test_evaluation_safety.py": "b4fcfec08dbb593f8e31d47b1a97d21e351fa08b52b77ca46cd84a56e6be7c77",
+    "alignment/v36/test_inference.py": "ffd675996785c85eb0588f7d3b8913eef7377d645f55637ddae7b0392c8f61eb",
+    "alignment/v36/closedloop_pilot_cases.json": "3741dd05165eebcbe9fb4ae76e47c32c181007ed536677e26b1d1040b72a7b02",
+    "alignment/v36/inference_probe_plan.json": "28ff69c3d467e9d82554a1918681e20d2a3a2da892180d794fef9f8ee14aa344",
+    "alignment/v36/inference_probe_result.json": "5dcb29b92a20b98e8f2ea088c28a69170924294d3ab4551dd923bb07ce785329"
+  },
+  "training_plan_sha256": "85eab8e01b5c46a67ae2b088d82ad2446afcdc00d15912377555ea26ec279dbb",
+  "CPU_tests": {
+    "actual_tests": 10,
+    "failures": 0
+  },
+  "inference_actual_job": 7073673,
+  "inference_actual_state": "COMPLETED 0:0",
+  "inference_GPU_seconds": 320,
+  "execution": "both fixed5000 pilots and actual inference proof complete -> joint CPU review -> checkpoint/code lock -> baseline shard0 -> remaining15 shards -> actual completed160-outcome analysis",
+  "numerical_validity_gate": "finite validation, no final action-loss regression beyond max(0.1,10*initial); no best-checkpoint selection",
+  "maximum_new_rollouts": 160,
+  "cases_prelocked_before_new_validation_results": true,
+  "OOD_images_or_operators_in_training": false,
+  "no_automatic_training_extension": true,
+  "shared_storage_cap_bytes": 400000000000,
+  "identity_sha256": "e6293e3611225d3778f556be61774188dfa98bdb138f131ce40df6589a060b25"
+}

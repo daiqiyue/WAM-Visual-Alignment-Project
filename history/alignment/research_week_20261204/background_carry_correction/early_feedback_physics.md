@@ -1,0 +1,7 @@
+# Physical readback of the early transport intervention
+
+Replay the already verified original-router, proprioceptive and visual action arrays for every development start where either correction actually changed an executed action. Include the original background failures that never received a correction as a coverage check. Use the same official initialization and exact terminal evidence. Disable camera rendering and produce no new policy decisions or scores. The case selection and all arrays are fixed before observing physical metrics.
+
+Use each executed correction's registered donor, object, receiver and nominal opening index. Inspect the same index in all three arms. Record whether it was reached, whether an opening actually occurred there, whether the object was held by both fingers over the three preceding samples including the pre-open state, whether the goal became true after opening, and the three-dimensional error from both the donor's clean release and the corresponding clean role median. Register the reference by original instruction text. A goal reached before the reference opening is kept in the coverage counts.
+
+Compare horizontal error and absolute height error only at openings observed and stably held in all three arms. Show missing observations separately from small or large errors. Original background failures without a correction remain in the coverage summary but contribute no invented openings. These values are diagnostic simulator state. They do not become training examples, model inputs or new benchmark outcomes.

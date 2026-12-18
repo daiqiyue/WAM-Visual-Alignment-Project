@@ -1,0 +1,198 @@
+{
+  "cases": 40,
+  "windows": 160,
+  "task_clusters": 10,
+  "original_readback_exact": true,
+  "metric": [
+    "first four translation RMS",
+    "first four rotation RMS"
+  ],
+  "arms": [
+    "original",
+    "median",
+    "structural"
+  ],
+  "scores": {
+    "original": [
+      0.07578857882793881,
+      0.016547457560298674
+    ],
+    "median": [
+      0.07427938232244981,
+      0.01643913406050651
+    ],
+    "structural": [
+      0.07730821739735537,
+      0.016779150110038256
+    ]
+  },
+  "relative_percent": {
+    "median": [
+      -1.9913244565718746,
+      -0.6546232217090386
+    ],
+    "structural": [
+      2.005102342486942,
+      1.400170079876606
+    ]
+  },
+  "task_bootstrap_95_percent": {
+    "median": [
+      [
+        -5.668084257393334,
+        1.61244846173924
+      ],
+      [
+        -5.500650282701714,
+        3.545495751599471
+      ]
+    ],
+    "structural": [
+      [
+        -1.4455980513147824,
+        6.354654073936762
+      ],
+      [
+        -1.2694008603895715,
+        5.4814999525862085
+      ]
+    ]
+  },
+  "first_four_gripper_differences": {
+    "original": 0,
+    "median": 0,
+    "structural": 0
+  },
+  "image_modifications": {
+    "original": 0,
+    "median": 160,
+    "structural": 159
+  },
+  "per_family": {
+    "gaussian": {
+      "cases": 14,
+      "original": {
+        "image_rmse_median": 18.33944320678711,
+        "action_rmse_case_equal": [
+          0.0985438126712244,
+          0.021330343178915013
+        ]
+      },
+      "median": {
+        "image_rmse_median": 18.34891700744629,
+        "action_rmse_case_equal": [
+          0.09641689113177625,
+          0.02127934571196614
+        ]
+      },
+      "structural": {
+        "image_rmse_median": 18.34891700744629,
+        "action_rmse_case_equal": [
+          0.0966017599747383,
+          0.020839993333012837
+        ]
+      }
+    },
+    "glass": {
+      "cases": 4,
+      "original": {
+        "image_rmse_median": 18.159683227539062,
+        "action_rmse_case_equal": [
+          0.10031201669482666,
+          0.018946559724602324
+        ]
+      },
+      "median": {
+        "image_rmse_median": 19.3732852935791,
+        "action_rmse_case_equal": [
+          0.09770753118957899,
+          0.01897890767346061
+        ]
+      },
+      "structural": {
+        "image_rmse_median": 18.18317413330078,
+        "action_rmse_case_equal": [
+          0.09714718690470481,
+          0.01917490593229603
+        ]
+      }
+    },
+    "motion": {
+      "cases": 6,
+      "original": {
+        "image_rmse_median": 23.754417419433594,
+        "action_rmse_case_equal": [
+          0.04917744910496468,
+          0.013145448581642162
+        ]
+      },
+      "median": {
+        "image_rmse_median": 20.701074600219727,
+        "action_rmse_case_equal": [
+          0.047895625322090414,
+          0.012776430989991525
+        ]
+      },
+      "structural": {
+        "image_rmse_median": 23.69023609161377,
+        "action_rmse_case_equal": [
+          0.048246811084759554,
+          0.01328203850171345
+        ]
+      }
+    },
+    "fog": {
+      "cases": 14,
+      "original": {
+        "image_rmse_median": 63.12470245361328,
+        "action_rmse_case_equal": [
+          0.06306486094373073,
+          0.013905108300398605
+        ]
+      },
+      "median": {
+        "image_rmse_median": 57.93851661682129,
+        "action_rmse_case_equal": [
+          0.061903241787302436,
+          0.01365039499104142
+        ]
+      },
+      "structural": {
+        "image_rmse_median": 60.4107723236084,
+        "action_rmse_case_equal": [
+          0.07078027514267621,
+          0.014922411463554946
+        ]
+      }
+    },
+    "zoom": {
+      "cases": 2,
+      "original": {
+        "image_rmse_median": 19.671029090881348,
+        "action_rmse_case_equal": [
+          0.03635448054954293,
+          0.006971525656646993
+        ]
+      },
+      "median": {
+        "image_rmse_median": 20.55003070831299,
+        "action_rmse_case_equal": [
+          0.03824477767001626,
+          0.007987387972181454
+        ]
+      },
+      "structural": {
+        "image_rmse_median": 19.78085422515869,
+        "action_rmse_case_equal": [
+          0.03545529506151768,
+          0.007050241255058303
+        ]
+      }
+    }
+  },
+  "scope": "same-state policy decisions only, no new rollout scores",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v395_causal_sensor_history/action_GPU_7242169/completed.json": "ac56574ed3bedf4ba622b74d3d6f5685007aeef754f27ab0e173af363498d228",
+    "/path/to/Conv_AI/alignment/v396_structural_sensor_history/verified.json": "46c9c5dcfca3e2468664c5489e6928a8a0a3ea9177e9f18be3b539dd4db0e101"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "status": "completed",
+  "CPU_job": "7288544",
+  "plan": "182900092b950da0cea3bc279b00292514ace6ea337a0ed1fc7ee4449321d83c",
+  "coverage": {
+    "reference_control": {
+      "retained_updates": 1000,
+      "distinct_episodes": 308,
+      "distinct_windows": 1000,
+      "trajectory_thirds": {
+        "2": 334,
+        "0": 337,
+        "1": 329
+      },
+      "validation_episodes_used": 0
+    },
+    "reference_and_KV": {
+      "retained_updates": 1000,
+      "distinct_episodes": 308,
+      "distinct_windows": 1000,
+      "trajectory_thirds": {
+        "2": 334,
+        "0": 337,
+        "1": 329
+      },
+      "validation_episodes_used": 0
+    }
+  },
+  "validation": [
+    {
+      "arm": "reference_control",
+      "step": 10000,
+      "action_fm": 0.003039511253185813,
+      "normalized_continuous_action_MAE": 0.012050627030928492,
+      "KV_alignment_KL": 2.393391466140747,
+      "action_windows": 142,
+      "action_episodes": 71,
+      "auxiliary_windows": 20,
+      "auxiliary_episodes": 10,
+      "video_validation_loss": "unavailable",
+      "reference_validation_loss": "unavailable",
+      "source": "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_10000.json",
+      "sha256": "79f631d66a4a85656e2059d9c532b102ddc0162b02e156bbd98d154d0a13ce25"
+    },
+    {
+      "arm": "reference_control",
+      "step": 10016,
+      "action_fm": 0.0030522534070769325,
+      "normalized_continuous_action_MAE": 0.012036646329611976,
+      "KV_alignment_KL": 2.3932934045791625,
+      "action_windows": 142,
+      "action_episodes": 71,
+      "auxiliary_windows": 20,
+      "auxiliary_episodes": 10,
+      "video_validation_loss": "unavailable",
+      "reference_validation_loss": "unavailable",
+      "source": "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_10016.json",
+      "sha256": "eb4d3fa8f26bd96dfc99942d8eeb618ff99112c3dd7a564fecef5184f0720fb2"
+    },
+    {
+      "arm": "reference_control",
+      "step": 11000,
+      "action_fm": 0.003065521556442984,
+      "normalized_continuous_action_MAE": 0.012038830070934824,
+      "KV_alignment_KL": 2.393580508232117,
+      "action_windows": 142,
+      "action_episodes": 71,
+      "auxiliary_windows": 20,
+      "auxiliary_episodes": 10,
+      "video_validation_loss": "unavailable",
+      "reference_validation_loss": "unavailable",
+      "source": "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_11000.json",
+      "sha256": "10f4a5982e5165d37bc388fed656bfb25fc2ec84ee58273f62a3a0f72a090566"
+    },
+    {
+      "arm": "reference_and_KV",
+      "step": 10000,
+      "action_fm": 0.003039511253185813,
+      "normalized_continuous_action_MAE": 0.012050627030928492,
+      "KV_alignment_KL": 2.393391466140747,
+      "action_windows": 142,
+      "action_episodes": 71,
+      "auxiliary_windows": 20,
+      "auxiliary_episodes": 10,
+      "video_validation_loss": "unavailable",
+      "reference_validation_loss": "unavailable",
+      "source": "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_10000.json",
+      "sha256": "79f631d66a4a85656e2059d9c532b102ddc0162b02e156bbd98d154d0a13ce25"
+    },
+    {
+      "arm": "reference_and_KV",
+      "step": 10016,
+      "action_fm": 0.0030483407185463774,
+      "normalized_continuous_action_MAE": 0.012036863158853503,
+      "KV_alignment_KL": 2.3931758880615233,
+      "action_windows": 142,
+      "action_episodes": 71,
+      "auxiliary_windows": 20,
+      "auxiliary_episodes": 10,
+      "video_validation_loss": "unavailable",
+      "reference_validation_loss": "unavailable",
+      "source": "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_10016.json",
+      "sha256": "5c4576f1fdb55f91c7afb9d84ee9b95c307379cf94e3fe38df79eeb46d313d72"
+    },
+    {
+      "arm": "reference_and_KV",
+      "step": 11000,
+      "action_fm": 0.003089271192615163,
+      "normalized_continuous_action_MAE": 0.01207202812779734,
+      "KV_alignment_KL": 2.384265387058258,
+      "action_windows": 142,
+      "action_episodes": 71,
+      "auxiliary_windows": 20,
+      "auxiliary_episodes": 10,
+      "video_validation_loss": "unavailable",
+      "reference_validation_loss": "unavailable",
+      "source": "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_11000.json",
+      "sha256": "a11ce5d806cd4b693d2611c412360adf53d79fe4aa7bbcea9378469087bd453e"
+    }
+  ],
+  "paired1000_contrasts": {
+    "action_fm": {
+      "aligned_minus_control": 2.374963617217924e-05,
+      "episodes": 71,
+      "windows": 142,
+      "descriptive_episode_bootstrap_95": [
+        -1.9283815578399322e-05,
+        7.061910686209389e-05
+      ]
+    },
+    "mae": {
+      "aligned_minus_control": 3.319805686251685e-05,
+      "episodes": 71,
+      "windows": 142,
+      "descriptive_episode_bootstrap_95": [
+        -1.472564318890006e-05,
+        8.142146790548937e-05
+      ]
+    },
+    "auxiliary": {
+      "aligned_minus_control": -0.009315121173858642,
+      "episodes": 10,
+      "windows": 20,
+      "descriptive_episode_bootstrap_95": [
+        -0.01072414219379425,
+        -0.00792194038629532
+      ]
+    }
+  },
+  "sources": {
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/learning_prefix/CPU_7288544/inputs/reference_control_0_fixed_prefix.jsonl": "2a5712013825d15703357ea2c2c886f79dfef23e08ccd6f581ebadcea7979e68",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/learning_prefix/CPU_7288544/inputs/reference_control_1_fixed_prefix.jsonl": "e3120caa8d0947df24cee4aa4c72f1ac63ca07852dde30e79954ae8d241853af",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_10000.json": "79f631d66a4a85656e2059d9c532b102ddc0162b02e156bbd98d154d0a13ce25",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_10016.json": "eb4d3fa8f26bd96dfc99942d8eeb618ff99112c3dd7a564fecef5184f0720fb2",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_11000.json": "10f4a5982e5165d37bc388fed656bfb25fc2ec84ee58273f62a3a0f72a090566",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/learning_prefix/CPU_7288544/inputs/reference_and_KV_0_fixed_prefix.jsonl": "483d5ca6e7869d383b1c9ce7f59c72555fe9ff6403521a92f2cb9589827f2371",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/learning_prefix/CPU_7288544/inputs/reference_and_KV_1_fixed_prefix.jsonl": "d1d780eb065af138b1165fee6fdb76efc751704d8ca452115746ab8c8316a8fd",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_10000.json": "79f631d66a4a85656e2059d9c532b102ddc0162b02e156bbd98d154d0a13ce25",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_10016.json": "5c4576f1fdb55f91c7afb9d84ee9b95c307379cf94e3fe38df79eeb46d313d72",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_11000.json": "a11ce5d806cd4b693d2611c412360adf53d79fe4aa7bbcea9378469087bd453e"
+  },
+  "scope": "Early clean-data offline learning only. Not a convergence, sampled physical-action effect or OOD control claim.",
+  "new_optimizer_updates": 0,
+  "GPU_calls": 0,
+  "new_rollouts": 0,
+  "Shared_writes": 0
+}

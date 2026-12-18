@@ -1,0 +1,359 @@
+{
+  "status": "completed_CPU_matched16_checkpoint_diagnosis",
+  "utc": "2026-11-16T12:16:54.746642+00:00",
+  "CPU_job": "7111109",
+  "CPU_step": "0",
+  "execution_mode": "read-only srun step sharing thisprojects existingCPUallocation; no newbatchjobslot orGPU",
+  "plan_sha256": "4d67c59e7854368d895da4127a3af7bd9643a4116d693caaef1f55504ef38609",
+  "arms": {
+    "point_control": {
+      "allocated_GPU_seconds": 367,
+      "checkpoint_sha256": "10f28b89582fcb90645c937c9188b0d661fd6b1fd4d747a1353616e9ccfa8084",
+      "first_update_diagnostics": {
+        "mapping": {
+          "seed": 100000,
+          "sigma": 0.99609375,
+          "latent_shape": [
+            1,
+            16,
+            2,
+            28,
+            56
+          ],
+          "layers_zero_based": [
+            0,
+            4,
+            8,
+            12,
+            15,
+            17,
+            19,
+            23,
+            27
+          ],
+          "camera_order": [
+            "external",
+            "wrist"
+          ],
+          "rgb_indices": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "latent_rgb_groups": [
+            [
+              0
+            ],
+            [
+              2,
+              4,
+              6,
+              8
+            ]
+          ],
+          "grid_hw": [
+            14,
+            28
+          ],
+          "views_split_token_column": 14,
+          "condition_input_fields": [
+            "current_rgb",
+            "instruction"
+          ],
+          "GT_future_in_condition": false
+        },
+        "routing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "action_H17_gradient_norm": 8.174937829608098e-05,
+        "alignment_H17_gradient_norm": 1.0789553925860673e-06,
+        "teacher_and_weights_loss_only": true,
+        "weighted_alignment_video_LoRA_gradient_norm": 0.00011294017167529091,
+        "teacher_future_loss_only": true,
+        "teacher_RNG_unchanged": true,
+        "feature_disk_writes": 0
+      },
+      "validation16": {
+        "windows": 20,
+        "episodes": 10,
+        "mean_action_loss": 0.0018796439966536128,
+        "mean_alignment_loss": 0.9846850126981735,
+        "mean_geometric_attention_KL": 3.093078052997589,
+        "mean_uniform_attention_KL": 1.4045298367738723
+      }
+    },
+    "uniform_attention": {
+      "allocated_GPU_seconds": 444,
+      "checkpoint_sha256": "f6260b2da291294928558b6feffcd2b42917d74a4f5b9f060945a0d4a7ba82b5",
+      "first_update_diagnostics": {
+        "routing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "mapping": {
+          "seed": 100000,
+          "sigma": 0.99609375,
+          "latent_shape": [
+            1,
+            16,
+            2,
+            28,
+            56
+          ],
+          "layers_zero_based": [
+            0,
+            4,
+            8,
+            12,
+            15,
+            17,
+            19,
+            23,
+            27
+          ],
+          "camera_order": [
+            "external",
+            "wrist"
+          ],
+          "rgb_indices": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "latent_rgb_groups": [
+            [
+              0
+            ],
+            [
+              2,
+              4,
+              6,
+              8
+            ]
+          ],
+          "grid_hw": [
+            14,
+            28
+          ],
+          "views_split_token_column": 14,
+          "condition_input_fields": [
+            "current_rgb",
+            "instruction"
+          ],
+          "GT_future_in_condition": false
+        },
+        "action_H17_gradient_norm": 8.174937829608098e-05,
+        "alignment_H17_gradient_norm": 1.0789553925860673e-06,
+        "weighted_alignment_video_LoRA_gradient_norm": 0.00011294017167529091,
+        "weighted_attention_H17_gradient_norm": 2.9600103061966365e-06,
+        "weighted_attention_video_LoRA_gradient_norm": 3.6321740481071174e-05,
+        "weighted_attention_action_gradient_norm": 0.00042000951361842453,
+        "point_alignment_action_gradient_norm": 0.0,
+        "teacher_RNG_unchanged": true,
+        "teacher_future_loss_only": true,
+        "hooks_removed_before_backward": true,
+        "zero_extra_policy_parameters": true
+      },
+      "validation16": {
+        "windows": 20,
+        "episodes": 10,
+        "mean_action_loss": 0.0018721641492447816,
+        "mean_alignment_loss": 0.9846865475177765,
+        "mean_geometric_attention_KL": 3.0927923202514647,
+        "mean_uniform_attention_KL": 1.4037980169057847
+      }
+    },
+    "kinematic_attention": {
+      "allocated_GPU_seconds": 395,
+      "checkpoint_sha256": "72c8a264402df7060eeb9e79322608b8f0ee4ce62d9bebf3dc72fa577509efed",
+      "first_update_diagnostics": {
+        "routing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "mapping": {
+          "seed": 100000,
+          "sigma": 0.99609375,
+          "latent_shape": [
+            1,
+            16,
+            2,
+            28,
+            56
+          ],
+          "layers_zero_based": [
+            0,
+            4,
+            8,
+            12,
+            15,
+            17,
+            19,
+            23,
+            27
+          ],
+          "camera_order": [
+            "external",
+            "wrist"
+          ],
+          "rgb_indices": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "latent_rgb_groups": [
+            [
+              0
+            ],
+            [
+              2,
+              4,
+              6,
+              8
+            ]
+          ],
+          "grid_hw": [
+            14,
+            28
+          ],
+          "views_split_token_column": 14,
+          "condition_input_fields": [
+            "current_rgb",
+            "instruction"
+          ],
+          "GT_future_in_condition": false
+        },
+        "action_H17_gradient_norm": 8.174937829608098e-05,
+        "alignment_H17_gradient_norm": 1.0789553925860673e-06,
+        "weighted_alignment_video_LoRA_gradient_norm": 0.00011294017167529091,
+        "weighted_attention_H17_gradient_norm": 5.785378107248107e-06,
+        "weighted_attention_video_LoRA_gradient_norm": 6.754440983058885e-05,
+        "weighted_attention_action_gradient_norm": 0.0007664779550395906,
+        "point_alignment_action_gradient_norm": 0.0,
+        "teacher_RNG_unchanged": true,
+        "teacher_future_loss_only": true,
+        "hooks_removed_before_backward": true,
+        "zero_extra_policy_parameters": true
+      },
+      "validation16": {
+        "windows": 20,
+        "episodes": 10,
+        "mean_action_loss": 0.0018840677148546092,
+        "mean_alignment_loss": 0.984685742855072,
+        "mean_geometric_attention_KL": 3.0965576350688933,
+        "mean_uniform_attention_KL": 1.4058515906333924
+      }
+    }
+  },
+  "parameter_comparisons": {
+    "uniform_attention_versus_point_control": {
+      "action_and_readers": {
+        "changed_elements": 4695458,
+        "total_elements": 4719616,
+        "changed_tensors": 112,
+        "total_tensors": 112,
+        "max_abs": 7.900962737039663e-05,
+        "L2": 0.005179617978845108
+      },
+      "video_LoRA": {
+        "changed_elements": 3319925,
+        "total_elements": 3440640,
+        "changed_tensors": 224,
+        "total_tensors": 224,
+        "max_abs": 5.7839855799102224e-05,
+        "L2": 0.00552169265332417
+      },
+      "loss_only_projector": {
+        "changed_elements": 1569738,
+        "total_elements": 1577728,
+        "changed_tensors": 4,
+        "total_tensors": 4,
+        "max_abs": 1.0620802640914917e-05,
+        "L2": 0.000282936754657594
+      }
+    },
+    "kinematic_attention_versus_point_control": {
+      "action_and_readers": {
+        "changed_elements": 4702895,
+        "total_elements": 4719616,
+        "changed_tensors": 112,
+        "total_tensors": 112,
+        "max_abs": 0.00011422949137340765,
+        "L2": 0.007124658818925612
+      },
+      "video_LoRA": {
+        "changed_elements": 3320426,
+        "total_elements": 3440640,
+        "changed_tensors": 224,
+        "total_tensors": 224,
+        "max_abs": 7.782175089232624e-05,
+        "L2": 0.006771843242901704
+      },
+      "loss_only_projector": {
+        "changed_elements": 1569730,
+        "total_elements": 1577728,
+        "changed_tensors": 4,
+        "total_tensors": 4,
+        "max_abs": 1.3887882232666016e-05,
+        "L2": 0.0002866192036509078
+      }
+    }
+  },
+  "completed_scheduler_states": {
+    "7111170": [
+      "COMPLETED",
+      "0:0"
+    ],
+    "7111270": [
+      "COMPLETED",
+      "0:0"
+    ],
+    "7111288": [
+      "COMPLETED",
+      "0:0"
+    ],
+    "7111384": [
+      "COMPLETED",
+      "0:0"
+    ],
+    "7111431": [
+      "COMPLETED",
+      "0:0"
+    ],
+    "7111441": [
+      "COMPLETED",
+      "0:0"
+    ]
+  },
+  "total_allocated_qualification_GPU_seconds": 1206,
+  "same16_clean_samples": true,
+  "additional_GPU_compute": 0,
+  "new_rollouts": 0,
+  "main_training_admitted": false,
+  "interpretation": "Nonzero policy updates establish the auxiliary signal is not confined to a discarded projector; they do not prove attention-target fitting or control gain. All checkpoints and adverse16validation numbers retained."
+}

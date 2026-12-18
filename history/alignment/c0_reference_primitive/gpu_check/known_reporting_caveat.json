@@ -1,0 +1,23 @@
+{
+  "observed_utc": "2026-11-24T15:19:12.998200+00:00",
+  "current_GPU_job": "7286476",
+  "core_reference_guard": "velocity.shape == (original_repeats4, *item.actions.shape)",
+  "data_loader_source": "alignment/v3/data.py ExpandedWindows.at pads actions to(8,8) and masks column7 zero; v6.Windows inherits this validation loader.",
+  "raw_summary_literal_velocity_shape": [
+    4,
+    8,
+    7
+  ],
+  "raw_summary_literal_is_erroneous_metadata": true,
+  "required_independent_shape_contract": [
+    4,
+    8,
+    8
+  ],
+  "physical_environment_action_dimensions": 7,
+  "effect": "The actual dynamic reference equality/FM guards use8D training output. Only hardcoded summary metadata is wrong. Existing velocity MSE/MAE are all-output-dimension diagnostics including padding, not valid-coordinate physical action metrics.",
+  "do_not_use_unmasked_diagnostic_to_choose_training": true,
+  "raw_records_must_be_preserved": true,
+  "live_worker_source_changed": false,
+  "after_completion_fix_reporting_without_repeating_valid_reference_checks": true
+}

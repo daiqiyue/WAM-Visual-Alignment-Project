@@ -1,0 +1,126 @@
+{
+  "status": "4096qualification_and_readout_diagnostic_completed_no_main_admission",
+  "updated_utc": "2026-11-15T20:11:31.407968+00:00",
+  "entry": "README.md",
+  "training_plan": "plan.json",
+  "execution_plan": "execution_plan_v2.json",
+  "jobs": {
+    "preflight": 7087422,
+    "calibration": 7087423,
+    "reference_pairs_CPU": 7088157,
+    "restore_contract_CPU": 7088497,
+    "zero_smoke16": 7088498,
+    "delta_smoke16": 7088499,
+    "delta_smallfit512": 7088500,
+    "qualification_CPU": 7088501,
+    "shared_change_CPU": 7088502,
+    "deployment_GPU": 7088503,
+    "full5000": 7088548,
+    "verify5000": 7088549,
+    "full10000": 7088550,
+    "verify10000": 7088551,
+    "full15000": 7088552,
+    "verify15000": 7088553,
+    "full20000": 7088554,
+    "verify20000": 7088555,
+    "controller": 7088556
+  },
+  "training_data": "clean LIBERO10 only",
+  "training_episodes": 308,
+  "validation_episodes": 71,
+  "batch_size": 1,
+  "accumulation": 1,
+  "base_patch_weight": 0.1,
+  "delta_weight": 0.00047682681059137404,
+  "weight_selection": "single median gradient calibration on20 fixed validclean trainwindows; no OOD inputs",
+  "optimizer": "AdamW1e-5 same matched warm controls",
+  "main_updates": [
+    5000,
+    10000,
+    15000,
+    20000
+  ],
+  "main_completed": false,
+  "max_new_dev_rollouts": 140,
+  "reused_control_rollouts": 280,
+  "new_rollouts": 0,
+  "source_case_selection": "prelocked exposed140development cases",
+  "required_gates": [
+    "zero16 exact oldTheia prefix",
+    "positive16 actual sharedvideo gradient/change",
+    "512 fixed4trainwindow fit beats measured nochange",
+    "fullparameter/optimizer/RNG/nextupdate restore",
+    "nativePolicy/IPC agreement nofutureteacher"
+  ],
+  "failed_original_jobs": [
+    7087424,
+    7087425
+  ],
+  "repair": "restore_contract_v2.py; originalfiles/attempt0 preserved",
+  "shared_storage_cap_bytes": 400000000000,
+  "milestone": "milestone16.json",
+  "zero16_independent_CPU_audit": 7089001,
+  "original_failures_preserved": true,
+  "original512_fit_GPU": {
+    "job": 7088500,
+    "state": "COMPLETED",
+    "updates": 512
+  },
+  "original512_qualification_CPU": {
+    "job": 7088501,
+    "state": "FAILED",
+    "reason": "didnotbeatmeasurednochange"
+  },
+  "main_updates_state": "notrun, originalpendingchaincancelledafterfailedgate",
+  "duration_extension": {
+    "start": 512,
+    "target": 2048,
+    "additional_updates": 1536,
+    "GPU_job": 7089465,
+    "CPU_admission": 7089464,
+    "CPU_review": 7089527,
+    "actual_state": "RUNNING",
+    "only_change": "qualificationduration",
+    "original_null_gate_unchanged": true
+  },
+  "latest_measured_smallfit_probe": {
+    "step": 1024,
+    "train_probe": {
+      "windows": 4,
+      "episodes": 4,
+      "delta_MSE": 3.3602983355522156,
+      "external_delta_MSE": 4.952513635158539,
+      "wrist_delta_MSE": 1.7680829465389252,
+      "external_measured_null": 1.0,
+      "wrist_measured_null": 1.0,
+      "action_FM": 0.0006678981080767699
+    },
+    "validation": {
+      "windows": 20,
+      "episodes": 10,
+      "delta_MSE": 3.975307857990265,
+      "external_delta_MSE": 5.727420496940613,
+      "wrist_delta_MSE": 2.223195266723633,
+      "external_measured_null": 1.0,
+      "wrist_measured_null": 1.0,
+      "action_FM": 0.002119939247495495
+    }
+  },
+  "smallfit_main_training": false,
+  "objective_achieved": false,
+  "latest_review": "fit4096_review.json",
+  "duration_extension4096": {
+    "GPU_job": 7090471,
+    "CPU_review": 7090472,
+    "actual_state": "COMPLETED",
+    "all340_restore_verified": true,
+    "target": 4096
+  },
+  "decision": "decision_after4096.json",
+  "next_diagnostic_GPU": 7091397,
+  "automatic_further_qualification_extension": false,
+  "next_diagnostic_status": "COMPLETED",
+  "next_diagnostic_GPU_seconds": 385,
+  "noise_review": "noise_decomposition_findings.md",
+  "next_action": "Finish existing matched training/evaluation; do not extend this delta candidate"
+}

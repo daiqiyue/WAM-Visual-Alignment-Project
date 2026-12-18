@@ -1,0 +1,89 @@
+{
+  "utc": "2026-11-24T16:53:54.397027+00:00",
+  "status": "both_actual_main_training_running",
+  "new_scored_rollouts": 0,
+  "arms": {
+    "reference_control": {
+      "job": "7287300",
+      "main_actual_updates_after_qualification": 96,
+      "retained_total_including_qualification": 112,
+      "latest_global_step": 10112,
+      "last": {
+        "step": 10112,
+        "key": "episode11:frame174",
+        "action": 0.002678090473636985,
+        "video": 0.13437622785568237,
+        "auxiliary": null,
+        "gradient_norm": 0.028316184878349304,
+        "weight": 0.0,
+        "gradient": null,
+        "reference_loss": 2.029145798587706e-05,
+        "reference_weight": 1.0,
+        "update_seconds": 1.2727315609809011
+      },
+      "validation": {
+        "10000": {
+          "source": "alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_10000.json",
+          "sha256": "79f631d66a4a85656e2059d9c532b102ddc0162b02e156bbd98d154d0a13ce25",
+          "windows": 142,
+          "episodes": 71,
+          "FM": 0.003039511253185813,
+          "MAE": 0.012050627030928492,
+          "KV": 2.393391466140747,
+          "old_common_full142_exact": true
+        },
+        "10016": {
+          "source": "alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_10016.json",
+          "sha256": "eb4d3fa8f26bd96dfc99942d8eeb618ff99112c3dd7a564fecef5184f0720fb2",
+          "windows": 142,
+          "episodes": 71,
+          "FM": 0.0030522534070769325,
+          "MAE": 0.012036646329611976,
+          "KV": 2.3932934045791625
+        }
+      },
+      "mean_actual_update_seconds": 1.40336248393578
+    },
+    "reference_and_KV": {
+      "job": "7287301",
+      "main_actual_updates_after_qualification": 54,
+      "retained_total_including_qualification": 70,
+      "latest_global_step": 10070,
+      "last": {
+        "step": 10070,
+        "key": "episode261:frame195",
+        "action": 0.0007221273262985051,
+        "video": null,
+        "auxiliary": 2.3324170112609863,
+        "gradient_norm": 0.005585897248238325,
+        "weight": 0.01,
+        "gradient": null,
+        "reference_loss": 8.387225534534082e-06,
+        "reference_weight": 1.0,
+        "update_seconds": 1.0617318539880216
+      },
+      "validation": {
+        "10000": {
+          "source": "alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_10000.json",
+          "sha256": "79f631d66a4a85656e2059d9c532b102ddc0162b02e156bbd98d154d0a13ce25",
+          "windows": 142,
+          "episodes": 71,
+          "FM": 0.003039511253185813,
+          "MAE": 0.012050627030928492,
+          "KV": 2.393391466140747,
+          "old_common_full142_exact": true
+        },
+        "10016": {
+          "source": "alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_10016.json",
+          "sha256": "5c4576f1fdb55f91c7afb9d84ee9b95c307379cf94e3fe38df79eeb46d313d72",
+          "windows": 142,
+          "episodes": 71,
+          "FM": 0.0030483407185463774,
+          "MAE": 0.012036863158853503,
+          "KV": 2.3931758880615233
+        }
+      },
+      "mean_actual_update_seconds": 1.407872591081455
+    }
+  }
+}

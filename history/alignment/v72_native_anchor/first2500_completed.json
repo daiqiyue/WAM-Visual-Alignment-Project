@@ -1,0 +1,98 @@
+{
+  "status": "completed_all_three_first2500_GPU_CPU",
+  "utc": "2026-11-18T11:45:51.426166+00:00",
+  "rows": [
+    {
+      "arm": "none",
+      "step": 2500,
+      "action_FM": 0.004306584483497894,
+      "own_aux": 0.0,
+      "allocated_GPU_seconds": 4105,
+      "unique_train_episodes": 308,
+      "unique_train_windows": 2477,
+      "checkpoint_sha256": "eff63d25323814cbe9dd387249c47af193409e7bc5f768efbcf2dc49accc6bd5",
+      "own_aux_change_percent": null
+    },
+    {
+      "arm": "current",
+      "step": 2500,
+      "action_FM": 0.004313373179043787,
+      "own_aux": 0.5913520535113106,
+      "allocated_GPU_seconds": 4589,
+      "unique_train_episodes": 308,
+      "unique_train_windows": 2477,
+      "checkpoint_sha256": "f6d2d3a4879addc003276d93812e41b4a3b5815ee63d53411a230e95777d9faf",
+      "own_aux_change_percent": -0.02153493427791142
+    },
+    {
+      "arm": "future",
+      "step": 2500,
+      "action_FM": 0.004319207895707837,
+      "own_aux": 0.4951578009296471,
+      "allocated_GPU_seconds": 5075,
+      "unique_train_episodes": 308,
+      "unique_train_windows": 2477,
+      "checkpoint_sha256": "bba6cdf0f326453f7423ef9f88a7c871489a0ee9e1df96dc62453d9854ebf1be",
+      "own_aux_change_percent": -0.024937778589362303
+    }
+  ],
+  "stage_gate_passed": true,
+  "next_target": 5000,
+  "next_job_ids": {
+    "none": 7157287,
+    "current": 7157236,
+    "future": 7157180
+  },
+  "observed_jobs": {
+    "7157446": {
+      "state": "RUNNING",
+      "elapsed": "10:14",
+      "time_limit": "30:00",
+      "location_or_reason": "compute-node"
+    },
+    "7157287": {
+      "state": "RUNNING",
+      "elapsed": "3:39",
+      "time_limit": "2:00:00",
+      "location_or_reason": "compute-node"
+    },
+    "7157236": {
+      "state": "RUNNING",
+      "elapsed": "5:03",
+      "time_limit": "2:00:00",
+      "location_or_reason": "compute-node"
+    },
+    "7157180": {
+      "state": "RUNNING",
+      "elapsed": "7:29",
+      "time_limit": "3:00:00",
+      "location_or_reason": "compute-node"
+    },
+    "7157073": {
+      "state": "RUNNING",
+      "elapsed": "56:38",
+      "time_limit": "18:00:00",
+      "location_or_reason": "compute-node"
+    },
+    "7156263": {
+      "state": "RUNNING",
+      "elapsed": "2:32:29",
+      "time_limit": "18:00:00",
+      "location_or_reason": "compute-node"
+    }
+  },
+  "main_total_budget_per_arm": 20000,
+  "main_first_segment_allocated_GPU_seconds": 13769,
+  "gradient_diagnostic": {
+    "GPU_job": 7156952,
+    "CPU_job": 7156993,
+    "status": "completed",
+    "GPU_seconds": 576,
+    "unique_windows": 4,
+    "checkpoint_cases": 3,
+    "new_training_updates": 0
+  },
+  "new_scored_rollouts": 0,
+  "control_successes": null,
+  "control_trials": null
+}

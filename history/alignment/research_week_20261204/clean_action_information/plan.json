@@ -1,0 +1,48 @@
+{
+  "question": "Incremental linear predictability of 8x6 normalized expert commands given task, quarter phase and proprioception on the existing held-out clean split.",
+  "sources": {
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/plan.json": "5d05aa88a1ddb55278ccc0dda900d450cdb815f3e8ad171eaf2aada465b2ab06",
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/GPU_7294037/plan_at_execution.json": "5d05aa88a1ddb55278ccc0dda900d450cdb815f3e8ad171eaf2aada465b2ab06",
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/GPU_7294037/completed.json": "74dfe3afc8738912c9152ccf7afac0f6598dce917fab453f93359b45e39cecba",
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/READOUT_AUDITED.json": "f765b69b73b48c64f33430f3807c4e633929074e99333c4ef291f3a0b756a83d",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/phase1/assets/mondo-robotics/dit4dit-model/dit4dit_libero/dataset_statistics.json": "553c1603b46983126318d467d2d6f1c93876cd531ba8ab3485005fb4b1fe75fe",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/probe.py": "0da112171d0967c96973e47eef39d9098885214c7fadf79740d9d9048995a21e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/CPU.sbatch": "5faae27b6833ba7bdc770faa6b66d0a36d0aabf3faa098ff219005e9f8bc7099",
+    "/path/to/shared/assets/cosmos_visual_alignment/absolute_kv_teacher_feasibility/GPU_7294037_means.npz": "1720053565de66f5886caa1745d65ce33af645e78f6670bf4d87dd107752d08c",
+    "/path/to/shared/assets/cosmos_visual_alignment/absolute_kv_teacher_feasibility/CPU_7293658_fitted_readout.npz": "757248e350e8e9873bef5ce0cfe614b99d275a60243b0b952e787bcc3f974619"
+  },
+  "statistics": "/path/to/Conv_AI/phase1/assets/mondo-robotics/dit4dit-model/dit4dit_libero/dataset_statistics.json",
+  "windows": "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/plan.json",
+  "features": "/path/to/shared/assets/cosmos_visual_alignment/absolute_kv_teacher_feasibility/GPU_7294037_means.npz",
+  "readout": "/path/to/shared/assets/cosmos_visual_alignment/absolute_kv_teacher_feasibility/CPU_7293658_fitted_readout.npz",
+  "shuffle_seed": 4991,
+  "ridge": 1.0,
+  "probes": [
+    "context",
+    "context_raw_teacher",
+    "context_alignment_target",
+    "context_shuffled_train_target",
+    "context_native",
+    "context_native_target"
+  ],
+  "contrasts": [
+    [
+      "context_alignment_target",
+      "context"
+    ],
+    [
+      "context_alignment_target",
+      "context_shuffled_train_target"
+    ],
+    [
+      "context_native_target",
+      "context_native"
+    ],
+    [
+      "context_raw_teacher",
+      "context_alignment_target"
+    ]
+  ],
+  "scope": "Post-hoc clean-only diagnostic; fixed linear readout probes; no policy update; no model selection, no Plus inputs. Additive kernels, fixed block scaling, no validation tuning. Task and episode progress supplied to all probes only for diagnostic conditioning."
+}

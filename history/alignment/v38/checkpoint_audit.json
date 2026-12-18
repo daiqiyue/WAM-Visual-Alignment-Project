@@ -1,0 +1,177 @@
+{
+  "status": "completed",
+  "utc": "2026-11-15T10:41:59.297023+00:00",
+  "CPU_only": true,
+  "updates": 0,
+  "new_rollouts": 0,
+  "checkpoint": "/path/to/Conv_AI/alignment/v6/outputs/full_data500_attempt0/agra_theia/seed0/step_00500_control_locked.pt",
+  "physical_checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v6/outputs/full_data500_attempt0/agra_theia/seed0/step_00500_control_locked.pt",
+  "sha256": "0be75bc471ca1ce70534cd4eb2fbc8bcb1eea0159400c89ea5d48b123e3ea000",
+  "size_bytes": 2068325125,
+  "step": 500,
+  "source_identity": {
+    "runtime.py": "b83ef184f2b1ae2a629d4d205bb9c19b6f828fd65900e6fbdcd412c41c724918",
+    "readout.py": "135b4bbcb6c7237108f46983100cfa017b4e862fb55360f40092fd9bc8463645",
+    "teachers.py": "2bde69f53e212a7aab17b690382fafbd42eaf7dfdd1a7a508e8e49028f6e05d0",
+    "data.py": "44b5e13900a0756f5809733b8fb1aaa0559fb447788bdb4ec782ee5f96b38c08",
+    "checkpoint.py": "6285c3a9bcc558e8e5cd0c1f6b72b0182dbd119e33eaa338240029e5f3df122e",
+    "storage.py": "4263cff3af6f574701477ea7e15c6fa21fde9ab4c1dca46d9ce0644bc9ba9c46",
+    "train.py": "d79b314a4d739935f0f79a47b52c6d49ffcb704c7f0e7cae71f72d892f6a299a"
+  },
+  "original_initialization": {
+    "mode": "agra_theia",
+    "seed": 0,
+    "video_C0": "b6c41cf09659536bc32d074f26524963c5b170da14f9be763be88ba3c42719d6",
+    "released_C0_prior": "libero_all",
+    "post_training": "LIBERO-10 only",
+    "action_initialization": "fresh native constructor; no released action weights retained",
+    "initial_action_and_bridge_sha256": "3f7710c785dcf2edbc70d0bd263a1cbd935d31d52ea53db1e93595c584ea2d9a",
+    "action_parameters": 167287560,
+    "action_trainable_parameters": 167287560,
+    "video_trainable": true,
+    "video_update": "rank8 Q/V LoRA",
+    "video_layers_zero_based": [
+      0,
+      4,
+      8,
+      12,
+      15,
+      19,
+      23,
+      27
+    ],
+    "extraction": "post-transformer-block forward hook",
+    "memory_shape": [
+      1,
+      784,
+      2048
+    ],
+    "time_groups": [
+      [
+        0
+      ],
+      [
+        2,
+        4,
+        6,
+        8
+      ]
+    ],
+    "cameras": [
+      "external",
+      "wrist"
+    ],
+    "grid": [
+      2,
+      14,
+      28
+    ],
+    "rgb_alignment_offsets": [
+      0,
+      2
+    ],
+    "decoder_sha256": null,
+    "original_action_normalization": true,
+    "bridge": "shared LN + 2048->256 + four spatial-token transformer blocks + 256->2048",
+    "action_architecture": "native DiT-B: eight alternating cross/self pairs; all weights trainable",
+    "reference_to_AGRA": "multi-depth routing follows paper; head size/order/shared narrow bridge and clip horizon are adaptations",
+    "dependency_sha256": {
+      "alignment/v3/runtime.py": "7146242bd9e8e6efde04935f3b5551cc47abc5225c4ba4608073d6693e8211ab",
+      "alignment/src/runtime.py": "baaa74996c6c2c02f14557903f80e13f67fd3e2da5ade40dc245582456ad464c",
+      "alignment/src/svam.py": "dbaa26a7af94771b1d5335df5612c17784ca45eb769723fb9e0759723e478a43",
+      "alignment/v3/svam_factory.py": "16036190541fd4216f0033ba708d17aad1bb1de64d58662477e35fef224994fb",
+      "alignment/src/teachers.py": "49e14432359e9a576e03551e772647925335dc597fde217d72da75f3059fc765",
+      "phase1/vendor/DiT4DiT/DiT4DiT/model/modules/action_model/ActionDiT.py": "052c2fa7cb35fdcad26eff2f0c28df3ee1d3627c65eb229f9c0d6f23c02800b8",
+      "phase1/vendor/DiT4DiT/DiT4DiT/model/modules/action_model/flow_matching_head/cross_attention_dit.py": "8ac2ab966e09aecaf888ca0e021ed1d8652e02cd84613dbcfba641e0da25570f"
+    },
+    "torch_version": "2.7.1+cu128"
+  },
+  "parameter_tensors": 529,
+  "full_head_parameters": 167287560,
+  "matched_common_initialization_keys": [
+    "video_C0",
+    "seed",
+    "initial_action_and_bridge_sha256",
+    "action_parameters",
+    "action_trainable_parameters",
+    "video_trainable",
+    "video_update",
+    "video_layers_zero_based",
+    "extraction",
+    "memory_shape",
+    "time_groups",
+    "cameras",
+    "grid",
+    "rgb_alignment_offsets",
+    "original_action_normalization",
+    "bridge",
+    "action_architecture",
+    "dependency_sha256",
+    "torch_version"
+  ],
+  "train_episodes": 308,
+  "validation_episodes": 71,
+  "validation_windows": 142,
+  "train_validation_overlap": [],
+  "teacher_assets": [
+    {
+      "repo": "theaiinstitute/theia-base-patch16-224-cdiv",
+      "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+      "file": "config.json",
+      "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia/config.json",
+      "bytes": 849,
+      "sha256": "108f6829f927154dea802eb7dd66293cc871fa202376f8ef628cd68bbbaffc5d",
+      "url": "https://huggingface.co/theaiinstitute/theia-base-patch16-224-cdiv/resolve/90eaf9cf0bf1c709d525862125e72ce12aed901c/config.json"
+    },
+    {
+      "repo": "theaiinstitute/theia-base-patch16-224-cdiv",
+      "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+      "file": "theia_model.py",
+      "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia/theia_model.py",
+      "bytes": 65472,
+      "sha256": "32f95ed833982018a72a0acdfef16d490c018fea62bdb87feb3c78b6ce60d5a4",
+      "url": "https://huggingface.co/theaiinstitute/theia-base-patch16-224-cdiv/resolve/90eaf9cf0bf1c709d525862125e72ce12aed901c/theia_model.py"
+    },
+    {
+      "repo": "theaiinstitute/theia-base-patch16-224-cdiv",
+      "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+      "file": "LICENSE",
+      "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia/LICENSE",
+      "bytes": 1596,
+      "sha256": "16b72918d61f08d14fdae53ba8786f9099d85e68bc604311eba8db1c455c2f27",
+      "url": "https://huggingface.co/theaiinstitute/theia-base-patch16-224-cdiv/resolve/90eaf9cf0bf1c709d525862125e72ce12aed901c/LICENSE"
+    },
+    {
+      "repo": "theaiinstitute/theia-base-patch16-224-cdiv",
+      "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+      "file": "model.safetensors",
+      "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia/model.safetensors",
+      "bytes": 558749296,
+      "sha256": "b3bc8396ca75d79b3ba00e0e4251b7589e044741410f116c91befe34372fa645",
+      "url": "https://huggingface.co/theaiinstitute/theia-base-patch16-224-cdiv/resolve/90eaf9cf0bf1c709d525862125e72ce12aed901c/model.safetensors"
+    },
+    {
+      "repo": "facebook/deit-base-patch16-224",
+      "revision": "fb2c78a54a5637dec350432794f7b93e31f910c9",
+      "file": "config.json",
+      "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia_backbone/config.json",
+      "bytes": 69594,
+      "sha256": "a43a0550e4faa7730be2b6911bf67634855855ae47d11de54ee7b41ff769539e",
+      "url": "https://huggingface.co/facebook/deit-base-patch16-224/resolve/fb2c78a54a5637dec350432794f7b93e31f910c9/config.json"
+    },
+    {
+      "repo": "facebook/deit-base-patch16-224",
+      "revision": "fb2c78a54a5637dec350432794f7b93e31f910c9",
+      "file": "preprocessor_config.json",
+      "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia_backbone/preprocessor_config.json",
+      "bytes": 160,
+      "sha256": "90d1ae427c27d2b9dcb01f6a62ba96aa67aac2de1697c59cd212055b5035c4a2",
+      "url": "https://huggingface.co/facebook/deit-base-patch16-224/resolve/fb2c78a54a5637dec350432794f7b93e31f910c9/preprocessor_config.json"
+    }
+  ],
+  "teacher_label_cache": "/path/to/shared/assets/cosmos_visual_alignment/alignment/v6/cache/theia",
+  "old500_mean_action_FM": 0.3369861446321011,
+  "old500_mean_alignment_cosine_loss": 0.7821497321128845,
+  "old500_closedloop": "0/4 clean and0/4 Plus exposed cases; control floor, not a teacher conclusion",
+  "comparison": "Independent same-C0 lineage versus v37 full-head baseline; retain old500 treatment states, never inherit baseline parameters"
+}

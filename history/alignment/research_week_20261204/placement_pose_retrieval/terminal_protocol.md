@@ -1,0 +1,7 @@
+# Terminal placement samples in original clean training episodes
+
+Check all 308 original clean training episodes across the ten tasks at the physical states saved with their observations. Align each opening to the source action stream and the registered wrist pose. Retain a movable task On/In subject only when at least two of the three pre-opening states have bilateral contact, the gripper has at least four recorded opening commands, and two or more consecutive saved states after opening satisfy the same goal before any subsequent gripper closure. After the first such pair, require the predicate to remain true in the remainder of the immediate observed open interval and at the recorded episode end. Use the last qualifying opening for each episode and goal.
+
+Store the pre-opening pose and its coordinate transforms, the recorded duration of support, and exact action/state indices. Retain the original distinction between a legacy 16-step positive and a shorter observed terminal tail. A shorter positive establishes only what the recorded states show. Keep nonlegacy examples with longer follow-up in their own category and reconcile old labels by episode, exact source step, and subject and receiver.
+
+Use no validation frames, Plus samples, visual augmentations or new policy rollouts. This registration is separate from the already frozen 70-case pose comparison. It will support a new test only after coverage and physical provenance are verified.

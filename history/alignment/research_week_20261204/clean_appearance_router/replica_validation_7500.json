@@ -1,0 +1,61 @@
+{
+  "step": 7500,
+  "rows": {
+    "original": {
+      "metrics": {
+        "action_mae": 0.011957148065000221,
+        "first_four": 0.011947462901626352,
+        "clean_correspondence_accuracy": 0.5171673819742489,
+        "clean_episode_macro_px": 46.725390531393685,
+        "correspondence_hits": 241,
+        "correspondence_total": 466
+      },
+      "source": {
+        "path": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/GPU_7205171/validation_7500.json",
+        "digest": "c4c1fd4f41abde5ce1532c4b0136e82399ee7d51135e55f5d007d87be0746540",
+        "proof": "f5b2628919f0e51772da098687eb0dbcea2d38a5c324aa1dba20db190c04830c"
+      }
+    },
+    "order_1": {
+      "metrics": {
+        "action_mae": 0.012059182161021215,
+        "first_four": 0.012093685811243135,
+        "clean_correspondence_accuracy": 0.5171673819742489,
+        "clean_episode_macro_px": 46.725390531393685,
+        "correspondence_hits": 241,
+        "correspondence_total": 466
+      },
+      "source": {
+        "path": "/path/to/Conv_AI/alignment/research_week_20261204/clean_appearance_router/replica_training/order_1/7584476/validation_7500.json",
+        "digest": "c49258da0095c34b50f5add48393f76c1c5136692d0084cd7880b891e6b3f4db",
+        "proof": "96dd9303e0c03aa0885af935f6696b48684ce8a315e7cd691c68b1306006489e",
+        "checkpoint": "a6df4b6ce9b15e0a279516c8c5a6fab4837aaa8e6e6cd9a29f7e140377c8e526",
+        "retained_updates": 2500
+      },
+      "action_windows_improved": 57,
+      "action_windows_degraded": 85,
+      "mean_action_mae_delta": 0.0001020340960209931
+    },
+    "order_2": {
+      "metrics": {
+        "action_mae": 0.012102925179153462,
+        "first_four": 0.012110262298296552,
+        "clean_correspondence_accuracy": 0.5150214592274678,
+        "clean_episode_macro_px": 46.9500783967001,
+        "correspondence_hits": 240,
+        "correspondence_total": 466
+      },
+      "source": {
+        "path": "/path/to/Conv_AI/alignment/research_week_20261204/clean_appearance_router/replica_training/order_2/7584510/validation_7500.json",
+        "digest": "1d1632ce7997f0ac9cc938d463af05fc2d4599131905d41264f9db4643ee6a37",
+        "proof": "1b961dee41ac2e10feae8eb3a258a4809a143743a9e8632fe99277f4e1ef921e",
+        "checkpoint": "5129ae4394dc6bfd085422eff0973e7bbb86d67d94085f80d1dd05934426940f",
+        "retained_updates": 2500
+      },
+      "action_windows_improved": 46,
+      "action_windows_degraded": 96,
+      "mean_action_mae_delta": 0.00014577711415324064
+    }
+  },
+  "scope": "Fixed clean validation. Action metrics use the same 142 windows. Wrist localization uses 233 windows. Reading these points adds zero policy rollout scores."
+}

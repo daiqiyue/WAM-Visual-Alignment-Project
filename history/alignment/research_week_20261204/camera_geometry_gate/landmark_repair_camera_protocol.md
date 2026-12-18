@@ -1,0 +1,7 @@
+# Direct camera comparison for clean-calibrated landmark repair
+
+Freeze the repair and its screen result before closing the loop. Compare it on all 20 clean and all 40 camera-viewpoint starts already scored by the canonical-camera experiment. Reuse matched v184 and joint DINOv2 retrieval trajectories from that experiment. The cohort is exposed. No trajectories, outcomes or camera metadata from it enter the repair calibration, activation or threshold choice.
+
+Deploy the exact fused geometry through the existing retrieval path. As before, use the initial paired RGB and observed proprioception, the original demonstration bank, unchanged position retargeting and v184 continuation, and the same reset, seed and 520-action horizon. The clean-screen wrist evidence enters only for individually triggered movable landmarks. Verify the unmodified geometry against the original readout on every case. If no landmark triggers, compare the full executed action tape with the exact archived retrieval tape. All cases receive actual closed-loop control. Retain prior policy failures. Resume verified runs after infrastructure interruptions and preserve all failures encountered before scoring.
+
+Report paired wins and losses, camera and clean success counts, and how often at least one landmark was replaced. Use the complete cohort even if some clean starts lose a success. A rate change in this camera cohort measures a targeted intervention on a single category. Subsequent broader confirmation requires fixed weights and different physical starts.

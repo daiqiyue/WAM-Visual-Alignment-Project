@@ -1,0 +1,29 @@
+{
+  "state": "CPU_comparison_submitted_after_pending_candidate_actual_admission",
+  "checked_UTC": "2026-11-10T03:35:22.162188+00:00",
+  "comparison_plan_sha256": "a2db2a8756363fa7a05278b84d22eb00f42bea6608cd66989b07b87a49a25d4e",
+  "original_dispatch": "6914481_FAILED0sec_1:0",
+  "original_claim_preserved": "/path/to/Conv_AI/alignment/v20/retry1/diagnostics/validation71/comparison_failed_dispatch6914481.json",
+  "failure": "sbatch Job dependency problem for already completed baseline6914249 purged from controller",
+  "controller_MinJobAge_seconds": 300,
+  "old_CPU_actual_sacct": {
+    "job_id": "6914249",
+    "state": "COMPLETED",
+    "allocated_seconds": 26
+  },
+  "old_controller_returncode": 1,
+  "old_controller_stderr": "slurm_load_jobs error: Invalid job id specified",
+  "required_pending_CPU": "6914976",
+  "submission_command": [
+    "sbatch",
+    "--parsable",
+    "--dependency=afterok:6914976",
+    "/path/to/Conv_AI/alignment/v20/retry1/diagnostics/validation71/compare_offline.sbatch"
+  ],
+  "frozen_sources_unchanged": true,
+  "metric_or_case_changes": [],
+  "new_GPU_jobs": 0,
+  "new_policy_rollouts": 0,
+  "goal_achieved": false,
+  "CPU_job": "6915020"
+}

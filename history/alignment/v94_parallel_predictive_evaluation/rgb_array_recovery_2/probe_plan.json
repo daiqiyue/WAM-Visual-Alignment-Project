@@ -1,0 +1,23 @@
+{
+  "utc": "2026-11-19T06:07:45.453372+00:00",
+  "purpose": "Zero-policy diagnostic of RGB-only reset discrepancy, comparing two allocated GPUs on the same node and two fresh processes/device. No method/training/renderer settings altered.",
+  "GPU_request": 2,
+  "scoring_rollouts": 0,
+  "policy_actions": 0,
+  "training_updates": 0,
+  "warmup_noop_steps_per_reset": 10,
+  "unscored_resets": 16,
+  "node": "compute-node",
+  "source": {
+    "alignment/v94_parallel_predictive_evaluation/rgb_array_recovery_2/probe.py": "166846edc64366bd539705c0631d7896b729e53f96514b30b1c858bded9e43b6",
+    "alignment/v94_parallel_predictive_evaluation/rgb_array_recovery_2/PROBE.sbatch": "a98e10ccb162d1560d11112ec9190172ccf876e5d5846f0656e1ec1dd6e77da4",
+    "alignment/scripts/bind_egl_cuda.py": "45d53ac62bd99887447cb3a8abea9be633d6510c22a198b5996ed3659d5f804e",
+    "alignment/v94_parallel_predictive_evaluation/reset_probe.py": "dbe48054804fa81eea4bbee90d404e67a18285832bd3e8351e79d00f5c7d4d52"
+  },
+  "asset_max_bytes": 20000000,
+  "inference": "GL strings/numeric model hashes/repeated static renders will constrain root cause. Canonical failures remain measurements, not passed trials.",
+  "references": [
+    "https://registry.khronos.org/EGL/extensions/NV/EGL_NV_device_cuda.txt",
+    "https://registry.khronos.org/EGL/extensions/EXT/EGL_EXT_device_drm_render_node.txt"
+  ]
+}

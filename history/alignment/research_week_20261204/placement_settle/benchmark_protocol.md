@@ -1,0 +1,5 @@
+# Clean benchmark readback of the placement feasibility test
+
+The 70 clean demonstration initializations use recorded expert simulator XML and warm states. The fixed ten clean benchmark starts use the official evaluator's initial state and ten zero-action warm-up steps. Verify the same privileged diagnostic on all ten clean benchmark starts, with the fixed original scene-selected donor and original verified first-observation estimates. No Plus case enters this comparison.
+
+Use the unchanged source-horizon controller and compare its actual physically replayed commands with the identical prefix of the recorded full policy. Censor its native fallback, since after the intervention the trajectory may be at a different state. Sample the same original observations, joints and pose dtype as the online policy. Compare the three existing arms and their goal predicates. Report support, first success, and whether the actual opening was executed. The porcelain mug on the plate is a previously observed failure, so the benchmark clean panel is a mechanism diagnostic and does not provide independent model selection.

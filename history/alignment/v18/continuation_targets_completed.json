@@ -1,0 +1,71 @@
+{
+  "state": "all_current_Theia_targets_completed_admitted_student_not_run",
+  "checked_UTC": "2026-11-09T16:59:26.992777+00:00",
+  "parent_v17_completed": "alignment/v17/completed_findings.md",
+  "parent_v17_result": {
+    "control_clean": "29/30",
+    "memory_clean": "29/30",
+    "control_OOD": "55/90",
+    "memory_OOD": "61/90",
+    "OOD_delta_pp": 6.6666666667,
+    "descriptive_range_pp": [
+      -2.2222222222,
+      16.6666666667
+    ],
+    "goal_achieved": false
+  },
+  "teacher30": {
+    "GPU_job": "6900919",
+    "state": "COMPLETED",
+    "allocated_GPU_seconds": 225,
+    "CPU_preflight": "6900918_COMPLETED12sec",
+    "CPU_admission": "6900920_COMPLETED17sec",
+    "plan_sha256": "329aab4eb7bc647ca9618d225518125c083960d4c87d1f0a0077ee04c507fe14"
+  },
+  "teacher2007": {
+    "GPU_job": "6901200",
+    "state": "COMPLETED",
+    "allocated_GPU_seconds": 178,
+    "CPU_admission": "6901201_passed",
+    "plan_sha256": "8d2c0ddf776f5fe76b56a1e09a885f4b7260305b7c6cae451938a43000572eea",
+    "features": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v18/current_teacher_full2007_attempt0/targets.pt",
+    "features_sha256": "0491350f553962f96480c9b12d5182348f448c66cfdfc1116b7dba4d4c4a3388",
+    "index": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v18/current_teacher_full2007_attempt0/index.json",
+    "index_sha256": "37194a10db6338900609e38b90b1e1c543a6bbcfbdaec53e79aaeae5fc7aa83b",
+    "train_windows": 1987,
+    "val_windows": 20,
+    "train_episodes": 308,
+    "val_episodes": 10
+  },
+  "actual_v18_GPU_seconds_so_far": 403,
+  "new_policy_training": "not_implemented_not_run_not_submitted",
+  "new_rollouts": 0,
+  "semantic_weight": "unselected_predeclared_10pct_train_gradient_rule",
+  "calibration_spec": "alignment/v18/semantic_calibration_spec.json",
+  "expected_new_model_trainable_tensors": 340,
+  "old_comparator_trainable_tensors": 336,
+  "planned_new_settings": [
+    "native_theia_current",
+    "native_memory_theia_current"
+  ],
+  "planned_memory_weights": [
+    0.0,
+    0.1
+  ],
+  "planned_new_seed": 0,
+  "planned_fixed_updates": 5000,
+  "initialization": "fresh independent same C0 for each new setting, never inherit v17/smoke weights",
+  "old_comparator_reuse": "v16 seed0 native_official_aug / native_official_memory, only after zero_teacher functional parity proof",
+  "active_Slurm_jobs": [],
+  "active_exec_sessions": [],
+  "reserved140": "not_run_not_submitted",
+  "user_GPU_hour_cap": null,
+  "goal_achieved": false,
+  "next": "Read current_teacher.py/full teacher admitted cache, v7 runtime/readout/train optimizer and v16 objective/driver/core save. Implement student current semantic projector and loss with cached teacher; perform training-only10-window gradient calibration, exact zero-teacher functional parity for both existing settings, new340-tensor/no-future/restore smoke, then independent C0 fixed5000 for two settings. Do not select or extend via exposed v3-final, reserved140 or interim development scores.",
+  "source_notes": [
+    "current_teacher CurrentTheia overrides old constructor so old caches untouched; only dedicated current_features invoked, inherited general targets not used",
+    "No current code has implemented student projector, optimizer calibration or new policy training; do not mistake completed teacher cache for those",
+    "C0-anchor feasibility is not selected; pooled clean unchanged and old clean loss did not replicate",
+    "Full teacher RGB already same actor AREA224, pack row -> external14 cols + wrist14 cols; student H17 t0 is first392 of784, remaining future slots stay in actor interface"
+  ]
+}

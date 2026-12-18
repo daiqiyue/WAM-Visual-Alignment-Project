@@ -1,0 +1,8 @@
+{
+  "status": "failed_probe_notpolicyfailure",
+  "utc": "2026-11-15T23:55:27.699103+00:00",
+  "error": "Traceback (most recent call last):\n  File \"/path/to/Conv_AI/alignment/v48/probe_alias_v2.py\", line 9, in main\n    try:probe.main()\n  File \"/path/to/Conv_AI/alignment/v48/probe.py\", line 62, in main\n    clean=[encode([clean_rgb[0,v],clean_rgb[1,v]]) for v in range(2)]\n  File \"/path/to/Conv_AI/alignment/v48/probe.py\", line 62, in <listcomp>\n    clean=[encode([clean_rgb[0,v],clean_rgb[1,v]]) for v in range(2)]\n  File \"/path/to/Conv_AI/alignment/v48/probe.py\", line 45, in encode\n    before=time.perf_counter();value=teacher.encode(images);forward_calls+=1\n  File \"/path/to/Conv_AI/phase1/envs/models/lib/python3.10/site-packages/torch/utils/_contextlib.py\", line 116, in decorate_context\n    return func(*args, **kwargs)\n  File \"/path/to/Conv_AI/alignment/v48/teacher.py\", line 70, in encode\n    assert ext is None and intr is None and inputs.shape==(1,2,3,504,504)\nAssertionError\n",
+  "GPU_job": "7096511",
+  "new_training_updates": 0,
+  "new_policy_rollouts": 0
+}

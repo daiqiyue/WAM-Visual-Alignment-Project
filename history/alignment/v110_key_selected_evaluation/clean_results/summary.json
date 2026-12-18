@@ -1,0 +1,114 @@
+{
+  "status": "completed_clean_action_key_selected_development_CPU_verified",
+  "utc": "2026-11-20T06:40:21.885962+00:00",
+  "CPU_job": "7178049",
+  "execution_plan_sha256": "b9795d527bf5fb5198705eca16094478e6af57cd12a05d44786f2fe05acab7ef",
+  "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+  "valid_rollouts": 60,
+  "rates": [
+    {
+      "arm": "none",
+      "category": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "rate": 1.0
+    },
+    {
+      "arm": "current",
+      "category": "Clean",
+      "successes": 19,
+      "trials": 20,
+      "rate": 0.95
+    },
+    {
+      "arm": "future",
+      "category": "Clean",
+      "successes": 19,
+      "trials": 20,
+      "rate": 0.95
+    }
+  ],
+  "contrasts": [
+    {
+      "arm": "current",
+      "reference_arm": "none",
+      "cases": 20,
+      "wins": [],
+      "losses": [
+        "clean_t02_i08"
+      ],
+      "net_percentage_points": -5.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        -15.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "none",
+      "cases": 20,
+      "wins": [],
+      "losses": [
+        "clean_t02_i08"
+      ],
+      "net_percentage_points": -5.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        -15.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "current",
+      "cases": 20,
+      "wins": [],
+      "losses": [],
+      "net_percentage_points": 0.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "arm": "none",
+      "shard": 0,
+      "GPU_job": "7187551",
+      "status_sha256": "fc17c8ac22e0002ae01cb9f8b205057a70285137caf1ae5c173427b445b60edc",
+      "inference_sha256": "69978cda2b03398845061512d1163b800e07e62442414b87d435ab4818c73fc8",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "current",
+      "shard": 0,
+      "GPU_job": "7187552",
+      "status_sha256": "48ecab7bb699b601e87739d2c6055b0f3b261d2c3b646b65d0891703a17c74e2",
+      "inference_sha256": "d14f4e33c0fbe66b3a65c84b4347bffbf407c86be3807714fbbf21e1c4af0013",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "future",
+      "shard": 0,
+      "GPU_job": "7178048",
+      "status_sha256": "b47284a9c6febfaf50f422f772349ba6690af573abdc47d09e64e96a92ffb96e",
+      "inference_sha256": "cf4338f7b56655585dc2f01a86e859c0ef64f9f03dc11e5b2352400265f16f25",
+      "peak_allocated_bytes": 22000140800
+    }
+  ],
+  "selected_checkpoint_steps": {
+    "none": 20000,
+    "current": 5000,
+    "future": 5000
+  },
+  "full_training_budget_steps": 20000,
+  "new_training_updates": 0,
+  "online_teacher": false,
+  "automatic_OOD_admission": false,
+  "rollout_timing_available": 60,
+  "missing_timing_rule": "Unavailable timing never imputed or used to rerun a valid success/step-limit failure",
+  "scope": "Single training seed0, exposedLIBERO10/Long devsubset, not fullPlus/unseenfinal; descriptive10taskbootstrap, not universal significance."
+}

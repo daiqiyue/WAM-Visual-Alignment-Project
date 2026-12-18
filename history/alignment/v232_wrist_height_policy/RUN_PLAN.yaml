@@ -1,0 +1,16 @@
+version: v232
+data: original_clean_libero10
+target: world_vertical_height_difference_metres
+anchor: v184_native_10k
+matched_native_training: '7213078_0'
+ordinary_updates: 5000
+auxiliary_frequency: 4
+heldout_milestones: [10000, 10750, 12500, 15000]
+developer_cases: {clean: 20, plus: 120}
+team_cap_bytes: 400000000000
+stages:
+  physical_qualification: {job: 7218632, status: completed}
+  fixed_data_admission: {job: 7218794, status: completed, supervision_windows: 521, supervision_episodes: 220}
+  matched_training: {job: 7218795, status: running_at_last_check}
+  original_rollout_controller: {job: 7218796, status: replaced_before_start}
+  direct_rollout_controller: {job: 7218885, status: waiting_for_training}

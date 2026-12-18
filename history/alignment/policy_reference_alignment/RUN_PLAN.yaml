@@ -1,0 +1,272 @@
+status: both_fixed5000_completed_CPU_verified_development_running_infrastructure_recovered
+qualification:
+  GPU_job: '7287194'
+  status: completed
+  GPU_seconds: 908
+  audit_job: '7287295'
+  audit_status: completed
+  audit_seconds: 39
+zero_reference_original_native17_updates_full_state_exact: true
+anchor_gradient_first10_fixed_training_windows: passed
+qualification_retained_updates_per_arm: 16
+reference_control:
+  training_job: '7287300'
+  audit_job: '7287407'
+  evaluation_dispatch_job: '7291936'
+  status: training_completed_CPU_verified
+  training_audit_status: completed
+  evaluation_dispatch_status: running
+  first_evaluation_GPU: '7291500'
+  first_evaluation_state: failed_zero_policy_infrastructure_preserved
+  historical_failed_evaluation_dispatch_job: '7287410'
+  current_evaluation_GPU: '7293114'
+  current_evaluation_status: running_not_completed
+  audited_shards:
+  - 0
+  - 1
+  - 2
+reference_and_KV:
+  training_job: '7287301'
+  audit_job: '7287408'
+  evaluation_dispatch_job: '7292440'
+  status: training_completed_CPU_verified
+  training_audit_status: completed
+  evaluation_dispatch_status: running
+  first_evaluation_GPU: '7291543'
+  first_evaluation_state: failed_zero_policy_infrastructure_preserved
+  historical_failed_evaluation_dispatch_job: '7287411'
+  current_evaluation_GPU: '7293375'
+  current_evaluation_status: running_not_completed
+  audited_shards:
+  - 0
+  - 1
+  current_evaluation_qualification: all_original_reset_model_IPC_metrics_gates_passed_actual_scoring_running
+main_allocation:
+  account: ece
+  partition: coe-gpu
+  qos: coe-ice
+  H100: 1
+  cpus: 8
+  host_memory_GB: 96
+  minutes: 90
+  midpoint_requeue: true
+retained_updates_per_arm_including_qualification: 5000
+new_valid_rollouts: 100
+new_success_rate: partial_audited_counts_only_see_snapshot
+fixed_development_rollouts_per_arm:
+  clean: 20
+  exposed_LIBERO10_Long_Plus: 120
+report_job: '7287569'
+actual_Shared_bytes_at_admission: 398327228928
+projected_bytes_with_reservations: 399839228928
+maximum_Shared_bytes: 400000000000
+progress_snapshot: progress_readback/development_20261124T212711Z/summary.json
+observed_new_retained_updates_including_qualification:
+  reference_control: 5000
+  reference_and_KV: 5000
+common_full142_JSON_exact_to_previous_C0: true
+fixed1000_learning_readback:
+  CPU_job: '7288544'
+  status: completed
+  allocated_CPU_seconds: 466
+  new_GPU_calls: 0
+  report: learning_prefix/CPU_7288544/findings.md
+common_initialization_lineage: baseline_lineage/findings.md
+inference_memory_metrics:
+  status: GPU_qualified_for_both_arms_control_completed_shards_aligned_actual_scoring
+  helper: inference_metrics.py
+  existing_shards_fixture_forward_checks: 2
+  extra_scored_rollouts: 0
+  scope: policy_process_PyTorch_only
+  GPU_proofs:
+  - evaluations/reference_control/development/shard0/GPU_7292022/inference_metrics_qualification.json
+  - evaluations/reference_control/development/shard1/GPU_7292193/inference_metrics_qualification.json
+  - evaluations/reference_and_KV/development/shard0/GPU_7292531/inference_metrics_qualification.json
+training_peak_memory_pytorch: unavailable
+training_allocation_sampled_memory:
+  source: resource_readback/20261124T174750Z/summary.json
+  sampling_seconds: 30
+  scope: whole_batch_including_setup_validation_training
+latest_midpoint_snapshot: progress_readback/20261124T184237Z/summary.json
+midpoint_CPU_completed:
+  job: '7290220'
+  seconds: 10
+  measured_updates_per_arm: 2500
+both_actual_cold12501_verified: true
+observed_second_phase_new_updates:
+  reference_control: 2500
+  reference_and_KV: 2500
+midpoint_control_metrics:
+  action_fm: 0.0030704907191430324
+  action_mae: 0.012054251124270745
+  KV_KL: 2.392588210105896
+midpoint_aligned_metrics:
+  action_fm: 0.0031132419314071486
+  action_mae: 0.012171859821133063
+  KV_KL: 2.375796377658844
+latest_preserved_capacity_bytes: 397668582400
+lossless_archives_preservation:
+  job: '7290446'
+  status: completed
+  CPU_seconds: 379
+  paths: 379
+  relinked: 370
+  reclaimed_bytes: 1021568000
+independent_preservation_audit:
+  job: '7290528'
+  status: completed
+  CPU_seconds: 8
+  SHA_paths_verified: 379
+  checkpoints_changed: 0
+common_initialization_context:
+  historical_job: '7290311'
+  historical_status: completed
+  final_job: '7290312'
+  final_dependency: afterok:7287569
+  extra_rollouts: 0
+latest_running_update_snapshot:
+  reference_control: 5000
+  reference_and_KV: 5000
+fixed5000_training_report:
+  CPU_job: '7291472'
+  status: completed
+  report: training_report/CPU_7291472/findings.md
+  GPU_seconds_qualification_and_main_all_allocations: 18091
+  GPU_hours: 5.025277777777778
+legacy_full_head_codec_qualification:
+  CPU_job: '7290758'
+  CPU_seconds: 124
+  GPU_job: '7290775'
+  GPU_seconds: 630
+  status: completed
+  actual_discarded_probe_calls: 2
+  retained_updates: 0
+  new_rollouts: 0
+  adopted_in_current_training: false
+small_files_readonly:
+  CPU_job: '7290934'
+  status: completed
+  CPU_seconds: 723
+  stable_full_SHA_inodes: 169691
+  Shared_writes: 0
+  actual_reclaimed_bytes: 0
+  unqualified_duplicate_blocks: 888180224
+loss_invariance_CPU:
+  CPU_job: '7291376'
+  status: completed
+  seconds: 12
+  scope: synthetic actual-loss and ordinary-attention only, not policy/OOD causality
+latest_snapshot: progress_readback/development_20261124T212711Z/summary.json
+new_audited_metrics:
+- arm: reference_control
+  group: Clean
+  successes: 20
+  trials: 20
+  success_rate: 1.0
+- arm: reference_control
+  group: OOD
+  successes: 26
+  trials: 40
+  success_rate: 0.65
+- arm: reference_control
+  group: Light Conditions
+  successes: 13
+  trials: 16
+  success_rate: 0.8125
+- arm: reference_control
+  group: Background Textures
+  successes: 7
+  trials: 12
+  success_rate: 0.5833333333333334
+- arm: reference_control
+  group: Sensor Noise
+  successes: 6
+  trials: 12
+  success_rate: 0.5
+- arm: reference_and_KV
+  group: Clean
+  successes: 20
+  trials: 20
+  success_rate: 1.0
+- arm: reference_and_KV
+  group: OOD
+  successes: 16
+  trials: 20
+  success_rate: 0.8
+- arm: reference_and_KV
+  group: Light Conditions
+  successes: 8
+  trials: 8
+  success_rate: 1.0
+- arm: reference_and_KV
+  group: Background Textures
+  successes: 6
+  trials: 8
+  success_rate: 0.75
+- arm: reference_and_KV
+  group: Sensor Noise
+  successes: 2
+  trials: 4
+  success_rate: 0.5
+report_dependency: afterok:7291936:7292440
+evaluation_infrastructure_failures:
+  GPU_jobs:
+  - '7291500'
+  - '7291543'
+  - '7292023'
+  GPU_seconds: 1302
+  scored_rollouts: 0
+  preserved: true
+  RGB_cause: unresolved
+  capital_lock_namespace: CPU_reproduced_and_narrow_alias_applied
+renderer_diagnostic:
+  GPU_job: '7292204'
+  status: completed
+  GPU_seconds: 129
+  canonical_resets_passed: 8
+  policy_actions: 0
+  proven_hardware_root_cause: false
+selected_terminal_study_GPU_seconds: 24342
+selected_terminal_study_GPU_hours: 6.761666666666667
+selected_GPU_cost_scope: Qualification + both main training allocations including
+  requeues + current study evaluation attempts and 129s renderer diagnostic. Excludes
+  running/pending allocations, reused prior policies, prior reference primitive, legacy
+  full-head codec and unrelated studies.
+anchor_objective_CPU_readback:
+  status: completed
+  report: anchor_objective_readback/CPU_20261124T210142Z/findings.md
+  actual_JSON_CSV_rows_verified: 10000
+  new_GPU_calls: 0
+  reference_validation_MSE: unavailable
+  scalar_losses_are_not_gradient_shares: true
+  current_frame_coverage:
+    episodes: 308
+    unique_positions: 4880
+    available_positions: 82651
+    fraction: 0.05904344775017846
+    scope: this continuation, not model lifetime
+read_only_observer_correction:
+  status: completed
+  preserved_failure: progress_readback/development_20261124T211130Z/status.json
+  cause: Pending GPU job has empty AllocTRES and zero allocated GPU seconds; handled
+    explicitly.
+  training_or_scoring_edits: false
+previous_goal_turn_classification:
+  classification: progress
+  evidence: Actual aligned GPU7292531 admitted to scoring; source-verified read-only
+    observer and recovery receipts, not only status text.
+primary_paired_OOD_prefix:
+  trials: 20
+  alignment_wins: []
+  alignment_losses: []
+  net_percentage_points: 0.0
+independent_clean_mean_readout:
+  status: GPU_submitted_CPU_fit_afterok_not_policy_training
+  entry: ../absolute_kv_teacher_feasibility/README.md
+  GPU_job: '7293657'
+  CPU_job: '7293658'
+  plan: 49fd6ff59608cafb407e1bc7c5fbe4cf0f28fce62020079d44369831377c0056
+  policy_updates: 0
+  new_rollouts: 0
+  projected_Shared_bytes_with_all_reservations: 399316999424
+  not_part_of_primary_280_rollouts: true

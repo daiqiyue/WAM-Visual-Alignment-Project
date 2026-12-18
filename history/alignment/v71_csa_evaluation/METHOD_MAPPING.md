@@ -1,0 +1,1 @@
+CSA仅改变既有warm-dense策略训练中的空间注意力目标；不是替换action head，也不采用32-token瓶颈。冻结CLIP-L14+CSA核心读当前外部RGB与任务文本提供loss-only空间分布，原Theia点监督仍保留。实际动作DiT、8路dense残差memory、video/actionLoRA、位置、归一化与采样不变。正式checkpoint20k早已锁定；当前只部署/评测，不重训。主要对照v56uniform20k；0新训练更新，额外在线教师成本0。

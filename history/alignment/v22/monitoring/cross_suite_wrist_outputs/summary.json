@@ -1,0 +1,31 @@
+{
+  "state": "completed_CPU_all10_decoded_initial_wrist_comparison",
+  "CPU_job": "6926558",
+  "plan_sha256": "e8aaf229f5def5b60e3dc8dcde7ae2d1440641e8923e95a412e1e5e2df8e5638",
+  "groups": [
+    {
+      "raw_hash_equal": true,
+      "cases": 6,
+      "decoded_MAE_min": 0.3645833333333333,
+      "decoded_MAE_mean": 0.4984893798828125,
+      "decoded_MAE_max": 0.5962320963541666
+    },
+    {
+      "raw_hash_equal": false,
+      "cases": 4,
+      "decoded_MAE_min": 0.5864766438802084,
+      "decoded_MAE_mean": 0.6122016906738281,
+      "decoded_MAE_max": 0.6378021240234375
+    }
+  ],
+  "figure": "/path/to/shared/assets/cosmos_visual_alignment/figures/v22_action_gradient_weighting/cross_suite_wrist_CPU_6926558/all10_decoded_first_wrists.png",
+  "figure_sha256": "64917d8b4af1f89a88cbdc4de5d51fb63e8b317db54b33b024b810a5aa8aee3a",
+  "official_source_finding": "Pinned Plus env_wrapper.step/reset explicitly corrupt agentview_image only; no explicit wrist noise in those paths",
+  "limits": "Raw wrist arrays were not retained. Lossy video compression changes decoded pixels even when raw hashes match; decoded MAE cannot recover exact raw differences or identify their cause. All4 raw-mismatching sensor cases are Kitchen scenes; no causal claim from this association. No benchmark/model/augmentation correction inferred.",
+  "AI_image_review": "pending actual inspection",
+  "human_reviews": 0,
+  "new_GPU_jobs": 0,
+  "new_rollouts": 0,
+  "new_success_rate": null,
+  "goal_achieved": false
+}

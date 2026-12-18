@@ -1,0 +1,79 @@
+{
+  "status": "completed_new_head_execution_CPU_admission_not_GPU",
+  "utc": "2026-11-20T00:24:15.040035+00:00",
+  "CPU_job": "7180928",
+  "plan_sha256": "a59433a11d44fdc583ddb404142d410a6671e23265b1b983ddf58084c4d0e06d",
+  "tests": {
+    "real_vendor_head_and_actual_new_update_helpers": true,
+    "CPU_synthetic_feature_fixture_only": true,
+    "sample_indices_do_not_consume_global_numpy_RNG": true,
+    "nonzero_FP32_AdamW_next_update_replay_exact": true,
+    "validation_deterministic_RNG_preserved": true,
+    "actual_full_C0_GPU": false,
+    "new_GPU_updates": 0,
+    "new_rollouts": 0
+  },
+  "capacity": {
+    "utc": "2026-11-20T00:24:14.771632+00:00",
+    "used_bytes": 396621487104,
+    "anticipated_bytes": 3322936640,
+    "cap_bytes": 400000000000,
+    "passed": true,
+    "implementation": "safe_storage atomic-rename retry"
+  },
+  "architecture": {
+    "width": 160,
+    "parameters": 6538088,
+    "max_one_full_resume_plus_terminal_inference_and_logs_bytes": 124609408,
+    "contract": {
+      "layers": [
+        8,
+        17,
+        27
+      ],
+      "video_dim": 2048,
+      "width": 160,
+      "video_tokens_each_layer": 784,
+      "total_memory_tokens": 2352,
+      "blocks": 16,
+      "cross_attention_readers": 8,
+      "all_parameters": 6538088,
+      "trainable_parameters": 6538088,
+      "master_dtype": "FP32",
+      "native_computation_dtype": "BF16",
+      "random_initialization": true,
+      "pretrained_action_weights_loaded": false,
+      "action_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "proprio_query_separate": true,
+      "input_normalization": "Per-token FP32 LayerNorm before shared trainable projection",
+      "memory_position_layout": "layer,time,row,view,column; native T1 is a latent group, not a single RGB frame",
+      "raw_video_latent_RGB_groups": [
+        [
+          0
+        ],
+        [
+          2,
+          4,
+          6,
+          8
+        ]
+      ],
+      "native_action_horizon": 8,
+      "native_action_dim": 8,
+      "physical_action_dim": 7,
+      "inference_FM_steps": 4,
+      "compatibility": "Same-shape upstream AGRA/S-VAM representations accepted; full integration/closed-loop unverified"
+    }
+  },
+  "new_GPU_updates": 0,
+  "new_rollouts": 0
+}

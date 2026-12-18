@@ -1,0 +1,91 @@
+{
+  "utc": "2026-11-23T20:19:16.903315+00:00",
+  "job": "7258250",
+  "original_plan": "b8da73ef9b80aa5c2b8694cc3f052c2ad49868b6bcfa00caa5268286b96ea7be",
+  "reference": "/path/to/shared/assets/cosmos_visual_alignment/v103_action_key_relation/GPU_7169587/validation_0000_relations.npz",
+  "reference_sha256": "16293333ebb2fd3206d4844834821012cc3e8349afa0a815861916de918ec8ad",
+  "preprocessing_current_max_error": 0.0,
+  "batch_and_attention_change": {
+    "separate_current_default": 0.0,
+    "original_batch18_default": 0.0,
+    "separate_current_eager": 1.2431293725967407e-05
+  },
+  "measurements": {
+    "separate_current_default": {
+      "reference": {
+        "standard": {
+          "max_error": 0.3217431306838989,
+          "rms_error": 0.05983597785234451
+        },
+        "raw": {
+          "max_error": 0.4966249465942383,
+          "rms_error": 0.143465057015419
+        },
+        "double_standard": {
+          "max_error": 0.33896681666374207,
+          "rms_error": 0.07169637829065323
+        }
+      },
+      "seconds": 1.4808864030055702,
+      "tensor_shape": [
+        2,
+        512,
+        1024
+      ],
+      "encoder_dtype": "torch.float32",
+      "attention": "sdpa"
+    },
+    "original_batch18_default": {
+      "reference": {
+        "standard": {
+          "max_error": 0.3217431306838989,
+          "rms_error": 0.05983597785234451
+        },
+        "raw": {
+          "max_error": 0.4966249465942383,
+          "rms_error": 0.143465057015419
+        },
+        "double_standard": {
+          "max_error": 0.33896681666374207,
+          "rms_error": 0.07169637829065323
+        }
+      },
+      "seconds": 12.87637688103132,
+      "tensor_shape": [
+        18,
+        512,
+        1024
+      ],
+      "encoder_dtype": "torch.float32",
+      "attention": "sdpa"
+    },
+    "separate_current_eager": {
+      "reference": {
+        "standard": {
+          "max_error": 0.3217456638813019,
+          "rms_error": 0.0598360039293766
+        },
+        "raw": {
+          "max_error": 0.4966270923614502,
+          "rms_error": 0.14346514642238617
+        },
+        "double_standard": {
+          "max_error": 0.33896946907043457,
+          "rms_error": 0.07169642299413681
+        }
+      },
+      "seconds": 1.4467434498947114,
+      "tensor_shape": [
+        2,
+        512,
+        1024
+      ],
+      "encoder_dtype": "torch.float32",
+      "attention": "eager"
+    }
+  },
+  "wall_seconds": 19.509450489887968,
+  "optimizer_updates": 0,
+  "new_rollouts": 0,
+  "plus_inputs": 0
+}

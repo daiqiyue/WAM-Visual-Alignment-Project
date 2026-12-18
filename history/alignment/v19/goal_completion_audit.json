@@ -1,0 +1,78 @@
+{
+  "checked_UTC": "2026-11-09T23:45:44.133640+00:00",
+  "objective": "Substantially improve corresponding LIBERO-Plus OOD control toward clean performance without degrading clean",
+  "completion_proven": false,
+  "requirements": [
+    {
+      "requirement": "Preserve existing completed v3 formal and exposed-test boundary",
+      "status": "completed_boundary_preserved",
+      "evidence": "alignment/v18/completed_findings.md; v19 source plan fixes exposed development only; no v3 final rerun"
+    },
+    {
+      "requirement": "Shared C0 and matched model/data/action protocols for current weight comparison",
+      "status": "actual_smoke_proven_full_check_pending",
+      "evidence": "alignment/v19/smoke_native_memory_theia_current_admission.json; monitoring/full_first16_actual_replay.json; training_plan.json"
+    },
+    {
+      "requirement": "All qualified LIBERO10 episodes and independent episode-level validation",
+      "status": "actual2000_verified_full308EP1987windows; measured_val20windows10EP_of_original71",
+      "evidence": "alignment/v19/monitoring/milestone2000_CPU_6908754/summary.json; original episode split unchanged"
+    },
+    {
+      "requirement": "Teacher learned targets and acts on actual policy-used representation",
+      "status": "actual_nonzero_video_gradient_and5000_validation_progress;control_unproven",
+      "evidence": "training5000_findings.md; Theia0.378447, last1500updates11.12%better, not plateau or control gain"
+    },
+    {
+      "requirement": "Complete fixed5000 current model, exact save/restore and native inference",
+      "status": "completed_actual_GPU7856sec_CPU91sec_admitted",
+      "evidence": "full_native_memory_theia_current_admission.json; SHA536cf469b247...;340tensors/optimizer/parameters/losses/native repeat passed"
+    },
+    {
+      "requirement": "Actual paired clean and OOD current configuration success rates",
+      "status": "completed40new_plus80reused_actual_CPU_admission",
+      "evidence": "evaluation/summary.json; CPU6910196COMPLETED108sec; lowclean10/10 OOD17/30 vsMemory9/10 OOD21/30; allpairsandfourrestores passed"
+    },
+    {
+      "requirement": "Large credible OOD benefit with strong clean control",
+      "status": "not_achieved_current_variant_negative",
+      "evidence": "v19 low\u03bb\u22124/30OOD,0gains4losses vsMemory, clean+1/10; oldv17limited3seed61/90vs55/90 remains best but not nearclean29/30"
+    },
+    {
+      "requirement": "Replication across training seeds after a promising single-seed configuration",
+      "status": "current_variant_failed_predeclared_trigger_no_new_seed",
+      "evidence": "next_decision.json bound8f654a...; targetnextfixedC0single_seed nottrained"
+    },
+    {
+      "requirement": "Fresh prelocked final evaluation not used for tuning",
+      "status": "reserved_not_run",
+      "evidence": "alignment/v8/evidence/heldout_protocol.json;140cases reserved; v3 final exposed"
+    },
+    {
+      "requirement": "Explicit benchmark scope and fair accounting",
+      "status": "completed_current_scoped_reports",
+      "evidence": "completed_findings.json whole11301seconds; three-category exposed40case subset; per-shardlatency andparentTorchpeak; reservednotrun"
+    },
+    {
+      "requirement": "Keep failures and actual negative findings, do not count pending as complete",
+      "status": "preserved",
+      "evidence": "v18 diagnostic failure scope; v19 historical_scratch_scope and all old checkpoints/reports; no policy failure reruns"
+    },
+    {
+      "requirement": "Resources and source integrity",
+      "status": "actual_GPU_on_allocated_H100; CPU_observer6908594_completed; source_hash_recheck_below",
+      "evidence": "training_plan.json359/evaluation/source_plan.json490; monitoring/after_actual3500_sources.json; no user GPU-hour soft cap"
+    }
+  ],
+  "remaining_next_action": "Continue v20 implementation from actual student/objective, complete independent driver/source freeze and CPU data admission; then oldMemory16 exact parity and fixedC0target16 real optimizer/restore/native gates. Only after actual gates independent freshC0 fixed5000/same40 development. v19 complete negative17/30vs21, no extra Theia seeds/weight sweep, no oldfinal/reserved.",
+  "clean_OOD_gap_preference": "Optional user question pending; ongoing independent work unaffected. No completion declared using an assumed threshold.",
+  "latest_completed_progress": "alignment/v19/completed_findings.md",
+  "midpoint_instrumentation_scope": "Core2500 actualvalidation+lockedcheckpoint and laterupdates verified; extra measured RNG/mode instrumentation unavailable, source-restoration path reviewed. CPU reader only, no protocol/validation rerun.",
+  "latest_completed_additional_probe": "alignment/v19/C0_probe_completed_findings.md",
+  "fixed_C0_probe": "actual_readonly_passed46comparisons_no_new_training_or_control_result",
+  "next_method_selected": true,
+  "pre_score_next_decision_policy": "next_decision_policy.json",
+  "next_training_submitted": false,
+  "next_decision_policy_sha256": "8f654a7f2b492e8078c98acae3a8555c5e66ffc3196d750844d28140ca4d3831",
+  "next_method_entry": "alignment/v20/README.md"
+}

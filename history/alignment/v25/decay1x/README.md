@@ -1,0 +1,13 @@
+# One-factor follow-up: inverse decay of the feature adversarial coefficient
+
+This is a custom DANN weight-schedule ablation, not a new teacher/action architecture or an original-paper reproduction. Original1x has completed40 exposed development cases with clean10/10, OOD22/30, versus augmentation9/10,24/30 and Uniform Memory10/10,23/30. It failed the predeclared replication gate. The3x experiment continues unchanged.
+
+The predeclared read-only gradient audit shows that the1x auxiliary/main ratio rises substantially between500 and5000, despite nearly constant GRL coefficient. This motivates checking one decay rule rather than increasing a fixed coefficient again. It does not prove the cause of control failure or guarantee that decay will improve control.
+
+Rule: original0.1 logistic ramp multiplied by `min(1,1000/step)`, with step counting retained optimizer updates from1. First1000 coefficients exactly match1x. The5000 coefficient is one fifth of the original. The existing ramp boundary supplies1000; no cutoff/exponent sweep is planned. The classifier CE weight stays1, both learning rates stay1e-5, and the same336 policy plus six train-only classifier tensors, data, action/video objectives and5000-update budget are retained.
+
+Every real-model phase starts independently from released C0, never a1x/3x checkpoint. C0 sawlibero_all before release; post-training uses only the fixed308 LIBERO-10 training episodes, with71 disjoint validation episodes. Same original future-Gaussian tokens, time/positions, action normalization,4-Euler sampler and replanning. No new future inputs or teacher.
+
+Qualification comprises an actual early16 test and an independent fresh-C0 late-schedule16 test. The latter uses schedule positions2501–2516 with data/noise positions1–16, to exercise the changed branch; it is not a2500-update trained model. Both must pass gradient sign, strict342/two-optimizer/RNG/next-update restoration and classifier-removal native inference. Early16 must match the original1x trace exactly. The already completed combined-zero test is reused explicitly because the parent objective/backward order is unchanged; no new zero run is claimed.
+
+Full training is not launched merely by creating these files. First qualify the new schedule, then wait for both existing locked1x/3x development outcomes. If either passes replication priority, prioritize replication instead of adding this training. Any subsequent full decay run must independently startC0, use the fixed5000 endpoint and the same unfiltered40 old development cases. No v3 final/reserved cases select the schedule or checkpoint. All failures and negative outcomes remain recorded; no improvement is presumed.

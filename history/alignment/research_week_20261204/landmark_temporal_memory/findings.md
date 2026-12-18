@@ -1,0 +1,5 @@
+# Clean screen for a frozen earlier-frame target template
+
+The fitted cosine coefficient was 0.42745, reproduced from the fixed 195 clean training pairs. On the 45 episode-disjoint validation pairs, mean planar error was 1.938 cm for the late head and 1.939 cm when adding the matching early template. On the 16 pairs with at least 5 mm of target movement, those errors were 4.200 cm and 4.207 cm respectively. The within-2-cm rates were identical in both comparisons. [Paired scores and weight receipt](CPU_7609237/verified.json)
+
+On the 44 pairs with a valid unrelated training template, the late head, matched template, and unrelated template averaged 1.21965, 1.22038 and 1.21918 cm. One additional pair lacks an unrelated training control and contributes only to the primary comparison. The paired evidence gave no indication of an incremental benefit from retaining this descriptor. The predefined clean screen failed. The method did not enter Plus evaluation. [Per-pair validation](CPU_7609237/validation.json) · [Frozen protocol and coverage amendment](protocol.md)

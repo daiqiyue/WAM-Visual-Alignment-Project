@@ -1,0 +1,5564 @@
+{
+  "utc": "2026-11-20T15:02:15.885300+00:00",
+  "status": "complete_shadow_reachability_audit",
+  "job": "7195568",
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v140_grasp_continuity/audit.py": "e8a29eb9602c3c84854eee6ca9bbe81ee66ccd666c4a45bc77c7b90a4566074e",
+    "/path/to/Conv_AI/alignment/v140_grasp_continuity/AUDIT_CPU.sbatch": "46983c89c87838c705fda02d063a2c15919519228a875d83937e18c2bc4a85c4",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/alignment/v131_failure_mechanics/audit_commands.py": "a24d4a982a835e71fb06b3cf0cf6c6ab5aaec6e4101cbc017f720796f1b71c81",
+    "/path/to/Conv_AI/alignment/v100_native_relation_evaluation/full_results/rollouts.csv": "83aee0edb136e4b8d0b80092dd95fb201ede6d7e49e8a1a9b9a213af9217b0a1",
+    "/path/to/Conv_AI/alignment/v110_key_selected_evaluation/full_results/rollouts.csv": "50f03f519e45686d3931d78d036757467fb305f1b162e1ef1a1c08574a6339a2"
+  },
+  "tests": {
+    "short_enclosed_gap": true,
+    "cross_boundary_history": true,
+    "no_shortened_sustained_release": true,
+    "no_peek_past_prediction_end": true,
+    "incomplete_saved_final_blocks_excluded": true
+  },
+  "controls": {
+    "chunk": 8,
+    "flank": 2,
+    "max_open_gap": 2
+  },
+  "clean_only_demo_source": true,
+  "no_policy_or_rule_fit": true,
+  "previously_exposed_results_used_for_diagnostic_only": true,
+  "final_test_access": false,
+  "clean_expert": {
+    "train": {
+      "episodes": 308,
+      "frames": 82651,
+      "demos_changed": 2,
+      "command_steps_changed": 3
+    },
+    "validation": {
+      "episodes": 71,
+      "frames": 18818,
+      "demos_changed": 0,
+      "command_steps_changed": 0
+    }
+  },
+  "clean_expert_rows": {
+    "train": [
+      {
+        "episode": 0,
+        "task": 0,
+        "frames": 214,
+        "changed_steps": []
+      },
+      {
+        "episode": 18,
+        "task": 0,
+        "frames": 276,
+        "changed_steps": []
+      },
+      {
+        "episode": 22,
+        "task": 0,
+        "frames": 263,
+        "changed_steps": []
+      },
+      {
+        "episode": 58,
+        "task": 0,
+        "frames": 253,
+        "changed_steps": []
+      },
+      {
+        "episode": 85,
+        "task": 0,
+        "frames": 292,
+        "changed_steps": []
+      },
+      {
+        "episode": 88,
+        "task": 0,
+        "frames": 269,
+        "changed_steps": []
+      },
+      {
+        "episode": 105,
+        "task": 0,
+        "frames": 237,
+        "changed_steps": []
+      },
+      {
+        "episode": 107,
+        "task": 0,
+        "frames": 237,
+        "changed_steps": []
+      },
+      {
+        "episode": 114,
+        "task": 0,
+        "frames": 266,
+        "changed_steps": []
+      },
+      {
+        "episode": 121,
+        "task": 0,
+        "frames": 292,
+        "changed_steps": []
+      },
+      {
+        "episode": 157,
+        "task": 0,
+        "frames": 224,
+        "changed_steps": []
+      },
+      {
+        "episode": 167,
+        "task": 0,
+        "frames": 248,
+        "changed_steps": []
+      },
+      {
+        "episode": 170,
+        "task": 0,
+        "frames": 277,
+        "changed_steps": []
+      },
+      {
+        "episode": 190,
+        "task": 0,
+        "frames": 233,
+        "changed_steps": []
+      },
+      {
+        "episode": 207,
+        "task": 0,
+        "frames": 240,
+        "changed_steps": []
+      },
+      {
+        "episode": 211,
+        "task": 0,
+        "frames": 277,
+        "changed_steps": []
+      },
+      {
+        "episode": 231,
+        "task": 0,
+        "frames": 266,
+        "changed_steps": []
+      },
+      {
+        "episode": 233,
+        "task": 0,
+        "frames": 265,
+        "changed_steps": []
+      },
+      {
+        "episode": 235,
+        "task": 0,
+        "frames": 247,
+        "changed_steps": []
+      },
+      {
+        "episode": 236,
+        "task": 0,
+        "frames": 279,
+        "changed_steps": []
+      },
+      {
+        "episode": 247,
+        "task": 0,
+        "frames": 250,
+        "changed_steps": []
+      },
+      {
+        "episode": 249,
+        "task": 0,
+        "frames": 233,
+        "changed_steps": []
+      },
+      {
+        "episode": 267,
+        "task": 0,
+        "frames": 232,
+        "changed_steps": []
+      },
+      {
+        "episode": 295,
+        "task": 0,
+        "frames": 271,
+        "changed_steps": []
+      },
+      {
+        "episode": 301,
+        "task": 0,
+        "frames": 236,
+        "changed_steps": []
+      },
+      {
+        "episode": 307,
+        "task": 0,
+        "frames": 330,
+        "changed_steps": []
+      },
+      {
+        "episode": 309,
+        "task": 0,
+        "frames": 264,
+        "changed_steps": []
+      },
+      {
+        "episode": 315,
+        "task": 0,
+        "frames": 233,
+        "changed_steps": []
+      },
+      {
+        "episode": 323,
+        "task": 0,
+        "frames": 266,
+        "changed_steps": []
+      },
+      {
+        "episode": 343,
+        "task": 0,
+        "frames": 242,
+        "changed_steps": []
+      },
+      {
+        "episode": 367,
+        "task": 0,
+        "frames": 225,
+        "changed_steps": []
+      },
+      {
+        "episode": 1,
+        "task": 1,
+        "frames": 284,
+        "changed_steps": []
+      },
+      {
+        "episode": 4,
+        "task": 1,
+        "frames": 278,
+        "changed_steps": []
+      },
+      {
+        "episode": 5,
+        "task": 1,
+        "frames": 240,
+        "changed_steps": []
+      },
+      {
+        "episode": 11,
+        "task": 1,
+        "frames": 218,
+        "changed_steps": []
+      },
+      {
+        "episode": 21,
+        "task": 1,
+        "frames": 264,
+        "changed_steps": []
+      },
+      {
+        "episode": 37,
+        "task": 1,
+        "frames": 246,
+        "changed_steps": []
+      },
+      {
+        "episode": 52,
+        "task": 1,
+        "frames": 237,
+        "changed_steps": []
+      },
+      {
+        "episode": 68,
+        "task": 1,
+        "frames": 289,
+        "changed_steps": []
+      },
+      {
+        "episode": 108,
+        "task": 1,
+        "frames": 242,
+        "changed_steps": []
+      },
+      {
+        "episode": 110,
+        "task": 1,
+        "frames": 246,
+        "changed_steps": []
+      },
+      {
+        "episode": 113,
+        "task": 1,
+        "frames": 247,
+        "changed_steps": []
+      },
+      {
+        "episode": 130,
+        "task": 1,
+        "frames": 228,
+        "changed_steps": []
+      },
+      {
+        "episode": 138,
+        "task": 1,
+        "frames": 220,
+        "changed_steps": []
+      },
+      {
+        "episode": 146,
+        "task": 1,
+        "frames": 278,
+        "changed_steps": []
+      },
+      {
+        "episode": 168,
+        "task": 1,
+        "frames": 203,
+        "changed_steps": []
+      },
+      {
+        "episode": 176,
+        "task": 1,
+        "frames": 275,
+        "changed_steps": []
+      },
+      {
+        "episode": 197,
+        "task": 1,
+        "frames": 301,
+        "changed_steps": []
+      },
+      {
+        "episode": 206,
+        "task": 1,
+        "frames": 244,
+        "changed_steps": []
+      },
+      {
+        "episode": 212,
+        "task": 1,
+        "frames": 220,
+        "changed_steps": []
+      },
+      {
+        "episode": 216,
+        "task": 1,
+        "frames": 232,
+        "changed_steps": []
+      },
+      {
+        "episode": 220,
+        "task": 1,
+        "frames": 275,
+        "changed_steps": []
+      },
+      {
+        "episode": 224,
+        "task": 1,
+        "frames": 235,
+        "changed_steps": []
+      },
+      {
+        "episode": 242,
+        "task": 1,
+        "frames": 215,
+        "changed_steps": []
+      },
+      {
+        "episode": 248,
+        "task": 1,
+        "frames": 235,
+        "changed_steps": []
+      },
+      {
+        "episode": 271,
+        "task": 1,
+        "frames": 281,
+        "changed_steps": []
+      },
+      {
+        "episode": 302,
+        "task": 1,
+        "frames": 252,
+        "changed_steps": []
+      },
+      {
+        "episode": 322,
+        "task": 1,
+        "frames": 240,
+        "changed_steps": []
+      },
+      {
+        "episode": 325,
+        "task": 1,
+        "frames": 265,
+        "changed_steps": []
+      },
+      {
+        "episode": 356,
+        "task": 1,
+        "frames": 342,
+        "changed_steps": []
+      },
+      {
+        "episode": 2,
+        "task": 2,
+        "frames": 345,
+        "changed_steps": []
+      },
+      {
+        "episode": 3,
+        "task": 2,
+        "frames": 285,
+        "changed_steps": []
+      },
+      {
+        "episode": 34,
+        "task": 2,
+        "frames": 449,
+        "changed_steps": []
+      },
+      {
+        "episode": 35,
+        "task": 2,
+        "frames": 353,
+        "changed_steps": []
+      },
+      {
+        "episode": 44,
+        "task": 2,
+        "frames": 267,
+        "changed_steps": []
+      },
+      {
+        "episode": 59,
+        "task": 2,
+        "frames": 224,
+        "changed_steps": []
+      },
+      {
+        "episode": 80,
+        "task": 2,
+        "frames": 239,
+        "changed_steps": []
+      },
+      {
+        "episode": 99,
+        "task": 2,
+        "frames": 288,
+        "changed_steps": []
+      },
+      {
+        "episode": 123,
+        "task": 2,
+        "frames": 317,
+        "changed_steps": []
+      },
+      {
+        "episode": 126,
+        "task": 2,
+        "frames": 293,
+        "changed_steps": []
+      },
+      {
+        "episode": 139,
+        "task": 2,
+        "frames": 286,
+        "changed_steps": []
+      },
+      {
+        "episode": 145,
+        "task": 2,
+        "frames": 255,
+        "changed_steps": []
+      },
+      {
+        "episode": 164,
+        "task": 2,
+        "frames": 310,
+        "changed_steps": []
+      },
+      {
+        "episode": 173,
+        "task": 2,
+        "frames": 300,
+        "changed_steps": []
+      },
+      {
+        "episode": 178,
+        "task": 2,
+        "frames": 260,
+        "changed_steps": []
+      },
+      {
+        "episode": 186,
+        "task": 2,
+        "frames": 343,
+        "changed_steps": []
+      },
+      {
+        "episode": 193,
+        "task": 2,
+        "frames": 265,
+        "changed_steps": []
+      },
+      {
+        "episode": 217,
+        "task": 2,
+        "frames": 271,
+        "changed_steps": []
+      },
+      {
+        "episode": 230,
+        "task": 2,
+        "frames": 278,
+        "changed_steps": []
+      },
+      {
+        "episode": 245,
+        "task": 2,
+        "frames": 258,
+        "changed_steps": []
+      },
+      {
+        "episode": 269,
+        "task": 2,
+        "frames": 269,
+        "changed_steps": []
+      },
+      {
+        "episode": 276,
+        "task": 2,
+        "frames": 291,
+        "changed_steps": []
+      },
+      {
+        "episode": 282,
+        "task": 2,
+        "frames": 268,
+        "changed_steps": []
+      },
+      {
+        "episode": 285,
+        "task": 2,
+        "frames": 295,
+        "changed_steps": []
+      },
+      {
+        "episode": 312,
+        "task": 2,
+        "frames": 256,
+        "changed_steps": []
+      },
+      {
+        "episode": 324,
+        "task": 2,
+        "frames": 307,
+        "changed_steps": []
+      },
+      {
+        "episode": 357,
+        "task": 2,
+        "frames": 256,
+        "changed_steps": []
+      },
+      {
+        "episode": 365,
+        "task": 2,
+        "frames": 267,
+        "changed_steps": []
+      },
+      {
+        "episode": 6,
+        "task": 3,
+        "frames": 279,
+        "changed_steps": []
+      },
+      {
+        "episode": 38,
+        "task": 3,
+        "frames": 261,
+        "changed_steps": []
+      },
+      {
+        "episode": 40,
+        "task": 3,
+        "frames": 228,
+        "changed_steps": []
+      },
+      {
+        "episode": 45,
+        "task": 3,
+        "frames": 267,
+        "changed_steps": []
+      },
+      {
+        "episode": 49,
+        "task": 3,
+        "frames": 308,
+        "changed_steps": []
+      },
+      {
+        "episode": 50,
+        "task": 3,
+        "frames": 290,
+        "changed_steps": []
+      },
+      {
+        "episode": 66,
+        "task": 3,
+        "frames": 248,
+        "changed_steps": []
+      },
+      {
+        "episode": 95,
+        "task": 3,
+        "frames": 242,
+        "changed_steps": []
+      },
+      {
+        "episode": 134,
+        "task": 3,
+        "frames": 262,
+        "changed_steps": []
+      },
+      {
+        "episode": 150,
+        "task": 3,
+        "frames": 298,
+        "changed_steps": []
+      },
+      {
+        "episode": 153,
+        "task": 3,
+        "frames": 255,
+        "changed_steps": []
+      },
+      {
+        "episode": 162,
+        "task": 3,
+        "frames": 272,
+        "changed_steps": []
+      },
+      {
+        "episode": 182,
+        "task": 3,
+        "frames": 285,
+        "changed_steps": []
+      },
+      {
+        "episode": 185,
+        "task": 3,
+        "frames": 269,
+        "changed_steps": []
+      },
+      {
+        "episode": 202,
+        "task": 3,
+        "frames": 232,
+        "changed_steps": []
+      },
+      {
+        "episode": 218,
+        "task": 3,
+        "frames": 245,
+        "changed_steps": []
+      },
+      {
+        "episode": 225,
+        "task": 3,
+        "frames": 257,
+        "changed_steps": []
+      },
+      {
+        "episode": 239,
+        "task": 3,
+        "frames": 323,
+        "changed_steps": []
+      },
+      {
+        "episode": 240,
+        "task": 3,
+        "frames": 289,
+        "changed_steps": []
+      },
+      {
+        "episode": 243,
+        "task": 3,
+        "frames": 299,
+        "changed_steps": []
+      },
+      {
+        "episode": 253,
+        "task": 3,
+        "frames": 275,
+        "changed_steps": []
+      },
+      {
+        "episode": 259,
+        "task": 3,
+        "frames": 228,
+        "changed_steps": []
+      },
+      {
+        "episode": 263,
+        "task": 3,
+        "frames": 307,
+        "changed_steps": []
+      },
+      {
+        "episode": 272,
+        "task": 3,
+        "frames": 272,
+        "changed_steps": []
+      },
+      {
+        "episode": 277,
+        "task": 3,
+        "frames": 238,
+        "changed_steps": []
+      },
+      {
+        "episode": 278,
+        "task": 3,
+        "frames": 261,
+        "changed_steps": []
+      },
+      {
+        "episode": 287,
+        "task": 3,
+        "frames": 218,
+        "changed_steps": []
+      },
+      {
+        "episode": 292,
+        "task": 3,
+        "frames": 312,
+        "changed_steps": []
+      },
+      {
+        "episode": 303,
+        "task": 3,
+        "frames": 244,
+        "changed_steps": []
+      },
+      {
+        "episode": 321,
+        "task": 3,
+        "frames": 240,
+        "changed_steps": []
+      },
+      {
+        "episode": 354,
+        "task": 3,
+        "frames": 222,
+        "changed_steps": [
+          49
+        ]
+      },
+      {
+        "episode": 358,
+        "task": 3,
+        "frames": 250,
+        "changed_steps": []
+      },
+      {
+        "episode": 361,
+        "task": 3,
+        "frames": 301,
+        "changed_steps": []
+      },
+      {
+        "episode": 7,
+        "task": 4,
+        "frames": 272,
+        "changed_steps": []
+      },
+      {
+        "episode": 9,
+        "task": 4,
+        "frames": 302,
+        "changed_steps": []
+      },
+      {
+        "episode": 25,
+        "task": 4,
+        "frames": 255,
+        "changed_steps": []
+      },
+      {
+        "episode": 29,
+        "task": 4,
+        "frames": 288,
+        "changed_steps": []
+      },
+      {
+        "episode": 30,
+        "task": 4,
+        "frames": 284,
+        "changed_steps": []
+      },
+      {
+        "episode": 63,
+        "task": 4,
+        "frames": 248,
+        "changed_steps": []
+      },
+      {
+        "episode": 82,
+        "task": 4,
+        "frames": 290,
+        "changed_steps": []
+      },
+      {
+        "episode": 83,
+        "task": 4,
+        "frames": 292,
+        "changed_steps": []
+      },
+      {
+        "episode": 96,
+        "task": 4,
+        "frames": 280,
+        "changed_steps": []
+      },
+      {
+        "episode": 124,
+        "task": 4,
+        "frames": 219,
+        "changed_steps": []
+      },
+      {
+        "episode": 135,
+        "task": 4,
+        "frames": 250,
+        "changed_steps": []
+      },
+      {
+        "episode": 148,
+        "task": 4,
+        "frames": 289,
+        "changed_steps": []
+      },
+      {
+        "episode": 160,
+        "task": 4,
+        "frames": 258,
+        "changed_steps": []
+      },
+      {
+        "episode": 161,
+        "task": 4,
+        "frames": 323,
+        "changed_steps": []
+      },
+      {
+        "episode": 163,
+        "task": 4,
+        "frames": 241,
+        "changed_steps": []
+      },
+      {
+        "episode": 171,
+        "task": 4,
+        "frames": 261,
+        "changed_steps": []
+      },
+      {
+        "episode": 174,
+        "task": 4,
+        "frames": 244,
+        "changed_steps": []
+      },
+      {
+        "episode": 188,
+        "task": 4,
+        "frames": 270,
+        "changed_steps": []
+      },
+      {
+        "episode": 195,
+        "task": 4,
+        "frames": 281,
+        "changed_steps": []
+      },
+      {
+        "episode": 205,
+        "task": 4,
+        "frames": 238,
+        "changed_steps": []
+      },
+      {
+        "episode": 208,
+        "task": 4,
+        "frames": 250,
+        "changed_steps": []
+      },
+      {
+        "episode": 221,
+        "task": 4,
+        "frames": 274,
+        "changed_steps": []
+      },
+      {
+        "episode": 237,
+        "task": 4,
+        "frames": 264,
+        "changed_steps": []
+      },
+      {
+        "episode": 246,
+        "task": 4,
+        "frames": 277,
+        "changed_steps": []
+      },
+      {
+        "episode": 250,
+        "task": 4,
+        "frames": 261,
+        "changed_steps": []
+      },
+      {
+        "episode": 256,
+        "task": 4,
+        "frames": 288,
+        "changed_steps": []
+      },
+      {
+        "episode": 265,
+        "task": 4,
+        "frames": 252,
+        "changed_steps": []
+      },
+      {
+        "episode": 275,
+        "task": 4,
+        "frames": 265,
+        "changed_steps": []
+      },
+      {
+        "episode": 281,
+        "task": 4,
+        "frames": 281,
+        "changed_steps": []
+      },
+      {
+        "episode": 286,
+        "task": 4,
+        "frames": 277,
+        "changed_steps": []
+      },
+      {
+        "episode": 289,
+        "task": 4,
+        "frames": 246,
+        "changed_steps": []
+      },
+      {
+        "episode": 293,
+        "task": 4,
+        "frames": 305,
+        "changed_steps": []
+      },
+      {
+        "episode": 318,
+        "task": 4,
+        "frames": 290,
+        "changed_steps": []
+      },
+      {
+        "episode": 331,
+        "task": 4,
+        "frames": 267,
+        "changed_steps": []
+      },
+      {
+        "episode": 373,
+        "task": 4,
+        "frames": 312,
+        "changed_steps": []
+      },
+      {
+        "episode": 8,
+        "task": 5,
+        "frames": 259,
+        "changed_steps": []
+      },
+      {
+        "episode": 13,
+        "task": 5,
+        "frames": 285,
+        "changed_steps": []
+      },
+      {
+        "episode": 26,
+        "task": 5,
+        "frames": 296,
+        "changed_steps": []
+      },
+      {
+        "episode": 39,
+        "task": 5,
+        "frames": 288,
+        "changed_steps": []
+      },
+      {
+        "episode": 69,
+        "task": 5,
+        "frames": 292,
+        "changed_steps": []
+      },
+      {
+        "episode": 71,
+        "task": 5,
+        "frames": 312,
+        "changed_steps": []
+      },
+      {
+        "episode": 77,
+        "task": 5,
+        "frames": 300,
+        "changed_steps": []
+      },
+      {
+        "episode": 79,
+        "task": 5,
+        "frames": 274,
+        "changed_steps": []
+      },
+      {
+        "episode": 101,
+        "task": 5,
+        "frames": 278,
+        "changed_steps": []
+      },
+      {
+        "episode": 102,
+        "task": 5,
+        "frames": 317,
+        "changed_steps": []
+      },
+      {
+        "episode": 118,
+        "task": 5,
+        "frames": 268,
+        "changed_steps": []
+      },
+      {
+        "episode": 137,
+        "task": 5,
+        "frames": 317,
+        "changed_steps": []
+      },
+      {
+        "episode": 156,
+        "task": 5,
+        "frames": 255,
+        "changed_steps": []
+      },
+      {
+        "episode": 181,
+        "task": 5,
+        "frames": 261,
+        "changed_steps": []
+      },
+      {
+        "episode": 199,
+        "task": 5,
+        "frames": 250,
+        "changed_steps": []
+      },
+      {
+        "episode": 200,
+        "task": 5,
+        "frames": 343,
+        "changed_steps": []
+      },
+      {
+        "episode": 219,
+        "task": 5,
+        "frames": 267,
+        "changed_steps": []
+      },
+      {
+        "episode": 238,
+        "task": 5,
+        "frames": 340,
+        "changed_steps": []
+      },
+      {
+        "episode": 241,
+        "task": 5,
+        "frames": 274,
+        "changed_steps": []
+      },
+      {
+        "episode": 260,
+        "task": 5,
+        "frames": 367,
+        "changed_steps": []
+      },
+      {
+        "episode": 291,
+        "task": 5,
+        "frames": 245,
+        "changed_steps": []
+      },
+      {
+        "episode": 308,
+        "task": 5,
+        "frames": 336,
+        "changed_steps": []
+      },
+      {
+        "episode": 317,
+        "task": 5,
+        "frames": 300,
+        "changed_steps": []
+      },
+      {
+        "episode": 334,
+        "task": 5,
+        "frames": 265,
+        "changed_steps": []
+      },
+      {
+        "episode": 336,
+        "task": 5,
+        "frames": 276,
+        "changed_steps": []
+      },
+      {
+        "episode": 352,
+        "task": 5,
+        "frames": 282,
+        "changed_steps": []
+      },
+      {
+        "episode": 359,
+        "task": 5,
+        "frames": 342,
+        "changed_steps": []
+      },
+      {
+        "episode": 20,
+        "task": 6,
+        "frames": 359,
+        "changed_steps": []
+      },
+      {
+        "episode": 23,
+        "task": 6,
+        "frames": 455,
+        "changed_steps": []
+      },
+      {
+        "episode": 46,
+        "task": 6,
+        "frames": 409,
+        "changed_steps": []
+      },
+      {
+        "episode": 51,
+        "task": 6,
+        "frames": 404,
+        "changed_steps": []
+      },
+      {
+        "episode": 57,
+        "task": 6,
+        "frames": 368,
+        "changed_steps": []
+      },
+      {
+        "episode": 67,
+        "task": 6,
+        "frames": 388,
+        "changed_steps": []
+      },
+      {
+        "episode": 70,
+        "task": 6,
+        "frames": 416,
+        "changed_steps": []
+      },
+      {
+        "episode": 73,
+        "task": 6,
+        "frames": 450,
+        "changed_steps": []
+      },
+      {
+        "episode": 86,
+        "task": 6,
+        "frames": 421,
+        "changed_steps": []
+      },
+      {
+        "episode": 100,
+        "task": 6,
+        "frames": 392,
+        "changed_steps": []
+      },
+      {
+        "episode": 106,
+        "task": 6,
+        "frames": 436,
+        "changed_steps": []
+      },
+      {
+        "episode": 143,
+        "task": 6,
+        "frames": 419,
+        "changed_steps": []
+      },
+      {
+        "episode": 149,
+        "task": 6,
+        "frames": 373,
+        "changed_steps": []
+      },
+      {
+        "episode": 179,
+        "task": 6,
+        "frames": 410,
+        "changed_steps": []
+      },
+      {
+        "episode": 187,
+        "task": 6,
+        "frames": 362,
+        "changed_steps": []
+      },
+      {
+        "episode": 194,
+        "task": 6,
+        "frames": 466,
+        "changed_steps": []
+      },
+      {
+        "episode": 204,
+        "task": 6,
+        "frames": 398,
+        "changed_steps": []
+      },
+      {
+        "episode": 214,
+        "task": 6,
+        "frames": 388,
+        "changed_steps": []
+      },
+      {
+        "episode": 270,
+        "task": 6,
+        "frames": 457,
+        "changed_steps": []
+      },
+      {
+        "episode": 283,
+        "task": 6,
+        "frames": 408,
+        "changed_steps": []
+      },
+      {
+        "episode": 288,
+        "task": 6,
+        "frames": 341,
+        "changed_steps": []
+      },
+      {
+        "episode": 306,
+        "task": 6,
+        "frames": 505,
+        "changed_steps": []
+      },
+      {
+        "episode": 316,
+        "task": 6,
+        "frames": 396,
+        "changed_steps": []
+      },
+      {
+        "episode": 341,
+        "task": 6,
+        "frames": 389,
+        "changed_steps": []
+      },
+      {
+        "episode": 12,
+        "task": 7,
+        "frames": 279,
+        "changed_steps": []
+      },
+      {
+        "episode": 24,
+        "task": 7,
+        "frames": 241,
+        "changed_steps": []
+      },
+      {
+        "episode": 43,
+        "task": 7,
+        "frames": 272,
+        "changed_steps": []
+      },
+      {
+        "episode": 53,
+        "task": 7,
+        "frames": 242,
+        "changed_steps": []
+      },
+      {
+        "episode": 56,
+        "task": 7,
+        "frames": 310,
+        "changed_steps": []
+      },
+      {
+        "episode": 60,
+        "task": 7,
+        "frames": 250,
+        "changed_steps": []
+      },
+      {
+        "episode": 65,
+        "task": 7,
+        "frames": 255,
+        "changed_steps": []
+      },
+      {
+        "episode": 76,
+        "task": 7,
+        "frames": 278,
+        "changed_steps": []
+      },
+      {
+        "episode": 78,
+        "task": 7,
+        "frames": 271,
+        "changed_steps": []
+      },
+      {
+        "episode": 91,
+        "task": 7,
+        "frames": 258,
+        "changed_steps": []
+      },
+      {
+        "episode": 94,
+        "task": 7,
+        "frames": 257,
+        "changed_steps": []
+      },
+      {
+        "episode": 116,
+        "task": 7,
+        "frames": 262,
+        "changed_steps": []
+      },
+      {
+        "episode": 117,
+        "task": 7,
+        "frames": 258,
+        "changed_steps": []
+      },
+      {
+        "episode": 119,
+        "task": 7,
+        "frames": 247,
+        "changed_steps": []
+      },
+      {
+        "episode": 122,
+        "task": 7,
+        "frames": 276,
+        "changed_steps": []
+      },
+      {
+        "episode": 131,
+        "task": 7,
+        "frames": 237,
+        "changed_steps": []
+      },
+      {
+        "episode": 165,
+        "task": 7,
+        "frames": 256,
+        "changed_steps": []
+      },
+      {
+        "episode": 166,
+        "task": 7,
+        "frames": 321,
+        "changed_steps": []
+      },
+      {
+        "episode": 172,
+        "task": 7,
+        "frames": 258,
+        "changed_steps": []
+      },
+      {
+        "episode": 175,
+        "task": 7,
+        "frames": 235,
+        "changed_steps": []
+      },
+      {
+        "episode": 183,
+        "task": 7,
+        "frames": 303,
+        "changed_steps": []
+      },
+      {
+        "episode": 232,
+        "task": 7,
+        "frames": 272,
+        "changed_steps": []
+      },
+      {
+        "episode": 244,
+        "task": 7,
+        "frames": 246,
+        "changed_steps": []
+      },
+      {
+        "episode": 251,
+        "task": 7,
+        "frames": 234,
+        "changed_steps": []
+      },
+      {
+        "episode": 273,
+        "task": 7,
+        "frames": 322,
+        "changed_steps": []
+      },
+      {
+        "episode": 280,
+        "task": 7,
+        "frames": 239,
+        "changed_steps": []
+      },
+      {
+        "episode": 284,
+        "task": 7,
+        "frames": 272,
+        "changed_steps": []
+      },
+      {
+        "episode": 294,
+        "task": 7,
+        "frames": 241,
+        "changed_steps": []
+      },
+      {
+        "episode": 296,
+        "task": 7,
+        "frames": 254,
+        "changed_steps": []
+      },
+      {
+        "episode": 310,
+        "task": 7,
+        "frames": 257,
+        "changed_steps": []
+      },
+      {
+        "episode": 326,
+        "task": 7,
+        "frames": 244,
+        "changed_steps": []
+      },
+      {
+        "episode": 329,
+        "task": 7,
+        "frames": 252,
+        "changed_steps": []
+      },
+      {
+        "episode": 330,
+        "task": 7,
+        "frames": 255,
+        "changed_steps": []
+      },
+      {
+        "episode": 332,
+        "task": 7,
+        "frames": 246,
+        "changed_steps": []
+      },
+      {
+        "episode": 333,
+        "task": 7,
+        "frames": 238,
+        "changed_steps": []
+      },
+      {
+        "episode": 335,
+        "task": 7,
+        "frames": 288,
+        "changed_steps": [
+          195,
+          196
+        ]
+      },
+      {
+        "episode": 344,
+        "task": 7,
+        "frames": 254,
+        "changed_steps": []
+      },
+      {
+        "episode": 360,
+        "task": 7,
+        "frames": 246,
+        "changed_steps": []
+      },
+      {
+        "episode": 370,
+        "task": 7,
+        "frames": 247,
+        "changed_steps": []
+      },
+      {
+        "episode": 378,
+        "task": 7,
+        "frames": 252,
+        "changed_steps": []
+      },
+      {
+        "episode": 15,
+        "task": 8,
+        "frames": 242,
+        "changed_steps": []
+      },
+      {
+        "episode": 16,
+        "task": 8,
+        "frames": 248,
+        "changed_steps": []
+      },
+      {
+        "episode": 31,
+        "task": 8,
+        "frames": 241,
+        "changed_steps": []
+      },
+      {
+        "episode": 32,
+        "task": 8,
+        "frames": 229,
+        "changed_steps": []
+      },
+      {
+        "episode": 36,
+        "task": 8,
+        "frames": 240,
+        "changed_steps": []
+      },
+      {
+        "episode": 75,
+        "task": 8,
+        "frames": 240,
+        "changed_steps": []
+      },
+      {
+        "episode": 89,
+        "task": 8,
+        "frames": 229,
+        "changed_steps": []
+      },
+      {
+        "episode": 90,
+        "task": 8,
+        "frames": 223,
+        "changed_steps": []
+      },
+      {
+        "episode": 97,
+        "task": 8,
+        "frames": 249,
+        "changed_steps": []
+      },
+      {
+        "episode": 112,
+        "task": 8,
+        "frames": 263,
+        "changed_steps": []
+      },
+      {
+        "episode": 120,
+        "task": 8,
+        "frames": 236,
+        "changed_steps": []
+      },
+      {
+        "episode": 144,
+        "task": 8,
+        "frames": 284,
+        "changed_steps": []
+      },
+      {
+        "episode": 151,
+        "task": 8,
+        "frames": 217,
+        "changed_steps": []
+      },
+      {
+        "episode": 155,
+        "task": 8,
+        "frames": 267,
+        "changed_steps": []
+      },
+      {
+        "episode": 169,
+        "task": 8,
+        "frames": 287,
+        "changed_steps": []
+      },
+      {
+        "episode": 198,
+        "task": 8,
+        "frames": 235,
+        "changed_steps": []
+      },
+      {
+        "episode": 254,
+        "task": 8,
+        "frames": 227,
+        "changed_steps": []
+      },
+      {
+        "episode": 255,
+        "task": 8,
+        "frames": 291,
+        "changed_steps": []
+      },
+      {
+        "episode": 262,
+        "task": 8,
+        "frames": 228,
+        "changed_steps": []
+      },
+      {
+        "episode": 268,
+        "task": 8,
+        "frames": 229,
+        "changed_steps": []
+      },
+      {
+        "episode": 300,
+        "task": 8,
+        "frames": 237,
+        "changed_steps": []
+      },
+      {
+        "episode": 319,
+        "task": 8,
+        "frames": 237,
+        "changed_steps": []
+      },
+      {
+        "episode": 327,
+        "task": 8,
+        "frames": 235,
+        "changed_steps": []
+      },
+      {
+        "episode": 337,
+        "task": 8,
+        "frames": 227,
+        "changed_steps": []
+      },
+      {
+        "episode": 338,
+        "task": 8,
+        "frames": 221,
+        "changed_steps": []
+      },
+      {
+        "episode": 353,
+        "task": 8,
+        "frames": 261,
+        "changed_steps": []
+      },
+      {
+        "episode": 375,
+        "task": 8,
+        "frames": 255,
+        "changed_steps": []
+      },
+      {
+        "episode": 377,
+        "task": 8,
+        "frames": 229,
+        "changed_steps": []
+      },
+      {
+        "episode": 28,
+        "task": 9,
+        "frames": 195,
+        "changed_steps": []
+      },
+      {
+        "episode": 47,
+        "task": 9,
+        "frames": 182,
+        "changed_steps": []
+      },
+      {
+        "episode": 61,
+        "task": 9,
+        "frames": 180,
+        "changed_steps": []
+      },
+      {
+        "episode": 81,
+        "task": 9,
+        "frames": 174,
+        "changed_steps": []
+      },
+      {
+        "episode": 103,
+        "task": 9,
+        "frames": 184,
+        "changed_steps": []
+      },
+      {
+        "episode": 104,
+        "task": 9,
+        "frames": 189,
+        "changed_steps": []
+      },
+      {
+        "episode": 109,
+        "task": 9,
+        "frames": 167,
+        "changed_steps": []
+      },
+      {
+        "episode": 111,
+        "task": 9,
+        "frames": 202,
+        "changed_steps": []
+      },
+      {
+        "episode": 127,
+        "task": 9,
+        "frames": 190,
+        "changed_steps": []
+      },
+      {
+        "episode": 133,
+        "task": 9,
+        "frames": 181,
+        "changed_steps": []
+      },
+      {
+        "episode": 136,
+        "task": 9,
+        "frames": 172,
+        "changed_steps": []
+      },
+      {
+        "episode": 147,
+        "task": 9,
+        "frames": 199,
+        "changed_steps": []
+      },
+      {
+        "episode": 158,
+        "task": 9,
+        "frames": 211,
+        "changed_steps": []
+      },
+      {
+        "episode": 159,
+        "task": 9,
+        "frames": 165,
+        "changed_steps": []
+      },
+      {
+        "episode": 180,
+        "task": 9,
+        "frames": 199,
+        "changed_steps": []
+      },
+      {
+        "episode": 191,
+        "task": 9,
+        "frames": 165,
+        "changed_steps": []
+      },
+      {
+        "episode": 209,
+        "task": 9,
+        "frames": 169,
+        "changed_steps": []
+      },
+      {
+        "episode": 213,
+        "task": 9,
+        "frames": 184,
+        "changed_steps": []
+      },
+      {
+        "episode": 227,
+        "task": 9,
+        "frames": 167,
+        "changed_steps": []
+      },
+      {
+        "episode": 228,
+        "task": 9,
+        "frames": 167,
+        "changed_steps": []
+      },
+      {
+        "episode": 229,
+        "task": 9,
+        "frames": 216,
+        "changed_steps": []
+      },
+      {
+        "episode": 258,
+        "task": 9,
+        "frames": 172,
+        "changed_steps": []
+      },
+      {
+        "episode": 261,
+        "task": 9,
+        "frames": 197,
+        "changed_steps": []
+      },
+      {
+        "episode": 279,
+        "task": 9,
+        "frames": 162,
+        "changed_steps": []
+      },
+      {
+        "episode": 298,
+        "task": 9,
+        "frames": 170,
+        "changed_steps": []
+      },
+      {
+        "episode": 299,
+        "task": 9,
+        "frames": 189,
+        "changed_steps": []
+      },
+      {
+        "episode": 311,
+        "task": 9,
+        "frames": 186,
+        "changed_steps": []
+      },
+      {
+        "episode": 313,
+        "task": 9,
+        "frames": 193,
+        "changed_steps": []
+      },
+      {
+        "episode": 349,
+        "task": 9,
+        "frames": 176,
+        "changed_steps": []
+      },
+      {
+        "episode": 364,
+        "task": 9,
+        "frames": 174,
+        "changed_steps": []
+      },
+      {
+        "episode": 366,
+        "task": 9,
+        "frames": 180,
+        "changed_steps": []
+      },
+      {
+        "episode": 368,
+        "task": 9,
+        "frames": 169,
+        "changed_steps": []
+      },
+      {
+        "episode": 372,
+        "task": 9,
+        "frames": 259,
+        "changed_steps": []
+      }
+    ],
+    "validation": [
+      {
+        "episode": 33,
+        "task": 0,
+        "frames": 259,
+        "changed_steps": []
+      },
+      {
+        "episode": 125,
+        "task": 0,
+        "frames": 242,
+        "changed_steps": []
+      },
+      {
+        "episode": 129,
+        "task": 0,
+        "frames": 250,
+        "changed_steps": []
+      },
+      {
+        "episode": 257,
+        "task": 0,
+        "frames": 298,
+        "changed_steps": []
+      },
+      {
+        "episode": 264,
+        "task": 0,
+        "frames": 286,
+        "changed_steps": []
+      },
+      {
+        "episode": 346,
+        "task": 0,
+        "frames": 275,
+        "changed_steps": []
+      },
+      {
+        "episode": 362,
+        "task": 0,
+        "frames": 260,
+        "changed_steps": []
+      },
+      {
+        "episode": 19,
+        "task": 1,
+        "frames": 249,
+        "changed_steps": []
+      },
+      {
+        "episode": 62,
+        "task": 1,
+        "frames": 251,
+        "changed_steps": []
+      },
+      {
+        "episode": 152,
+        "task": 1,
+        "frames": 226,
+        "changed_steps": []
+      },
+      {
+        "episode": 210,
+        "task": 1,
+        "frames": 286,
+        "changed_steps": []
+      },
+      {
+        "episode": 252,
+        "task": 1,
+        "frames": 232,
+        "changed_steps": []
+      },
+      {
+        "episode": 355,
+        "task": 1,
+        "frames": 237,
+        "changed_steps": []
+      },
+      {
+        "episode": 369,
+        "task": 1,
+        "frames": 207,
+        "changed_steps": []
+      },
+      {
+        "episode": 84,
+        "task": 2,
+        "frames": 247,
+        "changed_steps": []
+      },
+      {
+        "episode": 140,
+        "task": 2,
+        "frames": 312,
+        "changed_steps": []
+      },
+      {
+        "episode": 142,
+        "task": 2,
+        "frames": 300,
+        "changed_steps": []
+      },
+      {
+        "episode": 226,
+        "task": 2,
+        "frames": 248,
+        "changed_steps": []
+      },
+      {
+        "episode": 339,
+        "task": 2,
+        "frames": 373,
+        "changed_steps": []
+      },
+      {
+        "episode": 342,
+        "task": 2,
+        "frames": 415,
+        "changed_steps": []
+      },
+      {
+        "episode": 48,
+        "task": 3,
+        "frames": 278,
+        "changed_steps": []
+      },
+      {
+        "episode": 72,
+        "task": 3,
+        "frames": 271,
+        "changed_steps": []
+      },
+      {
+        "episode": 87,
+        "task": 3,
+        "frames": 263,
+        "changed_steps": []
+      },
+      {
+        "episode": 93,
+        "task": 3,
+        "frames": 235,
+        "changed_steps": []
+      },
+      {
+        "episode": 184,
+        "task": 3,
+        "frames": 239,
+        "changed_steps": []
+      },
+      {
+        "episode": 203,
+        "task": 3,
+        "frames": 243,
+        "changed_steps": []
+      },
+      {
+        "episode": 345,
+        "task": 3,
+        "frames": 295,
+        "changed_steps": []
+      },
+      {
+        "episode": 351,
+        "task": 3,
+        "frames": 265,
+        "changed_steps": []
+      },
+      {
+        "episode": 41,
+        "task": 4,
+        "frames": 236,
+        "changed_steps": []
+      },
+      {
+        "episode": 74,
+        "task": 4,
+        "frames": 264,
+        "changed_steps": []
+      },
+      {
+        "episode": 98,
+        "task": 4,
+        "frames": 285,
+        "changed_steps": []
+      },
+      {
+        "episode": 196,
+        "task": 4,
+        "frames": 269,
+        "changed_steps": []
+      },
+      {
+        "episode": 222,
+        "task": 4,
+        "frames": 243,
+        "changed_steps": []
+      },
+      {
+        "episode": 223,
+        "task": 4,
+        "frames": 227,
+        "changed_steps": []
+      },
+      {
+        "episode": 266,
+        "task": 4,
+        "frames": 240,
+        "changed_steps": []
+      },
+      {
+        "episode": 297,
+        "task": 4,
+        "frames": 236,
+        "changed_steps": []
+      },
+      {
+        "episode": 92,
+        "task": 5,
+        "frames": 280,
+        "changed_steps": []
+      },
+      {
+        "episode": 132,
+        "task": 5,
+        "frames": 312,
+        "changed_steps": []
+      },
+      {
+        "episode": 234,
+        "task": 5,
+        "frames": 255,
+        "changed_steps": []
+      },
+      {
+        "episode": 340,
+        "task": 5,
+        "frames": 282,
+        "changed_steps": []
+      },
+      {
+        "episode": 350,
+        "task": 5,
+        "frames": 278,
+        "changed_steps": []
+      },
+      {
+        "episode": 363,
+        "task": 5,
+        "frames": 275,
+        "changed_steps": []
+      },
+      {
+        "episode": 10,
+        "task": 6,
+        "frames": 383,
+        "changed_steps": []
+      },
+      {
+        "episode": 54,
+        "task": 6,
+        "frames": 401,
+        "changed_steps": []
+      },
+      {
+        "episode": 115,
+        "task": 6,
+        "frames": 373,
+        "changed_steps": []
+      },
+      {
+        "episode": 314,
+        "task": 6,
+        "frames": 383,
+        "changed_steps": []
+      },
+      {
+        "episode": 376,
+        "task": 6,
+        "frames": 458,
+        "changed_steps": []
+      },
+      {
+        "episode": 17,
+        "task": 7,
+        "frames": 249,
+        "changed_steps": []
+      },
+      {
+        "episode": 42,
+        "task": 7,
+        "frames": 244,
+        "changed_steps": []
+      },
+      {
+        "episode": 128,
+        "task": 7,
+        "frames": 254,
+        "changed_steps": []
+      },
+      {
+        "episode": 201,
+        "task": 7,
+        "frames": 243,
+        "changed_steps": []
+      },
+      {
+        "episode": 215,
+        "task": 7,
+        "frames": 247,
+        "changed_steps": []
+      },
+      {
+        "episode": 305,
+        "task": 7,
+        "frames": 243,
+        "changed_steps": []
+      },
+      {
+        "episode": 320,
+        "task": 7,
+        "frames": 244,
+        "changed_steps": []
+      },
+      {
+        "episode": 328,
+        "task": 7,
+        "frames": 271,
+        "changed_steps": []
+      },
+      {
+        "episode": 347,
+        "task": 7,
+        "frames": 282,
+        "changed_steps": []
+      },
+      {
+        "episode": 14,
+        "task": 8,
+        "frames": 257,
+        "changed_steps": []
+      },
+      {
+        "episode": 177,
+        "task": 8,
+        "frames": 244,
+        "changed_steps": []
+      },
+      {
+        "episode": 189,
+        "task": 8,
+        "frames": 252,
+        "changed_steps": []
+      },
+      {
+        "episode": 192,
+        "task": 8,
+        "frames": 230,
+        "changed_steps": []
+      },
+      {
+        "episode": 274,
+        "task": 8,
+        "frames": 230,
+        "changed_steps": []
+      },
+      {
+        "episode": 304,
+        "task": 8,
+        "frames": 306,
+        "changed_steps": []
+      },
+      {
+        "episode": 371,
+        "task": 8,
+        "frames": 251,
+        "changed_steps": []
+      },
+      {
+        "episode": 27,
+        "task": 9,
+        "frames": 234,
+        "changed_steps": []
+      },
+      {
+        "episode": 55,
+        "task": 9,
+        "frames": 178,
+        "changed_steps": []
+      },
+      {
+        "episode": 64,
+        "task": 9,
+        "frames": 189,
+        "changed_steps": []
+      },
+      {
+        "episode": 141,
+        "task": 9,
+        "frames": 173,
+        "changed_steps": []
+      },
+      {
+        "episode": 154,
+        "task": 9,
+        "frames": 244,
+        "changed_steps": []
+      },
+      {
+        "episode": 290,
+        "task": 9,
+        "frames": 150,
+        "changed_steps": []
+      },
+      {
+        "episode": 348,
+        "task": 9,
+        "frames": 208,
+        "changed_steps": []
+      },
+      {
+        "episode": 374,
+        "task": 9,
+        "frames": 173,
+        "changed_steps": []
+      }
+    ]
+  },
+  "archived_metrics": {
+    "native_5k": {
+      "Clean": {
+        "cases": 20,
+        "known_successes": 20,
+        "changed_observed_trials": 0,
+        "reachable_failed_trials": [],
+        "optimistic_successes_at_most": 20
+      },
+      "Plus": {
+        "cases": 120,
+        "known_successes": 65,
+        "changed_observed_trials": 8,
+        "reachable_failed_trials": [
+          "plus_t03_c1_v1_i07",
+          "plus_t05_c0_v1_i07",
+          "plus_t05_c2_v0_i07",
+          "plus_t06_c0_v0_i07",
+          "plus_t06_c0_v1_i07",
+          "plus_t06_c1_v0_i07",
+          "plus_t06_c1_v0_i08"
+        ],
+        "optimistic_successes_at_most": 72
+      },
+      "Light Conditions": {
+        "cases": 40,
+        "known_successes": 32,
+        "changed_observed_trials": 3,
+        "reachable_failed_trials": [
+          "plus_t05_c0_v1_i07",
+          "plus_t06_c0_v0_i07",
+          "plus_t06_c0_v1_i07"
+        ],
+        "optimistic_successes_at_most": 35
+      },
+      "Background Textures": {
+        "cases": 40,
+        "known_successes": 12,
+        "changed_observed_trials": 4,
+        "reachable_failed_trials": [
+          "plus_t03_c1_v1_i07",
+          "plus_t06_c1_v0_i07",
+          "plus_t06_c1_v0_i08"
+        ],
+        "optimistic_successes_at_most": 15
+      },
+      "Sensor Noise": {
+        "cases": 40,
+        "known_successes": 21,
+        "changed_observed_trials": 1,
+        "reachable_failed_trials": [
+          "plus_t05_c2_v0_i07"
+        ],
+        "optimistic_successes_at_most": 22
+      }
+    },
+    "native_20k": {
+      "Clean": {
+        "cases": 20,
+        "known_successes": 20,
+        "changed_observed_trials": 0,
+        "reachable_failed_trials": [],
+        "optimistic_successes_at_most": 20
+      },
+      "Plus": {
+        "cases": 120,
+        "known_successes": 68,
+        "changed_observed_trials": 6,
+        "reachable_failed_trials": [
+          "plus_t01_c1_v0_i07",
+          "plus_t01_c1_v0_i08",
+          "plus_t01_c2_v0_i08",
+          "plus_t02_c0_v0_i08",
+          "plus_t03_c1_v1_i07",
+          "plus_t06_c1_v0_i08"
+        ],
+        "optimistic_successes_at_most": 74
+      },
+      "Light Conditions": {
+        "cases": 40,
+        "known_successes": 36,
+        "changed_observed_trials": 1,
+        "reachable_failed_trials": [
+          "plus_t02_c0_v0_i08"
+        ],
+        "optimistic_successes_at_most": 37
+      },
+      "Background Textures": {
+        "cases": 40,
+        "known_successes": 11,
+        "changed_observed_trials": 4,
+        "reachable_failed_trials": [
+          "plus_t01_c1_v0_i07",
+          "plus_t01_c1_v0_i08",
+          "plus_t03_c1_v1_i07",
+          "plus_t06_c1_v0_i08"
+        ],
+        "optimistic_successes_at_most": 15
+      },
+      "Sensor Noise": {
+        "cases": 40,
+        "known_successes": 21,
+        "changed_observed_trials": 1,
+        "reachable_failed_trials": [
+          "plus_t01_c2_v0_i08"
+        ],
+        "optimistic_successes_at_most": 22
+      }
+    }
+  },
+  "archived_rows": {
+    "native_5k": [
+      {
+        "case_id": "clean_t00_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 0,
+        "total_steps": 253,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "clean_t00_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 0,
+        "total_steps": 255,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "clean_t01_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 1,
+        "total_steps": 236,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "clean_t01_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 1,
+        "total_steps": 244,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "clean_t02_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 2,
+        "total_steps": 244,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "clean_t02_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 2,
+        "total_steps": 239,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "clean_t03_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 3,
+        "total_steps": 205,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "clean_t03_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 3,
+        "total_steps": 206,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "clean_t04_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 4,
+        "total_steps": 225,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "clean_t04_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 4,
+        "total_steps": 216,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "clean_t05_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 5,
+        "total_steps": 428,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "clean_t05_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 5,
+        "total_steps": 244,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "clean_t06_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 6,
+        "total_steps": 222,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "clean_t06_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 6,
+        "total_steps": 225,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "clean_t07_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 7,
+        "total_steps": 245,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "clean_t07_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 7,
+        "total_steps": 249,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "clean_t08_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 8,
+        "total_steps": 373,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "clean_t08_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 8,
+        "total_steps": 395,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "clean_t09_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 9,
+        "total_steps": 248,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "clean_t09_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 9,
+        "total_steps": 250,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t00_c0_v0_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 241,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t00_c0_v0_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 248,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t00_c0_v1_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 258,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t00_c0_v1_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 257,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t00_c1_v0_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 250,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t00_c1_v0_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 259,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t00_c1_v1_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 254,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t00_c1_v1_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 248,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t00_c2_v0_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 0,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t00_c2_v0_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 0,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t00_c2_v1_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 249,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t00_c2_v1_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 248,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t01_c0_v0_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 235,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t01_c0_v0_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 247,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t01_c0_v1_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 233,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t01_c0_v1_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 240,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t01_c1_v0_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 261,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t01_c1_v0_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 426,
+        "modified_original_commands": [
+          240,
+          241,
+          261
+        ],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t01_c1_v1_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 238,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t01_c1_v1_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 289,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t01_c2_v0_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 1,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t01_c2_v0_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 1,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t01_c2_v1_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 236,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t01_c2_v1_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 255,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t02_c0_v0_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c0_v0_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c0_v1_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 2,
+        "total_steps": 243,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t02_c0_v1_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 2,
+        "total_steps": 241,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t02_c1_v0_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c1_v0_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c1_v1_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c1_v1_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c2_v0_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c2_v0_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 2,
+        "total_steps": 325,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t02_c2_v1_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c2_v1_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c0_v0_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 214,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t03_c0_v0_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 279,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t03_c0_v1_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 234,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t03_c0_v1_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 209,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t03_c1_v0_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 3,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c1_v0_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 308,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t03_c1_v1_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 3,
+        "total_steps": 520,
+        "modified_original_commands": [
+          340
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c1_v1_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 3,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c2_v0_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 200,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c2_v0_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 201,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t03_c2_v1_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 3,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c2_v1_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 3,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t04_c0_v0_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 236,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t04_c0_v0_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 221,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t04_c0_v1_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 233,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t04_c0_v1_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 221,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t04_c1_v0_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 4,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t04_c1_v0_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 4,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t04_c1_v1_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 4,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t04_c1_v1_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 4,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t04_c2_v0_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 219,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t04_c2_v0_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 216,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t04_c2_v1_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 236,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t04_c2_v1_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 218,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t05_c0_v0_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 245,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t05_c0_v0_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 337,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t05_c0_v1_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 5,
+        "total_steps": 520,
+        "modified_original_commands": [
+          513
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t05_c0_v1_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 229,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t05_c1_v0_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 5,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t05_c1_v0_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 195,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t05_c1_v1_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 5,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t05_c1_v1_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 5,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t05_c2_v0_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 5,
+        "total_steps": 520,
+        "modified_original_commands": [
+          313
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t05_c2_v0_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 382,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t05_c2_v1_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 162,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t05_c2_v1_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 206,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t06_c0_v0_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [
+          332,
+          333
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c0_v0_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 6,
+        "total_steps": 232,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c0_v1_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [
+          332,
+          333
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c0_v1_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 6,
+        "total_steps": 232,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c1_v0_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [
+          58
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c1_v0_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [
+          96,
+          97,
+          116
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c1_v1_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c1_v1_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c2_v0_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 6,
+        "total_steps": 209,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t06_c2_v0_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 6,
+        "total_steps": 198,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t06_c2_v1_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c2_v1_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t07_c0_v0_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 236,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t07_c0_v0_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 250,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t07_c0_v1_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 236,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t07_c0_v1_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 250,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t07_c1_v0_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 248,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t07_c1_v0_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 248,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t07_c1_v1_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 7,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t07_c1_v1_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 7,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t07_c2_v0_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 236,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t07_c2_v0_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 235,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t07_c2_v1_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 242,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t07_c2_v1_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 237,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t08_c0_v0_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 8,
+        "total_steps": 342,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t08_c0_v0_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 8,
+        "total_steps": 383,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t08_c0_v1_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 8,
+        "total_steps": 346,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t08_c0_v1_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 8,
+        "total_steps": 367,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t08_c1_v0_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c1_v0_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c1_v1_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c1_v1_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c2_v0_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c2_v0_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c2_v1_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 8,
+        "total_steps": 359,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t08_c2_v1_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c0_v0_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c0_v0_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c0_v1_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c0_v1_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 9,
+        "total_steps": 237,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t09_c1_v0_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c1_v0_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c1_v1_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c1_v1_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c2_v0_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c2_v0_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c2_v1_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c2_v1_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      }
+    ],
+    "native_20k": [
+      {
+        "case_id": "clean_t00_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 0,
+        "total_steps": 253,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "clean_t00_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 0,
+        "total_steps": 255,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "clean_t01_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 1,
+        "total_steps": 239,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "clean_t01_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 1,
+        "total_steps": 240,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "clean_t02_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 2,
+        "total_steps": 247,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "clean_t02_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 2,
+        "total_steps": 233,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "clean_t03_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 3,
+        "total_steps": 204,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "clean_t03_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 3,
+        "total_steps": 213,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "clean_t04_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 4,
+        "total_steps": 224,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "clean_t04_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 4,
+        "total_steps": 216,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "clean_t05_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 5,
+        "total_steps": 339,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "clean_t05_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 5,
+        "total_steps": 281,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "clean_t06_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 6,
+        "total_steps": 222,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "clean_t06_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 6,
+        "total_steps": 227,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "clean_t07_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 7,
+        "total_steps": 250,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "clean_t07_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 7,
+        "total_steps": 250,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "clean_t08_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 8,
+        "total_steps": 360,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "clean_t08_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 8,
+        "total_steps": 399,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "clean_t09_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 9,
+        "total_steps": 246,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "clean_t09_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Clean",
+        "suite": "clean",
+        "success": true,
+        "task": 9,
+        "total_steps": 255,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t00_c0_v0_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 248,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t00_c0_v0_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 248,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t00_c0_v1_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 245,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t00_c0_v1_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 249,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t00_c1_v0_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 249,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t00_c1_v0_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 259,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t00_c1_v1_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 249,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t00_c1_v1_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 252,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t00_c2_v0_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 0,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t00_c2_v0_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 0,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t00_c2_v1_i07",
+        "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 245,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t00_c2_v1_i08",
+        "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 0,
+        "total_steps": 248,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t01_c0_v0_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 238,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t01_c0_v0_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 242,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t01_c0_v1_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 237,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t01_c0_v1_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 241,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t01_c1_v0_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 1,
+        "total_steps": 520,
+        "modified_original_commands": [
+          456
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t01_c1_v0_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 1,
+        "total_steps": 520,
+        "modified_original_commands": [
+          264,
+          424,
+          425
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t01_c1_v1_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 241,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t01_c1_v1_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 296,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t01_c2_v0_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 1,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t01_c2_v0_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 1,
+        "total_steps": 520,
+        "modified_original_commands": [
+          116,
+          121
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t01_c2_v1_i07",
+        "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 236,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t01_c2_v1_i08",
+        "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 1,
+        "total_steps": 271,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t02_c0_v0_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c0_v0_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [
+          461
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c0_v1_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 2,
+        "total_steps": 244,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t02_c0_v1_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 2,
+        "total_steps": 249,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t02_c1_v0_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c1_v0_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c1_v1_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c1_v1_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c2_v0_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c2_v0_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 2,
+        "total_steps": 341,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t02_c2_v1_i07",
+        "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t02_c2_v1_i08",
+        "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 2,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c0_v0_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 210,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t03_c0_v0_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 330,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t03_c0_v1_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 204,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t03_c0_v1_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 210,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t03_c1_v0_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 3,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c1_v0_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 458,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t03_c1_v1_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 3,
+        "total_steps": 520,
+        "modified_original_commands": [
+          250
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c1_v1_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 3,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c2_v0_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 193,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t03_c2_v0_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 3,
+        "total_steps": 200,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c2_v1_i07",
+        "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 3,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t03_c2_v1_i08",
+        "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 3,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t04_c0_v0_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 227,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t04_c0_v0_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 219,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t04_c0_v1_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 226,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t04_c0_v1_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 219,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t04_c1_v0_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 4,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t04_c1_v0_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 4,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t04_c1_v1_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 4,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t04_c1_v1_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 4,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t04_c2_v0_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 219,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t04_c2_v0_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 218,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t04_c2_v1_i07",
+        "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 222,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t04_c2_v1_i08",
+        "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 4,
+        "total_steps": 219,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t05_c0_v0_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 171,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t05_c0_v0_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 216,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t05_c0_v1_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 251,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t05_c0_v1_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 169,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t05_c1_v0_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 174,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t05_c1_v0_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 202,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 2
+      },
+      {
+        "case_id": "plus_t05_c1_v1_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 5,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t05_c1_v1_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 5,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t05_c2_v0_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 303,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t05_c2_v0_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 437,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t05_c2_v1_i07",
+        "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 181,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t05_c2_v1_i08",
+        "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 5,
+        "total_steps": 174,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t06_c0_v0_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 6,
+        "total_steps": 243,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t06_c0_v0_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 6,
+        "total_steps": 229,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t06_c0_v1_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 6,
+        "total_steps": 243,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t06_c0_v1_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 6,
+        "total_steps": 229,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 5
+      },
+      {
+        "case_id": "plus_t06_c1_v0_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c1_v0_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [
+          96
+        ],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c1_v1_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c1_v1_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c2_v0_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 6,
+        "total_steps": 211,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t06_c2_v0_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 6,
+        "total_steps": 207,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t06_c2_v1_i07",
+        "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t06_c2_v1_i08",
+        "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 6,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t07_c0_v0_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 231,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t07_c0_v0_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 247,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t07_c0_v1_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 231,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t07_c0_v1_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 247,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t07_c1_v0_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 244,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t07_c1_v0_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 248,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t07_c1_v1_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 7,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t07_c1_v1_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 7,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t07_c2_v0_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 225,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t07_c2_v0_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 236,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 4
+      },
+      {
+        "case_id": "plus_t07_c2_v1_i07",
+        "physical_start_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 232,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t07_c2_v1_i08",
+        "physical_start_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": true,
+        "task": 7,
+        "total_steps": 239,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t08_c0_v0_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 8,
+        "total_steps": 345,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 1
+      },
+      {
+        "case_id": "plus_t08_c0_v0_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 8,
+        "total_steps": 399,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t08_c0_v1_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 8,
+        "total_steps": 358,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 6
+      },
+      {
+        "case_id": "plus_t08_c0_v1_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 8,
+        "total_steps": 387,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t08_c1_v0_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c1_v0_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c1_v1_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c1_v1_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c2_v0_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c2_v0_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c2_v1_i07",
+        "physical_start_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t08_c2_v1_i08",
+        "physical_start_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 8,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c0_v0_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 9,
+        "total_steps": 295,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 7
+      },
+      {
+        "case_id": "plus_t09_c0_v0_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c0_v1_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c0_v1_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Light Conditions",
+        "suite": "plus",
+        "success": true,
+        "task": 9,
+        "total_steps": 355,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 3
+      },
+      {
+        "case_id": "plus_t09_c1_v0_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c1_v0_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c1_v1_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c1_v1_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Background Textures",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c2_v0_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c2_v0_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c2_v1_i07",
+        "physical_start_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      },
+      {
+        "case_id": "plus_t09_c2_v1_i08",
+        "physical_start_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449",
+        "category": "Sensor Noise",
+        "suite": "plus",
+        "success": false,
+        "task": 9,
+        "total_steps": 520,
+        "modified_original_commands": [],
+        "saved_partial_end_steps": 0
+      }
+    ]
+  },
+  "interpretation": "A failed rollout with no affected command would have followed the same actions until its recorded terminal state; the optimistic bound assumes all affected failures become successes and preserves all prior successes. No new execution was simulated.",
+  "new_training_steps": 0,
+  "new_rollouts": 0
+}

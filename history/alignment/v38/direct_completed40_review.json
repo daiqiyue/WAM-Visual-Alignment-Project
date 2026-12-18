@@ -1,0 +1,241 @@
+{
+  "status": "completed_source_rollout_validation_and_direct_counts",
+  "utc": "2026-11-15T23:02:44.717155+00:00",
+  "new_completed_rollouts": 40,
+  "reused_reference_rollouts": 40,
+  "rates": [
+    {
+      "arm": "scratch_baseline",
+      "category": "Clean",
+      "successes": 5,
+      "trials": 10,
+      "success_percent": 50.0
+    },
+    {
+      "arm": "full_head_theia",
+      "category": "Clean",
+      "successes": 4,
+      "trials": 10,
+      "success_percent": 40.0
+    },
+    {
+      "arm": "scratch_baseline",
+      "category": "Light Conditions",
+      "successes": 4,
+      "trials": 10,
+      "success_percent": 40.0
+    },
+    {
+      "arm": "full_head_theia",
+      "category": "Light Conditions",
+      "successes": 1,
+      "trials": 10,
+      "success_percent": 10.0
+    },
+    {
+      "arm": "scratch_baseline",
+      "category": "Background Textures",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "full_head_theia",
+      "category": "Background Textures",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "scratch_baseline",
+      "category": "Sensor Noise",
+      "successes": 1,
+      "trials": 10,
+      "success_percent": 10.0
+    },
+    {
+      "arm": "full_head_theia",
+      "category": "Sensor Noise",
+      "successes": 1,
+      "trials": 10,
+      "success_percent": 10.0
+    },
+    {
+      "arm": "scratch_baseline",
+      "category": "OOD",
+      "successes": 5,
+      "trials": 30,
+      "success_percent": 16.666666666666668
+    },
+    {
+      "arm": "full_head_theia",
+      "category": "OOD",
+      "successes": 2,
+      "trials": 30,
+      "success_percent": 6.666666666666667
+    }
+  ],
+  "pairs": [
+    {
+      "category": "Clean",
+      "gains": [
+        "clean_t04_i07"
+      ],
+      "losses": [
+        "clean_t03_i07",
+        "clean_t06_i07"
+      ],
+      "net": -1
+    },
+    {
+      "category": "Light Conditions",
+      "gains": [],
+      "losses": [
+        "plus_t00_c0_v0_i07",
+        "plus_t01_c0_v0_i07",
+        "plus_t07_c0_v0_i07"
+      ],
+      "net": -3
+    },
+    {
+      "category": "Background Textures",
+      "gains": [],
+      "losses": [],
+      "net": 0
+    },
+    {
+      "category": "Sensor Noise",
+      "gains": [
+        "plus_t05_c2_v0_i07"
+      ],
+      "losses": [
+        "plus_t07_c2_v0_i07"
+      ],
+      "net": 0
+    },
+    {
+      "category": "OOD",
+      "gains": [
+        "plus_t05_c2_v0_i07"
+      ],
+      "losses": [
+        "plus_t00_c0_v0_i07",
+        "plus_t01_c0_v0_i07",
+        "plus_t07_c0_v0_i07",
+        "plus_t07_c2_v0_i07"
+      ],
+      "net": -3
+    }
+  ],
+  "plan_sha256": "921b7462e57c7f12fc8fd70e22fbb3197939691e9dfcf1a38ff1402a781cde71",
+  "source_evidence_sha256": {
+    "/path/to/Conv_AI/alignment/v38/evaluation/full_head_theia/shard0/status.json": "7e931be3caec83b0838e4c4dda90a0e0075eb698a22a523bcf31fb310396f444",
+    "/path/to/Conv_AI/alignment/v38/evaluation/full_head_theia/shard1/status.json": "36159e7798c8086adb8b45eb407d27987a15b3397f4a7762dfa00cb99702855c",
+    "/path/to/Conv_AI/alignment/v38/evaluation/full_head_theia/shard2/status.json": "879b04a2ff8b9e665eaeebe362cbaadf2c6762d78f8a2d1efa4af53b7cadfaee",
+    "/path/to/Conv_AI/alignment/v38/evaluation/full_head_theia/shard3/status.json": "d2f8462c9958005bef87ecbe9e6ae36e23c956a53ba36d3cf001dd1b3a3cf238",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t00_c1_v0_i07/metadata.json": "58d37447354df630e7e4be0c800ec096017b449a51d7de6c5a98a75c8719f2c5",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t00_c1_v0_i07/metadata.json": "c28ac63af851fd10ba79211665820dea57f543a8e8209d389f926e4309957be1",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/clean/clean_t00_i07/metadata.json": "c02335fe6810223c87ead3c27caf22c6fe918b64d4a7d29c858e93e5eb4e7d8d",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/clean/clean_t00_i07/metadata.json": "1f688358eca56e1d778b3d88ba12bf4f3859aa777dc197eb29ceea99b9e001fc",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t00_c0_v0_i07/metadata.json": "0e7aed6acd8eeddb18128a2d27fb4a7f6cb436f201036d300f3eaf4bbfaa9977",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t00_c0_v0_i07/metadata.json": "9a8266c019bccc76627666887903e54312771b7546b910a225d3cd72d9e94355",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t00_c2_v0_i07/metadata.json": "30bbca9067888c236c7af95eadac73792c7017c0e4a967bae348b4fb0b558cc3",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t00_c2_v0_i07/metadata.json": "f94800a2a788a0ff3836dd13be369d8d5534452027df033b6664e39363f59b01",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t01_c1_v0_i07/metadata.json": "d6ca481731e520dc3bef78fd92dd65fe4216b6da9639224ccab2ea4624922732",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t01_c1_v0_i07/metadata.json": "da9138bc2f41b08e2edcf80c79db2317057d841e901498abda1cefd8ec9c2b2d",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/clean/clean_t01_i07/metadata.json": "371297e0f819f62d716d61111f706f2ff0efc9dbdb84619bdbcf0c389f29c3ab",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/clean/clean_t01_i07/metadata.json": "17f4cbd9f721cbb3dc567aee517d5b7e48918d9bbc1161b44049d2f7776f41da",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t01_c0_v0_i07/metadata.json": "1e3a49189009ddf0ede35a85bf1b1495983b4afe7fbc2110c6172b7b1f4106a4",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t01_c0_v0_i07/metadata.json": "069f56aca56a8a1063f2997ace99ff91b95d477ebafaba6865cce35bc0017003",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t01_c2_v0_i07/metadata.json": "a4871bf5f5b914cacf9b68555dd63ccd74b6103c2d9972b0524e1d247b86b532",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t01_c2_v0_i07/metadata.json": "f6c167fd3e3d88ca8a418237af69e2e69225e60dc94edd4ea1221c0719b8f038",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t02_c1_v0_i07/metadata.json": "58a9f3e265653bfbec8e0b07b29f240d973dbe05c9887813eb487d4064f8b214",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t02_c1_v0_i07/metadata.json": "e456dfc1954f5fd617932cb19c0df88d8af004e49b8a2d8d4860122b7e4c0f5d",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/clean/clean_t02_i07/metadata.json": "bb67cc110f62bdcb8c39008d5cbff326e36e7f53f206c5806c132fc17a07adbf",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/clean/clean_t02_i07/metadata.json": "9bfaa5109f74530f76cc9c1fa0d7325726f37b45e88619965282c29851f52870",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t02_c0_v0_i07/metadata.json": "369cb508e5251f2c58bab8a4320a94ad02e6e6583f95982bfa1faf09148c8cc8",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t02_c0_v0_i07/metadata.json": "7321ab24640d80fa0b2c976f0e895039b887c398815857a81d22937976978b13",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t02_c2_v0_i07/metadata.json": "ee57ddd939602c7d9fde23cec22fc9d2daf62ed22b9e71f860d03b8980c08fc4",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t02_c2_v0_i07/metadata.json": "c324f559294c46aaea0b95569b084e6b047ceebc9eb1407b20af506208bbfee9",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t03_c1_v0_i07/metadata.json": "fe2161e78313d58a34aba09a32f5a355cc7ee9ca4fc5f06378789b4292d3fc89",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t03_c1_v0_i07/metadata.json": "493f77197ee1f03d44f9cdbcb2785f8ad10009cbbc8a6f39e7e1b774e7a6cfd4",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/clean/clean_t03_i07/metadata.json": "99e211337e2b47fab3de5a03f638e935d53ee145ff2591775dd1b88f2f596085",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/clean/clean_t03_i07/metadata.json": "4a9e10fa6b34bb043c19f99956fb545bd745475f527cdf0ea2838ca1d457ad82",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t03_c0_v0_i07/metadata.json": "810952d5f2c7f4130f1fe48a85c6e3ef318f6d7f0ffd0bbcaffd3469795dc04b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t03_c0_v0_i07/metadata.json": "7615db1652f93d62336c6ba728a036efbec26de6faaa3c83e010e0b5fea8fd48",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t03_c2_v0_i07/metadata.json": "7fa76aee1ce4edf87decd42b3bc1e1163015a4924f6db85bbeb830ba09d21727",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t03_c2_v0_i07/metadata.json": "14293f2a6f498edb91e8115637b19955f1d12a3b915732746b0345465fb978a0",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t04_c1_v0_i07/metadata.json": "ad72c071d764a1690650c06c336c2c151acb7232d516642b4aaa215780ff8f0a",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t04_c1_v0_i07/metadata.json": "21d57c2daf87efdd2953900c1f7171eb9c6f92805ed79a58022b4a79bfbc721b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/clean/clean_t04_i07/metadata.json": "73e90d771a133db3e0c94fb26f7ec73b1feeeeff2d085d132e2ddaed3b3e1541",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/clean/clean_t04_i07/metadata.json": "ccec26f493a388d4110ec2b883031f550533292a2c844e027abca0ac813a260b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t04_c0_v0_i07/metadata.json": "fc68644483eeea7fc829ac5e52cf2a3393377f65ca570e2cf5ce2bc57d02c4de",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t04_c0_v0_i07/metadata.json": "40230483f79cc68edd8ad6502b34ffd019ffdf8e00bbecba940f84383177916f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t04_c2_v0_i07/metadata.json": "2741255905ce9dd9c83660992f7347771ee49683d2a6b9d87a3174704c141961",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t04_c2_v0_i07/metadata.json": "7dee703de1ba3a7a19d03d37af5254099ab3b61a31331b1b3380151ee6f946dc",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t05_c1_v0_i07/metadata.json": "97420e56ea6ee5475aaa0eef25a81d41fca714023d09cf37295cd6743caac519",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t05_c1_v0_i07/metadata.json": "90bd691b149bc8c87b09a48d8ddcb41ae695c99f1759c66bf3e545cde230e9aa",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/clean/clean_t05_i07/metadata.json": "3100bf345598589fb34dba2662402f58fcc5c219b12688931cc638f9d6f83dfb",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/clean/clean_t05_i07/metadata.json": "3e1e9a97b4f9ad473ffc7dd3482a209d586860d770b2462a503b2c7f369035b7",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t05_c0_v0_i07/metadata.json": "14a6ab6db6379feab58ad0a849358fb320644f5b0b1728b11dc4389fbe9dcef8",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t05_c0_v0_i07/metadata.json": "f9bcee560514ae1775f7336c05782f13a05c18dcf7b40b08a3762ec6f651f6bf",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t05_c2_v0_i07/metadata.json": "e0321b02072db48836f827417bebb0f16420a129f83fbc2a2498ff9c1e89ddf3",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t05_c2_v0_i07/metadata.json": "cac406db665f260e8d6dea980cb1c8031d61afa14da9662a0672abb0962f6ae0",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t06_c1_v0_i07/metadata.json": "7f2ca12ae70123cfaeaeb39999c979fb50e0a0e405a654d0969dfed714e1b6db",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t06_c1_v0_i07/metadata.json": "795fd2234582ea4963bcc68f49bf77ea1d800d03d96bc13a1946a5646c937878",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/clean/clean_t06_i07/metadata.json": "deed37be3cd8f37348ca996070e169dbf84cf94e082fd90b1cefc048a7dd691d",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/clean/clean_t06_i07/metadata.json": "413d7b4f9d91bc982bd158e648a665323a59f61f79f98488ade765dec4c34a4b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t06_c0_v0_i07/metadata.json": "c1fe14ae0cf2a76e244437e2f307ea270e44f50f01fde744c39c9c7ba52fb71d",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t06_c0_v0_i07/metadata.json": "a2b9909872161bf3e713bbe6294017d0a9b75550c28c8cf07f661f6f3c7dab2b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t06_c2_v0_i07/metadata.json": "85aec599fdcb15b4ee96aa6ea2dc3ec4d88892186838ee3602b4fd36e4d76585",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t06_c2_v0_i07/metadata.json": "6814b8c4e3166bc2ffc523c93ae87ee8cc05006f2a80fb06c84a9095fea5508d",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t07_c1_v0_i07/metadata.json": "1e7aa3ef51e19c752031b2ba06dd7af10df816fa968bfaab12df01f62d94e8f6",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t07_c1_v0_i07/metadata.json": "080c9463602ec99c074bcba2c859a1ee877e1f203d38712e582a51064eb53a44",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/clean/clean_t07_i07/metadata.json": "6a7d21bd33dc64609ed2d794c50794a04c6175f368aba76435f9474be0bb7fd6",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/clean/clean_t07_i07/metadata.json": "6cd7416606dddfcf11e2f6a29772fe082346ba7b254f8baccee2bce3adc0521f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t07_c0_v0_i07/metadata.json": "89810eb90be12c1d1238eef2429c2bc9f5d6d3e174d0c3a7c214e954b7571ba8",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t07_c0_v0_i07/metadata.json": "7b96f4f0794f270f26b63a6440d645f6fe375a2ed4b6336dc528ae6bd79a8fe8",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t07_c2_v0_i07/metadata.json": "0b533acefa35c9e9136d8034d1d7789f993af89fb1dbad6654a31fb639834958",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t07_c2_v0_i07/metadata.json": "e527770f0e079691f6e07f8425fb7aa22a3340608322748a600cbfb2297960b5",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t08_c1_v0_i07/metadata.json": "7da57c942f8c651e48927d9a8deb1e16d28b7c9acd90ca889fcf215ac5bd33e2",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t08_c1_v0_i07/metadata.json": "4dcc07a673793364de979f802edbf704c9d15392a6b2740be8ff3f4dea5e409f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/clean/clean_t08_i07/metadata.json": "814d2ebe7b75bb3b8b7bec109ea26c0bb4d0818a8688091322e20a6d358a6842",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/clean/clean_t08_i07/metadata.json": "26ab5cfd99a40900a6568200306fca59f4e7cf57dae67c0189ea7fa8da53e3d3",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t08_c0_v0_i07/metadata.json": "6998d49dc0f703ba625bcb96dba0d11fcf910bde0cd1034f94d8ba47736a6510",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t08_c0_v0_i07/metadata.json": "2b2965e6cee94316a1aeb5d771413ca381cd4c59a14ed4043c261796dbd9fb25",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t08_c2_v0_i07/metadata.json": "3272b6ed8541ce2a54708703464804b51fa72a0a5347f26247e6f34b4aa04265",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t08_c2_v0_i07/metadata.json": "a8df2d233b8385a15cdf634159a0840dab8ac9d66f1534752381a7fd62fdd2b5",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t09_c1_v0_i07/metadata.json": "569e8ed6f2c5d7ac3471156915ecbc1c49c6590fcc253250a0ef26f145875041",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t09_c1_v0_i07/metadata.json": "645a6a49dc31fbdc5fd9228a6bed06a8cca6f3599542a7c60384f1ba7d2d2675",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/clean/clean_t09_i07/metadata.json": "88434daa911a7b1d5615911bdd76c4de9443a8137d013ea2a952d0376c177f58",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/clean/clean_t09_i07/metadata.json": "228e09e01ced1d9db1d62cb2f92cd399cd318d6986f162231fb8e97314bedcd9",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t09_c0_v0_i07/metadata.json": "4a80ca2a330d1dd0a432bf34d36c98a7cf74ab09f232476d8feec05d76fa1c3b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t09_c0_v0_i07/metadata.json": "74e80b8bc5d6496c2fc7495eac29cadade446b58e7943ef1220d811b33d7d4fc",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/rollouts/full_head_theia/plus/plus_t09_c2_v0_i07/metadata.json": "fd21f4d8cda90e7d53b3360841afa32422ca8e7532b21e1f9534dbcde320f058",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/rollouts/scratch_baseline/plus/plus_t09_c2_v0_i07/metadata.json": "2afbbadc41977938513164d63d6ff52a91e2b3e68dd2a988e7d4e29b27d7830e"
+  },
+  "scheduler": {
+    "7093533": [
+      "COMPLETED",
+      "0:0"
+    ],
+    "7094362": [
+      "COMPLETED",
+      "0:0"
+    ],
+    "7094363": [
+      "COMPLETED",
+      "0:0"
+    ],
+    "7094364": [
+      "COMPLETED",
+      "0:0"
+    ]
+  },
+  "source_script_sha256": "99f85dea440290ed4eac0b60d8181e173a047b92f7ab4ac7f2670dcf3074e7ec",
+  "official_figure_aggregation": "separate existingCPUprocess; may still await Shareddu; no duplicate assets or completion-marker write",
+  "new_GPU_compute": 0,
+  "new_training_updates": 0,
+  "new_policy_rollouts": 0,
+  "interpretation": "Actual matched20k raw-memory heads, one trainingseed, exposedLongvisualdevelopment subset only. Conditional paired starts/RNGrules, notsame laterstates. No general robustness/convergence claim. Prelocked50kconfig unchanged."
+}

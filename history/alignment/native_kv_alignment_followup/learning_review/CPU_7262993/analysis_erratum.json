@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-23T23:27:57.947451+00:00",
+  "scope": "Analysis-only metric semantics; no model or training change",
+  "error": "Archived matched-native auxiliary values on1250 labelled steps are unrelated bilateral-contact diagnostics with zero optimization weight, not V-JEPA K/V alignment KL. First training CSV/auxiliary panel mislabeled them.",
+  "affected": [
+    "training_points.csv baseline auxiliary_kl column",
+    "training_losses.png auxiliary panel gray series",
+    "training_losses.svg auxiliary panel gray series"
+  ],
+  "unaffected": [
+    "all model weights and optimizer updates",
+    "native15k and all prior rollout results",
+    "actual native15k current-KV readout2.392483949661255",
+    "validation_metrics.png",
+    "parent142 and qualification20 exact checks"
+  ],
+  "repair": "Preserve original report and source; replay identical captured inputs with unrelated baseline auxiliary marked unavailable. Final review uses corrected semantics."
+}

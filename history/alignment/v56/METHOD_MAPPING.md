@@ -1,0 +1,1 @@
+新方法是原生动作实际视觉注意力上的监督，不称原AGRA/S-VAM/RobustWAM完整复现。保留普通Theia H17 feature loss，额外KL从clean Teacher F(+2)-F(0) norm得到位置目标，uniform为同位置同mask同权重对照。真实Q/K/V求FP32概率的context重构已GPU核验；监督能更新动作expert/readers与videoLoRA，Teacher/projector/capture推理移除。0新网络参数。CPU cache-hit和实际主训练16前缀已通过，后续280开发闭环尚未运行，不能从loss下降称OOD收益。

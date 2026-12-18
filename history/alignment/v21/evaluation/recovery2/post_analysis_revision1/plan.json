@@ -1,0 +1,20 @@
+{
+  "state": "CPU_only_router_training_identity_guard",
+  "recovery_plan_sha256": "79f89099cc782e95658072c4a74dd9e849257878d40f2e526e968c5011cd00d8",
+  "bug": "Overlay keyed only by mode/case also intercepted old v16 rows; strict v6 contract check rejected before any result table",
+  "correction": "Require selected training identity to equal original v21 identity before canonical overlay",
+  "change": "One routing condition only; same160 cases, exact80 pairings, metrics/bootstrap/priority/cost rules unchanged",
+  "new_GPU_jobs": 0,
+  "new_rollouts": 0,
+  "sources": {
+    "alignment/v21/evaluation/recovery2/post_analysis_revision1/report.py": "2049ffed424f1cde2c0112cc112453521652fb632d80e62752979cf9a3877172",
+    "alignment/v21/evaluation/recovery2/post_analysis_revision1/prepare.py": "fa3fefedc91600d9c70c4af9404c3507a61a74291f6248f9efc3bcecdbf2215d",
+    "alignment/v21/evaluation/recovery2/post_analysis_revision1/report.sbatch": "002ee853dc31c14410aac0fafad6c5d38089b967c82b13e49b61597853a3e4dd",
+    "alignment/v21/evaluation/recovery2/post_analysis_revision1/preflight.sbatch": "37be0d42d43f000d6bf533a3de78055fcd3479f1d5aba8487d8c7ef8233f1998",
+    "alignment/v21/evaluation/recovery2/report.py": "c98b95553337c3ecd62b28008e89da3ba4e320d4d968a70b1aa53c5d2db71083",
+    "alignment/v21/evaluation/recovery2/plan.json": "6d82ac03a4580ce7c993c888c5a6538464846cdf4dfaf98a8cfac0ca9326f1a3",
+    "alignment/v21/evaluation/recovery2/GPU_result.json": "2bd1801d71c429a47e16c5a5bac39a8186242b652aa02e27385e4e80db59bf11",
+    "alignment/v21/evaluation/recovery2/jobs/report-6922207.log": "53db09253868a0179ea4fda63ec1a8fcda74d5649718e6a0b26fc5283b34edcf"
+  },
+  "identity_sha256": "fda7f6d1b1af98d00842c04a5d108a4d0d37d729da3250bfbd94ac4c48369bcc"
+}

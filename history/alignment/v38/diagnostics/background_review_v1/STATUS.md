@@ -1,0 +1,1 @@
+CPU7095273 FAILED1:0/136s due presentation-only missinginstructionkey in Plusmetadata. Full40 source validation passed before drawing. Source/log/emptyoutput preserved; independentv2 uses actualbase_task_name, sameall10pairs andframes; no model/rollout rerun.

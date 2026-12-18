@@ -1,0 +1,31 @@
+updated_utc: '2026-11-19T12:54:50.163926+00:00'
+status: completed_CPU_only_pending_existing_v100_evaluation
+contract: contract.json
+CPU_completed: CPU_completed.json
+CPU_job: 7170509
+failed_CPU_job_preserved: 7170420
+policy_training_admitted: false
+new_policy_updates: 0
+GPU_training_jobs: []
+full_C0_GPU_integration: not run
+full_C0_GPU_optimizer_restore: not run
+training_budget: null
+alignment_weight: null
+methods:
+- none
+- current
+- future
+posttraining_data: cleanLIBERO10 only, existing308train/71validation episode split
+teacher: existing frozenVJEPA2; loss side only
+actor_interface: native784, originalDiT/QVLoRA/videoLoRA/8residualbridges
+next_action: Finish originalv100 full420 independentCPU audit first; then evidence-based
+  decision on freshC0GPU qualification. No automatic training expansion.
+full_GPU_qualification_requirements:
+- commonC0trainablefingerprint/no extraactorparams
+- actualBF16outputs/actionpositions/RNGandnative4steps
+- all8actualkeyoutputs/nominaltime-viewmapping
+- loss-onlyteacher/removalphysicalactionparity
+- videoLoRA/bridges/actionLoRAgradients and globalclipratios
+- nonzeroAdamW/RNG/nextupdateexactrestore
+- fixedcleanevaluationandvalidationroutes
+report: findings.md

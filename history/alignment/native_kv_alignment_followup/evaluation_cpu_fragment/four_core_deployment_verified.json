@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-24T05:14:30.933412+00:00",
+  "actual_job": "JobId=7270767 JobName=cosmos-native-kv-development UserId=researcher GroupId=group MCS_label=N/A Priority=583339 Nice=0 Account=ece QOS=coe-ice JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:05:44 TimeLimit=01:00:00 TimeMin=00:45:00 SubmitTime=2026-11-23T23:34:25 EligibleTime=2026-11-23T23:34:25 AccrueTime=Unknown StartTime=2026-11-24T00:08:46 EndTime=2026-11-24T01:08:46 Deadline=N/A PreemptEligibleTime=2026-11-24T00:38:46 PreemptTime=None SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-24T00:08:46 Scheduler=Backfill Partition=coe-gpu AllocNode:Sid=compute-node:3678495 ReqNodeList=(null) ExcNodeList=compute-node,compute-node,compute-node NodeList=compute-node BatchHost=compute-node NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=96G,node=1,billing=4,gres/gpu=1,gres/gpu:h100=1 AllocTRES=cpu=4,mem=96G,node=1,billing=4,gres/gpu=1,gres/gpu:h100=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=96G MinTmpDiskNode=0 Features=platinum8462y+ DelayBoot=00:00:00 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/path/to/Conv_AI/alignment/native_kv_alignment_followup/EVAL_GPU.sbatch SubmitLine=sbatch --parsable --partition=coe-gpu --qos=coe-ice /path/to/Conv_AI/alignment/native_kv_alignment_followup/EVAL_GPU.sbatch 3 WorkDir=/path/to/Conv_AI StdErr= StdIn=/dev/null StdOut=/path/to/Conv_AI/alignment/native_kv_alignment_followup/eval-7270767.log TresPerNode=gres/gpu:h100:1 TresPerTask=cpu=4",
+  "status": "actual_four_CPU_deployment_checks_passed_scoring_incomplete",
+  "snapshot_sha256": "cf4944a003c5d07965c973089a9950746703c8102b9528c52a4324d6fca0d631",
+  "snapshot": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/evaluation_cpu_fragment/deployment_status_snapshot.json",
+  "original_status_path": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development/shard3/GPU_7270767/status.json",
+  "original_eval_plan": "bf06509d100b24dd3b8a57e8e1a993b5187a162f80606a470008504dc56df457",
+  "checkpoint_sha256": "b85f8c7b588be1191e525095dca505302f9eedbd665ab9c48d00452beb020271",
+  "fingerprint": "4f30a63ac5f65954c716c409507216be7e9b73c56bf81ca2203f9b7188e350e6",
+  "strict_four_reset_exact": true,
+  "IPC_physical_actions_bitwise_equal": true,
+  "fixed_C0_fixture_passed_before_scoring": true,
+  "current_unverified_shard_scored_trials": 3,
+  "original_verified_OOD_trials": 40,
+  "remaining_not_whole_shard_verified_OOD_trials": 80,
+  "full_four_CPU_shard_elapsed_seconds": null,
+  "scope": "Observed deployment fixtures only; not universal4vs8CPU equivalence, not full20case audit or full120OOD result."
+}

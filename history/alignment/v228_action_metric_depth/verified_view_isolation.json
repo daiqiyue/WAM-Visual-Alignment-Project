@@ -1,0 +1,132 @@
+{
+  "utc": "2026-11-21T10:13:48.928820+00:00",
+  "analysis": "post-hoc camera-only refit on fixed clean splits",
+  "original_clean_only": true,
+  "original_readout_sha256": "af606597b41dcfa0198e6d0e02f7b5604b1c97345a66253d766c70870621f783",
+  "result": {
+    "external": {
+      "train_episodes": 160,
+      "train_pairs": 3077,
+      "single_view_mae": {
+        "episodes": 31,
+        "pairs": 537,
+        "scores": {
+          "geometry": 0.07875969260804667,
+          "visual": 0.07361149258634815,
+          "shifted": 0.07743928122956131
+        },
+        "visual_gain": {
+          "geometry": {
+            "mean_improvement": 0.0051482000216985305,
+            "episode95": [
+              -0.00021831355028918768,
+              0.010436845464512703
+            ]
+          },
+          "shifted": {
+            "mean_improvement": 0.003827788643213149,
+            "episode95": [
+              -0.0025844098007295107,
+              0.010016138590037261
+            ]
+          }
+        }
+      },
+      "single_view_sign": {
+        "episodes": 31,
+        "pairs": 382,
+        "scores": {
+          "geometry": 0.7028227671182049,
+          "visual": 0.7075057258556969,
+          "shifted": 0.6764021076412794
+        },
+        "visual_gain": {
+          "geometry": {
+            "mean_improvement": 0.0046829587374921985,
+            "episode95": [
+              -0.04671319759428208,
+              0.058788914767546906
+            ]
+          },
+          "shifted": {
+            "mean_improvement": 0.031103618214417664,
+            "episode95": [
+              -0.025096317835974193,
+              0.08969162012876435
+            ]
+          }
+        }
+      },
+      "visual_mae_gain_vs_joint": {
+        "mean": 0.05036714715103245,
+        "episode95": [
+          0.04054965868356102,
+          0.06019297375029642
+        ]
+      }
+    },
+    "wrist": {
+      "train_episodes": 225,
+      "train_pairs": 7169,
+      "single_view_mae": {
+        "episodes": 50,
+        "pairs": 1371,
+        "scores": {
+          "geometry": 0.322838489416485,
+          "visual": 0.2820179453496537,
+          "shifted": 0.3253064861663201
+        },
+        "visual_gain": {
+          "geometry": {
+            "mean_improvement": 0.040820544066831305,
+            "episode95": [
+              0.02200588889260383,
+              0.0603618453619483
+            ]
+          },
+          "shifted": {
+            "mean_improvement": 0.04328854081666643,
+            "episode95": [
+              0.02380941903234856,
+              0.06331344346268127
+            ]
+          }
+        }
+      },
+      "single_view_sign": {
+        "episodes": 50,
+        "pairs": 869,
+        "scores": {
+          "geometry": 0.8971947906710308,
+          "visual": 0.8890493066965409,
+          "shifted": 0.8828379155592768
+        },
+        "visual_gain": {
+          "geometry": {
+            "mean_improvement": -0.008145483974490048,
+            "episode95": [
+              -0.04116934006566359,
+              0.023546544421039838
+            ]
+          },
+          "shifted": {
+            "mean_improvement": 0.006211391137264131,
+            "episode95": [
+              -0.030024591905485322,
+              0.04126422263525763
+            ]
+          }
+        }
+      },
+      "visual_mae_gain_vs_joint": {
+        "mean": -0.00013897942223924605,
+        "episode95": [
+          -0.003248583637686343,
+          0.0028506110059133647
+        ]
+      }
+    }
+  },
+  "policy_updates": 0,
+  "scored_rollouts": 0
+}

@@ -1,0 +1,351 @@
+{
+  "status": "completed",
+  "utc": "2026-11-16T01:09:55.186329+00:00",
+  "plan_sha256": "df87b4f0ed2f1ecc23a6e54f3bff971cd2bdab4d27c5345ac9e3d163caed0e12",
+  "rates": [
+    {
+      "arm": "raw_noalign20k",
+      "category": "Clean",
+      "successes": 5,
+      "trials": 10,
+      "success_percent": 50.0
+    },
+    {
+      "arm": "warm_reference20k",
+      "category": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "success_percent": 100.0
+    },
+    {
+      "arm": "raw_Theia20k",
+      "category": "Clean",
+      "successes": 4,
+      "trials": 10,
+      "success_percent": 40.0
+    },
+    {
+      "arm": "P_noalign20k",
+      "category": "Clean",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "P_Theia20k",
+      "category": "Clean",
+      "successes": 2,
+      "trials": 10,
+      "success_percent": 20.0
+    },
+    {
+      "arm": "raw_noalign20k",
+      "category": "Light Conditions",
+      "successes": 4,
+      "trials": 10,
+      "success_percent": 40.0
+    },
+    {
+      "arm": "warm_reference20k",
+      "category": "Light Conditions",
+      "successes": 9,
+      "trials": 10,
+      "success_percent": 90.0
+    },
+    {
+      "arm": "raw_Theia20k",
+      "category": "Light Conditions",
+      "successes": 1,
+      "trials": 10,
+      "success_percent": 10.0
+    },
+    {
+      "arm": "P_noalign20k",
+      "category": "Light Conditions",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "P_Theia20k",
+      "category": "Light Conditions",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "raw_noalign20k",
+      "category": "Background Textures",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "warm_reference20k",
+      "category": "Background Textures",
+      "successes": 3,
+      "trials": 10,
+      "success_percent": 30.0
+    },
+    {
+      "arm": "raw_Theia20k",
+      "category": "Background Textures",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "P_noalign20k",
+      "category": "Background Textures",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "P_Theia20k",
+      "category": "Background Textures",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "raw_noalign20k",
+      "category": "Sensor Noise",
+      "successes": 1,
+      "trials": 10,
+      "success_percent": 10.0
+    },
+    {
+      "arm": "warm_reference20k",
+      "category": "Sensor Noise",
+      "successes": 5,
+      "trials": 10,
+      "success_percent": 50.0
+    },
+    {
+      "arm": "raw_Theia20k",
+      "category": "Sensor Noise",
+      "successes": 1,
+      "trials": 10,
+      "success_percent": 10.0
+    },
+    {
+      "arm": "P_noalign20k",
+      "category": "Sensor Noise",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "P_Theia20k",
+      "category": "Sensor Noise",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "raw_noalign20k",
+      "category": "OOD",
+      "successes": 5,
+      "trials": 30,
+      "success_percent": 16.666666666666668
+    },
+    {
+      "arm": "warm_reference20k",
+      "category": "OOD",
+      "successes": 17,
+      "trials": 30,
+      "success_percent": 56.666666666666664
+    },
+    {
+      "arm": "raw_Theia20k",
+      "category": "OOD",
+      "successes": 2,
+      "trials": 30,
+      "success_percent": 6.666666666666667
+    },
+    {
+      "arm": "P_noalign20k",
+      "category": "OOD",
+      "successes": 0,
+      "trials": 30,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "P_Theia20k",
+      "category": "OOD",
+      "successes": 0,
+      "trials": 30,
+      "success_percent": 0.0
+    }
+  ],
+  "matched_comparisons": [
+    {
+      "control": "raw_noalign20k",
+      "method": "raw_Theia20k",
+      "category": "Clean",
+      "gains": [
+        "clean_t04_i07"
+      ],
+      "losses": [
+        "clean_t03_i07",
+        "clean_t06_i07"
+      ],
+      "net": -1,
+      "effect_percentage_points": -10.0,
+      "conditional_task_bootstrap95_percentile": [
+        -40.0,
+        20.0
+      ]
+    },
+    {
+      "control": "P_noalign20k",
+      "method": "P_Theia20k",
+      "category": "Clean",
+      "gains": [
+        "clean_t06_i07",
+        "clean_t07_i07"
+      ],
+      "losses": [],
+      "net": 2,
+      "effect_percentage_points": 20.0,
+      "conditional_task_bootstrap95_percentile": [
+        0.0,
+        50.0
+      ]
+    },
+    {
+      "control": "raw_noalign20k",
+      "method": "raw_Theia20k",
+      "category": "Light Conditions",
+      "gains": [],
+      "losses": [
+        "plus_t00_c0_v0_i07",
+        "plus_t01_c0_v0_i07",
+        "plus_t07_c0_v0_i07"
+      ],
+      "net": -3,
+      "effect_percentage_points": -30.0,
+      "conditional_task_bootstrap95_percentile": [
+        -60.0,
+        0.0
+      ]
+    },
+    {
+      "control": "P_noalign20k",
+      "method": "P_Theia20k",
+      "category": "Light Conditions",
+      "gains": [],
+      "losses": [],
+      "net": 0,
+      "effect_percentage_points": 0.0,
+      "conditional_task_bootstrap95_percentile": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "control": "raw_noalign20k",
+      "method": "raw_Theia20k",
+      "category": "Background Textures",
+      "gains": [],
+      "losses": [],
+      "net": 0,
+      "effect_percentage_points": 0.0,
+      "conditional_task_bootstrap95_percentile": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "control": "P_noalign20k",
+      "method": "P_Theia20k",
+      "category": "Background Textures",
+      "gains": [],
+      "losses": [],
+      "net": 0,
+      "effect_percentage_points": 0.0,
+      "conditional_task_bootstrap95_percentile": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "control": "raw_noalign20k",
+      "method": "raw_Theia20k",
+      "category": "Sensor Noise",
+      "gains": [
+        "plus_t05_c2_v0_i07"
+      ],
+      "losses": [
+        "plus_t07_c2_v0_i07"
+      ],
+      "net": 0,
+      "effect_percentage_points": 0.0,
+      "conditional_task_bootstrap95_percentile": [
+        -30.0,
+        30.0
+      ]
+    },
+    {
+      "control": "P_noalign20k",
+      "method": "P_Theia20k",
+      "category": "Sensor Noise",
+      "gains": [],
+      "losses": [],
+      "net": 0,
+      "effect_percentage_points": 0.0,
+      "conditional_task_bootstrap95_percentile": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "control": "raw_noalign20k",
+      "method": "raw_Theia20k",
+      "category": "OOD",
+      "gains": [
+        "plus_t05_c2_v0_i07"
+      ],
+      "losses": [
+        "plus_t00_c0_v0_i07",
+        "plus_t01_c0_v0_i07",
+        "plus_t07_c0_v0_i07",
+        "plus_t07_c2_v0_i07"
+      ],
+      "net": -3,
+      "effect_percentage_points": -10.0,
+      "conditional_task_bootstrap95_percentile": [
+        -26.666666666666668,
+        6.666666666666667
+      ]
+    },
+    {
+      "control": "P_noalign20k",
+      "method": "P_Theia20k",
+      "category": "OOD",
+      "gains": [],
+      "losses": [],
+      "net": 0,
+      "effect_percentage_points": 0.0,
+      "conditional_task_bootstrap95_percentile": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "sources_sha256": {
+    "/path/to/Conv_AI/alignment/v37/results/rollouts.csv": "736e406ea461fc2062eec3de8471f91fe9c608d90f489418de1f6ebd6c4c704b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v37_scratch_head_adequacy/results/summary.json": "6827944ee13248fdb8b226fcc5699fb4495a9c5a4fc8b53ea5a4addec34d0cf8",
+    "/path/to/Conv_AI/alignment/v38/results/rollouts.csv": "56f03dad1d4521f3019049a4757fe18ffd615cb04c7aa7d8bf929cb7aa22d216",
+    "/path/to/shared/assets/cosmos_visual_alignment/v38_theia_full_head/results/summary.json": "b699082e92951145908cbccb2070b04a5ead914789197f9061bbd87fde1c104c",
+    "/path/to/Conv_AI/alignment/v39/continuation_results/rollouts.csv": "d04641a011fa1fec36e360c31891b79db45be1124856f7c78dfa5df040060968",
+    "/path/to/shared/assets/cosmos_visual_alignment/v39_semantic_bottleneck/continuation_results/summary.json": "29f72086e86f2460914292ad6ea634f48fbd8d075237a8e871927c61aa52253c"
+  },
+  "training_seeds": 1,
+  "independent_tasks": 10,
+  "new_training_updates": 0,
+  "new_GPU_compute": 0,
+  "new_rollouts": 0,
+  "interpretation": "One trainingseed, exposedLongvisualsubset; bootstrapconditionalfixedpolicies/cases, notfull/unseenbenchmark or seedreliability. Warmreferencecontextonly, notsamearchitecturecausalcontrast. No declaring improvement by shrinkingclean\u2212OODgap throughlowerclean. No checkpoint/caseselection."
+}

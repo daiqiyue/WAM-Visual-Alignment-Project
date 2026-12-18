@@ -1,0 +1,88 @@
+{
+  "status": "completed20k_evaluation_reviewed_no_OOD_gain",
+  "utc": "2026-11-16T01:19:58.898065+00:00",
+  "completed_valid_rollouts": 80,
+  "summary_sha256": "29f72086e86f2460914292ad6ea634f48fbd8d075237a8e871927c61aa52253c",
+  "rates": [
+    {
+      "arm": "semantic_control",
+      "category": "Clean",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "semantic_theia",
+      "category": "Clean",
+      "successes": 2,
+      "trials": 10,
+      "success_percent": 20.0
+    },
+    {
+      "arm": "semantic_control",
+      "category": "Light Conditions",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "semantic_theia",
+      "category": "Light Conditions",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "semantic_control",
+      "category": "Background Textures",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "semantic_theia",
+      "category": "Background Textures",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "semantic_control",
+      "category": "Sensor Noise",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "semantic_theia",
+      "category": "Sensor Noise",
+      "successes": 0,
+      "trials": 10,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "semantic_control",
+      "category": "OOD",
+      "successes": 0,
+      "trials": 30,
+      "success_percent": 0.0
+    },
+    {
+      "arm": "semantic_theia",
+      "category": "OOD",
+      "successes": 0,
+      "trials": 30,
+      "success_percent": 0.0
+    }
+  ],
+  "allocated_evaluation_GPU_hours": 6.608611111111111,
+  "all_real_failures_retained": true,
+  "source_plan_sha256": "830685c50133a2faf860ea22a3a852416b3ccde323d31962c18f7d916cbef8b0",
+  "paired_analysis_plan_sha256": "df87b4f0ed2f1ecc23a6e54f3bff971cd2bdab4d27c5345ac9e3d163caed0e12",
+  "decision": "Keep previously admitted matched50k v46 unchanged; no new structure/teacher/LR/loss or extra evaluation cases. Diagnose all10 existing clean videos.",
+  "causal_limit": "Weak clean and floor0/30OOD prevent a general alignment efficacy/equivalence conclusion; conditional all-zero bootstrap is degenerate, not population certainty.",
+  "long_admission_preceded_this_OOD_review": true,
+  "new_training_updates_this_review": 0,
+  "new_rollouts_this_review": 0,
+  "goal_achieved": false
+}

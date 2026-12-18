@@ -1,0 +1,55 @@
+{
+  "status": "fixed_prospective_validation_coverage_extension_before_full_control_outcomes",
+  "created_UTC": "2026-11-10T01:51:21.148155+00:00",
+  "selection": "ALL71 original validation episodes at original quarter/three-quarter windows; no new training/rollout outcome selects windows or endpoints",
+  "window_plan_sha256": "d14baef6f3b83b4eb5c02474d1c185d4c0c5690375623729ddc783fb19523ad0",
+  "labels_sha256": "a12cdf3e86a25c68d5eba9ae2821660e5e3923ed30e364db4060ad2b939b4962",
+  "windows": 142,
+  "episodes": 71,
+  "training_episode_overlap": false,
+  "original20_overlap": "must reproduce all original20 native inputs and every existing scalar before expanded scores are admitted",
+  "endpoints": [
+    {
+      "setting": "moving_Memory",
+      "step": 5000,
+      "checkpoint": "/path/to/Conv_AI/alignment/v16/outputs/native5000_attempt0/native_official_memory/seed0/step_05000_locked.pt",
+      "sha256": "d27d44f3a9d5bcf8f440fa6dc9edaa11c36bb2ad7a872bf05f25d18d9135ada4",
+      "role": "unchanged existing primary control"
+    },
+    {
+      "setting": "fixed_C0_Memory",
+      "step": 5000,
+      "checkpoint": "/path/to/Conv_AI/alignment/v20/retry1/outputs/fixed_C0_5000_attempt0/native_official_memory/seed0/step_05000_locked.pt",
+      "sha256": null,
+      "required_training_plan_sha256": "536566325bd171a79acd33fc444a8fa86df00fd2c7e783d18e01ae2c4adf4b13",
+      "required_actual_CPU_admission": "6911230",
+      "role": "bind actual admitted5000 payload; no substitute or outcome-selected checkpoint"
+    }
+  ],
+  "common_metrics": [
+    "mean_action_loss",
+    "mean_photometric_action_loss",
+    "mean_official_optical_action_loss",
+    "mean_background_action_loss",
+    "mean_video_loss",
+    "mean_alignment_loss"
+  ],
+  "fixed_C0_metrics": [
+    "mean_fixed_C0_clean_memory_error",
+    "mean_fixed_C0_photometric_memory_error",
+    "mean_fixed_C0_official_optical_memory_error",
+    "mean_fixed_C0_background_memory_error"
+  ],
+  "sampling": "same original validation indices0..141 and corresponding noise/augmentation seeds; preserve original20 sparse indices, not renumbered",
+  "original20_results": "preserve unchanged and separately reported; never splice142 means into20-window learning curves",
+  "data_requirement": "reuse10 existing native episodes; generate only61 missing native episodes122 windows with original v14 same-state rendering and masks; do not fall back to old LeRobot RGB/proprio",
+  "native_cache": "not_run",
+  "models_or_metrics_expanded": "not_run",
+  "new_training_updates": 0,
+  "new_policy_rollouts": 0,
+  "new_GPU_jobs_submitted": 0,
+  "final_and_reserved": "not_run",
+  "goal_achieved": false,
+  "limits": "Offline validation coverage extension, not closed-loop/control improvement or a new method factor; current full training and40-case protocol stay frozen.",
+  "identity_sha256": "2cf56afd036d9fc6bf8f22a6ca0d1cfdcf0ee47bd3e798ecd94326abec1ec768"
+}

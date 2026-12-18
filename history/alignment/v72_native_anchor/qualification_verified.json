@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "utc": "2026-11-18T07:00:19.682390+00:00",
+  "GPU_job": 7154487,
+  "allocated_GPU_seconds": 1201,
+  "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+  "plan_sha256": "1acb8c7ed989c0439e7e5193de72ada9458202d3fb1b4ad63a24096cf7b81bb2",
+  "common_initial_trainables_sha256": "b53083b21814b2b3a504a596c36c5958207950f99907f60b1c7c59442b0c7cd0",
+  "arms": {
+    "none": {
+      "passed": true,
+      "trainable_tensors": 336,
+      "train_windows": 16,
+      "actual_optimizer_steps": 16,
+      "verification_lookahead_updates": 2,
+      "checkpoint_sha256": "6b4aa60d5b750dabe8850fa7ca869301ec77ae5caf5aea04194124d42801d6ef"
+    },
+    "current": {
+      "passed": true,
+      "trainable_tensors": 336,
+      "train_windows": 16,
+      "actual_optimizer_steps": 16,
+      "verification_lookahead_updates": 2,
+      "checkpoint_sha256": "c82285ec899261422ba8df61184b461e310a25e6236a2b83a49bb651cf8907ae"
+    },
+    "future": {
+      "passed": true,
+      "trainable_tensors": 336,
+      "train_windows": 16,
+      "actual_optimizer_steps": 16,
+      "verification_lookahead_updates": 2,
+      "checkpoint_sha256": "42cf053c637e4dbdf218ba5632774753e7af3e17851e9913b609fcb6837b8549"
+    }
+  },
+  "all_trainables_FP32": true,
+  "clean_episode_disjoint": true,
+  "teacher_readout_frozen_and_not_action_input": true,
+  "initial_action_video_and_validation_exact_between_arms": true,
+  "baseline_reuse": "not admitted merely by matching architecture; requires independent contract and actual prefix/state check"
+}

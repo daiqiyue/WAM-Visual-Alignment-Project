@@ -1,0 +1,158 @@
+{
+  "checked_UTC": "2026-11-10T14:10:53.720130+00:00",
+  "state": "completed_readonly_gradient_and_posthoc_memory_energy_AI_reviewed",
+  "historical_GPU_seconds": 551,
+  "balanced_GPU_seconds": 317,
+  "total_readonly_GPU_seconds": 868,
+  "balanced_CPU_admission_seconds": 16,
+  "combined_parameter_plots_CPU_seconds": 16,
+  "combined_posthoc_energy_CPU_seconds": 12,
+  "parameter_comparison": [
+    {
+      "model": "v21_uniform",
+      "formulation": "uniform",
+      "branch": "native_support_surface_background",
+      "windows": 10,
+      "shared_cosine": 0.0008621882906067594,
+      "shared_negative_dot_windows": 5,
+      "shared_auxiliary_to_main_norm_ratio": 0.1552945114148031,
+      "video_LoRA_auxiliary_to_main_norm_ratio": 0.15622416547520307,
+      "readers_auxiliary_to_main_norm_ratio": 0.001996125271157115
+    },
+    {
+      "model": "v21_uniform",
+      "formulation": "uniform",
+      "branch": "official_external_optical",
+      "windows": 10,
+      "shared_cosine": -0.044901145359949664,
+      "shared_negative_dot_windows": 7,
+      "shared_auxiliary_to_main_norm_ratio": 0.036082189302605386,
+      "video_LoRA_auxiliary_to_main_norm_ratio": 0.036129267275307936,
+      "readers_auxiliary_to_main_norm_ratio": 0.0007874493108790666
+    },
+    {
+      "model": "v22_global",
+      "formulation": "global",
+      "branch": "native_support_surface_background",
+      "windows": 10,
+      "shared_cosine": -0.0011874164317729249,
+      "shared_negative_dot_windows": 5,
+      "shared_auxiliary_to_main_norm_ratio": 0.1407966676815166,
+      "video_LoRA_auxiliary_to_main_norm_ratio": 0.14181042755311934,
+      "readers_auxiliary_to_main_norm_ratio": 0.0018231823113803555
+    },
+    {
+      "model": "v22_global",
+      "formulation": "global",
+      "branch": "official_external_optical",
+      "windows": 10,
+      "shared_cosine": -0.050451279676197176,
+      "shared_negative_dot_windows": 7,
+      "shared_auxiliary_to_main_norm_ratio": 0.0437661153870875,
+      "video_LoRA_auxiliary_to_main_norm_ratio": 0.04381933570044794,
+      "readers_auxiliary_to_main_norm_ratio": 0.0009008148919616222
+    },
+    {
+      "model": "v23_balanced",
+      "formulation": "time_balanced",
+      "branch": "native_support_surface_background",
+      "windows": 10,
+      "shared_cosine": -3.629829634872186e-05,
+      "shared_negative_dot_windows": 5,
+      "shared_auxiliary_to_main_norm_ratio": 0.1055221414592033,
+      "video_LoRA_auxiliary_to_main_norm_ratio": 0.10623932027140923,
+      "readers_auxiliary_to_main_norm_ratio": 0.0014448504383031465
+    },
+    {
+      "model": "v23_balanced",
+      "formulation": "time_balanced",
+      "branch": "official_external_optical",
+      "windows": 10,
+      "shared_cosine": -0.04703404915120901,
+      "shared_negative_dot_windows": 7,
+      "shared_auxiliary_to_main_norm_ratio": 0.03563680448251519,
+      "video_LoRA_auxiliary_to_main_norm_ratio": 0.035686440248277246,
+      "readers_auxiliary_to_main_norm_ratio": 0.0007963417629719646
+    }
+  ],
+  "memory_energy_comparison": [
+    {
+      "model": "v21_uniform",
+      "augmentation_branch": "native_support_surface_background",
+      "formulation": "uniform",
+      "windows": 10,
+      "available_nominal_future_multiplier_mass": 10,
+      "median_nominal_future_multiplier_mass": 0.5,
+      "available_future_auxiliary_squared_gradient_fraction": 10,
+      "median_future_auxiliary_squared_gradient_fraction": 0.04647763691577986,
+      "available_future_action_squared_gradient_fraction": 10,
+      "median_future_action_squared_gradient_fraction": 0.024907526048106823
+    },
+    {
+      "model": "v21_uniform",
+      "augmentation_branch": "official_external_optical",
+      "formulation": "uniform",
+      "windows": 10,
+      "available_nominal_future_multiplier_mass": 10,
+      "median_nominal_future_multiplier_mass": 0.5,
+      "available_future_auxiliary_squared_gradient_fraction": 10,
+      "median_future_auxiliary_squared_gradient_fraction": 0.0633979330651739,
+      "available_future_action_squared_gradient_fraction": 10,
+      "median_future_action_squared_gradient_fraction": 0.03233198757381791
+    },
+    {
+      "model": "v22_global",
+      "augmentation_branch": "native_support_surface_background",
+      "formulation": "global",
+      "windows": 10,
+      "available_nominal_future_multiplier_mass": 10,
+      "median_nominal_future_multiplier_mass": 0.22528743357421044,
+      "available_future_auxiliary_squared_gradient_fraction": 10,
+      "median_future_auxiliary_squared_gradient_fraction": 0.00819356380700333,
+      "available_future_action_squared_gradient_fraction": 10,
+      "median_future_action_squared_gradient_fraction": 0.025658465086231638
+    },
+    {
+      "model": "v22_global",
+      "augmentation_branch": "official_external_optical",
+      "formulation": "global",
+      "windows": 10,
+      "available_nominal_future_multiplier_mass": 10,
+      "median_nominal_future_multiplier_mass": 0.21333548037615527,
+      "available_future_auxiliary_squared_gradient_fraction": 10,
+      "median_future_auxiliary_squared_gradient_fraction": 0.006262834666453832,
+      "available_future_action_squared_gradient_fraction": 10,
+      "median_future_action_squared_gradient_fraction": 0.031702723473476364
+    },
+    {
+      "model": "v23_balanced",
+      "augmentation_branch": "native_support_surface_background",
+      "formulation": "time_balanced",
+      "windows": 10,
+      "available_nominal_future_multiplier_mass": 10,
+      "median_nominal_future_multiplier_mass": 0.5000000013969839,
+      "available_future_auxiliary_squared_gradient_fraction": 10,
+      "median_future_auxiliary_squared_gradient_fraction": 0.0667079660641077,
+      "available_future_action_squared_gradient_fraction": 10,
+      "median_future_action_squared_gradient_fraction": 0.026831692495356545
+    },
+    {
+      "model": "v23_balanced",
+      "augmentation_branch": "official_external_optical",
+      "formulation": "time_balanced",
+      "windows": 10,
+      "available_nominal_future_multiplier_mass": 10,
+      "median_nominal_future_multiplier_mass": 0.4999999990686774,
+      "available_future_auxiliary_squared_gradient_fraction": 10,
+      "median_future_auxiliary_squared_gradient_fraction": 0.050054567796291166,
+      "available_future_action_squared_gradient_fraction": 10,
+      "median_future_action_squared_gradient_fraction": 0.032051907185162216
+    }
+  ],
+  "parameter_figures_actual_AI_review": "/path/to/Conv_AI/alignment/v23/diagnostics/gradient_contract/plots/AI_combined_image_review.json",
+  "memory_energy_actual_AI_review": "/path/to/Conv_AI/alignment/v23/diagnostics/gradient_contract/memory_energy/AI_combined_image_review.json",
+  "new_training_updates": 0,
+  "new_policy_rollouts": 0,
+  "control_success_rate": null,
+  "goal_achieved": false
+}

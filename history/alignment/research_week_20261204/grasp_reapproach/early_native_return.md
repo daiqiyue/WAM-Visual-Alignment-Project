@@ -1,0 +1,7 @@
+# Native takeover before the missed closure
+
+The completed late intervention returned control at the first aperture alarm on each of 16 verified empty grasps. Both arms completed 3/16. Test the same frozen cases, including all three original successes, with a single earlier takeover time.
+
+Use the start of the recorded continuous closure that led to the verified empty aperture alarm. For first closed command `c` in one-based indexing, switch after `8 * floor((c - 1) / 8) - 16` executed commands. This selects the boundary two full replan periods before the packet containing the first closed command. The original live controller acts until that boundary. Then the same frozen native DiT4DiT controller acts from the live state with its usual packet seed for the rest of the 520-command budget. Require exact state, initial images and action-prefix matches against the same original trajectory used by the late intervention.
+
+All 16 cases are from an exposed development panel. Case and timing selection use archived outcomes and contact as diagnostic evidence. The actor receives the current observation and the original seed rule. Score the whole task with the simulator; report paired changes against both original and late return. Repeat only infrastructure failures with no accepted valid receipt. The gate remains at least three additional successes net and at most one lost original success. A pass motivates design of a causal trigger fitted on original clean demonstrations. This diagnostic produces no deployable success estimate.

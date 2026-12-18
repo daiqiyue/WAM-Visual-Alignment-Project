@@ -1,0 +1,7 @@
+# Direct visual validation at the aperture alarm
+
+Forty-three of 59 first empty-carry alarms still had target contact in the preceding eight commands. A rule that returns immediately on every aperture alarm could interrupt real grasps. Test whether the existing clean-trained target-aware contact readouts distinguish held from unheld objects at these exact instants.
+
+Keep the original proprioceptive, matched-image DINOv2 and permuted-image DINOv2 readouts and their 0.5 threshold. Use the intended role derived by agreement among the clean donors, the same gripper-frame stencil, and the recent executed actions and proprioception. Resize the official deployed 256-pixel frames to 128 pixels using the controller's current box filter. Execute only the recorded prefix and recompute measurements from the official start. Compare actual camera hashes and physical state at the start, then compare aperture and contact against the independent physical replay at the alarm. The same target must have bilateral contact for the last three steps to count as held. Use no contact during the last eight steps for unheld. Record transient cases and roles without a fitted model.
+
+Use the exposed development panel only. This evaluates whether visual evidence survives real perturbations at the moment a controller would act. Simulator labels are exclusively for scoring and never enter the contact readouts. There is no new policy action, training, or threshold selection.

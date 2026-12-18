@@ -1,0 +1,115 @@
+{
+  "status": "completed_CPU_readonly_historical_case_intersections",
+  "CPU_job": "6928862",
+  "checked_UTC": "2026-11-10T11:57:33.094452+00:00",
+  "plan_sha256": "3f9e9c09500319e4b20745d7ea2a06ff09f4e2aa0bb99dfbd4220a0cd7a3efec",
+  "unique_cohorts": 9,
+  "unique_cases": 40,
+  "records": 360,
+  "all_actual_first_inputs_and_physics_exact": true,
+  "common_OOD_failures_all9": [
+    "plus_case019",
+    "plus_case022",
+    "plus_case027",
+    "plus_case028"
+  ],
+  "OOD_success_all9": [
+    "plus_case000",
+    "plus_case003",
+    "plus_case004",
+    "plus_case005",
+    "plus_case006",
+    "plus_case008",
+    "plus_case010",
+    "plus_case011",
+    "plus_case012",
+    "plus_case015",
+    "plus_case016",
+    "plus_case017",
+    "plus_case021",
+    "plus_case024"
+  ],
+  "mismatching_records": [],
+  "reset_record_exact_count": 360,
+  "figures": "/path/to/shared/assets/cosmos_visual_alignment/figures/v23_time_balanced_weighting/history_matrix_CPU_6928862",
+  "cohorts": [
+    {
+      "cohort": "v16_aug",
+      "label": "v16 Aug",
+      "augmentation": "original photometric+optical",
+      "alignment": "none",
+      "checkpoint_sha256": "ef55a70b1099ecc9a46a723c6bac9e0e2a6c482d19f548b81eace69de0f7e8ba"
+    },
+    {
+      "cohort": "v16_memory",
+      "label": "v16 Memory",
+      "augmentation": "original photometric+optical",
+      "alignment": "moving Memory",
+      "checkpoint_sha256": "d27d44f3a9d5bcf8f440fa6dc9edaa11c36bb2ad7a872bf05f25d18d9135ada4"
+    },
+    {
+      "cohort": "v18_theia",
+      "label": "v18 Theia",
+      "augmentation": "original photometric+optical",
+      "alignment": "Theia current",
+      "checkpoint_sha256": "c95e0ce130ec2f8649b09c14c5a33c3d53187687d4c6842a36b7d498634823e9"
+    },
+    {
+      "cohort": "v18_memory_theia",
+      "label": "v18 Mem+Theia",
+      "augmentation": "original photometric+optical",
+      "alignment": "Memory+Theia",
+      "checkpoint_sha256": "51b213904ebb3daf6f5d1e21a063cc7275a9767e749257ef7d468d7923efb8f1"
+    },
+    {
+      "cohort": "v19_low_theia",
+      "label": "v19 Low Theia",
+      "augmentation": "original photometric+optical",
+      "alignment": "Memory+Theia tenth lambda",
+      "checkpoint_sha256": "536cf469b247ea3a65e2a811abdae7214197c7633e74d4d888a3d840e954c291"
+    },
+    {
+      "cohort": "v20_fixed_C0",
+      "label": "v20 Fixed C0",
+      "augmentation": "original photometric+optical",
+      "alignment": "fixed C0 Memory",
+      "checkpoint_sha256": "0c4e8730341ef08290d425744fe6c7dfba316561eba5e17236d61e90098354bb"
+    },
+    {
+      "cohort": "v21_aug",
+      "label": "v21 BG Aug",
+      "augmentation": "procedural background+optical",
+      "alignment": "none",
+      "checkpoint_sha256": "6bfbde8ce31c46c21fe8f6dc2c7c77a063e33beb07709f2069a1fd92bc696b50"
+    },
+    {
+      "cohort": "v21_memory",
+      "label": "v21 BG Memory",
+      "augmentation": "procedural background+optical",
+      "alignment": "moving Memory",
+      "checkpoint_sha256": "78de2c4197845fee79bed8a70e6965015445fe9aff8b2e97d185e701be55e23d"
+    },
+    {
+      "cohort": "v22_global",
+      "label": "v22 Weighted",
+      "augmentation": "procedural background+optical",
+      "alignment": "global action-gradient weighted Memory",
+      "checkpoint_sha256": "7380ef9aba6ed71d53c7f033f4b8529fd907ecf00bcf13090ac8104900641c6a"
+    }
+  ],
+  "prior_summary_CPU_jobs": {
+    "6922414": 41,
+    "6906371": 67,
+    "6910196": 108,
+    "6914970": 26,
+    "6927184": 38
+  },
+  "new_GPU_jobs": 0,
+  "new_rollouts": 0,
+  "AI_image_review": "pending actual inspection",
+  "human_reviews": 0,
+  "full_video_playback": 0,
+  "formal_or_reserved": false,
+  "goal_achieved": false,
+  "limits": "Nine adaptively developed seed0 models are neither independent seeds nor a prespecified method leaderboard. Intersection is a historical diagnostic, not an achievable oracle policy, proof of impossibility, or future-test result. Different augmentation/teachers/modules prevent single-loss causal ranking. Prior strict action/RNG audits reused; this CPU step checks source hashes, metadata and canonical starts, not new policy execution."
+}

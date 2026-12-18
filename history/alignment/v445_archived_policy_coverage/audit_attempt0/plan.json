@@ -1,0 +1,36 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v445_archived_policy_coverage/readback.py": "deb097c7fcdf745d067609017d7875a46ef327065570c34c4d83379a27fcf8ac",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/summary.json": "142700f04d2fc53efd82ff930c962453dc2a81b6511f3183cb0ed50ae3d49483",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_paired_10k_clean20_plus120.json": "d9207cc13111f3da9db675a586c73242ec049546932df0e66371cebc3a0cc3b7",
+    "/path/to/Conv_AI/alignment/v398_texture_rank_routing/archived_routing_readback.json": "a14026d030ee7b1d6bffee528be9e457ae7b6f4022dcbf7b316f5347aa29d508",
+    "/path/to/Conv_AI/alignment/v398_texture_rank_routing/verified_actual_prefix_140.json": "2af2eceb376fb434f8b0d58fc53c6ae2fac828aa02f6bb829854b13fda5c9b4c",
+    "/path/to/Conv_AI/alignment/v393_camera_seed_contract/verified_full_development_7242065.json": "58e3a65e243ffec90c82d818a5ea29bc04f5e7d8eb0ff305490b9d61e9cd9478",
+    "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/verified_mechanics.json": "73cbe67a33c4dc22d3e3e6ff48feabf7032180c153bca8c64761a3d1bfb563ff",
+    "/path/to/Conv_AI/alignment/v434_background_gripper_and_rotation/paired_summary.json": "881e88acbd7df0396a8ca6d4371ed2dba3e0bbff2cc8ef384e40e8e8aeb621ad",
+    "/path/to/Conv_AI/alignment/v393_camera_seed_contract/external_to_current_wrist/verified_closedloop_7241793.json": "588c3a61d9da957aeb0403a9af9c2f34e18eb35a5401d86597615212e7011271",
+    "/path/to/Conv_AI/alignment/v393_camera_seed_contract/static_external_keys/verified_closedloop_7241795.json": "047eba0105915a90d09b6a9b86a77e738ec47625846981cfeac9b898b5d33976",
+    "/path/to/Conv_AI/alignment/v393_camera_seed_contract/calibrated_video_links/verified_closedloop_7241797.json": "e909ad673ae60f0e36a3dc0fc50f3151af9ca08b5048d81ea16cf5e133ac78b6",
+    "/path/to/Conv_AI/alignment/v335_spatial_video_gradient_cap/development/paired.json": "f3a1437988c47e04c2a1d22647212984a27bdb0f29ec25461e7c85aeb1d00da3",
+    "/path/to/Conv_AI/alignment/v338_dinov3_spatial_gradient_cap/development/paired.json": "e7b9e3ceb8d34d4d7e494dafc3914ab61fe14da8448118a64369909e9fefa6d8",
+    "/path/to/Conv_AI/alignment/v425_clean_trajectory_switch/verified_140.json": "8f29adf102ac7321c6b1caea5c237974dc3329a8eb15c40387f9c0660e886745",
+    "/path/to/Conv_AI/alignment/v430_late_spectrum_routing/verified_140.json": "49db0389cadd592b9298d19b005e74c83e76495eea87e8976361d929c39d4535",
+    "/path/to/Conv_AI/alignment/v433_motion_readout_development/verified_280.json": "99fe667ab7b0ea4f46e0e235cb30285a4aeafb26e0e18b5caebf000eeec8d5a4",
+    "/path/to/Conv_AI/alignment/v436_grasp_handoff_direct/verified_140.json": "17eece864fbfbc1ef936dd5081ea919b590b99ded3c7b378ccabcf5c4fdc1b91"
+  },
+  "question": "How much fixed-policy coverage remains with methods from several distinct development experiments?",
+  "protocol": "Only verified identical categories and starting cases, same policy seed, 8-step replanning; where metadata is available, recheck the full start guard.",
+  "families": [
+    "matched native and wrist checkpoints",
+    "frozen texture router",
+    "DINO spatial alignments",
+    "corrected attention links",
+    "late frozen interventions"
+  ],
+  "success_union": "Read already executed whole-episode outcomes. Choosing from hindsight is an upper bound for the specified set, not a deployment policy.",
+  "stage": "Use reference-policy v208 physics replay only to describe the intersection of common background failures.",
+  "plus_fit_inputs": 0,
+  "optimizer_updates": 0,
+  "scored_rollouts": 0,
+  "formal_holdout_accessed": false
+}

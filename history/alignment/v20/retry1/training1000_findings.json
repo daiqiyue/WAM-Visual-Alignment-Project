@@ -1,0 +1,108 @@
+{
+  "status": "completed_actual1000_CPU_curves_and_AI_review_full5000_running",
+  "checked_UTC": "2026-11-10T01:35:27.463178+00:00",
+  "CPU_job": "6912524",
+  "CPU_seconds": 26,
+  "training_plan_sha256": "536566325bd171a79acd33fc444a8fa86df00fd2c7e783d18e01ae2c4adf4b13",
+  "analysis_manifest_sha256": "e1f234a980a29e8605b9619b0ec461a355d9fc9591ae2151f18afb7237e57f12",
+  "actual_validation_steps": [
+    0,
+    500,
+    1000
+  ],
+  "validation_windows": 20,
+  "validation_episodes": 10,
+  "common_comparisons": [
+    {
+      "metric": "mean_action_loss",
+      "moving_target": 0.02996110535459593,
+      "fixed_C0_target": 0.02997629001038149,
+      "difference_percent": 0.05068122689682042
+    },
+    {
+      "metric": "mean_official_optical_action_loss",
+      "moving_target": 0.06514729540795088,
+      "fixed_C0_target": 0.06502209054306149,
+      "difference_percent": -0.1921873565208787
+    },
+    {
+      "metric": "mean_background_action_loss",
+      "moving_target": 0.42854640232399105,
+      "fixed_C0_target": 0.42690287763252854,
+      "difference_percent": -0.38351148966593307
+    },
+    {
+      "metric": "mean_video_loss",
+      "moving_target": 0.1640846415422857,
+      "fixed_C0_target": 0.16409850418567656,
+      "difference_percent": 0.00844847102114965
+    },
+    {
+      "metric": "mean_alignment_loss",
+      "moving_target": 0.09098209589719772,
+      "fixed_C0_target": 0.09128059279173613,
+      "difference_percent": 0.328083115249056
+    }
+  ],
+  "fixed_C0_official_optical_comparison": {
+    "moving_target_actual1000": 0.09155178074724972,
+    "new_actual1000": 0.0918406255543232,
+    "new_vs_baseline_percent": 0.3154988408919035,
+    "new_vs_initial_percent": -5.38193991636291,
+    "new500_to1000_percent": -4.120322699876322,
+    "old500": "unavailable"
+  },
+  "coverage": [
+    {
+      "setting": "Moving clean target",
+      "optimizer_updates": 1000,
+      "episodes": 308,
+      "unique_windows": 999,
+      "clipped_norm_gt1": 106,
+      "video_updates": 964
+    },
+    {
+      "setting": "Fixed C0 target",
+      "optimizer_updates": 1000,
+      "episodes": 308,
+      "unique_windows": 999,
+      "clipped_norm_gt1": 104,
+      "video_updates": 964
+    }
+  ],
+  "update_timing": [
+    {
+      "setting": "moving_target",
+      "measured_updates": 1000,
+      "initial10_excluded": true,
+      "mean_logged_update_seconds": 1.447805708149481,
+      "scope": "update-only, excludes validation/init/checkpoint/recovery; not complete job cost"
+    },
+    {
+      "setting": "fixed_C0_target",
+      "measured_updates": 1000,
+      "initial10_excluded": true,
+      "mean_logged_update_seconds": 2.4584206623155764,
+      "scope": "update-only, excludes validation/init/checkpoint/recovery; not complete job cost"
+    }
+  ],
+  "checkpoint1000": "/path/to/Conv_AI/alignment/v20/retry1/outputs/fixed_C0_5000_attempt0/native_official_memory/seed0/step_01000_locked.pt",
+  "checkpoint1000_sha256": "3fa99cb434122b94d3b0dabee7b04f6a89a944211f99b2facf68034def0c6c55",
+  "checkpoint1000_recovery": "not separately tested; complete5000 recovery gate still required",
+  "fixed_C0_RAM_reference_stable": true,
+  "validation_RNG_and_modes_restored": true,
+  "AI_images_actually_viewed": 2,
+  "human_reviews": 0,
+  "figures": "/path/to/shared/assets/cosmos_visual_alignment/figures/v20_fixed_C0_target/learning1000_CPU_6912524",
+  "full_training_GPU": "6911229",
+  "full_training_completed": false,
+  "new_success_rate": null,
+  "checkpoint_selection": "fixed5000 unchanged",
+  "completed_whole_v20_GPU_seconds_prior_to_running_full": 1266,
+  "full_GPU_cost": "running, not finalized",
+  "new_GPU_jobs": 0,
+  "new_validation_computation": 0,
+  "new_rollouts": 0,
+  "goal_achieved": false,
+  "limits": "Three early validation points,20 windows/10 episodes. Both settings improve during shared training; small differences do not establish superiority, convergence or OOD benefit. Fixed-C0 metric is comparable here because the old1000 point is an actual prior read-only diagnosis, not interpolated. Raw training targets differ."
+}

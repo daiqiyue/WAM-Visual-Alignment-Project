@@ -1,0 +1,155 @@
+{
+  "schema_version": 2,
+  "scope": "bounded formal comparison; clean2 initial states/task, not50; Plus30 official Long variants, not fullLong",
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "methods": [
+    "continued_baseline",
+    "frozen_video_baseline",
+    "svam_cosmos",
+    "svam_structure_control",
+    "robustwam_cosmos",
+    "agra_cosmos"
+  ],
+  "references": [
+    "released",
+    "C0_lora_interface"
+  ],
+  "checkpoint_candidates": [
+    "v2_optimization100",
+    "v2_pilot1000"
+  ],
+  "selection": "per-method common candidate with lowest mean seed900 held-out action FM loss across all 3 training seeds; no clean or Plus success used",
+  "clean": [
+    {
+      "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "policy_seed": 7,
+      "init_state_id": 0
+    },
+    {
+      "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "policy_seed": 7,
+      "init_state_id": 1
+    },
+    {
+      "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+      "policy_seed": 7,
+      "init_state_id": 0
+    },
+    {
+      "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+      "policy_seed": 7,
+      "init_state_id": 1
+    },
+    {
+      "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+      "policy_seed": 7,
+      "init_state_id": 0
+    },
+    {
+      "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+      "policy_seed": 7,
+      "init_state_id": 1
+    },
+    {
+      "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+      "policy_seed": 7,
+      "init_state_id": 0
+    },
+    {
+      "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+      "policy_seed": 7,
+      "init_state_id": 1
+    },
+    {
+      "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+      "policy_seed": 7,
+      "init_state_id": 0
+    },
+    {
+      "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+      "policy_seed": 7,
+      "init_state_id": 1
+    },
+    {
+      "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+      "policy_seed": 7,
+      "init_state_id": 0
+    },
+    {
+      "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+      "policy_seed": 7,
+      "init_state_id": 1
+    },
+    {
+      "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+      "policy_seed": 7,
+      "init_state_id": 0
+    },
+    {
+      "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+      "policy_seed": 7,
+      "init_state_id": 1
+    },
+    {
+      "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+      "policy_seed": 7,
+      "init_state_id": 0
+    },
+    {
+      "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+      "policy_seed": 7,
+      "init_state_id": 1
+    },
+    {
+      "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "policy_seed": 7,
+      "init_state_id": 0
+    },
+    {
+      "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "policy_seed": 7,
+      "init_state_id": 1
+    },
+    {
+      "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "policy_seed": 7,
+      "init_state_id": 0
+    },
+    {
+      "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "policy_seed": 7,
+      "init_state_id": 1
+    }
+  ],
+  "plus_manifest_identity": "94e91e389aada3a543bfb8240f91dee1d93e01f97a1153276222ff4fbad89df5",
+  "plus_scope": "formal_subset, 30 variants, 10 tasks x 3 categories, one initial state each",
+  "policy_seed": 7,
+  "policy_seed_independent_of_training_seed": true,
+  "training_scope": "20 frozen training episodes, 60 deterministic windows, original C0 prior libero_all",
+  "resource_budget": {
+    "additional_training_gpu_hours_estimate": 3.2,
+    "formal_evaluation_gpu_hours_estimate": 10,
+    "additional_gpu_hours_soft_limit": 14,
+    "max_training_jobs": 12,
+    "max_formal_evaluation_jobs": 20,
+    "training_minutes_per_job": 40,
+    "formal_minutes_per_job": 55,
+    "new_project_storage_budget_bytes": 3500000000,
+    "measured_before_bytes": 98873075200,
+    "estimated_reserve_after_bytes": 17626924800,
+    "reserve_note": "20GB is a target; no unique pre-existing model or output will be deleted to meet it; 120GB hard project budget remains respected",
+    "scope_revision_reason": "one additional matched clean trial/task/method/seed, based on observed5min/10trial cost and scientific pairing; no OOD-based tuning"
+  },
+  "retry_rule": "at most one identical rerun for infrastructure errors with original output archived locally; no retry for policy timeout/failure",
+  "failure_labels": "simulator termination reason automatic; manual semantic failure labels pending unless visually reviewed",
+  "formal_ood_seen": false,
+  "amendment_before_any_formal_run": {
+    "previous_identity": "2ddca9de3ea2c8465c0f96178bc5debab9d5c1ae739a8f92940963daa4d6261f",
+    "reason": "Plus variants use base init0. Add matched clean init0 alongside new init1, so visual OOD gap does not mix different initial states. No formal outcomes available."
+  },
+  "identity_sha256": "025dea14b00364265d704b92bab5f16aa460255cef61ed2d0498012dd3590992"
+}

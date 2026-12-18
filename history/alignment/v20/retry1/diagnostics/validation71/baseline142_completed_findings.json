@@ -1,0 +1,94 @@
+{
+  "status": "completed_actual_baseline142_GPU_and_CPU_admitted",
+  "checked_UTC": "2026-11-10T03:14:12.810929+00:00",
+  "setting": "moving_Memory",
+  "checkpoint_step": 5000,
+  "training_seed": 0,
+  "checkpoint_sha256": "d27d44f3a9d5bcf8f440fa6dc9edaa11c36bb2ad7a872bf05f25d18d9135ada4",
+  "offline_plan_sha256": "f558c51f6914ecde9fd58b5b908c090053a6dee08a8852e1c6b07817b85f4090",
+  "CPU_job": "6914249",
+  "CPU_allocated_seconds": 26,
+  "GPU_job": "6914248",
+  "GPU_allocated_seconds": 541,
+  "forward_validation_wall_seconds": 291.20595082303043,
+  "windows": 142,
+  "episodes": 71,
+  "old_subset_windows": 20,
+  "old_subset_episodes": 10,
+  "original20_scalar_checks": 313,
+  "original20_mismatches": 0,
+  "all336_trainable_parameters_exact_and_unchanged": true,
+  "RNG_modes_hooks_parameter_identity_version_unchanged": true,
+  "parent_peak_Torch_allocated_bytes": 22085979648,
+  "metrics": [
+    {
+      "metric": "mean_action_loss",
+      "window_micro_mean": 0.05014763898085016,
+      "equal10_dataset_task_macro_mean": 0.04959647401387984,
+      "original20_mean": 0.024522216839250176,
+      "expanded_vs_original20_percent": 104.49879923002729
+    },
+    {
+      "metric": "mean_photometric_action_loss",
+      "window_micro_mean": 0.06770187067720566,
+      "equal10_dataset_task_macro_mean": 0.06621219160879725,
+      "original20_mean": 0.053976887138560414,
+      "expanded_vs_original20_percent": 25.427519566685586
+    },
+    {
+      "metric": "mean_official_optical_action_loss",
+      "window_micro_mean": 0.0837850910808209,
+      "equal10_dataset_task_macro_mean": 0.08170876848947493,
+      "original20_mean": 0.043596982350572945,
+      "expanded_vs_original20_percent": 92.18094134838626
+    },
+    {
+      "metric": "mean_background_action_loss",
+      "window_micro_mean": 0.2430493914535348,
+      "equal10_dataset_task_macro_mean": 0.23668249255966484,
+      "original20_mean": 0.260099129891023,
+      "expanded_vs_original20_percent": -6.555092454416034
+    },
+    {
+      "metric": "mean_video_loss",
+      "window_micro_mean": 0.1037092600017786,
+      "equal10_dataset_task_macro_mean": 0.10850879745166156,
+      "original20_mean": 0.12197308978065849,
+      "expanded_vs_original20_percent": -14.973655100254756
+    },
+    {
+      "metric": "mean_alignment_loss",
+      "window_micro_mean": 0.06090752791587106,
+      "equal10_dataset_task_macro_mean": 0.06061846660597929,
+      "original20_mean": 0.05714531550183892,
+      "expanded_vs_original20_percent": 6.583588490138048
+    },
+    {
+      "metric": "mean_fixed_C0_clean_memory_error",
+      "window_micro_mean": 0.025660437544886495,
+      "equal10_dataset_task_macro_mean": 0.025386670850076905
+    },
+    {
+      "metric": "mean_fixed_C0_photometric_memory_error",
+      "window_micro_mean": 0.09898949936556985,
+      "equal10_dataset_task_macro_mean": 0.10035152435428389
+    },
+    {
+      "metric": "mean_fixed_C0_official_optical_memory_error",
+      "window_micro_mean": 0.08653504440797047,
+      "equal10_dataset_task_macro_mean": 0.08628677492066922
+    },
+    {
+      "metric": "mean_fixed_C0_background_memory_error",
+      "window_micro_mean": 0.23302874178953573,
+      "equal10_dataset_task_macro_mean": 0.23541892821530977
+    }
+  ],
+  "new_training_updates": 0,
+  "new_policy_rollouts": 0,
+  "success_rate": null,
+  "candidate_endpoint": "not_run_pending_actual_full5000_CPU6911230",
+  "goal_achieved": false,
+  "conclusion": "Expanded validation changes the measured data mixture. Old20 is a small episode subset; differing losses do not show degradation over time or a control benefit. Keep20 learning curves separate from142 endpoints.",
+  "source_admission_sha256": "a8d5d3dd778f86f31b8175f2de321335e7b8a0ebe0d859e5336d274a037a9a7c"
+}

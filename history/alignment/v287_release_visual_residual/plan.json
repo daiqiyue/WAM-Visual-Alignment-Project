@@ -1,0 +1,40 @@
+{
+  "utc": "2026-11-21T18:55:29.870338+00:00",
+  "original_clean_only": true,
+  "checkpoint": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+  "archives": [
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/GPU_7225866/completed.json",
+    "/path/to/Conv_AI/alignment/v286_terminal_release_readout/GPU_7226629/completed.json"
+  ],
+  "arms": [
+    "proprio",
+    "joint_native",
+    "cross_fitted_native",
+    "cross_fitted_shuffled"
+  ],
+  "folds": 5,
+  "penalty": 0.7,
+  "measure": "episode-macro Euclidean mm; episode-paired percentile intervals",
+  "primary": "terminal held: cross_fitted_native versus joint_native",
+  "controls": "same-cohort joint fit, proprio alone, and same-frame shuffled native features",
+  "nuisance": "task, frame, current gripper pose and preceding motion only",
+  "expected_windows": [
+    470,
+    103,
+    255,
+    53
+  ],
+  "shared_writes": 0,
+  "new_policy_updates": 0,
+  "sources": {
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/GPU_7225866/completed.json": "1f4fc75f7a32af32051849703c97cdb620b83f40ffc68a85798f6f6ffc925919",
+    "/path/to/Conv_AI/alignment/v286_terminal_release_readout/GPU_7226629/completed.json": "64ed6dd6224a9f7b3bf47bfbf7a1842a52f51ac8705beba96c50f02a9172b5e7",
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/verified.json": "b5d64a55ddea7d1c43e0860a6d46159b5c8aa46db363bac67bffde3199a2b0e9",
+    "/path/to/Conv_AI/alignment/v286_terminal_release_readout/verified.json": "7e31547c9409afd9ed551bfd5aa011c426dec49f372961adaf2d1d7b183260dc",
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/plan.json": "2a425ad1c2c3c135aca1183261a1252b0dea676456ff0b5720baa777b123504f",
+    "/path/to/Conv_AI/alignment/v286_terminal_release_readout/plan.json": "98d821576d71314506a35e85cc02631efe292baf22b4ee1b86988c1a5f013464",
+    "/path/to/Conv_AI/alignment/v287_release_visual_residual/probe.py": "399c1f5a4d28bbc0b78f3bafde4bda774c81cbbacbc0dedf57bb2bb954c8623c",
+    "/path/to/Conv_AI/alignment/v287_release_visual_residual/PROBE_CPU.sbatch": "3465eaf7c0ec20bd56aad3830bebda78af3d5fe9435fa246d624fe2aae99d84e"
+  },
+  "identity_sha256": "92961979311fba0c3a2b4d8cc53b12d15c271f7527a2e1d4818720d41d88b505"
+}

@@ -1,0 +1,80 @@
+{
+  "utc": "2026-11-23T04:08:15.492821+00:00",
+  "replay": "d7efd6ec392ad743c35d8463aff49834cbd56ffdea4970b694c817ad61603da8",
+  "cases": {
+    "0": [
+      "plus_t02_c1_v0_i07",
+      "plus_t04_c1_v0_i07",
+      "plus_t05_c1_v1_i07",
+      "plus_t06_c1_v1_i07",
+      "plus_t08_c1_v0_i07",
+      "plus_t09_c1_v0_i07"
+    ],
+    "1": [
+      "plus_t02_c1_v0_i08",
+      "plus_t04_c1_v0_i08",
+      "plus_t05_c1_v1_i08",
+      "plus_t06_c1_v1_i08",
+      "plus_t08_c1_v0_i08",
+      "plus_t09_c1_v0_i08"
+    ],
+    "2": [
+      "plus_t03_c1_v1_i07",
+      "plus_t04_c1_v1_i07",
+      "plus_t06_c1_v0_i07",
+      "plus_t07_c1_v1_i07",
+      "plus_t08_c1_v1_i07",
+      "plus_t09_c1_v1_i07"
+    ],
+    "3": [
+      "plus_t03_c1_v1_i08",
+      "plus_t04_c1_v1_i08",
+      "plus_t06_c1_v0_i08",
+      "plus_t07_c1_v1_i08",
+      "plus_t08_c1_v1_i08",
+      "plus_t09_c1_v1_i08"
+    ]
+  },
+  "steps": [
+    64,
+    192
+  ],
+  "arms": [
+    "native",
+    "motion",
+    "shifted",
+    "matched_clean"
+  ],
+  "held_checkpoint": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+  "odds_cap": 1.5,
+  "mask_lag": 8,
+  "training_use": "original clean only; no weight update",
+  "plus_fit_inputs": 0,
+  "new_optimizer_updates": 0,
+  "direct_rollouts": 0,
+  "formal_cases": 0,
+  "shared_writes": 0,
+  "primary_control": "roll the same spatial offsets by seven rows and columns",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v432_causal_motion_attention/probe.py": "19f3a0d86d03bccc65d753ca0e961c95cc167f35a0de1831d150c8a856168443",
+    "/path/to/Conv_AI/alignment/v432_causal_motion_attention/motion.py": "e53b12f49752d158183c8f1ee7a34dbd58e4886f43c9fc48d3cfe52e6724da93",
+    "/path/to/Conv_AI/alignment/v432_causal_motion_attention/reader.py": "dbdbf1af0711d474a015111df4ca57abb697dd62517c514e80b4f4a24f6dc892",
+    "/path/to/Conv_AI/alignment/v432_causal_motion_attention/calibration.json": "2e79982c2bc019afdbab52fd48e692fa8588f2ae17230cf78aa7ee5870e9b482",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/alignment/v426_periodic_context_guard/periodic.py": "042b96753476d8ee80c4460cc7f42b9c66caa0360d1476a502f4b2a17a62e99b",
+    "/path/to/Conv_AI/alignment/v415_visual_recovery_bound/plan.json": "0ed65b4cac1224c85eff8536dadc2b5bdec3bd9796e09b04473cbf1d1742df39",
+    "/path/to/Conv_AI/alignment/v415_visual_recovery_bound/verified.json": "f50a12e0c0ec112876cfb0495ee106dd7d8f1c09c0e5ed22cbbc6d7e92f3592a",
+    "/path/to/Conv_AI/alignment/v418_two_view_clean_atlas/probe.py": "0e48af351b81e734d219755291d3f6212611388c61c18b5ec823b3e7fe059a94",
+    "/path/to/Conv_AI/alignment/v429_phase_preserving_spectrum/verified.json": "19815da02c026cbc9bf6d2019602ab5857d513dc00ab707c7b35133bdf06339c",
+    "/path/to/Conv_AI/alignment/v429_phase_preserving_spectrum/plan.json": "d3ada9d407d43e3dad93b89b206df7bda84f6738217454e46bc1a327ea9b4f99",
+    "/path/to/Conv_AI/alignment/v263_wrist_mass_preserving/attention.py": "837ab686631f406d5e7c2d5a961d18fa876b1d84c3bc5dbbd2544e27d1c0509c",
+    "/path/to/Conv_AI/alignment/v429_phase_preserving_spectrum/GPU_7247388/completed.json": "96c34ee77cebe5e17007c114a46b11ea4fc3ae55ce76b5476ea8e7109a04133c",
+    "/path/to/Conv_AI/alignment/v429_phase_preserving_spectrum/GPU_7247389/completed.json": "aa5a49adefabb94f75502e5c786d857a7dfb9a5208a80056fee65fb7a0de317d",
+    "/path/to/Conv_AI/alignment/v429_phase_preserving_spectrum/GPU_7247390/completed.json": "0bafeeb6efda56c32fcbe9e49bc6e883d501b4fcb8a24f9b6745ad79495be3dd",
+    "/path/to/Conv_AI/alignment/v429_phase_preserving_spectrum/GPU_7247391/completed.json": "4a6430eb5916124e134ae652d5dd8e9bc57d620e97a6fc40b11946a662f1c32b",
+    "/path/to/Conv_AI/alignment/v432_causal_motion_attention/CPU.sbatch": "63c2f299432c1aea13a31cfa39776dfe77c1c182465b666eaf25e0115cfcfdf0",
+    "/path/to/Conv_AI/alignment/v432_causal_motion_attention/FIT_CPU.sbatch": "2493462f83f26da5e1bb962c5964eb1be184dec4b7d84f757ebadcf58e71f7fe",
+    "/path/to/Conv_AI/alignment/v432_causal_motion_attention/GPU.sbatch": "1286e2ea566dccf33aee4cd15fc17b3feb07e70a42120516614e9c6fde42c3cc"
+  },
+  "identity_sha256": "dc0dfc531df2cd627a2a768d4b206d258011b30cad9ef338e1ae4f1042ab8554"
+}

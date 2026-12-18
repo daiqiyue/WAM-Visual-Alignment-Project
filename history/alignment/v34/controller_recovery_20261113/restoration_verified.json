@@ -1,0 +1,41 @@
+{
+  "utc": "2026-11-13T01:27:40.441086+00:00",
+  "job": 6998732,
+  "partition": "ice-cpu",
+  "account": "ece",
+  "qos": "coe-ice",
+  "allocated_cpus": 2,
+  "allocated_memory_gb": 8,
+  "allocated_gpus": 0,
+  "first_full_cycle_completed": true,
+  "advance_status_sha256": "ea3da8c54232674944405fd67bf052e9f7a49afaebe4198eb5513c07be2a98f2",
+  "helper_modules_observed": [
+    "advance",
+    "analyze_training",
+    "accounting"
+  ],
+  "compute_node_submission_dry_run": {
+    "returncode": 0,
+    "test_only": true,
+    "requested_script": "alignment/v34/run.sbatch",
+    "partition": "coe-gpu",
+    "reserved_test_identifier": 6998759,
+    "actual_training_job_submitted": false
+  },
+  "no_training_or_evaluation_plan_change": true,
+  "first_cycle_snapshot": "alignment/v34/controller_recovery_20261113/first_completed_cycle_status.json",
+  "actual_gpu_continuations": {
+    "relation": {
+      "job": 7000089,
+      "actual_resumed_step": 10001,
+      "exact_validation_and_next_update": true,
+      "evidence": "alignment/v34/verification/relation_10000_continuation.json"
+    },
+    "cross_view": {
+      "job": 7000090,
+      "actual_resumed_step": 10001,
+      "exact_validation_and_next_update": true,
+      "evidence": "alignment/v34/verification/cross_view_10000_continuation.json"
+    }
+  }
+}

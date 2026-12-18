@@ -1,0 +1,43 @@
+{
+  "utc": "2026-11-20T13:23:32.965556+00:00",
+  "native": "2d2526a7fba22642db0dbb5451a05e095a9d537950ecd84b3254bff1c977da55",
+  "validation_windows": 142,
+  "train_windows": 924,
+  "train_episode_count": 308,
+  "validation_episode_count": 71,
+  "split_episode_sha256": {
+    "train": "7b40782b4d626d7875417f233fa5af23b4314baaa11dcbeb514dd985851f2239",
+    "validation": "c15da49ca7b7f3fdfd91fb7538d6c400acf5d5a06217c1d78bffdbcb739c7068"
+  },
+  "clean_only": true,
+  "real_future_in_features": false,
+  "arms": {
+    "pose_task_grid": [
+      0
+    ],
+    "wrist_current": [
+      0,
+      1
+    ],
+    "wrist_current_and_future": [
+      0,
+      1,
+      2
+    ],
+    "external_current_and_future": [
+      0,
+      3,
+      4
+    ]
+  },
+  "rule": "Compare two-channel pixel MAE on cells with cycle-consistent tracks at each horizon. Also report movement ranking on the same tracked cells.",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v136_wrist_local_tracking/probe.py": "a6a01108509870bfbcf3ed639e3445ba5e6b6f33a0bdace3ac77d081cbcff905",
+    "/path/to/Conv_AI/alignment/v136_wrist_local_tracking/PROBE_GPU.sbatch": "5f1be8f60a0047ed5c3083be907872c66fae3511057d4f721fc182a189a339e0",
+    "/path/to/Conv_AI/alignment/v136_wrist_local_tracking/targets.json": "deb3da33f7fe6e50bef949f6ed4ef10cb8cf3bbdad7268b163acf92630ed7543",
+    "/path/to/Conv_AI/alignment/v136_wrist_local_tracking/mine.py": "9b9935b623638255e7f0e64a3fd67a5292a8e0bdf6531f14ac3fbd2d45d81000",
+    "/path/to/Conv_AI/alignment/v133_new_visual_motion/probe.py": "61fcb69833ad129e08b8a8a18236495215eae7612444803fcae5a2df5386a3d0",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0"
+  },
+  "identity_sha256": "93bfcff13ea76982f28a1a8257da897a938dfa720e1bcca05940c625e6934e56"
+}

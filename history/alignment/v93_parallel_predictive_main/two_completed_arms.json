@@ -1,0 +1,67 @@
+{
+  "status": "two_arms_GPU_completed_current_running_all3_CPU_pending",
+  "utc": "2026-11-19T02:47:27.268861+00:00",
+  "rows": [
+    {
+      "arm": "none",
+      "GPU_job": "7164001",
+      "updates": 5000,
+      "completed_result": {
+        "status": "completed_fixed5000_full_clean_data",
+        "result": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/none/GPU_7164001/completed.json",
+        "sha256": "c9cd4a0f97b8ad1ae72a8e9d3a98d1d494dc924c894968f93d5d4a351ce52a1e"
+      },
+      "final_checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/none/GPU_7164001/checkpoint_05000.pt.gz",
+        "bytes": 328787134,
+        "sha256": "585f38a6598b9c46aca2d1155c651816d34bde23850f24f4c2791639f734fefe",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 353667021,
+        "uncompressed_sha256": "6a5db83d6ceeadd169464ce38079a84e89cbc95ff97dbefe11559d25e82d6a04",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "GPU_roundtrip": {
+        "passed": true,
+        "step": 5000,
+        "parameters_exact": true,
+        "physical_actions_exact": true,
+        "optimizer_RNG_exact": true,
+        "optimizer_was_saved": true
+      },
+      "common_initial_sha256": "27ad99c97b6cf2f0a6cbefe921cd49fda0c43f80fec9a8d089b7fca5ce46e19e"
+    },
+    {
+      "arm": "future",
+      "GPU_job": "7164003",
+      "updates": 5000,
+      "completed_result": {
+        "status": "completed_fixed5000_full_clean_data",
+        "result": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/future/GPU_7164003/completed.json",
+        "sha256": "b946d0c8f0cabd03c9766e43249ed457205f37e172f132e4a339a22ba9107526"
+      },
+      "final_checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/future/GPU_7164003/checkpoint_05000.pt.gz",
+        "bytes": 376066645,
+        "sha256": "e278410855f63e2b08fff024be55a60ee6c22e58dd2f0bbbf9e332e9494b6a1a",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 406257889,
+        "uncompressed_sha256": "54554a4161d40731454187089c7fa99212fac11cacc922af4a8482e57b459406",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "GPU_roundtrip": {
+        "passed": true,
+        "step": 5000,
+        "parameters_exact": true,
+        "physical_actions_exact": true,
+        "optimizer_RNG_exact": true,
+        "optimizer_was_saved": true
+      },
+      "common_initial_sha256": "27ad99c97b6cf2f0a6cbefe921cd49fda0c43f80fec9a8d089b7fca5ce46e19e"
+    }
+  ],
+  "new_rollouts": 0,
+  "new_training_submissions": 0,
+  "scope": "Actual GPU completions and same-runtime final restores; independent all3 CPU and closedloop still pending"
+}

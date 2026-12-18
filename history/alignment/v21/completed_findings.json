@@ -1,0 +1,227 @@
+{
+  "state": "completed_and_actual_all40_four_setting_sparse_videos_reviewed",
+  "checked_UTC": "2026-11-10T08:23:27.124614+00:00",
+  "training_complete": true,
+  "independent_new_full_models": 2,
+  "updates_each": 5000,
+  "train_episodes": 308,
+  "unique_train_windows": 1987,
+  "heldout_post_training_validation_episodes": 71,
+  "endpoint_windows": 142,
+  "strict_new_control_trials": 80,
+  "reused_old_control_trials": 80,
+  "total_new_attempts": 84,
+  "original_noncanonical_completed_trials": 2,
+  "original_aborted_partial_trials": 2,
+  "summary": [
+    {
+      "setting": "old_aug",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "setting": "old_aug",
+      "group": "OOD",
+      "successes": 18,
+      "trials": 30,
+      "rate": 0.6
+    },
+    {
+      "setting": "old_aug",
+      "group": "Light",
+      "successes": 8,
+      "trials": 10,
+      "rate": 0.8
+    },
+    {
+      "setting": "old_aug",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "old_aug",
+      "group": "Sensor",
+      "successes": 4,
+      "trials": 10,
+      "rate": 0.4
+    },
+    {
+      "setting": "old_memory",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "old_memory",
+      "group": "OOD",
+      "successes": 21,
+      "trials": 30,
+      "rate": 0.7
+    },
+    {
+      "setting": "old_memory",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "old_memory",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "old_memory",
+      "group": "Sensor",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "new_aug",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "new_aug",
+      "group": "OOD",
+      "successes": 24,
+      "trials": 30,
+      "rate": 0.8
+    },
+    {
+      "setting": "new_aug",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "new_aug",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "new_aug",
+      "group": "Sensor",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "new_memory",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "setting": "new_memory",
+      "group": "OOD",
+      "successes": 23,
+      "trials": 30,
+      "rate": 0.7666666666666667
+    },
+    {
+      "setting": "new_memory",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "new_memory",
+      "group": "Background",
+      "successes": 7,
+      "trials": 10,
+      "rate": 0.7
+    },
+    {
+      "setting": "new_memory",
+      "group": "Sensor",
+      "successes": 7,
+      "trials": 10,
+      "rate": 0.7
+    }
+  ],
+  "matched_memory_OOD": {
+    "control": "new_aug",
+    "method": "new_memory",
+    "group": "OOD",
+    "cases": 30,
+    "difference_pp": -3.3333333333333335,
+    "descriptive_task_percentile2p5_pp": -13.333333333333334,
+    "descriptive_task_percentile97p5_pp": 6.666666666666667,
+    "gains": [
+      "plus_case025"
+    ],
+    "losses": [
+      "plus_case014",
+      "plus_case023"
+    ],
+    "net_positive_tasks": [
+      8
+    ],
+    "net_negative_tasks": [
+      4,
+      7
+    ]
+  },
+  "replication_priority": [
+    {
+      "comparison": "memory_vs_new_matched_aug",
+      "rule": {
+        "minimum_net_OOD_gains": 2,
+        "minimum_net_positive_tasks": 2,
+        "clean_nonregression": true
+      },
+      "actual_net_OOD_successes": -1,
+      "actual_net_positive_tasks": 1,
+      "clean_difference_pp": 10.0,
+      "passed": false
+    },
+    {
+      "comparison": "memory_vs_original_Memory",
+      "rule": {
+        "minimum_net_OOD_gains": 3,
+        "minimum_net_positive_tasks": 2,
+        "clean_nonregression": true
+      },
+      "actual_net_OOD_successes": 2,
+      "actual_net_positive_tasks": 2,
+      "clean_difference_pp": 10.0,
+      "passed": false
+    }
+  ],
+  "Memory_replication_priority": false,
+  "model_cohort_GPU_seconds": 24156,
+  "additional142_GPU_seconds": 1516,
+  "total_new_GPU_seconds": 25672,
+  "cost_scope": "v21 only, failed allocations included; old v16/v20 references and historical cached data not charged again",
+  "AI_reviewed_paired_sheets": 40,
+  "human_reviews": 0,
+  "full_video_playbacks": 0,
+  "evidence_sha256": {
+    "alignment/v21/evaluation/summary.json": "67afcb08c86c72fd5c9a66d8f64f559431c51fffad72e180ee1711697941597b",
+    "alignment/v21/evaluation/recovery2/completed_report.json": "b1f53f9964a4d81289b04cdc8d72feb7b2321560bc84276ccb87335b5966ca18",
+    "alignment/v21/evaluation/recovery2/post_analysis_revision1/completed_analysis.json": "12af152afe60b8e8b0aef98af0fad7b3dd28843fa3f23eed716e84f1def01d38",
+    "alignment/v21/evaluation/AI_image_review.json": "a354abc21a14f2c6c24d8b2e4d5182044dcec96f753e21a2248737891c545af9",
+    "alignment/v21/validation71/comparison_actual142/summary.json": "3e10ac355337de260d7b0414d45906133f25e9e439720214f754b78bafb79291",
+    "alignment/v21/validation71/comparison_actual142/AI_image_review.json": "8f344ada1066fc9af442b30e05a28786620f3ea62d6cdb790e8f6159f0ded114",
+    "alignment/v21/diagnostics/all_case_videos/AI_frame_review.json": "f1ab1282101bc2877a781b09b800a59d79739bee220cb56a67ec02f758e08063",
+    "alignment/v21/diagnostics/all_case_videos/AI_frame_observations.csv": "3e22b86f2442e8b902469b241fb5cb1e08870abeaf56c7190e8efbb7f5b70449"
+  },
+  "limits": "One seed,40 exposed development cases/10task-init groups per setting. Known optical training families, procedural-only background training textures. Not fullLIBEROPlus or new unseen final. C0 sawlibero_all; LIBERO10 only post-training.",
+  "goal_achieved": false
+}

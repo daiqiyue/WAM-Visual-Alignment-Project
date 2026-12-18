@@ -1,0 +1,20 @@
+arm: clean_visual_release_residual
+common_checkpoint_step: 10000
+endpoint_step: 15000
+optimizer_updates: 5000
+clean_training_demonstrations: 308
+auxiliary_every_updates: 4
+auxiliary_windows: {standard: 470, terminal: 255}
+auxiliary_demonstrations: 258
+heldout_windows: {standard: 103, terminal: 53, action: 142}
+fixed_validation_steps: [10000, 10750, 12500, 15000]
+paired_controls: [native_10000, native_15000, clean_expert_release]
+development_cases: {clean: 20, libero_plus: 120}
+admission_job: '7227290'
+superseded_admission_job: '7227241'
+training_job: '7227336'
+verification_job: '7227337'
+development_controller: '7227338'
+paired_archive: '7227339'
+matched_native_readout: ['7227354', '7227355']
+status: training_running

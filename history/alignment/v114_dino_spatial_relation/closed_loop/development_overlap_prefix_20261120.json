@@ -1,0 +1,1513 @@
+{
+  "utc": "2026-11-20T14:33:08.937947+00:00",
+  "scope": "Identical exposed fixed first 80 Plus trials. Per-case oracle describes overlap only; it is not a deployable policy and does not select a checkpoint.",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v130_wrist_feature_guard/development/completed_policy_overlap_20261120.json": "27aa672db27a194735b3518777b7340e049692ae3f9a8d9c3a83dfa5d365534c",
+    "/path/to/Conv_AI/alignment/v119_wrist_change/weighted_05000_vs_historical_native.json": "d4a852f63da31951d55ee457046b14c42103c7ed393b5e6bcfe9789465eb1adb",
+    "/path/to/Conv_AI/alignment/v114_dino_spatial_relation/closed_loop/verified_fixed_clean20_plus80_prefix.json": "57b6cde9a2d4047e55653bd00d6dbe20a66dcd67d495b9213dad06e1c255d7c5",
+    "/path/to/Conv_AI/alignment/v131_failure_mechanics/command_timing.json": "aea47851e0e7618fd686cbc85792142e56f40652d8a1907849b23eed2f433d7d"
+  },
+  "arms": [
+    "none",
+    "future_noise_medoid",
+    "adaptive_motion_prior",
+    "wrist_feature_guard",
+    "weighted_wrist_5k",
+    "native_20k",
+    "spatial_5k"
+  ],
+  "metrics": {
+    "OOD": {
+      "cases": 80,
+      "prior_four_oracle_successes": 54,
+      "all_seven_oracle_successes": 57,
+      "all_seven_fail": 23,
+      "new_spatial_only": [
+        "plus_t01_c2_v0_i07"
+      ],
+      "shared_fail_delayed_or_absent": {
+        "native_20k": 14,
+        "native_5k": 13
+      }
+    },
+    "Background Textures": {
+      "cases": 28,
+      "prior_four_oracle_successes": 12,
+      "all_seven_oracle_successes": 13,
+      "all_seven_fail": 15,
+      "new_spatial_only": [],
+      "shared_fail_delayed_or_absent": {
+        "native_20k": 8,
+        "native_5k": 8
+      }
+    },
+    "Light Conditions": {
+      "cases": 28,
+      "prior_four_oracle_successes": 26,
+      "all_seven_oracle_successes": 26,
+      "all_seven_fail": 2,
+      "new_spatial_only": [],
+      "shared_fail_delayed_or_absent": {
+        "native_20k": 2,
+        "native_5k": 2
+      }
+    },
+    "Sensor Noise": {
+      "cases": 24,
+      "prior_four_oracle_successes": 16,
+      "all_seven_oracle_successes": 18,
+      "all_seven_fail": 6,
+      "new_spatial_only": [
+        "plus_t01_c2_v0_i07"
+      ],
+      "shared_fail_delayed_or_absent": {
+        "native_20k": 4,
+        "native_5k": 3
+      }
+    }
+  },
+  "rows": [
+    {
+      "case_id": "plus_t00_c0_v0_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+    },
+    {
+      "case_id": "plus_t00_c0_v0_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+    },
+    {
+      "case_id": "plus_t00_c0_v1_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+    },
+    {
+      "case_id": "plus_t00_c0_v1_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+    },
+    {
+      "case_id": "plus_t00_c1_v0_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+    },
+    {
+      "case_id": "plus_t00_c1_v0_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+    },
+    {
+      "case_id": "plus_t00_c1_v1_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+    },
+    {
+      "case_id": "plus_t00_c1_v1_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+    },
+    {
+      "case_id": "plus_t00_c2_v0_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+    },
+    {
+      "case_id": "plus_t00_c2_v0_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+    },
+    {
+      "case_id": "plus_t00_c2_v1_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+    },
+    {
+      "case_id": "plus_t00_c2_v1_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+    },
+    {
+      "case_id": "plus_t01_c0_v0_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+    },
+    {
+      "case_id": "plus_t01_c0_v0_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+    },
+    {
+      "case_id": "plus_t01_c0_v1_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+    },
+    {
+      "case_id": "plus_t01_c0_v1_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": true
+      },
+      "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 1,
+        "native_20k": 0,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+    },
+    {
+      "case_id": "plus_t01_c1_v1_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+    },
+    {
+      "case_id": "plus_t01_c1_v1_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+    },
+    {
+      "case_id": "plus_t01_c2_v0_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+    },
+    {
+      "case_id": "plus_t01_c2_v0_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+    },
+    {
+      "case_id": "plus_t01_c2_v1_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+    },
+    {
+      "case_id": "plus_t01_c2_v1_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+    },
+    {
+      "case_id": "plus_t02_c0_v0_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+    },
+    {
+      "case_id": "plus_t02_c0_v0_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+    },
+    {
+      "case_id": "plus_t02_c0_v1_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+    },
+    {
+      "case_id": "plus_t02_c0_v1_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+    },
+    {
+      "case_id": "plus_t02_c1_v0_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+    },
+    {
+      "case_id": "plus_t02_c1_v0_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": true
+      },
+      "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+    },
+    {
+      "case_id": "plus_t02_c1_v1_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+    },
+    {
+      "case_id": "plus_t02_c1_v1_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 1,
+        "native_20k": 0,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+    },
+    {
+      "case_id": "plus_t02_c2_v0_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 1,
+        "native_20k": 0,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+    },
+    {
+      "case_id": "plus_t02_c2_v0_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 0,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+    },
+    {
+      "case_id": "plus_t03_c0_v1_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+    },
+    {
+      "case_id": "plus_t03_c0_v1_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+    },
+    {
+      "case_id": "plus_t03_c1_v0_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+    },
+    {
+      "case_id": "plus_t03_c1_v0_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+    },
+    {
+      "case_id": "plus_t03_c1_v1_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": false
+      },
+      "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+    },
+    {
+      "case_id": "plus_t03_c1_v1_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+    },
+    {
+      "case_id": "plus_t03_c2_v0_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+    },
+    {
+      "case_id": "plus_t03_c2_v0_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+    },
+    {
+      "case_id": "plus_t03_c2_v1_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": true
+      },
+      "physical_start_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+    },
+    {
+      "case_id": "plus_t03_c2_v1_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+    },
+    {
+      "case_id": "plus_t04_c0_v0_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+    },
+    {
+      "case_id": "plus_t04_c0_v0_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+    },
+    {
+      "case_id": "plus_t04_c0_v1_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+    },
+    {
+      "case_id": "plus_t04_c0_v1_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+    },
+    {
+      "case_id": "plus_t04_c1_v0_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+    },
+    {
+      "case_id": "plus_t04_c1_v0_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+    },
+    {
+      "case_id": "plus_t04_c1_v1_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+    },
+    {
+      "case_id": "plus_t04_c1_v1_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+    },
+    {
+      "case_id": "plus_t04_c2_v0_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+    },
+    {
+      "case_id": "plus_t04_c2_v0_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+    },
+    {
+      "case_id": "plus_t04_c2_v1_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+    },
+    {
+      "case_id": "plus_t04_c2_v1_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+    },
+    {
+      "case_id": "plus_t05_c0_v0_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+    },
+    {
+      "case_id": "plus_t05_c0_v0_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+    },
+    {
+      "case_id": "plus_t05_c0_v1_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+    },
+    {
+      "case_id": "plus_t05_c0_v1_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+    },
+    {
+      "case_id": "plus_t05_c1_v0_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+    },
+    {
+      "case_id": "plus_t05_c1_v0_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+    },
+    {
+      "case_id": "plus_t05_c1_v1_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+    },
+    {
+      "case_id": "plus_t05_c1_v1_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+    },
+    {
+      "case_id": "plus_t05_c2_v0_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+    },
+    {
+      "case_id": "plus_t05_c2_v0_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+    },
+    {
+      "case_id": "plus_t05_c2_v1_i07",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 1,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+    },
+    {
+      "case_id": "plus_t05_c2_v1_i08",
+      "category": "Sensor Noise",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 0,
+        "native_20k": 1,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+    },
+    {
+      "case_id": "plus_t06_c0_v0_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa"
+    },
+    {
+      "case_id": "plus_t06_c0_v0_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670"
+    },
+    {
+      "case_id": "plus_t06_c0_v1_i07",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa"
+    },
+    {
+      "case_id": "plus_t06_c0_v1_i08",
+      "category": "Light Conditions",
+      "scores": {
+        "none": 1,
+        "future_noise_medoid": 1,
+        "adaptive_motion_prior": 1,
+        "wrist_feature_guard": 1,
+        "weighted_wrist_5k": 1,
+        "native_20k": 1,
+        "spatial_5k": 1
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670"
+    },
+    {
+      "case_id": "plus_t06_c1_v0_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa"
+    },
+    {
+      "case_id": "plus_t06_c1_v0_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": false,
+        "native_20k": false
+      },
+      "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670"
+    },
+    {
+      "case_id": "plus_t06_c1_v1_i07",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa"
+    },
+    {
+      "case_id": "plus_t06_c1_v1_i08",
+      "category": "Background Textures",
+      "scores": {
+        "none": 0,
+        "future_noise_medoid": 0,
+        "adaptive_motion_prior": 0,
+        "wrist_feature_guard": 0,
+        "weighted_wrist_5k": 0,
+        "native_20k": 0,
+        "spatial_5k": 0
+      },
+      "delayed_or_absent_sustained_closing": {
+        "native_5k": true,
+        "native_20k": true
+      },
+      "physical_start_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670"
+    }
+  ],
+  "new_rollouts": 0,
+  "new_optimizer_updates": 0
+}

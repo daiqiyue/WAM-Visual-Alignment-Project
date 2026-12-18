@@ -1,0 +1,508 @@
+{
+  "scores": {
+    "Clean": {
+      "n": 10,
+      "native": 10,
+      "prior": 7,
+      "dino_shuffled": 8,
+      "dino": 8,
+      "short_dino": 9,
+      "short_prior": 7,
+      "short_dino_shuffled": 9
+    },
+    "Light Conditions": {
+      "n": 10,
+      "native": 9,
+      "prior": 6,
+      "dino_shuffled": 6,
+      "dino": 7,
+      "short_dino": 7,
+      "short_prior": 6,
+      "short_dino_shuffled": 4
+    },
+    "Background Textures": {
+      "n": 10,
+      "native": 4,
+      "prior": 5,
+      "dino_shuffled": 6,
+      "dino": 6,
+      "short_dino": 6,
+      "short_prior": 5,
+      "short_dino_shuffled": 5
+    },
+    "Sensor Noise": {
+      "n": 10,
+      "native": 5,
+      "prior": 5,
+      "dino_shuffled": 4,
+      "dino": 5,
+      "short_dino": 4,
+      "short_prior": 4,
+      "short_dino_shuffled": 3
+    },
+    "OOD": {
+      "n": 30,
+      "native": 18,
+      "prior": 16,
+      "dino_shuffled": 16,
+      "dino": 18,
+      "short_dino": 17,
+      "short_prior": 15,
+      "short_dino_shuffled": 12
+    }
+  },
+  "pairs": {
+    "Clean": {
+      "native": {
+        "won": [],
+        "lost": [
+          "clean_t01_i07",
+          "clean_t04_i07"
+        ]
+      },
+      "prior": {
+        "won": [
+          "clean_t00_i07",
+          "clean_t06_i07"
+        ],
+        "lost": [
+          "clean_t01_i07"
+        ]
+      },
+      "dino_shuffled": {
+        "won": [
+          "clean_t00_i07"
+        ],
+        "lost": [
+          "clean_t01_i07"
+        ]
+      },
+      "short_dino": {
+        "won": [],
+        "lost": [
+          "clean_t04_i07"
+        ]
+      }
+    },
+    "Light Conditions": {
+      "native": {
+        "won": [
+          "plus_t02_c0_v0_i07"
+        ],
+        "lost": [
+          "plus_t01_c0_v0_i07",
+          "plus_t03_c0_v0_i07",
+          "plus_t04_c0_v0_i07"
+        ]
+      },
+      "prior": {
+        "won": [
+          "plus_t00_c0_v0_i07",
+          "plus_t06_c0_v0_i07"
+        ],
+        "lost": [
+          "plus_t01_c0_v0_i07"
+        ]
+      },
+      "dino_shuffled": {
+        "won": [
+          "plus_t00_c0_v0_i07",
+          "plus_t02_c0_v0_i07",
+          "plus_t09_c0_v0_i07"
+        ],
+        "lost": [
+          "plus_t01_c0_v0_i07",
+          "plus_t03_c0_v0_i07"
+        ]
+      },
+      "short_dino": {
+        "won": [
+          "plus_t02_c0_v0_i07",
+          "plus_t06_c0_v0_i07"
+        ],
+        "lost": [
+          "plus_t01_c0_v0_i07",
+          "plus_t04_c0_v0_i07"
+        ]
+      }
+    },
+    "Background Textures": {
+      "native": {
+        "won": [
+          "plus_t05_c1_v0_i07",
+          "plus_t09_c1_v0_i07"
+        ],
+        "lost": []
+      },
+      "prior": {
+        "won": [
+          "plus_t00_c1_v0_i07",
+          "plus_t03_c1_v0_i07"
+        ],
+        "lost": [
+          "plus_t02_c1_v0_i07"
+        ]
+      },
+      "dino_shuffled": {
+        "won": [
+          "plus_t03_c1_v0_i07"
+        ],
+        "lost": [
+          "plus_t02_c1_v0_i07"
+        ]
+      },
+      "short_dino": {
+        "won": [],
+        "lost": []
+      }
+    },
+    "Sensor Noise": {
+      "native": {
+        "won": [
+          "plus_t01_c2_v0_i07",
+          "plus_t02_c2_v0_i07"
+        ],
+        "lost": [
+          "plus_t04_c2_v0_i07",
+          "plus_t07_c2_v0_i07"
+        ]
+      },
+      "prior": {
+        "won": [
+          "plus_t06_c2_v0_i07"
+        ],
+        "lost": [
+          "plus_t07_c2_v0_i07"
+        ]
+      },
+      "dino_shuffled": {
+        "won": [
+          "plus_t01_c2_v0_i07",
+          "plus_t02_c2_v0_i07"
+        ],
+        "lost": [
+          "plus_t07_c2_v0_i07"
+        ]
+      },
+      "short_dino": {
+        "won": [
+          "plus_t02_c2_v0_i07",
+          "plus_t06_c2_v0_i07"
+        ],
+        "lost": [
+          "plus_t04_c2_v0_i07"
+        ]
+      }
+    },
+    "OOD": {
+      "native": {
+        "won": [
+          "plus_t01_c2_v0_i07",
+          "plus_t02_c0_v0_i07",
+          "plus_t02_c2_v0_i07",
+          "plus_t05_c1_v0_i07",
+          "plus_t09_c1_v0_i07"
+        ],
+        "lost": [
+          "plus_t01_c0_v0_i07",
+          "plus_t03_c0_v0_i07",
+          "plus_t04_c0_v0_i07",
+          "plus_t04_c2_v0_i07",
+          "plus_t07_c2_v0_i07"
+        ]
+      },
+      "prior": {
+        "won": [
+          "plus_t00_c0_v0_i07",
+          "plus_t00_c1_v0_i07",
+          "plus_t03_c1_v0_i07",
+          "plus_t06_c0_v0_i07",
+          "plus_t06_c2_v0_i07"
+        ],
+        "lost": [
+          "plus_t01_c0_v0_i07",
+          "plus_t02_c1_v0_i07",
+          "plus_t07_c2_v0_i07"
+        ]
+      },
+      "dino_shuffled": {
+        "won": [
+          "plus_t00_c0_v0_i07",
+          "plus_t01_c2_v0_i07",
+          "plus_t02_c0_v0_i07",
+          "plus_t02_c2_v0_i07",
+          "plus_t03_c1_v0_i07",
+          "plus_t09_c0_v0_i07"
+        ],
+        "lost": [
+          "plus_t01_c0_v0_i07",
+          "plus_t02_c1_v0_i07",
+          "plus_t03_c0_v0_i07",
+          "plus_t07_c2_v0_i07"
+        ]
+      },
+      "short_dino": {
+        "won": [
+          "plus_t02_c0_v0_i07",
+          "plus_t02_c2_v0_i07",
+          "plus_t06_c0_v0_i07",
+          "plus_t06_c2_v0_i07"
+        ],
+        "lost": [
+          "plus_t01_c0_v0_i07",
+          "plus_t04_c0_v0_i07",
+          "plus_t04_c2_v0_i07"
+        ]
+      }
+    }
+  },
+  "assets": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t00_c0_v0_i07/actions.npy": "2023b39dc07d57029572424c472216bb721f935e7d8f9b5d79200976c727d377",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t00_c0_v0_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t00_c0_v0_i07/actions.npy": "bbc37e614e9e0193e57d5853d6cda72d27fb9576cfd1a9b1fc0484ab687100f6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t00_c0_v0_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t00_c0_v0_i07/actions.npy": "6993c913f572710300d4fd4084909d83bd05ce68be08f42534da5f62642f6dfa",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t00_c0_v0_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t01_c0_v0_i07/actions.npy": "34bb0809c77bbff0a2c1dee26289791adee2d55357aa29a08ec2a8592a9d23fd",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t01_c0_v0_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t01_c0_v0_i07/actions.npy": "54794490ce5ffa36ee269c1b91a6bde0805724e65d15c02617cde3951995a9ea",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t01_c0_v0_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t01_c0_v0_i07/actions.npy": "f8a90e593eff7720437043f33bddb159f4cecf90948ed74c4a63b1171fb5ea05",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t01_c0_v0_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t02_c0_v0_i07/actions.npy": "492183d8ad55acd8eddd71ba707be95a28492c3f1a0cf852e4d1c18cc6012349",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t02_c0_v0_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t02_c0_v0_i07/actions.npy": "2227728b8b5b5dce20fae8acebf2e94233e93a5b9e51708ae37c5a9dce0ad70c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t02_c0_v0_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t02_c0_v0_i07/actions.npy": "9a4633e2cbc7daf1b078f819775e6623c15ebeccf812581791d38bbfe234e625",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t02_c0_v0_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t03_c0_v0_i07/actions.npy": "371178161523647aad14355331955d209ced925ef6899f0758b50d80e9032102",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t03_c0_v0_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t03_c0_v0_i07/actions.npy": "6c7512bb1ca61122a1847d33cd0c56bef9b0f8ef42d6b27d630d26730c26dffd",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t03_c0_v0_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t03_c0_v0_i07/actions.npy": "d12c64e6d600a44b05c95afcbd9a0b9e07f9daf0ee6431d37cab75bdd0ed57c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t03_c0_v0_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t04_c0_v0_i07/actions.npy": "f1301f6c9125d7d70b768f8e8d4e5319edfa9461c5b5ef569eb40e1895e07451",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t04_c0_v0_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t04_c0_v0_i07/actions.npy": "f013bb5c622dfcea68678db786b0f23afb20000743d52374a06f37096041e8d6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t04_c0_v0_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t04_c0_v0_i07/actions.npy": "3fa068fdba616c2be8127b7a556aba6d3c8a79d064c4307d15f5f50ce87a436c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t04_c0_v0_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t05_c0_v0_i07/actions.npy": "5f18b64556c7099751d9872c4069d92ca6152f800f4052d1cd884a8b4f32e2c0",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t05_c0_v0_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t05_c0_v0_i07/actions.npy": "16e5deb1397846ea31f92d38bd0120a719bc206a4ebf33484cce64cb28547138",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t05_c0_v0_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t05_c0_v0_i07/actions.npy": "262699fef1a647b563c1614b02d8f0f131ed9013939ab4245e74531e2814a17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t05_c0_v0_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t06_c0_v0_i07/actions.npy": "ec8ae1dbb8268a9aafb14e64e89c3433355210c941ed6bd46586077c8cf22e8e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t06_c0_v0_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t06_c0_v0_i07/actions.npy": "abce8622536adcadffa7f21b560b6bfffcd5f433056df81ad6c8f85be9a9d61d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t06_c0_v0_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t06_c0_v0_i07/actions.npy": "9d6a4d53c25b0aa5d4e05b101ffa37d435e1a8c856ecc9b0cc0c5dead1ac9ea5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t06_c0_v0_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t07_c0_v0_i07/actions.npy": "b3a5d08a92ac7dd9248030a3cf570f44fed493195e8596bbb3ed58a32d2848c3",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t07_c0_v0_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t07_c0_v0_i07/actions.npy": "f76e0147c932fe620d37892161af9d6aa5f0afedc7912c27f819388ee417c207",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t07_c0_v0_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t07_c0_v0_i07/actions.npy": "6ab64becfd469948a8cebe6aab676e5af46b69fcc456ae40654dbf4ad5a97918",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t07_c0_v0_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t08_c0_v0_i07/actions.npy": "3900d8d20f6f53294af42c76d475377376753acb94e08be5e8ddb44f0b519258",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t08_c0_v0_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t08_c0_v0_i07/actions.npy": "f60762bd53f1eb2bcdf293b72cae889d2724222ab4375765e3c832d286b3a80f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t08_c0_v0_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t08_c0_v0_i07/actions.npy": "61c2387122c77c47909f90d9bcee07b824c5835d132db75fb6140eed395a9999",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t08_c0_v0_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t09_c0_v0_i07/actions.npy": "1885a2f5b218b5099a397b9a167e26c0d73c97f43cc3a4716a18ff4fbd653851",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/prior/plus_t09_c0_v0_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t09_c0_v0_i07/actions.npy": "e02264172e3ab2a82e476257db8c3431d933424050f078dc8881bea0e787a5d7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino/plus_t09_c0_v0_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t09_c0_v0_i07/actions.npy": "94c4d277642a4d70f854b4819fdf2aceb65807d16381fd8cabc0c25adb7f384d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557867/dino_shuffled/plus_t09_c0_v0_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t00_c2_v0_i07/actions.npy": "7ec9256c70fe8a0d14ab18572cf4a42bc5d1789fe05cf4182888e076cd8f671d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t00_c2_v0_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t00_c2_v0_i07/actions.npy": "0aea8b3f82dca779db5084a8029f60ba18d66fe936df920c82a41804391814a4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t00_c2_v0_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t00_c2_v0_i07/actions.npy": "496a7641e255d9e6befd0a4d5c0694c9434d8f592538957872b04de2905f9a5b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t00_c2_v0_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t01_c2_v0_i07/actions.npy": "8fc0479d93462b95df346ed53e0faeb768d887221e25f04a3267124d0f22384d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t01_c2_v0_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t01_c2_v0_i07/actions.npy": "5a571aa3700fd19f5709748ff5d0c85154276af3b89c54eefc12cd0ee9445f70",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t01_c2_v0_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t01_c2_v0_i07/actions.npy": "6f476e6fc37d1ab1110be137061da35838fcc05b9f9831cf41d2418469c8e974",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t01_c2_v0_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t02_c2_v0_i07/actions.npy": "492183d8ad55acd8eddd71ba707be95a28492c3f1a0cf852e4d1c18cc6012349",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t02_c2_v0_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t02_c2_v0_i07/actions.npy": "74035393696f2ca267f34ec4aaa394aa94aa8ab3159ac704d1ab8b50f96d5eda",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t02_c2_v0_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t02_c2_v0_i07/actions.npy": "975782108d6c49ee1d6033676eab9450b2c2c7ebfb10cf35bba47152b1b72e99",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t02_c2_v0_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t03_c2_v0_i07/actions.npy": "47f69a2ac0320f5bae52fbe12cb3a23a21fa89120dc04c88fbae6e52bcf92d37",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t03_c2_v0_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t03_c2_v0_i07/actions.npy": "e84c79f6847d75f8181f4f23c42e42846bd8796aa7a59b431ee474a86fadc9ad",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t03_c2_v0_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t03_c2_v0_i07/actions.npy": "5b01f8f717467a475cc4fae58aa1fbce20a2a5e5a8b2a590d2aedee52a31044c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t03_c2_v0_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t04_c2_v0_i07/actions.npy": "b44f70f779b3c05c515ea2b8e3305dae5837efb034863f80376fc086310610de",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t04_c2_v0_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t04_c2_v0_i07/actions.npy": "c1ac4a7c0bce9fced26e9c30921cbb7190a0d12d5d8dda819a6ae08e372d093b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t04_c2_v0_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t04_c2_v0_i07/actions.npy": "4beb2ee0cb82e0d30873a6d077dbb51f84bf6f2f103ed07e1188b790f236681d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t04_c2_v0_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t05_c2_v0_i07/actions.npy": "f0a0572784a03dc526d6338fae8914ad4889871fb24319279242beac176c95f9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t05_c2_v0_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t05_c2_v0_i07/actions.npy": "f15577540e6c38decbe7767b2b17ee1c007489089cc69099cf516f381eec35cf",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t05_c2_v0_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t05_c2_v0_i07/actions.npy": "1c7f4394ac205658763052c338c1e611ed3bf8f1541b2d2619ac5f169c0a7d40",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t05_c2_v0_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t06_c2_v0_i07/actions.npy": "5f345f28d5f3202d45d35648fcfbf2f5138515f2ccd0c51dbf916664291dcb25",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t06_c2_v0_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t06_c2_v0_i07/actions.npy": "e9fe6848dae7fe00d03e24cdc7c840451583abce81b65fa3877dac252015a993",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t06_c2_v0_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t06_c2_v0_i07/actions.npy": "e843ff69c0136eeced4404d11dd1bb0bc0305b8740584e982649664d4e5f73f4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t06_c2_v0_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t07_c2_v0_i07/actions.npy": "f7de3887838d1c24eab4d412e2898cfaebcfb1bcccc8a6067584aec212d232e7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t07_c2_v0_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t07_c2_v0_i07/actions.npy": "5adba9aac2c9adbb6e85937b78b954a2214d228804a90f602e283b16aa926c54",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t07_c2_v0_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t07_c2_v0_i07/actions.npy": "3a8c4b43eae6fef908a00566f1b97ac152dba2fddc09f9e9ff3c32e05c64e377",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t07_c2_v0_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t08_c2_v0_i07/actions.npy": "512fa562036ae3061f2d924e4ab8f00d44718f26fec91dad884c7978305a05cf",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t08_c2_v0_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t08_c2_v0_i07/actions.npy": "5561c705f00d4593a095eae60a62a33680429034d50358060d2d8fe3a29c76ef",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t08_c2_v0_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t08_c2_v0_i07/actions.npy": "3b2a0b9dad60f9cc1ab3991649218eed7d8bde6ec03e4e4dc3ea0bed05ef4860",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t08_c2_v0_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t09_c2_v0_i07/actions.npy": "fda4473386ff56f9cf8e9e76e9346f24b7b0de43ef9f9bf2737e99a27aad1bd2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/prior/plus_t09_c2_v0_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t09_c2_v0_i07/actions.npy": "b60cb61a54e9d91c26eefd01e6c2fa68fa608a079d630873278b9c08d5e40297",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino/plus_t09_c2_v0_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t09_c2_v0_i07/actions.npy": "790de6549861b6ba2a48e062dc6e19197d1a892af8006e602057a04d6ed755c0",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557869/dino_shuffled/plus_t09_c2_v0_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t00_c1_v0_i07/actions.npy": "974c48f0139fbb6b47b729c45767da0b5eee46d51c4df8da2a4f9bd00beb2150",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t00_c1_v0_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t00_c1_v0_i07/actions.npy": "09764cfa1fe76f2527f84e09196332f08058f377d9039fd06a9317d9e8a00fff",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t00_c1_v0_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t00_c1_v0_i07/actions.npy": "349d8e0da353ef038fae4928e59dcece6a214390817b4ee5050f5cb30d92318c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t00_c1_v0_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t01_c1_v0_i07/actions.npy": "3a462aa1c4f958cdd2e213f837fbae789fdd013256454065bcdd80d5c03eac64",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t01_c1_v0_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t01_c1_v0_i07/actions.npy": "a7114662a4035804ef8bee9741f10d2f5deccf558fc7fef2ee85300b25256051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t01_c1_v0_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t01_c1_v0_i07/actions.npy": "d5194ea2f62f4046e47768c259b1fbf1e24c3c0f9003988c05879ee2863af187",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t01_c1_v0_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t02_c1_v0_i07/actions.npy": "492183d8ad55acd8eddd71ba707be95a28492c3f1a0cf852e4d1c18cc6012349",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t02_c1_v0_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t02_c1_v0_i07/actions.npy": "3964df71408b498bcdeed3541b6bf522384e209687d519e559024086ef7fec0b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t02_c1_v0_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t02_c1_v0_i07/actions.npy": "03ea531dda641a4a8f6668c40cf77a3d782dcc8714e751261ea8eaa3da35632a",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t02_c1_v0_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t03_c1_v0_i07/actions.npy": "c1d4eff52730a6351a374e8c5a6c861c0d58051cf827e11ed208ad8fd4633f82",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t03_c1_v0_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t03_c1_v0_i07/actions.npy": "71d43b4bd9982b8b29e6c7bbf925a7d7aa950561da14d7495acae11286df7a18",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t03_c1_v0_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t03_c1_v0_i07/actions.npy": "429d44d806bbcf5f7d979f18301288315a2631337b4f4b753dea5de17927c3eb",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t03_c1_v0_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t04_c1_v0_i07/actions.npy": "0727d3f68bf9540266232dd69a71135bbdbb441339b99d40ba676bfa74e7945e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t04_c1_v0_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t04_c1_v0_i07/actions.npy": "55eb12a4ba879c81280ed2e7c379dbb0411bdb5bb6927fe522a93823eae13a7f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t04_c1_v0_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t04_c1_v0_i07/actions.npy": "febc748b6e8c796d9203e33317c8d124d0108c07f6a7775fb721981e02b622b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t04_c1_v0_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t05_c1_v0_i07/actions.npy": "742f4612f983d21a4b27d57896d22a4ffc7bcfc805d2f864b17418aa14f8c0b7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t05_c1_v0_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t05_c1_v0_i07/actions.npy": "c90b47f44e6fed1aa478b6fbc44299b51532e3cc423573fc02aea00c50826234",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t05_c1_v0_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t05_c1_v0_i07/actions.npy": "735dc9e4ee45b355837dd20b6bf466154c469ff25d6b874782b4c8393c8aa301",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t05_c1_v0_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t06_c1_v0_i07/actions.npy": "d40d62442e2d8fcccd7a29e2756c35ebf0ecf46e8f3218f06c23ea789bbb7fae",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t06_c1_v0_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t06_c1_v0_i07/actions.npy": "b6b42a694b03c36ad57f8a5fef84df90fdc1495e545285bc78528cb3c46812a4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t06_c1_v0_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t06_c1_v0_i07/actions.npy": "940175f6b9f23dca3f903d699dabc2a0487341038c9a3eb5c399771ed9505fde",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t06_c1_v0_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t07_c1_v0_i07/actions.npy": "018d93c9d509db47191c9c4787b126858eacfd90c33b2c59b03c0ae581ff671e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t07_c1_v0_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t07_c1_v0_i07/actions.npy": "75c614179582b65b31eae60af2148d04c74bea795afa9ffe1b293dcde794d28d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t07_c1_v0_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t07_c1_v0_i07/actions.npy": "f6b7a4cb5a7fa740d3b8eb90f2f7d9f28b99600c6d70cb0dd8a09965fc502da8",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t07_c1_v0_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t08_c1_v0_i07/actions.npy": "785958dab7a03fef69f6fff064f19404caebf0b2d88072b68f73b7263cd7ef81",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t08_c1_v0_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t08_c1_v0_i07/actions.npy": "74ace2aec6edb185d686f1c19efcb4192cd5af40cc317e24ff248737fce75784",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t08_c1_v0_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t08_c1_v0_i07/actions.npy": "6dd1ab3e69eeeacbd3c6261bbde43fcad7fca1f60dc1517f3384bde5e8cd8292",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t08_c1_v0_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t09_c1_v0_i07/actions.npy": "1deec049595b2614c41b7cfade1559c8e0b13a5ca36c41dbc4ce238f7b11b166",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/prior/plus_t09_c1_v0_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t09_c1_v0_i07/actions.npy": "fc31e85d8d38768a5f9dcd599511e733808a0c2f93f8804f165efcb82ab6a1ad",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino/plus_t09_c1_v0_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t09_c1_v0_i07/actions.npy": "b75fef2a5265a788ff1215c313f33133a57b43244c00f5b9249a9dfd06eb6a5d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557868/dino_shuffled/plus_t09_c1_v0_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t00_i07/actions.npy": "c40ffc1ddf11dcf18c2f5d764517e91298f9e3dbb87ff8bf9ab1a5187c749f99",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t00_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t00_i07/actions.npy": "0b8237df51d5a7c718c4e5a2828c7155782b51d744df7ca97f0cb60c28734f77",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t00_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t00_i07/actions.npy": "c653f876c91753672422ea2bd5e7c6f53679d30bd9146ba67051041400756737",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t00_i07/initial_sim_state.npy": "476cfa4382a4dcf4e6e7379a6454dea0187d4e263cc09e5a1f4be476994d4ae7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t01_i07/actions.npy": "d68d351233319de513cadfd5ee66a53c44f2f3e4b141cffe2cc528bccad0d160",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t01_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t01_i07/actions.npy": "da7d4f96d853735a9d26829492bdac359d3f3b624d59ebbb383898a92d270a83",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t01_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t01_i07/actions.npy": "42f93478144289e67f86ea3599fdadc78c666e4e0428beac2762c113fd373d69",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t01_i07/initial_sim_state.npy": "3f37096a125be80a36e7a21d260ef8a421c13550dfe7fe8e2acaee1660ad4343",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t02_i07/actions.npy": "492183d8ad55acd8eddd71ba707be95a28492c3f1a0cf852e4d1c18cc6012349",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t02_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t02_i07/actions.npy": "89817616df349b1f93b4919ba22571dfacc6d60b9c4a50160e37907d26dfaa66",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t02_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t02_i07/actions.npy": "0e624bcd2443fb1f0ef0b1c28d25d6fa55fb3009533415154e160832a1ffe496",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t02_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t03_i07/actions.npy": "e1d25e348c8e713c4fcb88852486b97dfa79b10be8b5ddcdaebead1d8b63064d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t03_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t03_i07/actions.npy": "accee3c59d0b1bfd79be66409b6a34e6752bb3b10c8b96aaa4c8d39074fb02c1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t03_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t03_i07/actions.npy": "e9e8ae8d90621f9d71cc54723cdfffad983ec8b496a6148810b1ec899fd1ce7f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t03_i07/initial_sim_state.npy": "971182a9b5a17f2de2ae0511491d080f4cffafac44fa30e5bcfe2b8d2d9ca17f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t04_i07/actions.npy": "2dea7b760be3ec74ae996fd633cf44a2764695233892a5aea1eb70e5179e8b13",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t04_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t04_i07/actions.npy": "88f82775dcee3e41a3f6d4f4c773ccca80cb8afa26d969ad535267c4ce5478ae",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t04_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t04_i07/actions.npy": "526425a74af5f8a5b94e4c823d61cc71b901839316a951becc07d1e1628621d5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t04_i07/initial_sim_state.npy": "d006d31006b495d052aaaff4cf4ea157295513ff6ce28407029c79e32684b7be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t05_i07/actions.npy": "6a6d390ee6b9b9fef0eedd82dd0ef5e644a233f7025e5791909c9e1c1ff37a61",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t05_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t05_i07/actions.npy": "4091e899fba805598e9081be28e2987e9bfa881636cb148fe5166fb9a0e36555",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t05_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t05_i07/actions.npy": "1cce196cd47e316c31ba57977308b1011d589d570c97a3e8913d574d455df11b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t05_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t06_i07/actions.npy": "d1a131e014b60f1aeacd9b299551f41d172c84a6465369cf63e33a6c558c1920",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t06_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t06_i07/actions.npy": "04945180411dc8c518851dff456607c5d714b58cdb358d5c17395d38ac2ef7a6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t06_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t06_i07/actions.npy": "03aac2726d5e48c481e4505586fa701708ce523d9edaf8a9b348edfb169d6a26",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t06_i07/initial_sim_state.npy": "3c2d4576e0ce623d14491f7a58a0639d00bc101c6b0e0c36220dd8ab56d808b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t07_i07/actions.npy": "463fff7d4a63cbbf09466e696fb6a540b164fc4ec8ab9b9d732ca342b2b75ce9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t07_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t07_i07/actions.npy": "7b870f49cd4c40e145f29cde8039b1b0cdc57c4d850a1d326c64a50d3e68f1ea",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t07_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t07_i07/actions.npy": "7f78b909fa54e43dce013bdecf7e9c576af8e23fdc359fa62c07f4e696d0aa1c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t07_i07/initial_sim_state.npy": "7757ebab5551b6dc9b810a0bcb24c51599433ad197cadd6b6b2442ee6faaf64b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t08_i07/actions.npy": "3bddce5e63faefe641ff21475dc0a0a0a942b12869e009dd09f809a4e265fe7c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t08_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t08_i07/actions.npy": "6f43cd827a3a4ce72d78bdcb68b6edbae1469249eb234ee1f3d14f944d368e58",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t08_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t08_i07/actions.npy": "e7c77b304724049b358de4b9d74780a48e24b6296933dd076518a4f1be60d9dc",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t08_i07/initial_sim_state.npy": "f1f22d9cd36fdee0839350a6d5b23aff286d249267901af187224ced597029ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t09_i07/actions.npy": "9ab639fa5bc2a6ecc053d5b15a117cfc0d9b8679f5967e6f2cd2797aacf8fe32",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/prior/clean_t09_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t09_i07/actions.npy": "c3503591598e097f6b00d577c0470c02c337e5a3ad7c118a1a033c1115e77545",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino/clean_t09_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t09_i07/actions.npy": "977e749077ce99ca3448f1a4241b80f232c33fa2ec2fb603203cb613d123c007",
+    "/path/to/Conv_AI/alignment/research_week_20261204/visual_placement/direct_7557866/dino_shuffled/clean_t09_i07/initial_sim_state.npy": "e77ad8307bcde72ac50261678d195ac49483abdc7fa22c9ef25d7c22b1372051"
+  },
+  "rows": "e14fd0a8bf8d965765f120f22dd8bad26ed30ddb5728f922b142312d3cae4548",
+  "jobs": [
+    "direct_7557866",
+    "direct_7557867",
+    "direct_7557868",
+    "direct_7557869"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "updated_utc": "2026-11-18T13:54:13.393966+00:00",
+  "status": "completed_GPU_CPU_verified_no_highLR_expansion",
+  "GPU_job": 7158094,
+  "GPU_state": "COMPLETED0:0",
+  "allocated_GPU_seconds": 1946,
+  "allocated_GPU_hours": 0.5405555555555556,
+  "CPU_job": 7158095,
+  "CPU_state": "COMPLETED0:0",
+  "CPU_seconds": 108,
+  "summary_sha256": "a6edca556b7d5c73d5e6915979e71257ff185fe6a34e40c752119511258145c5",
+  "summaries": [
+    {
+      "condition": "bridge1e5",
+      "bridge_lr": 1e-05,
+      "fit_auxiliary_initial": 0.45921129919588566,
+      "fit_auxiliary_final": 0.45900170132517815,
+      "fit_auxiliary_change_pct": -0.04564301250307157,
+      "validation_auxiliary_initial": 0.4952813130868992,
+      "validation_auxiliary_final": 0.49529290828906314,
+      "validation_auxiliary_change_pct": 0.002341134595140737,
+      "validation_action_initial": 0.0043386125830116905,
+      "validation_action_final": 0.004406133146044916,
+      "validation_action_change_pct": 1.5562708525211466
+    },
+    {
+      "condition": "bridge1e3",
+      "bridge_lr": 0.001,
+      "fit_auxiliary_initial": 0.45921129919588566,
+      "fit_auxiliary_final": 0.4583422504365444,
+      "fit_auxiliary_change_pct": -0.18924812191316587,
+      "validation_auxiliary_initial": 0.4952813130868992,
+      "validation_auxiliary_final": 0.4955123184432446,
+      "validation_auxiliary_change_pct": 0.046641242106559844,
+      "validation_action_initial": 0.0043386125830116905,
+      "validation_action_final": 0.004592925418556904,
+      "validation_action_change_pct": 5.861616603911646
+    }
+  ],
+  "retained_updates_each_condition": 512,
+  "smoke_updates": 16,
+  "verification_update_executions": 6,
+  "actual_optimizer_update_executions": 1046,
+  "unique_training_windows": 4,
+  "training_repetitions_each_window_per_condition": 128,
+  "validation_windows": 142,
+  "validation_episodes": 71,
+  "new_scored_rollouts": 0,
+  "main_fixed20k_runs_modified": false,
+  "decision": "Do not expand bridgeLR1e-3 cohort from this evidence. No newLRsweep or failed32extension. Inspect fixedR/normalization target fit feasibility before choosing a further training change. Existing fixednative20k comparison continues unchanged.",
+  "next_readonly_diagnostic": {
+    "status": "planned_not_run",
+    "question": "Is fitting the fixedVJEPA2 target constrained by the frozenreadout and its existing LayerNorm, rather than merely a smallnewbridgeLR?",
+    "scope": "Reuse four fixed cleantrainingwindows and fixedR. Inspect map geometry and actual pairedtargets/representations; preserve precision/gain and all currentmainruns. No loss/head/teacher changes until evidence.",
+    "limitations": "A continuous idealized readout lower bound would not prove actual neural attainability or BF16 causality, and no representation metric establishes OOD benefit."
+  },
+  "project_objective_achieved": false
+}

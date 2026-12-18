@@ -1,0 +1,158 @@
+{
+  "status": "completed_actual_old16_parity_and_paired_background16_CPU_admitted_full5000_running",
+  "checked_UTC": "2026-11-10T04:37:34.670534+00:00",
+  "training_plan_sha256": "5810b394a6831ac24f8a63febe1bda6891bf065b2c9239e5be529b7cd1bd5def",
+  "GPU_job": "6916206",
+  "allocated_smoke_GPU_seconds": 776,
+  "CPU_job": "6916207",
+  "allocated_CPU_admission_seconds": 50,
+  "models": [
+    {
+      "phase": "parity",
+      "mode": "native_official_aug",
+      "steps": 16,
+      "checkpoint": "/path/to/Conv_AI/alignment/v21/outputs/old_aug_parity16_attempt0/native_official_aug/seed0/step_00016_locked.pt",
+      "checkpoint_sha256": "e41e86bfa605d2940d30edf6f690a3a1fd145867223dbd8270dd0fcba6e88fa5",
+      "trainable_tensors": 336,
+      "entire_locked_recovered_payload_exact": true,
+      "exact_restore_all_parameters_and_losses": true,
+      "native_repeat_inference": true,
+      "finite_optimizer": true,
+      "coverage_counts": {
+        "unique_episodes": 16,
+        "unique_windows": 16
+      },
+      "GPU_job": "6916206",
+      "old336_parameters_exact": true,
+      "old_entire_optimizer_exact": true,
+      "old16_loss_fields_exact": true,
+      "old_native_actions_exact": true,
+      "shared_checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v21/outputs/old_aug_parity16_attempt0/native_official_aug/seed0/step_00016_locked.pt",
+      "branch_counts": {
+        "official_external_optical": 7,
+        "original_v8": 9
+      }
+    },
+    {
+      "phase": "smoke",
+      "mode": "native_official_aug",
+      "steps": 16,
+      "checkpoint": "/path/to/Conv_AI/alignment/v21/outputs/optical_background_smoke16_attempt0/native_official_aug/seed0/step_00016_locked.pt",
+      "checkpoint_sha256": "d7032fe15b09f0f257277f7ec6d7d02fbd24cd904d712f7cd983b1a443ebd307",
+      "trainable_tensors": 336,
+      "entire_locked_recovered_payload_exact": true,
+      "exact_restore_all_parameters_and_losses": true,
+      "native_repeat_inference": true,
+      "finite_optimizer": true,
+      "coverage_counts": {
+        "unique_episodes": 16,
+        "unique_windows": 16
+      },
+      "GPU_job": "6916206",
+      "actual_background_gradient_checked": true,
+      "no_future_RGB_as_policy_input": true,
+      "shared_checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v21/outputs/optical_background_smoke16_attempt0/native_official_aug/seed0/step_00016_locked.pt",
+      "branch_counts": {
+        "native_support_surface_background": 9,
+        "official_external_optical": 7
+      },
+      "first_background_gradient": {
+        "H17_unweighted_norm": 1.0705804015742615e-05,
+        "weighted_aux_to_half_action_H17_ratio": 0.0,
+        "video_tensors_nonzero": 72,
+        "reader_tensors_nonzero": 16,
+        "direct_native_action_LoRA_tensors_nonzero": 0,
+        "future_initial_noise_exact": true,
+        "unchanged_action_positions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "enabled": false
+      },
+      "initial_update": {
+        "action_loss": 0.17270061373710632,
+        "clean_action_loss": 0.03138987347483635,
+        "augmented_action_loss": 0.3140113651752472,
+        "alignment_loss": 0.4422197937965393,
+        "video_loss": 0.049626048654317856,
+        "grad_norm": 0.2913737893104553
+      }
+    },
+    {
+      "phase": "smoke",
+      "mode": "native_official_memory",
+      "steps": 16,
+      "checkpoint": "/path/to/Conv_AI/alignment/v21/outputs/optical_background_smoke16_attempt0/native_official_memory/seed0/step_00016_locked.pt",
+      "checkpoint_sha256": "15f05d52d28c4dd1eff04f498483b774bfae03973ccfb341c1b9ace38cb9b034",
+      "trainable_tensors": 336,
+      "entire_locked_recovered_payload_exact": true,
+      "exact_restore_all_parameters_and_losses": true,
+      "native_repeat_inference": true,
+      "finite_optimizer": true,
+      "coverage_counts": {
+        "unique_episodes": 16,
+        "unique_windows": 16
+      },
+      "GPU_job": "6916206",
+      "actual_background_gradient_checked": true,
+      "no_future_RGB_as_policy_input": true,
+      "shared_checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v21/outputs/optical_background_smoke16_attempt0/native_official_memory/seed0/step_00016_locked.pt",
+      "branch_counts": {
+        "native_support_surface_background": 9,
+        "official_external_optical": 7
+      },
+      "first_background_gradient": {
+        "H17_unweighted_norm": 1.0705804015742615e-05,
+        "weighted_aux_to_half_action_H17_ratio": 0.00040851306403055787,
+        "video_tensors_nonzero": 72,
+        "reader_tensors_nonzero": 16,
+        "direct_native_action_LoRA_tensors_nonzero": 0,
+        "future_initial_noise_exact": true,
+        "unchanged_action_positions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "enabled": true
+      },
+      "initial_update": {
+        "action_loss": 0.17270061373710632,
+        "clean_action_loss": 0.03138987347483635,
+        "augmented_action_loss": 0.3140113651752472,
+        "alignment_loss": 0.4422197937965393,
+        "video_loss": 0.049626048654317856,
+        "grad_norm": 0.2913995087146759
+      }
+    }
+  ],
+  "canonical_optimizer_updates": {
+    "old_noop_parity": 16,
+    "new_aug_smoke": 16,
+    "new_Memory_smoke": 16
+  },
+  "full_initialization": "fresh independent C0, no smoke inheritance",
+  "full_GPU_jobs": [
+    "6916208",
+    "6916210"
+  ],
+  "full_CPU_jobs": [
+    "6916209",
+    "6916211"
+  ],
+  "new_full_training_completed": false,
+  "new_rollouts": 0,
+  "new_success_rate": null,
+  "goal_achieved": false,
+  "limitations": "Correctness/initialgradient/restore smoke, not convergence or control performance; each16 model has16 unique windows/episodes; no changes to teacher/head/LR/weights."
+}

@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-11-15T22:48:16.756936+00:00",
+  "sources": {
+    "v37": {
+      "completion": "alignment/v37/evaluation_completion.json",
+      "csv": "alignment/v37/results/rollouts.csv",
+      "arms": {
+        "scratch_baseline": "raw_noalign20k",
+        "warm_reference": "warm_reference20k"
+      }
+    },
+    "v38": {
+      "completion": "alignment/v38/evaluation_completion.json",
+      "csv": "alignment/v38/results/rollouts.csv",
+      "arms": {
+        "full_head_theia": "raw_Theia20k"
+      }
+    },
+    "v39": {
+      "completion": "alignment/v39/continuation_evaluation_completion.json",
+      "csv": "alignment/v39/continuation_results/rollouts.csv",
+      "arms": {
+        "semantic_control": "P_noalign20k",
+        "semantic_theia": "P_Theia20k"
+      }
+    }
+  },
+  "matched_pairs": [
+    [
+      "raw_noalign20k",
+      "raw_Theia20k"
+    ],
+    [
+      "P_noalign20k",
+      "P_Theia20k"
+    ]
+  ],
+  "case_list_sha256": "062d4438381921ec7a80a392b4f2f62c01d3441c79c5202aadf5036a37b26aaa",
+  "bootstrap_seed": 20261115,
+  "bootstrap_draws": 100000,
+  "bootstrap_unit": "10 task clusters; all3OOD cases/task resampled together; same resamples allarms",
+  "limitations": "One trainingseed, exposedLongvisualsubset; bootstrapconditionalfixedpolicies/cases, notfull/unseenbenchmark or seedreliability. Warmreferencecontextonly, notsamearchitecturecausalcontrast. No declaring improvement by shrinkingclean\u2212OODgap throughlowerclean. No checkpoint/caseselection.",
+  "source_script_sha256": "4443062662eb23b29d07a98f36a55098d3f99788e9fe027589078d8013538969",
+  "identity_sha256": "df87b4f0ed2f1ecc23a6e54f3bff971cd2bdab4d27c5345ac9e3d163caed0e12"
+}

@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-24T17:09:12.455542+00:00",
+  "jobs": {
+    "reference_control": "7287300",
+    "reference_and_KV": "7287301"
+  },
+  "steps": [
+    10000,
+    10016,
+    11000
+  ],
+  "retained_prefix_updates": 1000,
+  "selection": "Both predeclared arms, all raw first1000 retained updates, every existing142-window point10000/10016/11000. No checkpoint or case selection.",
+  "paired_metrics": [
+    "action_fm",
+    "mae",
+    "auxiliary"
+  ],
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261124,
+  "bootstrap_unit": "episode; mean within episode first. Auxiliary has20 windows/10episodes, action142windows/71episodes.",
+  "scope": "Early clean-data offline learning only. Not a convergence, sampled physical-action effect or OOD control claim.",
+  "sources": {
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/learning_prefix/report.py": "7cceb99f80fa9c2f474d9ad68dc69876a81a42ad6356429261b44fbcae50579d",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/learning_prefix/CPU.sbatch": "daf700fbc0fb5162e34fae8dbd69aee3b3916a3e69b7d11073b204526f3891ab",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/qualification_verified.json": "521b915723d833c2bb852dfb1b208e57c5229a8ed501f3c508322d2071f69520",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/CONFIG_LOCK.json": "4cea17fec64c3d6260f91395e035e81ad678f34e15d2ac75c483a125bb8c7965",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training_plans/reference_control.json": "a4060d8bf556973dd29f9a87e776eeed5cc5c935922e5dd63a6c58b52f811fb0",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training_plans/reference_and_KV.json": "34a46fbf090a75e099553f826a725f999205b7770ce8f7570681acddfb34e2ed"
+  },
+  "identity_sha256": "182900092b950da0cea3bc279b00292514ace6ea337a0ed1fc7ee4449321d83c"
+}

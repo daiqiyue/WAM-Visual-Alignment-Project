@@ -1,0 +1,337 @@
+{
+  "status": "completed_actual_training_and40new_development_rollouts",
+  "checked_UTC": "2026-11-10T11:31:23.246185+00:00",
+  "training_plan_sha256": "743d68da7af39e8b198032032a382892bca1b91b6b8005652498845ab660f4fa",
+  "checkpoint_sha256": "7380ef9aba6ed71d53c7f033f4b8529fd907ecf00bcf13090ac8104900641c6a",
+  "strict_new_control_trials": 40,
+  "reused_matched_trials": 80,
+  "AI_reviewed_paired_sheets": 40,
+  "summary": [
+    {
+      "setting": "background_aug",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "background_aug",
+      "group": "OOD",
+      "successes": 24,
+      "trials": 30,
+      "rate": 0.8
+    },
+    {
+      "setting": "background_aug",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "background_aug",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "background_aug",
+      "group": "Sensor",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "uniform_memory",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "setting": "uniform_memory",
+      "group": "OOD",
+      "successes": 23,
+      "trials": 30,
+      "rate": 0.7666666666666667
+    },
+    {
+      "setting": "uniform_memory",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "uniform_memory",
+      "group": "Background",
+      "successes": 7,
+      "trials": 10,
+      "rate": 0.7
+    },
+    {
+      "setting": "uniform_memory",
+      "group": "Sensor",
+      "successes": 7,
+      "trials": 10,
+      "rate": 0.7
+    },
+    {
+      "setting": "weighted_memory",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "setting": "weighted_memory",
+      "group": "OOD",
+      "successes": 20,
+      "trials": 30,
+      "rate": 0.6666666666666666
+    },
+    {
+      "setting": "weighted_memory",
+      "group": "Light",
+      "successes": 8,
+      "trials": 10,
+      "rate": 0.8
+    },
+    {
+      "setting": "weighted_memory",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "weighted_memory",
+      "group": "Sensor",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    }
+  ],
+  "paired_differences": [
+    {
+      "control": "background_aug",
+      "method": "weighted_memory",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": 10.0,
+      "descriptive_task_percentile2p5_pp": 0.0,
+      "descriptive_task_percentile97p5_pp": 30.0,
+      "gains": [
+        "clean_case008"
+      ],
+      "losses": [],
+      "net_positive_tasks": [
+        8
+      ],
+      "net_negative_tasks": []
+    },
+    {
+      "control": "background_aug",
+      "method": "weighted_memory",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": -13.333333333333334,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 3.3333333333333335,
+      "gains": [
+        "plus_case025"
+      ],
+      "losses": [
+        "plus_case001",
+        "plus_case002",
+        "plus_case014",
+        "plus_case018",
+        "plus_case023"
+      ],
+      "net_positive_tasks": [
+        8
+      ],
+      "net_negative_tasks": [
+        0,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "control": "background_aug",
+      "method": "weighted_memory",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case018"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        6
+      ]
+    },
+    {
+      "control": "background_aug",
+      "method": "weighted_memory",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 30.0,
+      "gains": [
+        "plus_case025"
+      ],
+      "losses": [
+        "plus_case001"
+      ],
+      "net_positive_tasks": [
+        8
+      ],
+      "net_negative_tasks": [
+        0
+      ]
+    },
+    {
+      "control": "background_aug",
+      "method": "weighted_memory",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": -30.0,
+      "descriptive_task_percentile2p5_pp": -60.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case002",
+        "plus_case014",
+        "plus_case023"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "control": "uniform_memory",
+      "method": "weighted_memory",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile2p5_pp": 0.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [],
+      "net_positive_tasks": [],
+      "net_negative_tasks": []
+    },
+    {
+      "control": "uniform_memory",
+      "method": "weighted_memory",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -23.333333333333332,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case001",
+        "plus_case002",
+        "plus_case018"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        0,
+        6
+      ]
+    },
+    {
+      "control": "uniform_memory",
+      "method": "weighted_memory",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case018"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        6
+      ]
+    },
+    {
+      "control": "uniform_memory",
+      "method": "weighted_memory",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case001"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        0
+      ]
+    },
+    {
+      "control": "uniform_memory",
+      "method": "weighted_memory",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case002"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        0
+      ]
+    }
+  ],
+  "replication_priority": false,
+  "all40_pre_action_canonical_guards_passed": true,
+  "new_GPU_jobs_actual_seconds": {
+    "6923083": 519,
+    "6923618": 7793,
+    "6927180": 548,
+    "6927181": 508,
+    "6927182": 519,
+    "6927183": 808,
+    "6927228": 464
+  },
+  "total_new_GPU_seconds": 11159,
+  "total_new_GPU_hours": 3.0997222222222223,
+  "accounting": "Two smoke phases count once; one full5000; four new10-case shards; one142-window endpoint. CPU and old checkpoints/80references not recharged.",
+  "future_nominal_weight_mass_last500_approx": 0.216653,
+  "learning_curve": "Clean FM changes little late; background/optics FM still improve. Not all losses plateau. Fixed5000 control is negative, so no automatic extension.",
+  "validation142": "71 heldout episodes/142 windows,313 original20 scalars exact. Improved fixedC0 similarity versus uniform does not imply improved control.",
+  "preserved": "v3/v4/v21 checkpoints/protocols/results/hash read-only; exposed dev only; reserved140 unused",
+  "human_reviews": 0,
+  "full_video_playback": 0,
+  "goal_achieved": false,
+  "evidence": {
+    "evaluation/summary.json": "24d73d7e5da268ac06b458172c63b7088321bd438e6ff2a6267209ce1843490a",
+    "full/admission.json": "b0d3ba13d5812cbf3d3570f948b6499afc4ed680846a5c562b0166daeb67b7da",
+    "validation71/admission.json": "e2e0eb012d4b323f60f6129acc877ef1a73efed83285b3fd9bce98e131c6d284",
+    "analysis/AI_frame_review.json": "f63a13600438a6eadc1375d584a9a979e06c9e9fd4aa13f58fa3abeb0d703ba2",
+    "analysis/AI_image_review.json": "ce521dc600e579bb38a156bb21946b8f603e6c11cb031de9f28e56c38a724b76",
+    "analysis/layout_revision1/AI_image_review.json": "1dddd13da1a462d48f9afdbb0460d38651b397ea8834061ce8d1c63b4bc9c233",
+    "monitoring/curves_CPU_6924313/summary.json": "979c3657050ba21d3e52dbb75f7eb8865e052837252a4443a0bded29e2dd1ea8",
+    "after_completed_decision.json": "dffbedae9ac9092aa3f2305147d532423384165b1609fe436eaf77228f5d66d2"
+  }
+}

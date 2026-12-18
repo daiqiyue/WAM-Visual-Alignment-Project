@@ -1,0 +1,90 @@
+{
+  "status": "completed_real_actor_key_relation_zero_update_GPU_CPU_verified",
+  "utc": "2026-11-19T10:32:05.636625+00:00",
+  "CPU_job": "7169588",
+  "GPU_job": "7169587",
+  "plan_sha256": "9fc38399b041fb7c4a1750ce083348e6d3632ab9504545a2505cb17a88dc8ab7",
+  "GPU_result": "/path/to/shared/assets/cosmos_visual_alignment/v103_action_key_relation/GPU_7169587/completed.json",
+  "GPU_result_sha256": "5f9529223a601611e491fee81d7861a8db79cc58482c042d394a877b6e9c2638",
+  "maximum_CPU_GPU_metric_difference": 4.76837158203125e-07,
+  "groups": [
+    {
+      "split": "train",
+      "kind": "k",
+      "view": "external",
+      "windows": 20,
+      "episodes": 20,
+      "mean_across8reader_future_KL": 1.3963371381163596,
+      "mean_across8reader_repeat_current_KL": 0.6163116628304124
+    },
+    {
+      "split": "train",
+      "kind": "k",
+      "view": "wrist",
+      "windows": 20,
+      "episodes": 20,
+      "mean_across8reader_future_KL": 1.125427471473813,
+      "mean_across8reader_repeat_current_KL": 1.1572388224303722
+    },
+    {
+      "split": "train",
+      "kind": "v",
+      "view": "external",
+      "windows": 20,
+      "episodes": 20,
+      "mean_across8reader_future_KL": 1.4542607620358468,
+      "mean_across8reader_repeat_current_KL": 0.7680367413908243
+    },
+    {
+      "split": "train",
+      "kind": "v",
+      "view": "wrist",
+      "windows": 20,
+      "episodes": 20,
+      "mean_across8reader_future_KL": 1.1754133459180593,
+      "mean_across8reader_repeat_current_KL": 1.3594740718603133
+    },
+    {
+      "split": "validation",
+      "kind": "k",
+      "view": "external",
+      "windows": 20,
+      "episodes": 10,
+      "mean_across8reader_future_KL": 1.366351853311062,
+      "mean_across8reader_repeat_current_KL": 0.5606633105315268
+    },
+    {
+      "split": "validation",
+      "kind": "k",
+      "view": "wrist",
+      "windows": 20,
+      "episodes": 10,
+      "mean_across8reader_future_KL": 1.1414258189499378,
+      "mean_across8reader_repeat_current_KL": 1.2127276048064233
+    },
+    {
+      "split": "validation",
+      "kind": "v",
+      "view": "external",
+      "windows": 20,
+      "episodes": 10,
+      "mean_across8reader_future_KL": 1.4459255628287793,
+      "mean_across8reader_repeat_current_KL": 0.7167520839720964
+    },
+    {
+      "split": "validation",
+      "kind": "v",
+      "view": "wrist",
+      "windows": 20,
+      "episodes": 10,
+      "mean_across8reader_future_KL": 1.1854832720011472,
+      "mean_across8reader_repeat_current_KL": 1.4072162978351117
+    }
+  ],
+  "diagnostic_lambda_for_H17gradient5pct_median": 0.0028814234069235284,
+  "lambda_scope": "Only20clean train feature-gradient diagnostic, not OOD-tuned or training admission",
+  "optimizer_updates": 0,
+  "new_rollouts": 0,
+  "training_admitted": false,
+  "control_benefit": "unmeasured"
+}

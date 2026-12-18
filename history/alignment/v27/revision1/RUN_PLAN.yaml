@@ -1,0 +1,427 @@
+experiment: v27_full_native_action_freeze_range
+state: v27_completed_negative_no_replication_or_extension
+initialization: independent_released_C0_each_phase_and_arm
+arms:
+- native_official_aug
+- native_official_memory
+factor: original_native_action_base_trainable
+native_action_IO: BF16_unchanged
+optimizer: FP32_AdamW_masters_in_checkpoint
+new_action_architecture: false
+new_teacher: false
+new_loss: false
+learning_rate: 1.0e-05
+training_episodes: 308
+training_windows: 1987
+validation_episodes: 71
+planned_updates:
+  parity: 16
+  smoke_each: 16
+  full_each: 5000
+planned_exposed_development_cases_each: 40
+GPU_hour_soft_cap: null
+formal_or_reserved: false
+goal_achieved: false
+checked_UTC: '2026-11-11T07:48:27.581649+00:00'
+active_entry: alignment/v27/revision1
+plan_sha256: 17ebaf9f1b6a28323f7e20617c328423b1199274c4a260b18d4ae174a0ef58f9
+CPU_preflight: '6949295'
+CPU_qualification: '6949306'
+GPU_qualification_seconds: 577
+preserved_failed_setup_GPU_seconds: 600
+main_runs:
+  native_official_aug:
+    GPU_job: '6949439'
+    Slurm:
+      state: COMPLETED
+      elapsed_seconds: 7907
+      exit_code: 0:0
+    state: completed_CPU_admitted
+    actual_logged_updates: 5000
+    planned_updates: 5000
+    actual_training_episodes: 308
+    actual_unique_windows: 1987
+    complete16_prefix_exact: true
+    new_success_rate: null
+    output: /path/to/Conv_AI/alignment/v27/revision1/outputs/full_native5000_attempt0/native_official_aug/seed0
+    actual_validation_steps:
+    - 0
+    - 500
+    - 1000
+    - 2000
+    - 2500
+    - 3500
+    - 5000
+    checkpoint_sha256: 4725e8829fb48f2ba6f79d46b007e5d7f232beb25946f0cf58e93fd4aca76c4c
+    resume_test:
+      passed: true
+      all_model_and_master_weights_moments_RNG_next_losses_exact: true
+      trainable_tensors: 583
+      BF16_base_tensors: 247
+      rolled_back_probe: true
+    inference_exact_repeat: true
+  native_official_memory:
+    GPU_job: '6949440'
+    Slurm:
+      state: COMPLETED
+      elapsed_seconds: 7907
+      exit_code: 0:0
+    state: completed_CPU_admitted
+    actual_logged_updates: 5000
+    planned_updates: 5000
+    actual_training_episodes: 308
+    actual_unique_windows: 1987
+    complete16_prefix_exact: true
+    new_success_rate: null
+    output: /path/to/Conv_AI/alignment/v27/revision1/outputs/full_native5000_attempt0/native_official_memory/seed0
+    actual_validation_steps:
+    - 0
+    - 500
+    - 1000
+    - 2000
+    - 2500
+    - 3500
+    - 5000
+    checkpoint_sha256: 9205af546943223c1233031ee0a4e794531ca088982eb4188db03a3ad0ea02b6
+    resume_test:
+      passed: true
+      all_model_and_master_weights_moments_RNG_next_losses_exact: true
+      trainable_tensors: 583
+      BF16_base_tensors: 247
+      rolled_back_probe: true
+    inference_exact_repeat: true
+CPU_full_admission: '6949441'
+new_success_rate: &id001
+- setting: old_aug
+  group: Clean
+  successes: 9
+  trials: 10
+  rate: 0.9
+- setting: old_aug
+  group: OOD
+  successes: 24
+  trials: 30
+  rate: 0.8
+- setting: old_aug
+  group: Light
+  successes: 9
+  trials: 10
+  rate: 0.9
+- setting: old_aug
+  group: Background
+  successes: 6
+  trials: 10
+  rate: 0.6
+- setting: old_aug
+  group: Sensor
+  successes: 9
+  trials: 10
+  rate: 0.9
+- setting: old_memory
+  group: Clean
+  successes: 10
+  trials: 10
+  rate: 1.0
+- setting: old_memory
+  group: OOD
+  successes: 23
+  trials: 30
+  rate: 0.7666666666666667
+- setting: old_memory
+  group: Light
+  successes: 9
+  trials: 10
+  rate: 0.9
+- setting: old_memory
+  group: Background
+  successes: 7
+  trials: 10
+  rate: 0.7
+- setting: old_memory
+  group: Sensor
+  successes: 7
+  trials: 10
+  rate: 0.7
+- setting: full_aug
+  group: Clean
+  successes: 9
+  trials: 10
+  rate: 0.9
+- setting: full_aug
+  group: OOD
+  successes: 20
+  trials: 30
+  rate: 0.6666666666666666
+- setting: full_aug
+  group: Light
+  successes: 8
+  trials: 10
+  rate: 0.8
+- setting: full_aug
+  group: Background
+  successes: 5
+  trials: 10
+  rate: 0.5
+- setting: full_aug
+  group: Sensor
+  successes: 7
+  trials: 10
+  rate: 0.7
+- setting: full_memory
+  group: Clean
+  successes: 10
+  trials: 10
+  rate: 1.0
+- setting: full_memory
+  group: OOD
+  successes: 19
+  trials: 30
+  rate: 0.6333333333333333
+- setting: full_memory
+  group: Light
+  successes: 7
+  trials: 10
+  rate: 0.7
+- setting: full_memory
+  group: Background
+  successes: 5
+  trials: 10
+  rate: 0.5
+- setting: full_memory
+  group: Sensor
+  successes: 7
+  trials: 10
+  rate: 0.7
+completed_CPU_midpoints:
+- 500
+- 1000
+- 2000
+- 2500
+- 3500
+gradient_probe:
+  state: completed_CPU_admitted_and_actual_AI_figure
+  GPU_job: '6949664'
+  CPU_admission: '6949665'
+  allocated_GPU_seconds: 498
+  unique_training_windows: 20
+  actual_loss_evaluations: 80
+  actual_optimizer_updates: 0
+  new_rollouts: 0
+  raw_common336_gradients_exact_pairs: 40
+  forward_loss_exact_pairs: 40
+  all_model_values_versions_RNG_modes_hooks_flags_restored: true
+  statistics:
+  - mode: native_official_aug
+    train_base: false
+    windows: 20
+    native_clipped_windows: 1
+    native_norm_median: 0.09212029725313187
+    native_clip_coefficient_median: 1.0
+    original_base_squared_gradient_share_median: 0.0
+  - mode: native_official_aug
+    train_base: true
+    windows: 20
+    native_clipped_windows: 18
+    native_norm_median: 2.772817611694336
+    native_clip_coefficient_median: 0.3606530725955963
+    original_base_squared_gradient_share_median: 0.998824838142947
+  - mode: native_official_memory
+    train_base: false
+    windows: 20
+    native_clipped_windows: 1
+    native_norm_median: 0.0921374075114727
+    native_clip_coefficient_median: 1.0
+    original_base_squared_gradient_share_median: 0.0
+  - mode: native_official_memory
+    train_base: true
+    windows: 20
+    native_clipped_windows: 18
+    native_norm_median: 2.772818088531494
+    native_clip_coefficient_median: 0.36065302789211273
+    original_base_squared_gradient_share_median: 0.9988234411868564
+  actual_AI_figures: 1
+  human_reviews: 0
+  report: alignment/v27/gradient_probe1/completed_findings.md
+  cost_scope: Supplemental read-only probe, separate from model-cohort; no old references
+    recharged
+latest_validation_interpretation: Full Memory clean10/10 OOD19/30 vs full Aug9/10
+  OOD20/30; old Aug9/10 OOD24/30 and old Memory10/10 OOD23/30. Lower FM/consistency/initial-action
+  sensitivity did not improve task completion. No expansion; diagnose later phases
+  on existing trajectories.
+alignment_and_readout_learning:
+  state: completed_CPU_existing_records_actual_AI_two_figures
+  CPU_analysis: '6951810'
+  CPU_analysis_seconds: 24
+  measured_steps:
+  - 0
+  - 500
+  - 1000
+  - 2000
+  - 2500
+  - 3500
+  - 5000
+  step: 5000
+  actual_AI_figures: 2
+  full_range_contrasts:
+  - metric: mean_photometric_memory_error
+    full_aug: 0.09429514519870281
+    full_memory: 0.05233290018513799
+    relative_percent: -44.50096017683642
+  - metric: mean_photometric_readout_error
+    full_aug: 0.7553238049149513
+    full_memory: 0.633701927959919
+    relative_percent: -16.10195205865739
+  - metric: mean_background_memory_error
+    full_aug: 0.27999392002820966
+    full_memory: 0.1275618765503168
+    relative_percent: -54.441197674054905
+  - metric: mean_background_readout_error
+    full_aug: 1.363351172208786
+    full_memory: 1.1723186761140822
+    relative_percent: -14.011980184475082
+  - metric: mean_official_optical_memory_error
+    full_aug: 0.08243318209424615
+    full_memory: 0.03981599016115069
+    relative_percent: -51.69907414755755
+  - metric: mean_official_optical_readout_error
+    full_aug: 0.6503909073770047
+    full_memory: 0.5769937183707953
+    relative_percent: -11.285088425085267
+  unavailable:
+  - cosine
+  - current_vs_future_split
+  - external_vs_wrist_split
+  - per_layer_split
+  - repeat_current_reference
+  new_measurements: 0
+  new_GPU_jobs: 0
+  new_training_updates: 0
+  new_rollouts: 0
+  report: /path/to/Conv_AI/alignment/v27/alignment_metrics1/evidence/milestone05000/learning_progress.md
+  limitations: All20 fixed windows/10 episodes. Moving own-clean targets differ across
+    policies; lower discrepancies do not prove fixed-teacher fit, information content,
+    future prediction or control utility. Attention updates are captured before residual/FF
+    using matched noisy training actions/times, not inference. Memory/readout spaces
+    differ; do not compare their absolute MSEs. All raw points retained; no checkpoint
+    selection.
+CPU_full_admission_state: completed_passed
+completed_training_GPU_seconds: 15814
+final_training_report: /path/to/Conv_AI/alignment/v27/training_completed_findings.md
+final_curves_actual_AI_figures: 4
+native80:
+  CPU_source_preflight: '6949318'
+  state: completed80_CPU_admitted
+  CPU_evaluation_dispatch: '6949451'
+  cases_each: 40
+  new_success_rate: *id001
+  CPU_dispatch: '6949451'
+  jobs:
+    native_official_aug:0:
+      GPU: '6951829'
+      mode: native_official_aug
+      shard: 0
+    native_official_aug:1:
+      GPU: '6951830'
+      mode: native_official_aug
+      shard: 1
+    native_official_aug:2:
+      GPU: '6951831'
+      mode: native_official_aug
+      shard: 2
+    native_official_aug:3:
+      GPU: '6951832'
+      mode: native_official_aug
+      shard: 3
+    native_official_memory:0:
+      GPU: '6951833'
+      mode: native_official_memory
+      shard: 0
+    native_official_memory:1:
+      GPU: '6951834'
+      mode: native_official_memory
+      shard: 1
+    native_official_memory:2:
+      GPU: '6951835'
+      mode: native_official_memory
+      shard: 2
+    native_official_memory:3:
+      GPU: '6951836'
+      mode: native_official_memory
+      shard: 3
+  CPU_report: '6951837'
+  submitted_UTC: '2026-11-11T07:04:32.931730+00:00'
+  new_valid_trials: 80
+  reused_valid_trials: 80
+  infrastructure_errors: 0
+  new_policy_failures: 22
+  predeclared_screen:
+    rule:
+      minimum_net_OOD_gains: 2
+      minimum_net_positive_tasks: 2
+      clean_nonregression: true
+    actual_net_OOD_gains: -1
+    actual_net_positive_tasks: 2
+    clean_difference_pp: 10.0
+    passed: false
+validation142:
+  CPU_source_preflight: '6949453'
+  state: both_completed_CPU_admitted
+  CPU_dispatches:
+    full_aug: '6949465'
+    full_memory: '6949466'
+  windows_each: 142
+  episodes: 71
+  common_fixture_scalar_checks: 313
+  jobs:
+    full_aug:
+      state: submitted_not_completed
+      CPU_dispatch: '6949465'
+      setting: full_aug
+      plan_sha256: 11017c6b638e8aad975529eb14d3b857e5e39c647b8b95300e8e1e293ee97167
+      checkpoint_sha256: 4725e8829fb48f2ba6f79d46b007e5d7f232beb25946f0cf58e93fd4aca76c4c
+      new_training_updates: 0
+      new_policy_rollouts: 0
+      GPU_job: '6951840'
+      CPU_admission: '6951842'
+    full_memory:
+      state: submitted_not_completed
+      CPU_dispatch: '6949466'
+      setting: full_memory
+      plan_sha256: 11017c6b638e8aad975529eb14d3b857e5e39c647b8b95300e8e1e293ee97167
+      checkpoint_sha256: 9205af546943223c1233031ee0a4e794531ca088982eb4188db03a3ad0ea02b6
+      new_training_updates: 0
+      new_policy_rollouts: 0
+      GPU_job: '6951839'
+      CPU_admission: '6951841'
+  CPU_admissions:
+  - '6951841'
+  - '6951842'
+  allocated_GPU_seconds: 714
+  all10_metric_full_pair: /path/to/Conv_AI/alignment/v27/analysis/evidence/final142_full_pair/summary.json
+reporting:
+  CPU_source_preflight: '6949529'
+  CPU_connector: '6949530'
+  state: completed_all40_actual_AI_sheets_and_all_metric_figures
+  planned_AI_video_sheets: 40
+  actual_AI_views: 40
+  human_reviews: 0
+  CPU_full_curves: '6949541'
+  CPU_video_dispatch: '6949542'
+  actual_AI_views_scope: new_model_video_case_sheets_only
+  actual_AI_metric_figures: 20
+  CPU_video_case_sheets: '6951843'
+  training_report: /path/to/Conv_AI/alignment/v27/training_completed_findings.md
+  full_video_playbacks: 0
+  review_receipt: /path/to/Conv_AI/alignment/v27/analysis/evidence/actual_AI_reviews_6951843.json
+completed_report: /path/to/Conv_AI/alignment/v27/completed_findings.md
+completion_decision: /path/to/Conv_AI/alignment/v27/evidence/completion_decision.json
+next_action: Do not extend/replicate this full-action5000 regime. Next diagnose later
+  contact/grasp/place phases using existing trajectories, without assuming initial
+  action sensitivity or a model bug caused the failures. No new training submitted.
+active_GPU: []
+costs_completed:
+  validation_GPU_seconds: 714
+  supplemental_readonly_gradient_GPU_seconds: 498
+  model_cohort_GPU_seconds_including_preserved_failed_setup: 21941
+  total_this_v27_GPU_seconds: 23153
+  old_reference_GPU_cost_recharged: 0

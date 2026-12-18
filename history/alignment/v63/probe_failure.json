@@ -1,0 +1,5 @@
+{
+  "status": "failed_readonly_probe_no_policy_training",
+  "utc": "2026-11-16T14:50:48.961903+00:00",
+  "error": "Traceback (most recent call last):\n  File \"/path/to/Conv_AI/alignment/v63/probe.py\", line 188, in <module>\n    try:main()\n  File \"/path/to/Conv_AI/alignment/v63/probe.py\", line 101, in main\n    semantic=KL(record['log_probability'],target_map);uniform=KL(record['log_probability'],torch.full_like(target_map,1/196))\n  File \"/path/to/Conv_AI/alignment/v54/attention.py\", line 92, in KL\n    assert log_probability.ndim==2 and log_probability.shape[-1]==196 and target.shape==(1,196)\nAssertionError\n"
+}

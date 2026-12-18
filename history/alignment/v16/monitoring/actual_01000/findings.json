@@ -1,0 +1,251 @@
+{
+  "status": "completed_actual1000_CPU_analysis_full5000_still_running",
+  "recorded_UTC": "2026-11-09T11:08:08.879575+00:00",
+  "training_plan_sha256": "1df3ce4522a35de21d9e11a3999a484122151cc3e9722bf58f83b45fbc346389",
+  "CPU_checkpoints_and_curves": {
+    "job": "6893854",
+    "elapsed_seconds": 50
+  },
+  "CPU_actual_coverage": {
+    "job": "6893855",
+    "elapsed_seconds": 26
+  },
+  "metrics": [
+    {
+      "metric": "mean_action_loss",
+      "label": "Clean\u52a8\u4f5cFM",
+      "control": 0.03020555348484777,
+      "memory": 0.02996110535459593,
+      "relative_change_percent": -0.8092820758092145,
+      "tasks_lower_out_of10": 7
+    },
+    {
+      "metric": "mean_official_optical_action_loss",
+      "label": "\u5b98\u65b9\u5149\u5b66\u52a8\u4f5cFM",
+      "control": 0.06596358674578369,
+      "memory": 0.06514729540795088,
+      "relative_change_percent": -1.2374877991075728,
+      "tasks_lower_out_of10": 5
+    },
+    {
+      "metric": "mean_photometric_action_loss",
+      "label": "\u5149\u5ea6\u52a8\u4f5cFM",
+      "control": 0.08226748104207218,
+      "memory": 0.080342384474352,
+      "relative_change_percent": -2.3400455967962253,
+      "tasks_lower_out_of10": 7
+    },
+    {
+      "metric": "mean_background_action_loss",
+      "label": "\u80cc\u666f\u52a8\u4f5cFM",
+      "control": 0.4426171059720218,
+      "memory": 0.42854640232399105,
+      "relative_change_percent": -3.178978728607962,
+      "tasks_lower_out_of10": 6
+    },
+    {
+      "metric": "mean_official_optical_memory_error",
+      "label": "\u5b98\u65b9\u5149\u5b66memory\u8bef\u5dee",
+      "control": 0.09594487147405743,
+      "memory": 0.09098209589719772,
+      "relative_change_percent": -5.17252824524509,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_photometric_memory_error",
+      "label": "\u5149\u5ea6memory\u8bef\u5dee",
+      "control": 0.11693938970565795,
+      "memory": 0.10890326946973801,
+      "relative_change_percent": -6.872038802449065,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_background_memory_error",
+      "label": "\u80cc\u666fmemory\u8bef\u5dee",
+      "control": 0.35635615438222884,
+      "memory": 0.32855874821543696,
+      "relative_change_percent": -7.800456320161175,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_video_loss",
+      "label": "Clean\u89c6\u9891FM",
+      "control": 0.16385866850614547,
+      "memory": 0.1640846415422857,
+      "relative_change_percent": 0.13790728205005376,
+      "tasks_lower_out_of10": 2
+    }
+  ],
+  "retained500_sha256_unchanged": {
+    "native_official_aug": "461c3989adc921aed5cb5e6419ed2de1c2fd8795890bd036809bcb077ef92768",
+    "native_official_memory": "fcab48852514d2a221feb3c83b085bc873d657157f58a80513d5d1124382a5c0"
+  },
+  "checkpoint1000_sha256": {
+    "native_official_aug": "06a92d57bd8eaeff472a7af9b341ac9255ffbe18489867dda9674a8121bee727",
+    "native_official_memory": "4fa21355bc2223d73125c58bd915fca5b331fa2b66360dd711cec888eebb6460"
+  },
+  "coverage": [
+    {
+      "model": "native_official_aug",
+      "optimizer_updates": 1000,
+      "unique_real_windows": 999,
+      "unique_train_episodes": 308,
+      "original_validation_episodes_excluded": 71,
+      "fixed_offline_validation_episodes": 10,
+      "episode_quarter_counts": {
+        "0": 249,
+        "1": 256,
+        "2": 252,
+        "3": 243
+      },
+      "augmentation_branches": {
+        "original_v8": 517,
+        "official_external_optical": 483
+      },
+      "actual_optical_joint_cells": 50,
+      "actual_optical_joint_cell_counts": {
+        "gaussian_blur:severity4": 7,
+        "glass_blur:severity9": 11,
+        "fog:severity3": 13,
+        "zoom_blur:severity4": 12,
+        "gaussian_blur:severity2": 4,
+        "zoom_blur:severity7": 10,
+        "motion_blur:severity3": 11,
+        "zoom_blur:severity6": 9,
+        "zoom_blur:severity5": 10,
+        "glass_blur:severity7": 18,
+        "fog:severity8": 13,
+        "motion_blur:severity2": 8,
+        "glass_blur:severity5": 11,
+        "motion_blur:severity8": 12,
+        "fog:severity5": 7,
+        "gaussian_blur:severity3": 9,
+        "motion_blur:severity6": 5,
+        "glass_blur:severity1": 13,
+        "motion_blur:severity10": 7,
+        "motion_blur:severity5": 11,
+        "motion_blur:severity1": 7,
+        "gaussian_blur:severity5": 10,
+        "fog:severity10": 9,
+        "gaussian_blur:severity8": 9,
+        "fog:severity6": 5,
+        "gaussian_blur:severity6": 3,
+        "gaussian_blur:severity10": 11,
+        "glass_blur:severity10": 16,
+        "gaussian_blur:severity9": 14,
+        "gaussian_blur:severity1": 12,
+        "gaussian_blur:severity7": 14,
+        "glass_blur:severity4": 10,
+        "glass_blur:severity8": 10,
+        "zoom_blur:severity10": 9,
+        "fog:severity1": 10,
+        "fog:severity7": 10,
+        "glass_blur:severity2": 14,
+        "zoom_blur:severity9": 7,
+        "zoom_blur:severity8": 10,
+        "fog:severity4": 14,
+        "glass_blur:severity6": 9,
+        "motion_blur:severity4": 7,
+        "zoom_blur:severity3": 10,
+        "motion_blur:severity7": 11,
+        "fog:severity9": 11,
+        "motion_blur:severity9": 5,
+        "zoom_blur:severity1": 7,
+        "fog:severity2": 8,
+        "zoom_blur:severity2": 5,
+        "glass_blur:severity3": 5
+      },
+      "original_clean_video_FM_updates": 964,
+      "updates_prefix_sha256": "12b32d70278251c9f737da9baddfc28f3ceed9bad0bf870850e8dec07f167b21"
+    },
+    {
+      "model": "native_official_memory",
+      "optimizer_updates": 1000,
+      "unique_real_windows": 999,
+      "unique_train_episodes": 308,
+      "original_validation_episodes_excluded": 71,
+      "fixed_offline_validation_episodes": 10,
+      "episode_quarter_counts": {
+        "0": 249,
+        "1": 256,
+        "2": 252,
+        "3": 243
+      },
+      "augmentation_branches": {
+        "original_v8": 517,
+        "official_external_optical": 483
+      },
+      "actual_optical_joint_cells": 50,
+      "actual_optical_joint_cell_counts": {
+        "gaussian_blur:severity4": 7,
+        "glass_blur:severity9": 11,
+        "fog:severity3": 13,
+        "zoom_blur:severity4": 12,
+        "gaussian_blur:severity2": 4,
+        "zoom_blur:severity7": 10,
+        "motion_blur:severity3": 11,
+        "zoom_blur:severity6": 9,
+        "zoom_blur:severity5": 10,
+        "glass_blur:severity7": 18,
+        "fog:severity8": 13,
+        "motion_blur:severity2": 8,
+        "glass_blur:severity5": 11,
+        "motion_blur:severity8": 12,
+        "fog:severity5": 7,
+        "gaussian_blur:severity3": 9,
+        "motion_blur:severity6": 5,
+        "glass_blur:severity1": 13,
+        "motion_blur:severity10": 7,
+        "motion_blur:severity5": 11,
+        "motion_blur:severity1": 7,
+        "gaussian_blur:severity5": 10,
+        "fog:severity10": 9,
+        "gaussian_blur:severity8": 9,
+        "fog:severity6": 5,
+        "gaussian_blur:severity6": 3,
+        "gaussian_blur:severity10": 11,
+        "glass_blur:severity10": 16,
+        "gaussian_blur:severity9": 14,
+        "gaussian_blur:severity1": 12,
+        "gaussian_blur:severity7": 14,
+        "glass_blur:severity4": 10,
+        "glass_blur:severity8": 10,
+        "zoom_blur:severity10": 9,
+        "fog:severity1": 10,
+        "fog:severity7": 10,
+        "glass_blur:severity2": 14,
+        "zoom_blur:severity9": 7,
+        "zoom_blur:severity8": 10,
+        "fog:severity4": 14,
+        "glass_blur:severity6": 9,
+        "motion_blur:severity4": 7,
+        "zoom_blur:severity3": 10,
+        "motion_blur:severity7": 11,
+        "fog:severity9": 11,
+        "motion_blur:severity9": 5,
+        "zoom_blur:severity1": 7,
+        "fog:severity2": 8,
+        "zoom_blur:severity2": 5,
+        "glass_blur:severity3": 5
+      },
+      "original_clean_video_FM_updates": 964,
+      "updates_prefix_sha256": "2a78da5ef5aa51404ace840f0f37ce58eacadeae363bcc3bd5e8998e9f38ef25"
+    }
+  ],
+  "current_training": {
+    "native_official_aug": {
+      "status": "running",
+      "actual_logged_updates": 1188,
+      "error": null
+    },
+    "native_official_memory": {
+      "status": "running",
+      "actual_logged_updates": 1201,
+      "error": null
+    }
+  },
+  "new_policy_rollouts": 0,
+  "new_success_rate": null,
+  "goal_achieved": false,
+  "next_decision": "Continue locked5000 independent C0 pair; no checkpoint selection or parameter tuning from this snapshot. Need fixed80 development before claiming control improvement."
+}

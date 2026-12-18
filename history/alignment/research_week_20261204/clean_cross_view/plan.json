@@ -1,0 +1,16 @@
+{
+  "question": "Can time-synchronized camera pairs identify teacher components adding clean action information over native visual input?",
+  "fit": "Clean training windows, task-centered frozen V-JEPA2 per camera, ridge-whitened linear CCA. Retain both camera projections. No action labels in CCA. No saved model or policy training.",
+  "rank": 16,
+  "relative_whitening_ridge": 1.0,
+  "shuffle_seed": 4991,
+  "scope": "Action readout same clean train/validation sample and 8x6 command MAE as locked prior study. Compare native alone, native + existing fitted target, native + full teacher, independent 16D PCA per view, paired 16D CCA per view and within-task/phase episode-shuffled CCA. Evaluate both directions of same-task and phase episode retrieval on validation, no candidate cutoff; validation data previously used for diagnostics. No Plus or heldout environment inputs. Resume policy work only after all fixed endpoint evaluations.",
+  "sources": {
+    "alignment/research_week_20261204/clean_cross_view/measure.py": "85580867410d7f57175f5357ef6b89405aa70547249b6c52abea607466ef792c",
+    "alignment/research_week_20261204/clean_cross_view/CPU.sbatch": "f68bf4ca5b208f01bd624db620f5a79461ea8b3a48d110c51b105bf57ec63dd5",
+    "alignment/research_week_20261204/clean_action_information/plan.json": "3aaad5553b91b9e9afa6937a16cc18e6003e93cf6ab321c716318caf2b4d0434",
+    "alignment/research_week_20261204/clean_action_information/CPU_7541608/receipt.json": "f4bff6d8b8738dbe7f047c529b63bbd50f3c1d7057bb9506ec666a9d09201ae6",
+    "alignment/research_week_20261204/clean_action_information/probe.py": "0da112171d0967c96973e47eef39d9098885214c7fadf79740d9d9048995a21e",
+    "alignment/research_week_20261204/clean_readout_geometry/actions_CPU_7548201/metrics.csv": "3b940d09728f17777d5aa56948b43768b30683e803c1a65f8847782e50639c17"
+  }
+}

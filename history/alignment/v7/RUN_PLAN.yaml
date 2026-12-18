@@ -1,0 +1,41 @@
+stage: warm_start_residual_multidepth_smoke
+job: 6854579
+state_at_submission: running_not_completed
+seed: 0
+modes: [warm_baseline, warm_dinov2, warm_theia]
+updates: 64
+GPU_seconds_cap: 1800
+new_formal_evaluation: false
+actual_results: outputs/smoke64_attempt0
+historical_results: preserved
+baseline_smoke: completed64_exact_native_parity_and_restore
+baseline_validation_action_loss: {0: 0.0018944913, 32: 0.0018905611, 64: 0.0018831871}
+attempt0_DINO: failed_before_optimizer_step_diagnostic_selected_frozen_parameter
+teacher_retry_job: 6854699
+teacher_retry_label: smoke64_attempt1
+teacher_retry_max_GPU_seconds: 1800
+teacher_retry_changes: diagnostic_gradient_variable_only
+teacher_smoke: completed_both64_exact_restore_and_inference
+matched2000_job: 6854798
+matched2000_state_last_observed: completed
+matched2000_max_GPU_seconds: 10800
+matched2000_starts: independent_C0_no_smoke_inheritance
+development_cases_per_model: {clean: 10, Plus: 30}
+development_tasks: 10
+development_evaluation_state: completed_120_valid_of_120
+development_protocol: evidence/pilot2000_plan.json
+CPU_evaluation_gate_job: 6854921
+CPU_evaluation_gate_dependency: afterany_6854798
+conditional_evaluation_max_GPU_seconds: 14400
+conditional_evaluation_max_rollouts: 120
+infrastructure_failures: unavailable_not_policy_failures
+valid_policy_failures: retained_never_rerun_to_improve_score
+actual_training_GPU_seconds: 9106
+actual_evaluation_GPU_seconds: 5138
+evaluation_job: 6855543
+final_CPU_summary_job: 6855544
+initial_pairs_verified: 80
+current_report: completed_findings.md
+Theia_extension: not_run_no_compelling_control_benefit
+SVAM_extension: not_run_requires_matched_usable_action_path
+next_consistency_experiment: planned_correctness_and_cost_smoke_before_pilot

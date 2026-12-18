@@ -1,0 +1,9 @@
+# Can the existing landmark grid represent the observed layouts?
+
+Use every object-layout case and every clean case from completed panels A and B. Each panel contributes 20 layout and 20 clean cases. The case set is independent of success. Read the completed policy outcomes after constructing this fixed set. The currently running broad confirmation panel is excluded.
+
+Restore the registered start with seed 7 and ten warmup actions. Verify the archived simulator state digest before extracting task landmark locations using the same simulator geometry interface as the clean scene supervision. The measurement uses simulator truth only in the diagnostic. It issues zero policy actions and consumes zero RGB observations. It produces zero new training examples and evaluates no updated controller.
+
+For each landmark compute the horizontal distance from the true position to the convex support of the original 9-by-9 grid. This is the smallest horizontal error that any posterior mean of the original candidate points could achieve, regardless of encoder accuracy. A landmark designated fixed has point support. Preserve measurable fixed and movable errors separately. Record the nearest clean donor's relative 3D geometry distance across all training references, without any access to the learned retrieval score.
+
+Report unconditioned results for all clean and layout cases and descriptive comparisons for retrieval cases with fewer successes than native across the three recorded orders. Values above 1 cm are a reporting stratum at one grid spacing. If out-of-support errors concentrate in the regressed retrieval cases, an extended visual location readout becomes a relevant diagnostic. If regressions are mainly inside support, evaluate the estimated position or the demonstration matching before changing the grid. Neither comparison alone establishes a cause.

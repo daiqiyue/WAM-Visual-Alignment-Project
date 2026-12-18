@@ -1,0 +1,33 @@
+{
+  "status": "failed_before_any_policy_action",
+  "GPU_job": 7155367,
+  "Slurm_state": "FAILED",
+  "exit_code": "1:0",
+  "allocated_GPU_seconds": 462,
+  "failure": "strict post-warmup simulator-state SHA mismatch for10clean starts",
+  "RGB_wrist_proprio_instruction_exact_for_all10": true,
+  "new_rollouts": 0,
+  "new_optimizer_updates": 0,
+  "model_deployment_checks": "not reached",
+  "diagnosis": {
+    "numeric_GPU": 7155611,
+    "status": "COMPLETED0:0",
+    "allocated_GPU_seconds": 116,
+    "first_three_max_abs": [
+      1.9192382773837136e-14,
+      5.3162596039025704e-14,
+      5.016620128051578e-17
+    ],
+    "time_identical": true,
+    "observation_conversion_did_not_modify_state": true,
+    "H200_repeat_deterministic": true
+  },
+  "recovery": {
+    "GPU_job": 7155684,
+    "status": "COMPLETED0:0_CPU_verified",
+    "allocated_GPU_seconds": 427,
+    "hardware": "H100, Intel8462Y+ vs new H2008562Y+",
+    "all_original_strict_checks_retained": true,
+    "root_cause_scope": "execution-platform numerical portability; specific arithmetic mechanism not isolated; no policy failure or method contribution claimed"
+  }
+}

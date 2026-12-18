@@ -1,0 +1,13 @@
+{
+  "question": "Can a single global scaling and partial orthogonal mapping predict clean native K/V while preserving teacher distances? Offline feasibility, no policy update or new supervision on any current arm.",
+  "fit": "Exactly one solution per view, continuous FP64 Procrustes on the clean within-task standardized training cross-covariance. Retain numerical support only, no orientation guessed outside the 924 samples. One analytic positive scalar fitted to clean training K/V; no alpha/rank sweep.",
+  "metrics": "On the same 71 heldout clean episodes reconstruct published ridge and zero target MSE, compare alternative MSE, raw per-window errors and episode counts. Across all pairs of different heldout episodes at the same task and demonstration phase, report within-input distance retained and rank correlation before/after both mappings. Fixed descriptive observations, no independent-seed inference.",
+  "selection": "No metric triggers training or changes in scoring. Original 20k three-arm decisions stay locked. No evaluation images, rollouts, checkpoints or readout weights are saved by this experiment.",
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_readout_geometry/measure.py": "93dea919f9f80c25b8d7394db3af046c861e0fa64ded0757ffe06bc3d34749e2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_readout_geometry/CPU.sbatch": "6c25f5f5fca7b2cdd64df8eb143d9a392152431352fc90bf9d199e4bb0d07a5d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/plan.json": "3aaad5553b91b9e9afa6937a16cc18e6003e93cf6ab321c716318caf2b4d0434",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/probe.py": "0da112171d0967c96973e47eef39d9098885214c7fadf79740d9d9048995a21e",
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/CPU_7293658/summary.json": "f013b8dd5a9d7698222d3736f46c09aae3534fe04650e14f36cc4619f22f02b9"
+  }
+}

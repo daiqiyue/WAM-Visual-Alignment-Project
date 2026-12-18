@@ -1,0 +1,335 @@
+{
+  "status": "completed_actual5000_training_admitted_development80_running",
+  "recorded_UTC": "2026-11-09T12:54:40.734971+00:00",
+  "training_plan_sha256": "1df3ce4522a35de21d9e11a3999a484122151cc3e9722bf58f83b45fbc346389",
+  "full_training": [
+    {
+      "mode": "native_official_aug",
+      "GPU_job": "6893179",
+      "GPU_state": "COMPLETED",
+      "allocated_GPU_seconds": 7661,
+      "steps": 5000,
+      "checkpoint": "/path/to/Conv_AI/alignment/v16/outputs/native5000_attempt0/native_official_aug/seed0/step_05000_locked.pt",
+      "checkpoint_sha256": "ef55a70b1099ecc9a46a723c6bac9e0e2a6c482d19f548b81eace69de0f7e8ba",
+      "exact_restore_and_native_repeat": true
+    },
+    {
+      "mode": "native_official_memory",
+      "GPU_job": "6893181",
+      "GPU_state": "COMPLETED",
+      "allocated_GPU_seconds": 7661,
+      "steps": 5000,
+      "checkpoint": "/path/to/Conv_AI/alignment/v16/outputs/native5000_attempt0/native_official_memory/seed0/step_05000_locked.pt",
+      "checkpoint_sha256": "d27d44f3a9d5bcf8f440fa6dc9edaa11c36bb2ad7a872bf05f25d18d9135ada4",
+      "exact_restore_and_native_repeat": true
+    }
+  ],
+  "metrics": [
+    {
+      "metric": "mean_action_loss",
+      "label": "Clean\u52a8\u4f5cFM",
+      "control": 0.024539246474159882,
+      "memory": 0.024522216839250176,
+      "relative_change_percent": -0.06939754620273186,
+      "tasks_lower_out_of10": 6
+    },
+    {
+      "metric": "mean_official_optical_action_loss",
+      "label": "\u5b98\u65b9\u5149\u5b66\u52a8\u4f5cFM",
+      "control": 0.04523906395770609,
+      "memory": 0.043596982350572945,
+      "relative_change_percent": -3.629786877704466,
+      "tasks_lower_out_of10": 7
+    },
+    {
+      "metric": "mean_photometric_action_loss",
+      "label": "\u5149\u5ea6\u52a8\u4f5cFM",
+      "control": 0.05502650719136,
+      "memory": 0.053976887138560414,
+      "relative_change_percent": -1.9074807876673483,
+      "tasks_lower_out_of10": 7
+    },
+    {
+      "metric": "mean_background_action_loss",
+      "label": "\u80cc\u666f\u52a8\u4f5cFM",
+      "control": 0.27236490277573466,
+      "memory": 0.260099129891023,
+      "relative_change_percent": -4.503433724282491,
+      "tasks_lower_out_of10": 6
+    },
+    {
+      "metric": "mean_official_optical_memory_error",
+      "label": "\u5b98\u65b9\u5149\u5b66memory\u8bef\u5dee",
+      "control": 0.07734116846695542,
+      "memory": 0.05714531550183892,
+      "relative_change_percent": -26.11268146762655,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_photometric_memory_error",
+      "label": "\u5149\u5ea6memory\u8bef\u5dee",
+      "control": 0.08447498921304941,
+      "memory": 0.06442073490470648,
+      "relative_change_percent": -23.739871996627627,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_background_memory_error",
+      "label": "\u80cc\u666fmemory\u8bef\u5dee",
+      "control": 0.2588840678334236,
+      "memory": 0.19421929568052293,
+      "relative_change_percent": -24.978274134084057,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_video_loss",
+      "label": "Clean\u89c6\u9891FM",
+      "control": 0.12206708174198866,
+      "memory": 0.12197308978065849,
+      "relative_change_percent": -0.07700025263882582,
+      "tasks_lower_out_of10": 7
+    }
+  ],
+  "within_model3500_to5000_percent_change": {
+    "native_official_aug": {
+      "mean_action_loss": -1.4290116754441695,
+      "mean_official_optical_action_loss": -4.966770956483025,
+      "mean_photometric_action_loss": -3.916277747624275,
+      "mean_background_action_loss": -3.5603291588779507,
+      "mean_official_optical_memory_error": -4.321712455799787,
+      "mean_photometric_memory_error": -4.789520281474857,
+      "mean_background_memory_error": -3.6980953371365533,
+      "mean_video_loss": -2.278616370899711
+    },
+    "native_official_memory": {
+      "mean_action_loss": -1.855713078516863,
+      "mean_official_optical_action_loss": -7.38267475729304,
+      "mean_photometric_action_loss": -3.5153987824071753,
+      "mean_background_action_loss": -3.6380809045318374,
+      "mean_official_optical_memory_error": -10.162205689928195,
+      "mean_photometric_memory_error": -8.208246514909812,
+      "mean_background_memory_error": -7.78404549285111,
+      "mean_video_loss": -2.3511742139815106
+    }
+  },
+  "within_modelC0_to5000_percent_change": {
+    "native_official_aug": {
+      "mean_action_loss": -36.42410853854879,
+      "mean_official_optical_action_loss": -65.3157633141606,
+      "mean_photometric_action_loss": -56.316389180921966,
+      "mean_background_action_loss": -58.16833810269784,
+      "mean_official_optical_memory_error": -20.319888058508408,
+      "mean_photometric_memory_error": -30.121566631383,
+      "mean_background_memory_error": -29.658984568069535,
+      "mean_video_loss": -47.51744863379989
+    },
+    "native_official_memory": {
+      "mean_action_loss": -36.46822864719955,
+      "mean_official_optical_action_loss": -66.57472718601515,
+      "mean_photometric_action_loss": -57.14964566465526,
+      "mean_background_action_loss": -60.052199272008764,
+      "mean_official_optical_memory_error": -41.126501882838376,
+      "mean_photometric_memory_error": -46.710617266341416,
+      "mean_background_memory_error": -47.228956231355504,
+      "mean_video_loss": -47.55786033094316
+    }
+  },
+  "coverage": [
+    {
+      "model": "native_official_aug",
+      "optimizer_updates": 5000,
+      "unique_real_windows": 1987,
+      "unique_train_episodes": 308,
+      "original_validation_episodes_excluded": 71,
+      "fixed_offline_validation_episodes": 10,
+      "episode_quarter_counts": {
+        "0": 1246,
+        "1": 1313,
+        "2": 1276,
+        "3": 1165
+      },
+      "augmentation_branches": {
+        "original_v8": 2509,
+        "official_external_optical": 2491
+      },
+      "actual_optical_joint_cells": 50,
+      "actual_optical_joint_cell_counts": {
+        "gaussian_blur:severity4": 47,
+        "glass_blur:severity9": 47,
+        "fog:severity3": 53,
+        "zoom_blur:severity4": 59,
+        "gaussian_blur:severity2": 37,
+        "zoom_blur:severity7": 48,
+        "motion_blur:severity3": 49,
+        "zoom_blur:severity6": 46,
+        "zoom_blur:severity5": 48,
+        "glass_blur:severity7": 53,
+        "fog:severity8": 63,
+        "motion_blur:severity2": 36,
+        "glass_blur:severity5": 54,
+        "motion_blur:severity8": 52,
+        "fog:severity5": 44,
+        "gaussian_blur:severity3": 52,
+        "motion_blur:severity6": 43,
+        "glass_blur:severity1": 56,
+        "motion_blur:severity10": 49,
+        "motion_blur:severity5": 55,
+        "motion_blur:severity1": 54,
+        "gaussian_blur:severity5": 45,
+        "fog:severity10": 63,
+        "gaussian_blur:severity8": 37,
+        "fog:severity6": 39,
+        "gaussian_blur:severity6": 50,
+        "gaussian_blur:severity10": 48,
+        "glass_blur:severity10": 56,
+        "gaussian_blur:severity9": 56,
+        "gaussian_blur:severity1": 56,
+        "gaussian_blur:severity7": 45,
+        "glass_blur:severity4": 48,
+        "glass_blur:severity8": 48,
+        "zoom_blur:severity10": 49,
+        "fog:severity1": 49,
+        "fog:severity7": 46,
+        "glass_blur:severity2": 53,
+        "zoom_blur:severity9": 51,
+        "zoom_blur:severity8": 58,
+        "fog:severity4": 56,
+        "glass_blur:severity6": 50,
+        "motion_blur:severity4": 45,
+        "zoom_blur:severity3": 46,
+        "motion_blur:severity7": 54,
+        "fog:severity9": 55,
+        "motion_blur:severity9": 47,
+        "zoom_blur:severity1": 62,
+        "fog:severity2": 44,
+        "zoom_blur:severity2": 55,
+        "glass_blur:severity3": 35
+      },
+      "original_clean_video_FM_updates": 4878,
+      "updates_prefix_sha256": "72c69d5e78f907d827798ea8e4807a00d336e3ad4fbf477f6c4933c422ea4594"
+    },
+    {
+      "model": "native_official_memory",
+      "optimizer_updates": 5000,
+      "unique_real_windows": 1987,
+      "unique_train_episodes": 308,
+      "original_validation_episodes_excluded": 71,
+      "fixed_offline_validation_episodes": 10,
+      "episode_quarter_counts": {
+        "0": 1246,
+        "1": 1313,
+        "2": 1276,
+        "3": 1165
+      },
+      "augmentation_branches": {
+        "original_v8": 2509,
+        "official_external_optical": 2491
+      },
+      "actual_optical_joint_cells": 50,
+      "actual_optical_joint_cell_counts": {
+        "gaussian_blur:severity4": 47,
+        "glass_blur:severity9": 47,
+        "fog:severity3": 53,
+        "zoom_blur:severity4": 59,
+        "gaussian_blur:severity2": 37,
+        "zoom_blur:severity7": 48,
+        "motion_blur:severity3": 49,
+        "zoom_blur:severity6": 46,
+        "zoom_blur:severity5": 48,
+        "glass_blur:severity7": 53,
+        "fog:severity8": 63,
+        "motion_blur:severity2": 36,
+        "glass_blur:severity5": 54,
+        "motion_blur:severity8": 52,
+        "fog:severity5": 44,
+        "gaussian_blur:severity3": 52,
+        "motion_blur:severity6": 43,
+        "glass_blur:severity1": 56,
+        "motion_blur:severity10": 49,
+        "motion_blur:severity5": 55,
+        "motion_blur:severity1": 54,
+        "gaussian_blur:severity5": 45,
+        "fog:severity10": 63,
+        "gaussian_blur:severity8": 37,
+        "fog:severity6": 39,
+        "gaussian_blur:severity6": 50,
+        "gaussian_blur:severity10": 48,
+        "glass_blur:severity10": 56,
+        "gaussian_blur:severity9": 56,
+        "gaussian_blur:severity1": 56,
+        "gaussian_blur:severity7": 45,
+        "glass_blur:severity4": 48,
+        "glass_blur:severity8": 48,
+        "zoom_blur:severity10": 49,
+        "fog:severity1": 49,
+        "fog:severity7": 46,
+        "glass_blur:severity2": 53,
+        "zoom_blur:severity9": 51,
+        "zoom_blur:severity8": 58,
+        "fog:severity4": 56,
+        "glass_blur:severity6": 50,
+        "motion_blur:severity4": 45,
+        "zoom_blur:severity3": 46,
+        "motion_blur:severity7": 54,
+        "fog:severity9": 55,
+        "motion_blur:severity9": 47,
+        "zoom_blur:severity1": 62,
+        "fog:severity2": 44,
+        "zoom_blur:severity2": 55,
+        "glass_blur:severity3": 35
+      },
+      "original_clean_video_FM_updates": 4878,
+      "updates_prefix_sha256": "d83dc3f456526ec5d8e4efa04c11e3489eafe626d198b80e4d209207a84ca27f"
+    }
+  ],
+  "locked_vs_restoration_state_exact": true,
+  "earlier_retained_checkpoint_hashes_unchanged": true,
+  "CPU_final_admissions": {
+    "jobs": [
+      "6893180",
+      "6893182"
+    ],
+    "elapsed_seconds_each": 99
+  },
+  "CPU_terminal_curves": {
+    "job": "6893227",
+    "elapsed_seconds": 19
+  },
+  "CPU_checkpoint_equivalence": {
+    "job": "6895200",
+    "elapsed_seconds": 10
+  },
+  "CPU_full_coverage": {
+    "job": "6895300",
+    "elapsed_seconds": 7
+  },
+  "full_training_allocated_GPU_seconds": 15322,
+  "full_training_allocated_GPU_hours": 4.256111111111111,
+  "training_plus_smoke_allocated_GPU_seconds": 15955,
+  "training_plus_smoke_allocated_GPU_hours": 4.4319444444444445,
+  "cost_scope": "This v16 completed training stage only; includes allocated initialization/validation/save/recovery time; excludes ongoing evaluation, CPU analyses and all prior project versions",
+  "evaluation": {
+    "native_official_aug": {
+      "GPU_job": "6895899",
+      "status": "running",
+      "completed_trials": 12,
+      "planned_trials": 40,
+      "error": null
+    },
+    "native_official_memory": {
+      "GPU_job": "6895900",
+      "status": "running",
+      "completed_trials": 12,
+      "planned_trials": 40,
+      "error": null
+    }
+  },
+  "evaluation_binding_sha256": "eb68423ef7cebe91c92a7c0c89251093630e0cd3bf8813f3d673482b9de2e362",
+  "evaluation_CPU_report_job": "6895901",
+  "new_policy_rollouts_completed_so_far": 24,
+  "complete_development_success_rate": null,
+  "reserved140_evaluation": "not_run_not_submitted",
+  "no_automatic_training_extension": true,
+  "goal_achieved": false,
+  "next_decision": "Complete and audit all fixed80 development rollouts; do not infer OOD robustness from losses, choose intermediate checkpoints or extend training from these curves alone."
+}

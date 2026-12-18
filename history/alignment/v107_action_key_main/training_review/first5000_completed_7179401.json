@@ -1,0 +1,68 @@
+{
+  "utc": "2026-11-19T22:50:11.871373+00:00",
+  "status": "completed_first5000_checkpoint_CPU_integrity_and_coverage_review",
+  "CPU_job": "7179401",
+  "training_GPU_job": "7177286",
+  "step": 5000,
+  "science_plan_sha256": "43bd63556be7c8bfc6d7ab1edbe411f15098160fdb114ad1912255fc4472fe88",
+  "verifier_source_sha256": "247c2cb6823a126032b1e796d8b56b61d790e835a2d7d1d854ac5e903db2705f",
+  "actual_checkpoint": {
+    "step": 5000,
+    "role": "milestone",
+    "receipt": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/none/GPU_7177286/checkpoint_05000.pt.gz",
+      "bytes": 90829149,
+      "sha256": "66c74716a72de7e2428897f6b25465f32e43f0214edee068da4bd0fda20d638e",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98536021,
+      "uncompressed_sha256": "d14b94e202170d819cfc7384c9129fb944b1568f8244b20d5a0a789878465427",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    },
+    "parameter_sha256": "73de21860a982194e4e727dbfb8cbdfff78d649a53f1b6a1120baa1864fa8a2c",
+    "roundtrip": {
+      "passed": true,
+      "parameters_optimizer_RNG_exact": true,
+      "physical_actions_exact": true
+    }
+  },
+  "checkpoint_receipt_path": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/none/GPU_7177286/checkpoint_05000_receipt.json",
+  "checkpoint_receipt_sha256": "8f707863d107aaf8477d23faf8e4ccab42310942320ed8bdbd50eee2e6273c4a",
+  "compressed_and_uncompressed_SHA_verified": true,
+  "actual_trainable_tensors": 336,
+  "all_saved_trainables_and_AdamW_moments_FP32_finite": true,
+  "optimizer_step_min": 5000,
+  "optimizer_step_max": 5000,
+  "actual_training_episodes": 308,
+  "distinct_training_windows": 4877,
+  "saved_coverage_matches_actual_main_log_plus_qualified16": true,
+  "validation": {
+    "path": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/none/GPU_7177286/validation_full_05000.json",
+    "sha256": "9a31353e1da61e195e491b2d46d72ae6de463018ac8e8b3b466e9467a4a3b300",
+    "windows": 142,
+    "episodes": 71,
+    "action_FM": 0.0042978958005387286
+  },
+  "old_native_none5000_comparison": {
+    "parameters_exact": true,
+    "optimizer_exact": true,
+    "all142_actionFM_values_exact": true,
+    "old_checkpoint": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v99_native_relation_main/none/GPU_7168745/checkpoint_05000.pt.gz",
+      "bytes": 90826701,
+      "sha256": "2d2526a7fba22642db0dbb5451a05e095a9d537950ecd84b3254bff1c977da55",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98529557,
+      "uncompressed_sha256": "6bf03796cada002392b180f3836d20e83290d52cf52f571a179414c8b55455f1",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    },
+    "old_validation": "/path/to/shared/assets/cosmos_visual_alignment/v99_native_relation_main/none/GPU_7168745/validation_full_05000.json",
+    "old_validation_sha256": "2c17572a5e31752c5d519516aa8107d755e221417559d3bfbfa1fb1a15cfab89",
+    "inference": "This is the same deterministic baseline prefix if parameters match, not a new method or an independent training seed. Old rollout scores are not relabeled or pooled; the current run still proceeds to its locked20000budget and validation selection."
+  },
+  "new_training_updates_by_review": 0,
+  "new_rollouts": 0,
+  "entire_main_training_completed": false,
+  "new_clean_or_OOD_control": "unmeasured"
+}

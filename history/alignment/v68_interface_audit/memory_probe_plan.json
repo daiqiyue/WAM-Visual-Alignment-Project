@@ -1,0 +1,56 @@
+{
+  "created_utc": "2026-11-18T03:35:38.026184+00:00",
+  "purpose": "isolate native token count versus learned representation substitution; read only",
+  "model": {
+    "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v67_arps/outputs/none_main20000_attempt0/latest.pt",
+    "sha256": "908b2c731b1b68abd603928c18a9304c05d3736213ab5580c557f7b47ae89184",
+    "step": 20000,
+    "arm": "none"
+  },
+  "stages": [
+    "C0",
+    "none20000"
+  ],
+  "validation_indices": [
+    0,
+    1,
+    14,
+    15,
+    28,
+    29,
+    40,
+    41,
+    56,
+    57,
+    72,
+    73,
+    84,
+    85,
+    94,
+    95,
+    112,
+    113,
+    126,
+    127
+  ],
+  "routes": [
+    "native_dense784",
+    "native_pooled32",
+    "learned32"
+  ],
+  "pooling": "nativeH17 T2 x camera2 each14x14 -> adaptive2x4 ->32, native channel coordinates retained",
+  "metrics": [
+    "nativeFM_loss",
+    "sampled_normalized_MSE",
+    "memory_RMS_diversity_rank"
+  ],
+  "optimizer_updates": 0,
+  "new_rollouts": 0,
+  "checkpoint_selection": "none20k locked; no alignment branch chosen by outcome",
+  "sources": {
+    "alignment/v68_interface_audit/native_memory_probe.py": "c4d2eee2920fe690f21ed04c8720b51b392d32b7eeb7fe0801fba94dafb9138b",
+    "alignment/v68_interface_audit/probe.py": "c0081285a400a2ce4c8b595efb9b4a44608dbd0aac86c0588d7bf543a77c74d0",
+    "alignment/v68_interface_audit/prepare.py": "fa9aeec6b74312e2510b5fb0d826f0816dc60baf6aa51e8d5a98ff217d27074c"
+  },
+  "identity_sha256": "f4bbd4e2db0a897b8fae460782d1aeecb450d81e4a29f59ad0525aa1e8c54507"
+}

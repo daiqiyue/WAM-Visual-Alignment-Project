@@ -1,0 +1,549 @@
+{
+  "status": "completed40_new_plus80_reused_exposed_development",
+  "CPU_job": "6927184",
+  "checked_UTC": "2026-11-10T11:14:45.853036+00:00",
+  "training_plan_sha256": "743d68da7af39e8b198032032a382892bca1b91b6b8005652498845ab660f4fa",
+  "evaluation_source_sha256": "09a2b6974c61a4477248768f84df709401eb2852de4e54d16cb7d769148de3f4",
+  "new_valid_trials": 40,
+  "reused_valid_trials": 80,
+  "training_seed": 0,
+  "independent_task_init_groups": 10,
+  "summary": [
+    {
+      "setting": "background_aug",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "background_aug",
+      "group": "OOD",
+      "successes": 24,
+      "trials": 30,
+      "rate": 0.8
+    },
+    {
+      "setting": "background_aug",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "background_aug",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "background_aug",
+      "group": "Sensor",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "uniform_memory",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "setting": "uniform_memory",
+      "group": "OOD",
+      "successes": 23,
+      "trials": 30,
+      "rate": 0.7666666666666667
+    },
+    {
+      "setting": "uniform_memory",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "uniform_memory",
+      "group": "Background",
+      "successes": 7,
+      "trials": 10,
+      "rate": 0.7
+    },
+    {
+      "setting": "uniform_memory",
+      "group": "Sensor",
+      "successes": 7,
+      "trials": 10,
+      "rate": 0.7
+    },
+    {
+      "setting": "weighted_memory",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "setting": "weighted_memory",
+      "group": "OOD",
+      "successes": 20,
+      "trials": 30,
+      "rate": 0.6666666666666666
+    },
+    {
+      "setting": "weighted_memory",
+      "group": "Light",
+      "successes": 8,
+      "trials": 10,
+      "rate": 0.8
+    },
+    {
+      "setting": "weighted_memory",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "weighted_memory",
+      "group": "Sensor",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    }
+  ],
+  "paired_differences": [
+    {
+      "control": "background_aug",
+      "method": "weighted_memory",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": 10.0,
+      "descriptive_task_percentile2p5_pp": 0.0,
+      "descriptive_task_percentile97p5_pp": 30.0,
+      "gains": [
+        "clean_case008"
+      ],
+      "losses": [],
+      "net_positive_tasks": [
+        8
+      ],
+      "net_negative_tasks": []
+    },
+    {
+      "control": "background_aug",
+      "method": "weighted_memory",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": -13.333333333333334,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 3.3333333333333335,
+      "gains": [
+        "plus_case025"
+      ],
+      "losses": [
+        "plus_case001",
+        "plus_case002",
+        "plus_case014",
+        "plus_case018",
+        "plus_case023"
+      ],
+      "net_positive_tasks": [
+        8
+      ],
+      "net_negative_tasks": [
+        0,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "control": "background_aug",
+      "method": "weighted_memory",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case018"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        6
+      ]
+    },
+    {
+      "control": "background_aug",
+      "method": "weighted_memory",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 30.0,
+      "gains": [
+        "plus_case025"
+      ],
+      "losses": [
+        "plus_case001"
+      ],
+      "net_positive_tasks": [
+        8
+      ],
+      "net_negative_tasks": [
+        0
+      ]
+    },
+    {
+      "control": "background_aug",
+      "method": "weighted_memory",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": -30.0,
+      "descriptive_task_percentile2p5_pp": -60.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case002",
+        "plus_case014",
+        "plus_case023"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "control": "uniform_memory",
+      "method": "weighted_memory",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile2p5_pp": 0.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [],
+      "net_positive_tasks": [],
+      "net_negative_tasks": []
+    },
+    {
+      "control": "uniform_memory",
+      "method": "weighted_memory",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -23.333333333333332,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case001",
+        "plus_case002",
+        "plus_case018"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        0,
+        6
+      ]
+    },
+    {
+      "control": "uniform_memory",
+      "method": "weighted_memory",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case018"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        6
+      ]
+    },
+    {
+      "control": "uniform_memory",
+      "method": "weighted_memory",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case001"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        0
+      ]
+    },
+    {
+      "control": "uniform_memory",
+      "method": "weighted_memory",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case002"
+      ],
+      "net_positive_tasks": [],
+      "net_negative_tasks": [
+        0
+      ]
+    }
+  ],
+  "frozen_replication_priority_checks": [
+    {
+      "comparison": "vs_new_aug",
+      "rule": {
+        "minimum_net_OOD_gains": 2,
+        "minimum_net_positive_tasks": 2,
+        "clean_nonregression": true
+      },
+      "actual_net_OOD_successes": -4,
+      "actual_net_positive_tasks": 1,
+      "clean_difference_pp": 10.0,
+      "passed": false
+    },
+    {
+      "comparison": "vs_new_uniform_Memory",
+      "rule": {
+        "minimum_net_OOD_gains": 2,
+        "minimum_net_positive_tasks": 2,
+        "clean_nonregression": true
+      },
+      "actual_net_OOD_successes": -3,
+      "actual_net_positive_tasks": 0,
+      "clean_difference_pp": 0.0,
+      "passed": false
+    }
+  ],
+  "replication_priority": false,
+  "no_automatic_replication_or_extension": true,
+  "actual336_tensor_restore_per_shard": [
+    {
+      "shard": 0,
+      "passed": true,
+      "tensors": 336,
+      "checkpoint_step": 5000,
+      "all_parameters_exact": true,
+      "strict_original_initialization_and_sources": true,
+      "no_loss_only_head_present": true,
+      "no_added_online_teacher_or_projector": true
+    },
+    {
+      "shard": 1,
+      "passed": true,
+      "tensors": 336,
+      "checkpoint_step": 5000,
+      "all_parameters_exact": true,
+      "strict_original_initialization_and_sources": true,
+      "no_loss_only_head_present": true,
+      "no_added_online_teacher_or_projector": true
+    },
+    {
+      "shard": 2,
+      "passed": true,
+      "tensors": 336,
+      "checkpoint_step": 5000,
+      "all_parameters_exact": true,
+      "strict_original_initialization_and_sources": true,
+      "no_loss_only_head_present": true,
+      "no_added_online_teacher_or_projector": true
+    },
+    {
+      "shard": 3,
+      "passed": true,
+      "tensors": 336,
+      "checkpoint_step": 5000,
+      "all_parameters_exact": true,
+      "strict_original_initialization_and_sources": true,
+      "no_loss_only_head_present": true,
+      "no_added_online_teacher_or_projector": true
+    }
+  ],
+  "all40_pre_action_canonical_guards_passed": true,
+  "new_model_cohort_GPU_accounting": [
+    {
+      "job_id": "6927180",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 548,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6927181",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 508,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6927182",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 519,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6927183",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 808,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6923083",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 519,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6923618",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 7793,
+      "exit_code": "0:0"
+    }
+  ],
+  "model_cohort_GPU_seconds": 10695,
+  "cost_scope": "One two-phase smoke once, one new fixed5000, four new evaluation jobs; old80 controls never recharged; supplemental validation separate",
+  "new_policy_failures": 10,
+  "valid_infrastructure_errors": 0,
+  "online_external_teacher": false,
+  "formal_or_reserved": false,
+  "goal_achieved": false,
+  "human_reviews": 0,
+  "AI_image_review": "not yet performed",
+  "metadata_sha256": {
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case000/metadata.json": "b10a2b074b0cf5de580fbdcc102d41f2832e7de3d1ec388262e5ea73058b646c",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case004/metadata.json": "e51165a9538a437612a7971cb6eb646e597e4b4e736f56dbea6791c2bc4deacb",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case008/metadata.json": "2a846c5b5ece2eda1a89c4589dc022b2c5c12a395fd98312c31368db5ece35f8",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case002/metadata.json": "a2dcb21e005058c805f997f8e74c036806bc02b5e834e25e0fedc21ff6706e55",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case006/metadata.json": "e2828b94c3d1c29e9a4a88e48a15349377be6a619ecfd265433bb389351f637e",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case010/metadata.json": "e74f7da05e3fc10a712114be4a31de1a8a454bdf1f473758f08eabef99d3ae37",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case014/metadata.json": "a0a3dcb88c51f1e883b88f3b73ca6512cb76f9cf8d78b61a0a92cef37ed3e766",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case018/metadata.json": "03d65b214234f8a21795bed9b4b2d0f38f77e97167b69667d8deb710db9c5408",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case022/metadata.json": "547586d55a9d21135eef29dad9f0922aeb1dac9476ffb9bda9945bb7900297b8",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case026/metadata.json": "eadf1f4d05659aa38855e5cb3c89d2ab02d89d2796e47c3667fea9d45aabbdd4",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/clean/clean_case001/metadata.json": "0536b6108a83cb49d5eaf76710d09e61d597f4e48c77b121109f029b59a84314",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/clean/clean_case005/metadata.json": "df2557197c9b2b172b4f73057730a6c1b6484af630ee55ce7dd6e0ef96a79183",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/clean/clean_case009/metadata.json": "41307a9a064ed4dac3b01214e41a308801a94c35f664df564ee03f29b8e39cf0",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case003/metadata.json": "4bc3e525330a1a9dfe19419ed26e10c43075b821c8e99f45fbb2ce69bf72850b",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case007/metadata.json": "c7d85c29a9a9d39bac470159440dd1debf9f606383e5adaa88c49394c91bb8be",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case011/metadata.json": "aade57aacd80e91e71ea738cad83959b75759d5615674530d92d6a9c2ba15511",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case015/metadata.json": "ae2372f8f0d72938cd4fd1f07a1b34d6924c829fbcf887856c3b04de700e931f",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case019/metadata.json": "e645b0015a81b142c87b83c007a1653d493405cdb7a7edf667fbdc29042505b0",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case023/metadata.json": "ef1177c7e3081d27dd75e0ed6a1d895ad950ff8d07b33c3bc5fc45df43c2e12b",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case027/metadata.json": "a55cd0a2e61ddd7a14c61a2ada7765e5afac6ab60d99880963ff78101958ceca",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/clean/clean_case002/metadata.json": "333bc6fa97608a3ee7b5929eebb430da92fcbc1b6d2054f024dbf9f36e0c816c",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/clean/clean_case006/metadata.json": "b92fe196047b8bda86ba71285c53aaefc631c64b132f5feaef2fb69a7a9b8ed9",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case000/metadata.json": "03db3432c8636f188926f5a75ff6ff0a212c23dcfcda11975f57d71eec5ade0c",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case004/metadata.json": "f313c86d004182819fba26c404adbe440a835577c63189d219dc801f69a45696",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case008/metadata.json": "43067406bad1526729cb742acaa525089f3b825f50c17f8f9c3f5545fd4db737",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case012/metadata.json": "46765fdce9587ee4d78c69171ecf026b4aa4a92c8f9fad50844dfed4965f49a9",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case016/metadata.json": "eeb15e348d31c6c700b661b6e0028b28547ff94376b96d82b34af0e507b14181",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case020/metadata.json": "97f74decaf7d086aed4a8a6186778a3d0593c7fe0d53eba94fb910d051f01185",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case024/metadata.json": "d18e5f198da9290887fa17dc98e912761702b167e98ba72a12dc43db09cb4239",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case028/metadata.json": "0895ca8914d69e6acfb6efc4f22ccb52ad62f3d556cec0a93d3a16c8186bf229",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/clean/clean_case003/metadata.json": "e12865b71d9d6befdf6fa13c4e207478e1164dfee9863fb44e7d463a683e1431",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/clean/clean_case007/metadata.json": "70312a85cd80b69edfc2291a4ee91925431c343208a4a8ec60bd9c4d1ed4bdcb",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case001/metadata.json": "255f0d7fdc04bc00cb199a9e5b4981d5b5e89b089b304fefd4677157ce31bc63",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case005/metadata.json": "ce9143b85828b113ee381502dc14daba8209cdf45b5db3968c3997e83ebc4558",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case009/metadata.json": "83daa0e777ca1fbbe5cae45d78d7f2578d931121a5a09cad421395360d6394c7",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case013/metadata.json": "2d4ba0e4c67768a067e38e851472e9758f9381c4432f132061394b00d3a369c1",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case017/metadata.json": "e5e133132a918b25da4bb6836772a27d72243c8b3cb85c99451bb75efcabfe86",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case021/metadata.json": "803420f49dc31fe60783efecbcd59cfb9c2faa2176240079380d5a05f1b36735",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case025/metadata.json": "b5c8c9a02dbcaee4ffdc7f7aa07253a82afb82e5b64857f4fa06cfdca299ad56",
+    "/path/to/Conv_AI/alignment/v22/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case029/metadata.json": "94bc479c38b739d67e9415a7807f865f07fe2897425fee65783f1c5f08f54ca6",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard00/clean/clean_case000/metadata.json": "37f1d6e522231dc480ed9d2cc4f7027682bbcffbf31a88cef6f71821ac0ec99e",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard00/clean/clean_case004/metadata.json": "487e1e007dea30cca5b9a819e8d9ed511e17b549ea4cb412707fc26a5bc68098",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard00/clean/clean_case008/metadata.json": "18b2424486d368937e2dd4a5f131334416bca8850a785bbf5953c02ab11c9bc1",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard00/plus/plus_case002/metadata.json": "d637bc877a4732a7cdd7c984f610b1d5288300ec193eca0cd6835faafe32d5ee",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard00/plus/plus_case006/metadata.json": "b99fab5fa241f1d624a078a2075db1ebc29d58edf1089c318e244972d2855483",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard00/plus/plus_case010/metadata.json": "62b684e1bb912a00f2b2dcd44e0f9a013d1f7bc41d48803c7cf5e0fe7dbca154",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard00/plus/plus_case014/metadata.json": "4d90f6fd8f38282d5f4cf0022f5c536c81401aebf662ae09e70908dccb8b803c",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard00/plus/plus_case018/metadata.json": "6910d2af54a98d50aab232a0118d6b10414d0110e75d799ea85cc9a8a8974076",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard00/plus/plus_case022/metadata.json": "8dd62d751a925be4e050e2691142b73b524ebf8376c87e679f8e7a002ea3829c",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard00/plus/plus_case026/metadata.json": "4313894dd32690ea8e9a5ea021cce6cc1c430c3bdc139750717769765584fc2b",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard01/clean/clean_case001/metadata.json": "680270255d7259f67d4a197e5c9f16058443bd324ae9779fdf9f13ed0252cafc",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard01/clean/clean_case005/metadata.json": "23250c2786c4e67ce4f6ef9364ba0d2003440e984dfe9af82aa6d3fcd9f7da31",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard01/clean/clean_case009/metadata.json": "edb2d48fe45da2d65099843f1f4758d035ec8fe033d06a01d9231ea8d9a1a5b2",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard01/plus/plus_case003/metadata.json": "8b62c691452b93fa56fdeecee662e8d2af5eb5ac4ac95507985517648a0643ed",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard01/plus/plus_case007/metadata.json": "df35ff6ca5c3cf185eaa22fff2231f37a4c8180acd71fc7a97debafa97ae5ee6",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard01/plus/plus_case011/metadata.json": "5ebf3350349dc3ddea8a8225a9db93313ea300793f8a0d2f2746595970e659f7",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard01/plus/plus_case015/metadata.json": "89f4309d618fe728367dbd5870a7cfd7985bc58d59e666c30281f3b8b15e3d3c",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard01/plus/plus_case019/metadata.json": "698f7a1b59a26381a3e786ecdd9a97b75626feaa6ccb4647d5269f7defbf9766",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard01/plus/plus_case023/metadata.json": "21e3e9ada2da998dc3e515ab5da18b7943d8abe0888734631292b6444f55d876",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard01/plus/plus_case027/metadata.json": "f1990b93f45c81bbb6192035e14bbadb83190d34e42fffcc89d49787bd530849",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard02/clean/clean_case002/metadata.json": "6cee8a579b6ecc8c55881603d6c50649e8d00b8b38d6b75d6b8d77b5e380b815",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard02/clean/clean_case006/metadata.json": "c98502e1717a7f91f696de29e3f5a768b201a2a52f5eb7fd61ab074c7c929a1e",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard02/plus/plus_case000/metadata.json": "491218fdb682db4902f5b7e7947cc32de685cfdd25ed66e9270ca82ae7dafa2d",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard02/plus/plus_case004/metadata.json": "a569fb9ba3b5d4458878e80485fe35c5a1c0ce58d57fed3cbfa87f3a81aeb2d5",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard02/plus/plus_case008/metadata.json": "8bd65336a7f9637761825ac7d432b6cf043378d47e7545689978c07e954f536d",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard02/plus/plus_case012/metadata.json": "91ef8b6b0739789f6ac3694c00eada10cb82e3dfb487dc37af565488345b96b4",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard02/plus/plus_case016/metadata.json": "9bd49e8bdb954f553914dcd6edfe68076f13bc13df1fd99caa39f4643a8bcb05",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard02/plus/plus_case020/metadata.json": "c1e29255f18b873964aa4f194a149f5e7aef222f624adfb3f9515281d96e5057",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard02/plus/plus_case024/metadata.json": "c1cfc2e508e4f8af373d9e004a1f7210432e4ec3eb1ee54d240863f6578732be",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard02/plus/plus_case028/metadata.json": "d494d97de38d7a2d6f4c458e7d92d00b518b81f306fec9f613d7cbab4e399bf9",
+    "/path/to/Conv_AI/alignment/v21/evaluation/recovery2/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/clean/clean_case003/metadata.json": "dbb66e67467d785ba6ee38f87d4ee53f01fc985ba5bb4ab194743ddeb4ddf43e",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/clean/clean_case007/metadata.json": "accc2767e2caf50468cec32550a9f768437548e3cdd9abd4abc0911a6f0459e3",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/plus/plus_case001/metadata.json": "b57c1a96408964bada0be133b914c4acbb69a3ebc3453423fc234eeb23b35d12",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/plus/plus_case005/metadata.json": "7713b932fb67e4761f5eee626ffd9529910265d699c78ee64b5a200aa076cd8a",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/plus/plus_case009/metadata.json": "f35a75ee95e9688a66df30eb26ebb1d4f91e780cfe2386a9fe484ecdc0c565f0",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/plus/plus_case013/metadata.json": "2c5b9d19dfb448f6e6768f71b695af2ab20f7dfcaa65d2e9dc0e8fa62c8e22bf",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/plus/plus_case017/metadata.json": "1e74a3e2f703d7282dff66a6d6d6160fe7117b0c86ec20f20780b5fad969404f",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/plus/plus_case021/metadata.json": "46742e0472d5c28d10155c30f945c686e5ef0bcc470080406a29a894e444ae09",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/plus/plus_case025/metadata.json": "d1dcb6cccc7b4804b95413189b6900d171b7c0fb79ca7f1ef19a146617c1d6c4",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/plus/plus_case029/metadata.json": "d60ee4859d95c217c950b972a5d138096cf3c8fc8a10a1671b173e5b4ddaea81",
+    "/path/to/Conv_AI/alignment/v21/evaluation/recovery2/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case000/metadata.json": "07100ca403c00024f0dd70add537143b33049dacafa722a46009219ae87e1367",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case004/metadata.json": "4c617acb5d3a8091c5e11d22f5008628f22ae657f9e0d22e9febe4cedc178684",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case008/metadata.json": "3ff7ada1c149f0f3d3e76fef373f0528834c306c20eca9be35ef7b7dc7cbb3a3",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case002/metadata.json": "88f87e2c350991d8c847098e621e87681e055f93f3b900e331eb2b16fc71dfa9",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case006/metadata.json": "4922f97678dbbbca2af4b3fcd6847f5792ba50ac0fa68c19297eb75f36b8a3ed",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case010/metadata.json": "7a1864f3dbb4c7dc39fbbb820902a4134eb0929079619b81ffb56d9e7fcef057",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case014/metadata.json": "1052fee0ecd7f75f56887abbe05092b69a8eb6ae06f8fa5ac5a5a85c4809d516",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case018/metadata.json": "775336cf62ce06d07db893e473172799d8ffd739c54f6fac5a89d80dd0643c87",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case022/metadata.json": "58795857618653e0250721ab8863ee0186fe0019dae3925a5b6c5a6c2a2dc4f4",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/plus/plus_case026/metadata.json": "6003451dc203aae965178af126d6707e54c751f5edf91a926de417f776326f64",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/clean/clean_case001/metadata.json": "96319af04db2e9d044d0efa63f5cf129888999d1c1734d8570c202604a8fec22",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/clean/clean_case005/metadata.json": "f7d73247d0a6b21192970aa8bcefcb609ed303cbf90fe35e9400fc911aa543e6",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/clean/clean_case009/metadata.json": "7246dc208711d750d85808f90e50b0f6574a03ee413ed9164582cd5cf71d208f",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case003/metadata.json": "29a8b9fe9272af41d4b0e8c922be5bf301f3a5ec1bf06112fd609e28ba894f2c",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case007/metadata.json": "eab3cfd07e56bf4e8753e9fe72e804ca035ed1234d21cae33d74351b4f3a149f",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case011/metadata.json": "63d57205ffd7123654c50273ebad3d12c33d968978413478bfd0d0c1b97d41bd",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case015/metadata.json": "14b939366b9b0679ae457831af35a8ff882ffd3adf14fe3822717fee86913bd8",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case019/metadata.json": "d948644863db2f65a99c4f189b5c60a97b12b26fe20a11cd52bc0cd5b188fc7f",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case023/metadata.json": "e44912ba1ee43bd0985345d64d36d43d3f7b275881d9e360bddde3b07453c27c",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard01/plus/plus_case027/metadata.json": "ce0ef450875c6e27bcd9b5a9ecc425dfaff0d5821bdf2ae1228b3c2460ebc8ab",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/clean/clean_case002/metadata.json": "7f6f803f52caaed9fb867c1939188d92ac60acb386dc72a7d56a3fdf82c087ad",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/clean/clean_case006/metadata.json": "4b5a25cd4a2b071778b787400521f590440de2b48e1b4529b3856a37c13fef9f",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case000/metadata.json": "6c7159d02358444c1fecfaeb37afaa5a10fa962afe518d0e79bb9f706ec9d3c0",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case004/metadata.json": "41659828224161201679227becb28e5a2f43586c9308e1640ab37d2de0a78094",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case008/metadata.json": "6cdea7cc6a01a65cb7ca1b173405159ea42eb86980120fab59d6302e4a3ba5f7",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case012/metadata.json": "649c6a19ea282c87dc51d9dc1be81a0a8f19e295e09e78da32ba5d4a420f7c3f",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case016/metadata.json": "71f14064d85138f1cfd63159f739c7247c9677e5cf47bd9974532c29faab5fb6",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case020/metadata.json": "a183b007f77fa4da38fab77bfed54e02c9d5d5a6bc7ed8eb015bd0e39f2e0779",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case024/metadata.json": "375a9369c8af9d83c406f51c2868ae39beeb48eeffe6c03fcaa770d05d3f44ff",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard02/plus/plus_case028/metadata.json": "95a72cd9c3c2010c71052a85c6ca20984f39b21eecb8a5d80a29b47b3640f9a9",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/clean/clean_case003/metadata.json": "055582cb452ad0c2f0af708f7838ae7fe39a3c0fc35aa16995e6ef7be10143b1",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/clean/clean_case007/metadata.json": "41e4f9fd778002c7ffc12deedaf1196ae0e18a7524033b8ee1191b9a4c20c708",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case001/metadata.json": "5531d1e188d7c6dd2f955ed6881792b68b061130150776cab87a728c18f31099",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case005/metadata.json": "33ffc88a020fbcea904d228f05f03487abd371b15a456849ffc93a2dbd5cddbe",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case009/metadata.json": "5ea3a5134fe3a79e4e518e2e44a65319f1f47c04471dc55998de8c60c5a62f9e",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case013/metadata.json": "986c114f68e29821bfa290ee51788b72f60b1f3f76c8c31aa23c68346b11c6c0",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case017/metadata.json": "54fc78e4e08c7f329f7c4f131821455f8b0a46c70aa84404c2680e4518d406e5",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case021/metadata.json": "d4aa006fac7118f944a4a48d54fb8be98592983972bdf802fc14b21d0a07ce8a",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case025/metadata.json": "82e8386f7a55e68d670c75a21144de28a0854441ea418341faf4050fe14f8de0",
+    "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard03/plus/plus_case029/metadata.json": "24ee31d325df17be6a02e861521b4f203eda449d8f6956d7046ed69a8c2a9b3e"
+  },
+  "limits": "One adaptive development seed,40 exposed cases per setting/10 task-init groups, LIBERO10/Long three-visual-family subset, not full LIBERO-Plus. Task ranges descriptive, not calibrated significance. Same start and RNG rules, subsequent physical trajectories diverge. No checkpoint/case selection and every real520 failure retained; additional training VJP compute differs from controls."
+}

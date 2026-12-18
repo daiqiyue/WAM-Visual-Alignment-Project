@@ -1,0 +1,109 @@
+{
+  "selection": "Every paired clean/background start for all three fixed endpoints. No filtering by action differences, outcome, expert matching or task coverage. Native mechanics replay only of archived executed actions; require exact starting state tolerance and terminal predicates/outcome. No teacher or policy called. Diagnostics never used as training data.",
+  "cohorts": {
+    "controls": [
+      "mean_none",
+      "mean_task"
+    ],
+    "teacher": [
+      "mean_teacher"
+    ]
+  },
+  "by_task": {
+    "0": [
+      "clean_t00_i07",
+      "clean_t00_i08",
+      "plus_t00_c1_v0_i07",
+      "plus_t00_c1_v0_i08",
+      "plus_t00_c1_v1_i07",
+      "plus_t00_c1_v1_i08"
+    ],
+    "1": [
+      "clean_t01_i07",
+      "clean_t01_i08",
+      "plus_t01_c1_v0_i07",
+      "plus_t01_c1_v0_i08",
+      "plus_t01_c1_v1_i07",
+      "plus_t01_c1_v1_i08"
+    ],
+    "2": [
+      "clean_t02_i07",
+      "clean_t02_i08",
+      "plus_t02_c1_v0_i07",
+      "plus_t02_c1_v0_i08",
+      "plus_t02_c1_v1_i07",
+      "plus_t02_c1_v1_i08"
+    ],
+    "3": [
+      "clean_t03_i07",
+      "clean_t03_i08",
+      "plus_t03_c1_v0_i07",
+      "plus_t03_c1_v0_i08",
+      "plus_t03_c1_v1_i07",
+      "plus_t03_c1_v1_i08"
+    ],
+    "4": [
+      "clean_t04_i07",
+      "clean_t04_i08",
+      "plus_t04_c1_v0_i07",
+      "plus_t04_c1_v0_i08",
+      "plus_t04_c1_v1_i07",
+      "plus_t04_c1_v1_i08"
+    ],
+    "5": [
+      "clean_t05_i07",
+      "clean_t05_i08",
+      "plus_t05_c1_v0_i07",
+      "plus_t05_c1_v0_i08",
+      "plus_t05_c1_v1_i07",
+      "plus_t05_c1_v1_i08"
+    ],
+    "6": [
+      "clean_t06_i07",
+      "clean_t06_i08",
+      "plus_t06_c1_v0_i07",
+      "plus_t06_c1_v0_i08",
+      "plus_t06_c1_v1_i07",
+      "plus_t06_c1_v1_i08"
+    ],
+    "7": [
+      "clean_t07_i07",
+      "clean_t07_i08",
+      "plus_t07_c1_v0_i07",
+      "plus_t07_c1_v0_i08",
+      "plus_t07_c1_v1_i07",
+      "plus_t07_c1_v1_i08"
+    ],
+    "8": [
+      "clean_t08_i07",
+      "clean_t08_i08",
+      "plus_t08_c1_v0_i07",
+      "plus_t08_c1_v0_i08",
+      "plus_t08_c1_v1_i07",
+      "plus_t08_c1_v1_i08"
+    ],
+    "9": [
+      "clean_t09_i07",
+      "clean_t09_i08",
+      "plus_t09_c1_v0_i07",
+      "plus_t09_c1_v0_i08",
+      "plus_t09_c1_v1_i07",
+      "plus_t09_c1_v1_i08"
+    ]
+  },
+  "stages": "For each goal independently record final success, achieved then lost, fixture unmet; for never-achieved movable placement: no contact, contact without 3 consecutive closed bilateral steps, sustained contact but no lift >2cm above initial after grip confirmation, or grip+lift without placement. Do not infer perception errors or intended grasp order. Count clean-matched goal reversals with identical subject/predicate; shared clean starts repeat twice. Also record the earliest missing placement by the matched successful clean trial order, preserving ties. No counting object-goals as independent trials.",
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/background_mechanics/measure.py": "c595c64b102a3223f79903ca0a0d03ff6273d09a5924eb9c7edc667e555821c3",
+    "/path/to/Conv_AI/alignment/research_week_20261204/background_mechanics/CPU.sbatch": "fe7546f6cb79508fea5cf42dffefa92d6b6a6d378b27b143843cb96b61d903c8",
+    "/path/to/Conv_AI/alignment/research_week_20261204/verified_development.py": "0ba22039032f7bc48201c0ec8e17519796060c5e69014a4c396445a51b88b6b3",
+    "/path/to/Conv_AI/alignment/research_week_20261204/ood_failure_stages/replay.py": "80437afccdeec5943d07d83706b2db0c6ceb063b4cd80a7096a61a6b691a1679",
+    "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/replay.py": "94b93d5b4b4c3c4eb517745bb30376b7c34e94986af2940b5a96910c093dca6e",
+    "/path/to/Conv_AI/alignment/v149_background_contact_replay/replay.py": "3cda5082c2c00c7b4838094d6c15f2d0c9eb3ec5777472e308379acd1e6f6a7e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/two_pot_clean/plan.json": "ff8179cb898806a3582f4d6fc25eef0c5fcf78668f335416319595cb4dcc861c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/two_pot_clean/CPU_7539801/completed.json": "3dc7f675bdce89b6579d93abc44e6d95a0ac577e34f53fd200c85d17cec8b0c0",
+    "/path/to/Conv_AI/alignment/v110_key_selected_evaluation/evaluation_protocol.json": "bfceaa0ba6acbdd8958f98161b2c73d438edd0ca2db849b8be5566f11e927faa",
+    "/path/to/Conv_AI/alignment/v243_target_approach/plan.json": "d8230e79b9da9239652e7f80d1606e049dfba8156833cff7aca558aec34a6348",
+    "/path/to/Conv_AI/alignment/research_week_20261204/research_manifest.json": "e173847418fc8e517ae16a2ce120f0e56393f397c4889c2d77761a6509a4c5ef",
+    "/path/to/Conv_AI/alignment/research_week_20261204/background_mechanics/GROUP_CPU.sbatch": "fd47ea1a322432bd33f3fda0ab6fca59246d42313ba7cbba3e098112da34d8a0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "state": "completed_CPU_existing_reference_cross_suite_start_vector_comparison",
+  "checked_UTC": "2026-11-10T10:30:17.341536+00:00",
+  "comparisons": 30,
+  "counts": {
+    "initial_state_vector_exact": 30,
+    "proprio_sha_equal": 30,
+    "instruction_exact": 30,
+    "external_RGB_sha_equal": 0,
+    "wrist_RGB_sha_equal": 6
+  },
+  "canonical_reference_sha256": "d272049b62e9d6f3112dc30bcb7a00110b41b377302a436f462b95ed83466cab",
+  "case_selection": "All existing fixed30OOD cases against same-task clean case; no outcomes consulted, no case selection",
+  "policy_model_comparison": "Across models each same-case start is independently enforced by the new pre-action guard; this cross-suite check is additional context",
+  "limits": "Equality of saved MuJoCo state vectors/proprio does not prove equality of complete mjModel/dynamics parameters, wrappers or renderer. Clean/OOD benchmark score gap is not by itself an isolated causal visual-intervention effect. No new result, teacher, rollout or training.",
+  "new_GPU_jobs": 0,
+  "new_rollouts": 0,
+  "new_success_rate": null,
+  "goal_achieved": false
+}

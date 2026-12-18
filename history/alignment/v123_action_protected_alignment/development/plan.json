@@ -1,0 +1,320 @@
+{
+  "utc": "2026-11-20T12:11:58.859147+00:00",
+  "training_sha256": "d91b8380137fb9537daa5e35edd25342bc5e178627da04a001e73639851234d3",
+  "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+  "arms": {
+    "norm_only": {
+      "record": "/path/to/Conv_AI/alignment/v123_action_protected_alignment/production/norm_only_verified.json",
+      "record_sha256": "00e4cabbf0afde7810a668f8b03855f7e35a3fd5a5bf10b4a0ed26dab8a010a2",
+      "selected": {
+        "step": 10000,
+        "receipt": {
+          "path": "/path/to/shared/assets/cosmos_visual_alignment/v123_action_protected_alignment/norm_only/training/GPU_7191905/step_10000.pt.gz",
+          "bytes": 90924425,
+          "sha256": "36fa5ab5935c9099bea1bd745a2884d4b940882458285cec6aa838294fa879a1",
+          "format": "gzip_of_original_torch_serialization",
+          "uncompressed_bytes": 98645397,
+          "uncompressed_sha256": "1279bfbc6cb95a8b919fff92bef5fdc40c4e779bdaddc32f06fec7205b68f88d",
+          "exact_training_resume_available": true,
+          "tensor_or_optimizer_precision_changed": false
+        },
+        "parameter_sha256": "6ecdd262ed07d535324f40981432577724321369558e3f43f1f8a39af4d7f5d3",
+        "validation": {
+          "step": 10000,
+          "scope": "full",
+          "path": "/path/to/Conv_AI/alignment/v123_action_protected_alignment/production/GPU_7191905/validation_full_10000.json",
+          "sha256": "b05b73920750ec4bac29648bfe635e1d4270727dc650ac84c1ff93551377f488",
+          "mean_action_loss": 0.005581996756364775,
+          "mean_spatial_MSE": 0.050737385861050914
+        },
+        "optimizer_RNG_restore_exact": true,
+        "action_restore_exact": true,
+        "capacity": {
+          "utc": "2026-11-20T12:11:12.601959+00:00",
+          "existing": {
+            "utc": "2026-11-20T12:11:11.600653+00:00",
+            "used_bytes": 390178880512,
+            "anticipated_bytes": 2231379814,
+            "cap_bytes": 400000000000,
+            "passed": true,
+            "implementation": "safe_storage atomic-rename retry",
+            "reservations": {
+              "native": 0,
+              "fresh": 0,
+              "patch_train": 0,
+              "patch_eval": 95220838,
+              "existing_eval_margin": 100000000,
+              "uniform_spatial": 927101440,
+              "wrist_spatial": 1109057536
+            }
+          },
+          "additional_existing": {
+            "weighted_fit": 234056000,
+            "weighted_eval": 2462228480,
+            "v121": 283552896,
+            "v122": 280729728
+          },
+          "ours": {
+            "norm_only": {
+              "training": 234189120,
+              "evaluation": 650000000
+            },
+            "action_protected": {
+              "training": 143265600,
+              "evaluation": 650000000
+            }
+          },
+          "projected_bytes": 397348282150,
+          "cap_bytes": 400000000000,
+          "passed": true
+        }
+      }
+    },
+    "action_protected": {
+      "record": "/path/to/Conv_AI/alignment/v123_action_protected_alignment/production/action_protected_verified.json",
+      "record_sha256": "2ff35e83e49873ce5871d399106eb0a8c999ada70eb1189f2bc4ba29f3d48d71",
+      "selected": {
+        "step": 10000,
+        "receipt": {
+          "path": "/path/to/shared/assets/cosmos_visual_alignment/v123_action_protected_alignment/action_protected/training/GPU_7190739/step_10000.pt.gz",
+          "bytes": 90922633,
+          "sha256": "b32bd2d99514cb12e4f7d54f3c0a0a703cb733cadaff811b27973c7c345ca0b0",
+          "format": "gzip_of_original_torch_serialization",
+          "uncompressed_bytes": 98645397,
+          "uncompressed_sha256": "8c23b246d50834b659020475c8f0daf00c0f1fb5ca8e4490bee056e5884b1775",
+          "exact_training_resume_available": true,
+          "tensor_or_optimizer_precision_changed": false
+        },
+        "parameter_sha256": "9cf175fdc176ae5240569c2a74fab4fc3afe6cd6084717b1c634d433fdd5fa77",
+        "validation": {
+          "step": 10000,
+          "scope": "full",
+          "path": "/path/to/Conv_AI/alignment/v123_action_protected_alignment/production/GPU_7190739/validation_full_10000.json",
+          "sha256": "8cca576705e49a6d2fe50a5def603ebb39bd1c7a1234ca3a2ef51a2629bc961d",
+          "mean_action_loss": 0.0055347222371213796,
+          "mean_spatial_MSE": 0.05142748838579151
+        },
+        "optimizer_RNG_restore_exact": true,
+        "action_restore_exact": true,
+        "capacity": {
+          "utc": "2026-11-20T11:58:24.583945+00:00",
+          "existing": {
+            "utc": "2026-11-20T11:58:22.917072+00:00",
+            "used_bytes": 389898413056,
+            "anticipated_bytes": 2287304550,
+            "cap_bytes": 400000000000,
+            "passed": true,
+            "implementation": "safe_storage atomic-rename retry",
+            "reservations": {
+              "native": 0,
+              "fresh": 0,
+              "patch_train": 0,
+              "patch_eval": 151145574,
+              "existing_eval_margin": 100000000,
+              "uniform_spatial": 927101440,
+              "wrist_spatial": 1109057536
+            }
+          },
+          "additional_existing": {
+            "weighted_fit": 234056000,
+            "weighted_eval": 2517717504,
+            "v121": 283552896,
+            "v122": 280729728
+          },
+          "ours": {
+            "norm_only": {
+              "training": 234189120,
+              "evaluation": 650000000
+            },
+            "action_protected": {
+              "training": 234188608,
+              "evaluation": 650000000
+            }
+          },
+          "projected_bytes": 397270151462,
+          "cap_bytes": 400000000000,
+          "passed": true
+        }
+      }
+    }
+  },
+  "fixtures": {
+    "clean_t00_i07": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t00_i07/first_current_before_guard.npz",
+      "sha256": "9092fd241f95ced3542416e0943114f3132e0c8d38c879dfbc2799685d3a5436",
+      "video_seed": 7,
+      "expected_action_sha256": "99694b3da97db6d62b78c0126415601f98c57aec45a2abf50adfee08fb208848",
+      "canonical": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/clean_t00_i07.json"
+    },
+    "clean_t05_i07": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t05_i07/first_current_before_guard.npz",
+      "sha256": "ba98c02c130211ff187198cb157ddcba78e0f4e96a403ac0b20149017ecc581d",
+      "video_seed": 7,
+      "expected_action_sha256": "95a0bca3e90588bf2daeb18c81b8ab048f8704f57507b031dde226c1caee7405",
+      "canonical": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/clean_t05_i07.json"
+    },
+    "plus_t00_c1_v0_i07": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c1_v0_i07/first_current_before_guard.npz",
+      "sha256": "82dd8b3c1c0c85c4267532af94693629c52edd231ac13b410ebb53b5b49eb437",
+      "video_seed": 7,
+      "expected_action_sha256": "32eb7935d65de5ed64fc678e7edbeec55a6369719e8c6c42c74465b142923175",
+      "canonical": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t00_c1_v0_i07.json"
+    },
+    "plus_t00_c2_v0_i07": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c2_v0_i07/first_current_before_guard.npz",
+      "sha256": "8e45e3984e69a57b779e5ee31f6384920c2dce8254b7e86f9f1b4dc4f30f4235",
+      "video_seed": 7,
+      "expected_action_sha256": "8f16796f8db7d699424330afc88223e6fc22a93a1fdf66f4650e07b238757289",
+      "canonical": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t00_c2_v0_i07.json"
+    }
+  },
+  "cases": [
+    "clean_t00_i07",
+    "clean_t00_i08",
+    "clean_t01_i07",
+    "clean_t01_i08",
+    "clean_t02_i07",
+    "clean_t02_i08",
+    "clean_t03_i07",
+    "clean_t03_i08",
+    "clean_t04_i07",
+    "clean_t04_i08",
+    "clean_t05_i07",
+    "clean_t05_i08",
+    "clean_t06_i07",
+    "clean_t06_i08",
+    "clean_t07_i07",
+    "clean_t07_i08",
+    "clean_t08_i07",
+    "clean_t08_i08",
+    "clean_t09_i07",
+    "clean_t09_i08",
+    "plus_t00_c0_v0_i07",
+    "plus_t00_c0_v0_i08",
+    "plus_t00_c0_v1_i07",
+    "plus_t00_c0_v1_i08",
+    "plus_t00_c1_v0_i07",
+    "plus_t00_c1_v0_i08",
+    "plus_t00_c1_v1_i07",
+    "plus_t00_c1_v1_i08",
+    "plus_t00_c2_v0_i07",
+    "plus_t00_c2_v0_i08",
+    "plus_t00_c2_v1_i07",
+    "plus_t00_c2_v1_i08",
+    "plus_t01_c0_v0_i07",
+    "plus_t01_c0_v0_i08",
+    "plus_t01_c0_v1_i07",
+    "plus_t01_c0_v1_i08",
+    "plus_t01_c1_v0_i07",
+    "plus_t01_c1_v0_i08",
+    "plus_t01_c1_v1_i07",
+    "plus_t01_c1_v1_i08",
+    "plus_t01_c2_v0_i07",
+    "plus_t01_c2_v0_i08",
+    "plus_t01_c2_v1_i07",
+    "plus_t01_c2_v1_i08",
+    "plus_t02_c0_v0_i07",
+    "plus_t02_c0_v0_i08",
+    "plus_t02_c0_v1_i07",
+    "plus_t02_c0_v1_i08",
+    "plus_t02_c1_v0_i07",
+    "plus_t02_c1_v0_i08",
+    "plus_t02_c1_v1_i07",
+    "plus_t02_c1_v1_i08",
+    "plus_t02_c2_v0_i07",
+    "plus_t02_c2_v0_i08",
+    "plus_t02_c2_v1_i07",
+    "plus_t02_c2_v1_i08",
+    "plus_t03_c0_v0_i07",
+    "plus_t03_c0_v0_i08",
+    "plus_t03_c0_v1_i07",
+    "plus_t03_c0_v1_i08",
+    "plus_t03_c1_v0_i07",
+    "plus_t03_c1_v0_i08",
+    "plus_t03_c1_v1_i07",
+    "plus_t03_c1_v1_i08",
+    "plus_t03_c2_v0_i07",
+    "plus_t03_c2_v0_i08",
+    "plus_t03_c2_v1_i07",
+    "plus_t03_c2_v1_i08",
+    "plus_t04_c0_v0_i07",
+    "plus_t04_c0_v0_i08",
+    "plus_t04_c0_v1_i07",
+    "plus_t04_c0_v1_i08",
+    "plus_t04_c1_v0_i07",
+    "plus_t04_c1_v0_i08",
+    "plus_t04_c1_v1_i07",
+    "plus_t04_c1_v1_i08",
+    "plus_t04_c2_v0_i07",
+    "plus_t04_c2_v0_i08",
+    "plus_t04_c2_v1_i07",
+    "plus_t04_c2_v1_i08",
+    "plus_t05_c0_v0_i07",
+    "plus_t05_c0_v0_i08",
+    "plus_t05_c0_v1_i07",
+    "plus_t05_c0_v1_i08",
+    "plus_t05_c1_v0_i07",
+    "plus_t05_c1_v0_i08",
+    "plus_t05_c1_v1_i07",
+    "plus_t05_c1_v1_i08",
+    "plus_t05_c2_v0_i07",
+    "plus_t05_c2_v0_i08",
+    "plus_t05_c2_v1_i07",
+    "plus_t05_c2_v1_i08",
+    "plus_t06_c0_v0_i07",
+    "plus_t06_c0_v0_i08",
+    "plus_t06_c0_v1_i07",
+    "plus_t06_c0_v1_i08",
+    "plus_t06_c1_v0_i07",
+    "plus_t06_c1_v0_i08",
+    "plus_t06_c1_v1_i07",
+    "plus_t06_c1_v1_i08",
+    "plus_t06_c2_v0_i07",
+    "plus_t06_c2_v0_i08",
+    "plus_t06_c2_v1_i07",
+    "plus_t06_c2_v1_i08",
+    "plus_t07_c0_v0_i07",
+    "plus_t07_c0_v0_i08",
+    "plus_t07_c0_v1_i07",
+    "plus_t07_c0_v1_i08",
+    "plus_t07_c1_v0_i07",
+    "plus_t07_c1_v0_i08",
+    "plus_t07_c1_v1_i07",
+    "plus_t07_c1_v1_i08",
+    "plus_t07_c2_v0_i07",
+    "plus_t07_c2_v0_i08",
+    "plus_t07_c2_v1_i07",
+    "plus_t07_c2_v1_i08",
+    "plus_t08_c0_v0_i07",
+    "plus_t08_c0_v0_i08",
+    "plus_t08_c0_v1_i07",
+    "plus_t08_c0_v1_i08",
+    "plus_t08_c1_v0_i07",
+    "plus_t08_c1_v0_i08",
+    "plus_t08_c1_v1_i07",
+    "plus_t08_c1_v1_i08",
+    "plus_t08_c2_v0_i07",
+    "plus_t08_c2_v0_i08",
+    "plus_t08_c2_v1_i07",
+    "plus_t08_c2_v1_i08",
+    "plus_t09_c0_v0_i07",
+    "plus_t09_c0_v0_i08",
+    "plus_t09_c0_v1_i07",
+    "plus_t09_c0_v1_i08",
+    "plus_t09_c1_v0_i07",
+    "plus_t09_c1_v0_i08",
+    "plus_t09_c1_v1_i07",
+    "plus_t09_c1_v1_i08",
+    "plus_t09_c2_v0_i07",
+    "plus_t09_c2_v0_i08",
+    "plus_t09_c2_v1_i07",
+    "plus_t09_c2_v1_i08"
+  ],
+  "reference_manifest_sha256": "49a5a35fb5ac972fe59353d4c5468afb635fdf4f69ac0e4d4780928c28bd49e5",
+  "evaluation_sources": {
+    "/path/to/Conv_AI/alignment/v123_action_protected_alignment/development.py": "5c26718a2113f3e951361b9ed5fdc32dafb7dcc476deee890aa7ddb70a16c4ae",
+    "/path/to/Conv_AI/alignment/v123_action_protected_alignment/DEVELOPMENT_GPU.sbatch": "f8008ff83bc29c201bebb90df37d3897ca4f4a17c2546dc75373a698687fb221",
+    "/path/to/Conv_AI/alignment/cosmos_eval_shard.py": "cc696f7c426b4caf7db3f309a0d4113ec9ba5f6e6e5e591fe5286e3e9d568186"
+  },
+  "identity_sha256": "88774a4ffef41fb95d3d708c976908635c975ed334983f2e9b839831597a70ec"
+}

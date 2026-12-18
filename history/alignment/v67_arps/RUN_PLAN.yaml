@@ -1,0 +1,97 @@
+{
+  "utc": "2026-11-18T03:12:56.959566+00:00",
+  "status": "completed_fixed_three_arm_experiment",
+  "fixed_target_each": 20000,
+  "seed": 0,
+  "current": [
+    {
+      "arm": "none",
+      "logged_updates": 20000,
+      "independent_CPU_verified": true,
+      "episodes": 308,
+      "distinct_windows": 17788
+    },
+    {
+      "arm": "current",
+      "logged_updates": 20000,
+      "independent_CPU_verified": true,
+      "episodes": 308,
+      "distinct_windows": 17788
+    },
+    {
+      "arm": "future",
+      "logged_updates": 20000,
+      "independent_CPU_verified": true,
+      "episodes": 308,
+      "distinct_windows": 17788
+    }
+  ],
+  "fullC0_GPU_CPU_qualifications": "completed allthree",
+  "strict_deployment_IPC": "completed7131752",
+  "alignment_weight": 0.20851860894140595,
+  "innovation_weight": 0,
+  "eval": "completed420 valid fixed development rollouts",
+  "completed_new_rollouts": 420,
+  "latest_storage": {
+    "utc": "2026-11-18T03:13:30.181932+00:00",
+    "used_bytes": 382494173184,
+    "cap_bytes": 400000000000,
+    "passed": true,
+    "source": "whole shared directory du -sx -B1; exit0; progress audit"
+  },
+  "shared_cap_bytes": 400000000000,
+  "initial_total_plus15GB_reserve": 390514759680,
+  "controller": {
+    "controller_CPU": 7131495,
+    "successor_CPU": 7131851
+  },
+  "old_results_retained": true,
+  "previous_progress_snapshot": {
+    "utc": "2026-11-17T07:19:15.160951+00:00",
+    "status": "three_main_training_trials_actually_running",
+    "fixed_target_each": 20000,
+    "seed": 0,
+    "current": [
+      {
+        "arm": "none",
+        "logged_updates": 450,
+        "first16_prefix_exact": true,
+        "main5000_GPU": 7131690
+      },
+      {
+        "arm": "current",
+        "logged_updates": 287,
+        "first16_prefix_exact": true,
+        "main5000_GPU": 7131698
+      },
+      {
+        "arm": "future",
+        "logged_updates": 266,
+        "first16_prefix_exact": true,
+        "main5000_GPU": 7131708
+      }
+    ],
+    "fullC0_GPU_CPU_qualifications": "completed allthree",
+    "strict_deployment_IPC": "completed7131752",
+    "alignment_weight": 0.20851860894140595,
+    "innovation_weight": 0,
+    "eval": "planned fixed420 after three20k independent CPUverification",
+    "completed_new_rollouts": 0,
+    "latest_storage": {
+      "utc": "2026-11-17T07:10:59.854377+00:00",
+      "used_bytes": 377679241216,
+      "anticipated_bytes": 1000000000,
+      "cap_bytes": 400000000000,
+      "passed": true,
+      "implementation": "safe_storage atomic-rename retry"
+    },
+    "shared_cap_bytes": 400000000000,
+    "initial_total_plus15GB_reserve": 390514759680,
+    "controller": {
+      "controller_CPU": 7131495,
+      "successor_CPU": 7131851
+    },
+    "old_results_retained": true
+  },
+  "next_action": "no new training/evaluation submitted; diagnose low clean performance before considering expansion"
+}

@@ -1,0 +1,17 @@
+{
+  "utc": "2026-11-21T18:16:15.688560+00:00",
+  "max_release_to_settled_frames": 16,
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v279_release_proxy_check/audit.py": "d6527465f3e649f0a85f3d087c553421454b03312c531a941d028c5ccf63098a",
+    "/path/to/Conv_AI/alignment/v279_release_proxy_check/AUDIT_CPU.sbatch": "7805536dee28c7fe027efcc0eb748e496b76025e30522a27a91bb1d6ab7d6a4d",
+    "/path/to/Conv_AI/alignment/v275_clean_placement_displacement/verified.json": "e86ca8b05a77b43f2d3f299c77ce4f50557d4e2e9f2debfc9e9f0ba6ff6bfa77",
+    "/path/to/Conv_AI/alignment/v275_clean_placement_displacement/plan.json": "c5d3af60f9ab26dccdf865dd97976f3ba4ea443f631e41a843f0d18fbf6dcfc6",
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/clean_targets.json": "6c4c7c5b4aa78a65a70119605b9d052530e0f212d8c2366a7177560255f21e86",
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/plan.json": "2a425ad1c2c3c135aca1183261a1252b0dea676456ff0b5720baa777b123504f"
+  },
+  "rule": "at most one original sustained release between registered current and settled snapshots, settled within 16 steps",
+  "measures": "episode-balanced Euclidean difference between expert gripper displacement and registered object displacement, and direction cosine",
+  "images_or_policy_for_fit": false,
+  "new_rollouts": 0,
+  "identity_sha256": "5c9f8a74974b3d5c9db56023285944f935501b6c5ebea4596f8273d3e35aae90"
+}

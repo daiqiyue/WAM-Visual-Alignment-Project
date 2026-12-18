@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-11-24T13:43:17.902051+00:00",
+  "source_sha256": "be7f5e660b02633bf5a7ef477c00285b5e8717aa4e1549aac6c19356f62714a4",
+  "input_sha256": {
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/learning_review/CPU_7273788/validation_by_window.csv": "1b4e09fab1fb1bae896f06a8825c86b4ce7cd354f81cb58392b6418942aced64",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/learning_review/CPU_7262994/validation_by_window.csv": "f33adaa5f1d00f08723da2cb1d1bb1ccc38aef617df16c905444638c6efb427c"
+  },
+  "endpoint_steps": {
+    "common_10k": 10000,
+    "matched_native": 15000,
+    "weight_001": 15000,
+    "weight_01": 15000
+  },
+  "metrics": [
+    "action_fm",
+    "mae",
+    "first_four"
+  ],
+  "contrasts": [
+    [
+      "weight_01",
+      "weight_001"
+    ],
+    [
+      "weight_01",
+      "matched_native"
+    ],
+    [
+      "weight_01",
+      "common_10k"
+    ],
+    [
+      "weight_001",
+      "matched_native"
+    ],
+    [
+      "weight_001",
+      "common_10k"
+    ],
+    [
+      "matched_native",
+      "common_10k"
+    ]
+  ],
+  "windows": 142,
+  "episodes": 71,
+  "windows_per_episode": 2,
+  "bootstrap_unit": "episode",
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 90517,
+  "confidence_percentiles": [
+    2.5,
+    97.5
+  ],
+  "no_new_training": true,
+  "no_new_model_or_simulator_calls": true,
+  "no_OOD_inputs": true,
+  "no_checkpoint_selection": true,
+  "scope": "Descriptive paired clean validation; one training seed, fixed tasks. Episode resampling does not quantify new-task or new-training-seed uncertainty."
+}

@@ -1,0 +1,316 @@
+{
+  "status": "completed",
+  "models": {
+    "none": {
+      "checkpoint_step": 20000,
+      "checkpoint_sha256": "908b2c731b1b68abd603928c18a9304c05d3736213ab5580c557f7b47ae89184",
+      "groups": {
+        "video_LoRA": {
+          "tensors": 224,
+          "parameters": 3440640,
+          "dtypes": {
+            "torch.float32": 224
+          },
+          "changed_since16": 224,
+          "nonfinite": 0,
+          "L2": 19.71493843134654,
+          "delta_L2_since16": 9.113721056691263
+        },
+        "action_LoRA": {
+          "tensors": 64,
+          "parameters": 475136,
+          "dtypes": {
+            "torch.float32": 64
+          },
+          "changed_since16": 64,
+          "nonfinite": 0,
+          "L2": 10.926132513081845,
+          "delta_L2_since16": 5.673863093067602
+        },
+        "predictor": {
+          "tensors": 65,
+          "parameters": 13786624,
+          "dtypes": {
+            "torch.float32": 65
+          },
+          "changed_since16": 65,
+          "nonfinite": 0,
+          "L2": 133.5292448516493,
+          "delta_L2_since16": 47.93207246536407
+        },
+        "memory_projection": {
+          "tensors": 2,
+          "parameters": 1050624,
+          "dtypes": {
+            "torch.float32": 2
+          },
+          "changed_since16": 2,
+          "nonfinite": 0,
+          "L2": 30.30539070368329,
+          "delta_L2_since16": 14.701582204969405
+        },
+        "loss_only_heads": {
+          "tensors": 36,
+          "parameters": 6569984,
+          "dtypes": {
+            "torch.float32": 36
+          },
+          "changed_since16": 0,
+          "nonfinite": 0,
+          "L2": 85.28803288214715,
+          "delta_L2_since16": 0.0
+        }
+      },
+      "optimizer_state_steps": {
+        "20000": 355
+      },
+      "optimizer_groups": [
+        {
+          "lr": 0.0001,
+          "name": "new_state_and_supervision",
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "eps": 1e-08,
+          "weight_decay": 1e-08,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true,
+          "parameter_tensor_count": 103
+        },
+        {
+          "lr": 1e-05,
+          "name": "native_video_action_LoRA",
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "eps": 1e-08,
+          "weight_decay": 1e-08,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true,
+          "parameter_tensor_count": 288
+        }
+      ],
+      "all_tensors_finite": true
+    },
+    "current": {
+      "checkpoint_step": 20000,
+      "checkpoint_sha256": "f2291123947f737383228a3ade6fa0d1530cfd39973196e54afe1c37f9468c2e",
+      "groups": {
+        "video_LoRA": {
+          "tensors": 224,
+          "parameters": 3440640,
+          "dtypes": {
+            "torch.float32": 224
+          },
+          "changed_since16": 224,
+          "nonfinite": 0,
+          "L2": 19.57261061545443,
+          "delta_L2_since16": 8.813677661189693
+        },
+        "action_LoRA": {
+          "tensors": 64,
+          "parameters": 475136,
+          "dtypes": {
+            "torch.float32": 64
+          },
+          "changed_since16": 64,
+          "nonfinite": 0,
+          "L2": 11.07835530676952,
+          "delta_L2_since16": 5.935923044943421
+        },
+        "predictor": {
+          "tensors": 65,
+          "parameters": 13786624,
+          "dtypes": {
+            "torch.float32": 65
+          },
+          "changed_since16": 65,
+          "nonfinite": 0,
+          "L2": 133.75853706899443,
+          "delta_L2_since16": 48.316764974140256
+        },
+        "memory_projection": {
+          "tensors": 2,
+          "parameters": 1050624,
+          "dtypes": {
+            "torch.float32": 2
+          },
+          "changed_since16": 2,
+          "nonfinite": 0,
+          "L2": 30.74923184936165,
+          "delta_L2_since16": 15.589617227564291
+        },
+        "loss_only_heads": {
+          "tensors": 36,
+          "parameters": 6569984,
+          "dtypes": {
+            "torch.float32": 36
+          },
+          "changed_since16": 36,
+          "nonfinite": 0,
+          "L2": 130.98752099270666,
+          "delta_L2_since16": 99.07137150054352
+        }
+      },
+      "optimizer_state_steps": {
+        "20000": 391
+      },
+      "optimizer_groups": [
+        {
+          "lr": 0.0001,
+          "name": "new_state_and_supervision",
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "eps": 1e-08,
+          "weight_decay": 1e-08,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true,
+          "parameter_tensor_count": 103
+        },
+        {
+          "lr": 1e-05,
+          "name": "native_video_action_LoRA",
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "eps": 1e-08,
+          "weight_decay": 1e-08,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true,
+          "parameter_tensor_count": 288
+        }
+      ],
+      "all_tensors_finite": true
+    },
+    "future": {
+      "checkpoint_step": 20000,
+      "checkpoint_sha256": "a01c646799596ff64dfef36506d2b9a9e031208fbc0bd07298916ea7e99c4e5a",
+      "groups": {
+        "video_LoRA": {
+          "tensors": 224,
+          "parameters": 3440640,
+          "dtypes": {
+            "torch.float32": 224
+          },
+          "changed_since16": 224,
+          "nonfinite": 0,
+          "L2": 19.618233613572837,
+          "delta_L2_since16": 8.910921904021793
+        },
+        "action_LoRA": {
+          "tensors": 64,
+          "parameters": 475136,
+          "dtypes": {
+            "torch.float32": 64
+          },
+          "changed_since16": 64,
+          "nonfinite": 0,
+          "L2": 11.035132864876049,
+          "delta_L2_since16": 5.862215996749638
+        },
+        "predictor": {
+          "tensors": 65,
+          "parameters": 13786624,
+          "dtypes": {
+            "torch.float32": 65
+          },
+          "changed_since16": 65,
+          "nonfinite": 0,
+          "L2": 134.38008693494243,
+          "delta_L2_since16": 49.61480770379271
+        },
+        "memory_projection": {
+          "tensors": 2,
+          "parameters": 1050624,
+          "dtypes": {
+            "torch.float32": 2
+          },
+          "changed_since16": 2,
+          "nonfinite": 0,
+          "L2": 30.37600160994812,
+          "delta_L2_since16": 14.84037314122335
+        },
+        "loss_only_heads": {
+          "tensors": 36,
+          "parameters": 6569984,
+          "dtypes": {
+            "torch.float32": 36
+          },
+          "changed_since16": 36,
+          "nonfinite": 0,
+          "L2": 113.35226523385887,
+          "delta_L2_since16": 77.14593636506166
+        }
+      },
+      "optimizer_state_steps": {
+        "20000": 391
+      },
+      "optimizer_groups": [
+        {
+          "lr": 0.0001,
+          "name": "new_state_and_supervision",
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "eps": 1e-08,
+          "weight_decay": 1e-08,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true,
+          "parameter_tensor_count": 103
+        },
+        {
+          "lr": 1e-05,
+          "name": "native_video_action_LoRA",
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "eps": 1e-08,
+          "weight_decay": 1e-08,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true,
+          "parameter_tensor_count": 288
+        }
+      ],
+      "all_tensors_finite": true
+    }
+  },
+  "CUDA_initialized": false,
+  "new_updates": 0
+}

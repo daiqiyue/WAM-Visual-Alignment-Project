@@ -1,0 +1,1367 @@
+{
+  "checked_UTC": "2026-11-08T06:26:16.195235+00:00",
+  "activity": "CPU evidence review only; no job submitted or rollout rerun",
+  "scheduler_accounting": {
+    "6843048": [
+      "COMPLETED",
+      6778,
+      "0:0"
+    ],
+    "6845044": [
+      "COMPLETED",
+      617,
+      "0:0"
+    ],
+    "6866481": [
+      "COMPLETED",
+      2588,
+      "0:0"
+    ],
+    "6867130": [
+      "COMPLETED",
+      1695,
+      "0:0"
+    ],
+    "6867859": [
+      "COMPLETED",
+      699,
+      "0:0"
+    ]
+  },
+  "scheduler_note": "Live sacct verified all five; squeue returned no queued/running jobs for user.",
+  "contiguous_committed_updates": 5000,
+  "clean_metadata_verified": [
+    {
+      "case_id": "task00_clean",
+      "success": false,
+      "steps": 520,
+      "termination_reason": "520_step_limit"
+    },
+    {
+      "case_id": "task01_clean",
+      "success": false,
+      "steps": 520,
+      "termination_reason": "520_step_limit"
+    },
+    {
+      "case_id": "task02_clean",
+      "success": false,
+      "steps": 520,
+      "termination_reason": "520_step_limit"
+    },
+    {
+      "case_id": "task03_clean",
+      "success": false,
+      "steps": 520,
+      "termination_reason": "520_step_limit"
+    }
+  ],
+  "validation_5000": [
+    {
+      "step": "0",
+      "action_loss": "1.1746890723705292",
+      "windows": "20",
+      "episodes": "10",
+      "source": "/path/to/Conv_AI/alignment/v6/outputs/full_data500_attempt0/multilayer_baseline/seed0/validation_00000.json"
+    },
+    {
+      "step": "250",
+      "action_loss": "0.5124648898839951",
+      "windows": "20",
+      "episodes": "10",
+      "source": "/path/to/Conv_AI/alignment/v6/outputs/full_data500_attempt0/multilayer_baseline/seed0/validation_00250.json"
+    },
+    {
+      "step": "500",
+      "action_loss": "0.3348735861480236",
+      "windows": "20",
+      "episodes": "10",
+      "source": "/path/to/Conv_AI/alignment/v6/outputs/full_data500_attempt0/multilayer_baseline/seed0/validation_00500.json"
+    },
+    {
+      "step": "1000",
+      "action_loss": "0.40317049510777",
+      "windows": "20",
+      "episodes": "10",
+      "source": "/path/to/Conv_AI/alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_01000.json"
+    },
+    {
+      "step": "2000",
+      "action_loss": "0.25008341297507286",
+      "windows": "20",
+      "episodes": "10",
+      "source": "/path/to/Conv_AI/alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_02000.json"
+    },
+    {
+      "step": "2500",
+      "action_loss": "0.2952991895377636",
+      "windows": "20",
+      "episodes": "10",
+      "source": "/path/to/Conv_AI/alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_02500.json"
+    },
+    {
+      "step": "3500",
+      "action_loss": "0.17759955544024705",
+      "windows": "20",
+      "episodes": "10",
+      "source": "/path/to/Conv_AI/alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_03500.json"
+    },
+    {
+      "step": "5000",
+      "action_loss": "0.1340473910793662",
+      "windows": "20",
+      "episodes": "10",
+      "source": "/path/to/Conv_AI/alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_05000.json"
+    }
+  ],
+  "last100_training_means": {
+    "action_loss": 0.15467177217826247,
+    "video_loss": 0.07555634314050302
+  },
+  "last100_measured_counts": {
+    "action_loss": 100,
+    "video_loss": 97
+  },
+  "latest_matched_Theia_success": {
+    "no_alignment:clean": {
+      "successes": 10,
+      "trials": 10
+    },
+    "no_alignment:plus": {
+      "successes": 15,
+      "trials": 30
+    },
+    "Theia_H8:clean": {
+      "successes": 9,
+      "trials": 10
+    },
+    "Theia_H8:plus": {
+      "successes": 16,
+      "trials": 30
+    },
+    "Theia_H17:clean": {
+      "successes": 10,
+      "trials": 10
+    },
+    "Theia_H17:plus": {
+      "successes": 16,
+      "trials": 30
+    }
+  },
+  "Theia_validation": {
+    "Theia_H8": {
+      "0": {
+        "mean_action_loss": 0.0018944912939332426,
+        "samples": [
+          {
+            "sample": "episode33:frame64",
+            "task_index": 0,
+            "action_loss": 0.0010368223302066326,
+            "alignment_loss": 0.994433581829071
+          },
+          {
+            "sample": "episode33:frame193",
+            "task_index": 0,
+            "action_loss": 0.0029974638018757105,
+            "alignment_loss": 0.9927375912666321
+          },
+          {
+            "sample": "episode19:frame62",
+            "task_index": 1,
+            "action_loss": 0.0005674506537616253,
+            "alignment_loss": 0.9964385032653809
+          },
+          {
+            "sample": "episode19:frame186",
+            "task_index": 1,
+            "action_loss": 0.00044136535143479705,
+            "alignment_loss": 0.9922820329666138
+          },
+          {
+            "sample": "episode84:frame61",
+            "task_index": 2,
+            "action_loss": 0.004920803941786289,
+            "alignment_loss": 0.9906601905822754
+          },
+          {
+            "sample": "episode84:frame184",
+            "task_index": 2,
+            "action_loss": 0.009640946984291077,
+            "alignment_loss": 0.988355815410614
+          },
+          {
+            "sample": "episode48:frame69",
+            "task_index": 3,
+            "action_loss": 0.0011275013675913215,
+            "alignment_loss": 0.9883105158805847
+          },
+          {
+            "sample": "episode48:frame207",
+            "task_index": 3,
+            "action_loss": 0.0013362837489694357,
+            "alignment_loss": 0.9871199727058411
+          },
+          {
+            "sample": "episode41:frame58",
+            "task_index": 4,
+            "action_loss": 0.0010014193831011653,
+            "alignment_loss": 0.9943373799324036
+          },
+          {
+            "sample": "episode41:frame176",
+            "task_index": 4,
+            "action_loss": 0.000730026513338089,
+            "alignment_loss": 0.9992325305938721
+          },
+          {
+            "sample": "episode92:frame69",
+            "task_index": 5,
+            "action_loss": 0.003323348006233573,
+            "alignment_loss": 0.9984952807426453
+          },
+          {
+            "sample": "episode92:frame209",
+            "task_index": 5,
+            "action_loss": 0.0018654359737411141,
+            "alignment_loss": 1.0003679990768433
+          },
+          {
+            "sample": "episode10:frame95",
+            "task_index": 6,
+            "action_loss": 0.001157686347141862,
+            "alignment_loss": 0.986321210861206
+          },
+          {
+            "sample": "episode10:frame286",
+            "task_index": 6,
+            "action_loss": 0.0005705039366148412,
+            "alignment_loss": 0.9957337379455566
+          },
+          {
+            "sample": "episode17:frame62",
+            "task_index": 7,
+            "action_loss": 0.0007117667119018734,
+            "alignment_loss": 0.9961817264556885
+          },
+          {
+            "sample": "episode17:frame186",
+            "task_index": 7,
+            "action_loss": 0.0006762068369425833,
+            "alignment_loss": 0.996555745601654
+          },
+          {
+            "sample": "episode14:frame64",
+            "task_index": 8,
+            "action_loss": 0.0010388951050117612,
+            "alignment_loss": 0.9934150576591492
+          },
+          {
+            "sample": "episode14:frame192",
+            "task_index": 8,
+            "action_loss": 0.0009431238286197186,
+            "alignment_loss": 0.9884732365608215
+          },
+          {
+            "sample": "episode27:frame58",
+            "task_index": 9,
+            "action_loss": 0.0024286259431391954,
+            "alignment_loss": 0.9917381405830383
+          },
+          {
+            "sample": "episode27:frame174",
+            "task_index": 9,
+            "action_loss": 0.0013741491129621863,
+            "alignment_loss": 0.9924587607383728
+          }
+        ],
+        "windows": 20,
+        "episodes": 10,
+        "mean_alignment_loss": 0.9931824505329132
+      },
+      "1000": {
+        "mean_action_loss": 0.0019019883417058735,
+        "samples": [
+          {
+            "sample": "episode33:frame64",
+            "task_index": 0,
+            "action_loss": 0.0010633898200467229,
+            "alignment_loss": 0.6225875020027161
+          },
+          {
+            "sample": "episode33:frame193",
+            "task_index": 0,
+            "action_loss": 0.0034764744341373444,
+            "alignment_loss": 0.604133129119873
+          },
+          {
+            "sample": "episode19:frame62",
+            "task_index": 1,
+            "action_loss": 0.0006578673492185771,
+            "alignment_loss": 0.6309888958930969
+          },
+          {
+            "sample": "episode19:frame186",
+            "task_index": 1,
+            "action_loss": 0.00041899416828528047,
+            "alignment_loss": 0.6351576447486877
+          },
+          {
+            "sample": "episode84:frame61",
+            "task_index": 2,
+            "action_loss": 0.0047700065188109875,
+            "alignment_loss": 0.6449383497238159
+          },
+          {
+            "sample": "episode84:frame184",
+            "task_index": 2,
+            "action_loss": 0.009602337144315243,
+            "alignment_loss": 0.6679820418357849
+          },
+          {
+            "sample": "episode48:frame69",
+            "task_index": 3,
+            "action_loss": 0.0010845534270629287,
+            "alignment_loss": 0.6790346503257751
+          },
+          {
+            "sample": "episode48:frame207",
+            "task_index": 3,
+            "action_loss": 0.001342507777735591,
+            "alignment_loss": 0.681346595287323
+          },
+          {
+            "sample": "episode41:frame58",
+            "task_index": 4,
+            "action_loss": 0.00105754635296762,
+            "alignment_loss": 0.6145420670509338
+          },
+          {
+            "sample": "episode41:frame176",
+            "task_index": 4,
+            "action_loss": 0.0007472718716599047,
+            "alignment_loss": 0.6094397902488708
+          },
+          {
+            "sample": "episode92:frame69",
+            "task_index": 5,
+            "action_loss": 0.0031208207365125418,
+            "alignment_loss": 0.6512593030929565
+          },
+          {
+            "sample": "episode92:frame209",
+            "task_index": 5,
+            "action_loss": 0.0018488112837076187,
+            "alignment_loss": 0.6325136423110962
+          },
+          {
+            "sample": "episode10:frame95",
+            "task_index": 6,
+            "action_loss": 0.0010936090257018805,
+            "alignment_loss": 0.6432917714118958
+          },
+          {
+            "sample": "episode10:frame286",
+            "task_index": 6,
+            "action_loss": 0.0005547026521526277,
+            "alignment_loss": 0.6587882041931152
+          },
+          {
+            "sample": "episode17:frame62",
+            "task_index": 7,
+            "action_loss": 0.0006606089300476015,
+            "alignment_loss": 0.6471296548843384
+          },
+          {
+            "sample": "episode17:frame186",
+            "task_index": 7,
+            "action_loss": 0.0006807074532844126,
+            "alignment_loss": 0.6582366228103638
+          },
+          {
+            "sample": "episode14:frame64",
+            "task_index": 8,
+            "action_loss": 0.0010666762245818973,
+            "alignment_loss": 0.6861618161201477
+          },
+          {
+            "sample": "episode14:frame192",
+            "task_index": 8,
+            "action_loss": 0.0009901588782668114,
+            "alignment_loss": 0.6971995830535889
+          },
+          {
+            "sample": "episode27:frame58",
+            "task_index": 9,
+            "action_loss": 0.0024143534246832132,
+            "alignment_loss": 0.6557825207710266
+          },
+          {
+            "sample": "episode27:frame174",
+            "task_index": 9,
+            "action_loss": 0.0013883693609386683,
+            "alignment_loss": 0.6611576676368713
+          }
+        ],
+        "windows": 20,
+        "episodes": 10,
+        "mean_alignment_loss": 0.6490835726261139
+      },
+      "2000": {
+        "mean_action_loss": 0.001951075489341747,
+        "samples": [
+          {
+            "sample": "episode33:frame64",
+            "task_index": 0,
+            "action_loss": 0.0010628432501107454,
+            "alignment_loss": 0.5205215811729431
+          },
+          {
+            "sample": "episode33:frame193",
+            "task_index": 0,
+            "action_loss": 0.0036052148789167404,
+            "alignment_loss": 0.4975394010543823
+          },
+          {
+            "sample": "episode19:frame62",
+            "task_index": 1,
+            "action_loss": 0.0005404302501119673,
+            "alignment_loss": 0.5239250659942627
+          },
+          {
+            "sample": "episode19:frame186",
+            "task_index": 1,
+            "action_loss": 0.0004081677470821887,
+            "alignment_loss": 0.5338664054870605
+          },
+          {
+            "sample": "episode84:frame61",
+            "task_index": 2,
+            "action_loss": 0.004976463038474321,
+            "alignment_loss": 0.53412926197052
+          },
+          {
+            "sample": "episode84:frame184",
+            "task_index": 2,
+            "action_loss": 0.010170422494411469,
+            "alignment_loss": 0.5582325458526611
+          },
+          {
+            "sample": "episode48:frame69",
+            "task_index": 3,
+            "action_loss": 0.0010557346977293491,
+            "alignment_loss": 0.5763925909996033
+          },
+          {
+            "sample": "episode48:frame207",
+            "task_index": 3,
+            "action_loss": 0.001336166518740356,
+            "alignment_loss": 0.5803782343864441
+          },
+          {
+            "sample": "episode41:frame58",
+            "task_index": 4,
+            "action_loss": 0.00108758092392236,
+            "alignment_loss": 0.5084947347640991
+          },
+          {
+            "sample": "episode41:frame176",
+            "task_index": 4,
+            "action_loss": 0.000698379531968385,
+            "alignment_loss": 0.4988800287246704
+          },
+          {
+            "sample": "episode92:frame69",
+            "task_index": 5,
+            "action_loss": 0.0032215833198279142,
+            "alignment_loss": 0.5551943182945251
+          },
+          {
+            "sample": "episode92:frame209",
+            "task_index": 5,
+            "action_loss": 0.0017811038997024298,
+            "alignment_loss": 0.5328336954116821
+          },
+          {
+            "sample": "episode10:frame95",
+            "task_index": 6,
+            "action_loss": 0.0010886680101975799,
+            "alignment_loss": 0.5358750224113464
+          },
+          {
+            "sample": "episode10:frame286",
+            "task_index": 6,
+            "action_loss": 0.000557880790438503,
+            "alignment_loss": 0.5438552498817444
+          },
+          {
+            "sample": "episode17:frame62",
+            "task_index": 7,
+            "action_loss": 0.000643945240881294,
+            "alignment_loss": 0.5425276160240173
+          },
+          {
+            "sample": "episode17:frame186",
+            "task_index": 7,
+            "action_loss": 0.0006921818130649626,
+            "alignment_loss": 0.5563914179801941
+          },
+          {
+            "sample": "episode14:frame64",
+            "task_index": 8,
+            "action_loss": 0.0010151199530810118,
+            "alignment_loss": 0.5886902809143066
+          },
+          {
+            "sample": "episode14:frame192",
+            "task_index": 8,
+            "action_loss": 0.0010646198643371463,
+            "alignment_loss": 0.5888917446136475
+          },
+          {
+            "sample": "episode27:frame58",
+            "task_index": 9,
+            "action_loss": 0.0025372751988470554,
+            "alignment_loss": 0.5531655550003052
+          },
+          {
+            "sample": "episode27:frame174",
+            "task_index": 9,
+            "action_loss": 0.0014777283649891615,
+            "alignment_loss": 0.5645017623901367
+          }
+        ],
+        "windows": 20,
+        "episodes": 10,
+        "mean_alignment_loss": 0.5447143256664276
+      }
+    },
+    "Theia_H17": {
+      "0": {
+        "mean_action_loss": 0.0018944912939332426,
+        "samples": [
+          {
+            "sample": "episode33:frame64",
+            "task_index": 0,
+            "action_loss": 0.0010368223302066326,
+            "alignment_loss": 1.0020753145217896
+          },
+          {
+            "sample": "episode33:frame193",
+            "task_index": 0,
+            "action_loss": 0.0029974638018757105,
+            "alignment_loss": 0.9950659871101379
+          },
+          {
+            "sample": "episode19:frame62",
+            "task_index": 1,
+            "action_loss": 0.0005674506537616253,
+            "alignment_loss": 0.9984608888626099
+          },
+          {
+            "sample": "episode19:frame186",
+            "task_index": 1,
+            "action_loss": 0.00044136535143479705,
+            "alignment_loss": 0.9903095960617065
+          },
+          {
+            "sample": "episode84:frame61",
+            "task_index": 2,
+            "action_loss": 0.004920803941786289,
+            "alignment_loss": 0.9944392442703247
+          },
+          {
+            "sample": "episode84:frame184",
+            "task_index": 2,
+            "action_loss": 0.009640946984291077,
+            "alignment_loss": 0.9856981635093689
+          },
+          {
+            "sample": "episode48:frame69",
+            "task_index": 3,
+            "action_loss": 0.0011275013675913215,
+            "alignment_loss": 0.988319993019104
+          },
+          {
+            "sample": "episode48:frame207",
+            "task_index": 3,
+            "action_loss": 0.0013362837489694357,
+            "alignment_loss": 0.9849947094917297
+          },
+          {
+            "sample": "episode41:frame58",
+            "task_index": 4,
+            "action_loss": 0.0010014193831011653,
+            "alignment_loss": 1.0003631114959717
+          },
+          {
+            "sample": "episode41:frame176",
+            "task_index": 4,
+            "action_loss": 0.000730026513338089,
+            "alignment_loss": 0.9990849494934082
+          },
+          {
+            "sample": "episode92:frame69",
+            "task_index": 5,
+            "action_loss": 0.003323348006233573,
+            "alignment_loss": 1.0000816583633423
+          },
+          {
+            "sample": "episode92:frame209",
+            "task_index": 5,
+            "action_loss": 0.0018654359737411141,
+            "alignment_loss": 1.0021028518676758
+          },
+          {
+            "sample": "episode10:frame95",
+            "task_index": 6,
+            "action_loss": 0.001157686347141862,
+            "alignment_loss": 0.9877001643180847
+          },
+          {
+            "sample": "episode10:frame286",
+            "task_index": 6,
+            "action_loss": 0.0005705039366148412,
+            "alignment_loss": 0.994177520275116
+          },
+          {
+            "sample": "episode17:frame62",
+            "task_index": 7,
+            "action_loss": 0.0007117667119018734,
+            "alignment_loss": 0.9986564517021179
+          },
+          {
+            "sample": "episode17:frame186",
+            "task_index": 7,
+            "action_loss": 0.0006762068369425833,
+            "alignment_loss": 0.9991270303726196
+          },
+          {
+            "sample": "episode14:frame64",
+            "task_index": 8,
+            "action_loss": 0.0010388951050117612,
+            "alignment_loss": 0.9900837540626526
+          },
+          {
+            "sample": "episode14:frame192",
+            "task_index": 8,
+            "action_loss": 0.0009431238286197186,
+            "alignment_loss": 0.9819002747535706
+          },
+          {
+            "sample": "episode27:frame58",
+            "task_index": 9,
+            "action_loss": 0.0024286259431391954,
+            "alignment_loss": 0.9896769523620605
+          },
+          {
+            "sample": "episode27:frame174",
+            "task_index": 9,
+            "action_loss": 0.0013741491129621863,
+            "alignment_loss": 0.9873402118682861
+          }
+        ],
+        "windows": 20,
+        "episodes": 10,
+        "mean_alignment_loss": 0.9934829413890839
+      },
+      "1000": {
+        "mean_action_loss": 0.0018635701810126193,
+        "samples": [
+          {
+            "sample": "episode33:frame64",
+            "task_index": 0,
+            "action_loss": 0.0010206332663074136,
+            "alignment_loss": 0.6005938649177551
+          },
+          {
+            "sample": "episode33:frame193",
+            "task_index": 0,
+            "action_loss": 0.0032027189154177904,
+            "alignment_loss": 0.5777009725570679
+          },
+          {
+            "sample": "episode19:frame62",
+            "task_index": 1,
+            "action_loss": 0.0005437429063022137,
+            "alignment_loss": 0.6075683236122131
+          },
+          {
+            "sample": "episode19:frame186",
+            "task_index": 1,
+            "action_loss": 0.000412367022363469,
+            "alignment_loss": 0.6093759536743164
+          },
+          {
+            "sample": "episode84:frame61",
+            "task_index": 2,
+            "action_loss": 0.00478628184646368,
+            "alignment_loss": 0.6198079586029053
+          },
+          {
+            "sample": "episode84:frame184",
+            "task_index": 2,
+            "action_loss": 0.009245255030691624,
+            "alignment_loss": 0.6431496143341064
+          },
+          {
+            "sample": "episode48:frame69",
+            "task_index": 3,
+            "action_loss": 0.0010536634363234043,
+            "alignment_loss": 0.6557785272598267
+          },
+          {
+            "sample": "episode48:frame207",
+            "task_index": 3,
+            "action_loss": 0.001307995873503387,
+            "alignment_loss": 0.6621282696723938
+          },
+          {
+            "sample": "episode41:frame58",
+            "task_index": 4,
+            "action_loss": 0.0010320169385522604,
+            "alignment_loss": 0.5913475751876831
+          },
+          {
+            "sample": "episode41:frame176",
+            "task_index": 4,
+            "action_loss": 0.0007745899492874742,
+            "alignment_loss": 0.5855631232261658
+          },
+          {
+            "sample": "episode92:frame69",
+            "task_index": 5,
+            "action_loss": 0.002993131522089243,
+            "alignment_loss": 0.6310482621192932
+          },
+          {
+            "sample": "episode92:frame209",
+            "task_index": 5,
+            "action_loss": 0.001987077761441469,
+            "alignment_loss": 0.6096509099006653
+          },
+          {
+            "sample": "episode10:frame95",
+            "task_index": 6,
+            "action_loss": 0.001130274380557239,
+            "alignment_loss": 0.6220464110374451
+          },
+          {
+            "sample": "episode10:frame286",
+            "task_index": 6,
+            "action_loss": 0.000585933739785105,
+            "alignment_loss": 0.6358715295791626
+          },
+          {
+            "sample": "episode17:frame62",
+            "task_index": 7,
+            "action_loss": 0.0006970199756324291,
+            "alignment_loss": 0.6241638660430908
+          },
+          {
+            "sample": "episode17:frame186",
+            "task_index": 7,
+            "action_loss": 0.0006513590924441814,
+            "alignment_loss": 0.6363387703895569
+          },
+          {
+            "sample": "episode14:frame64",
+            "task_index": 8,
+            "action_loss": 0.0010311075020581484,
+            "alignment_loss": 0.6599518060684204
+          },
+          {
+            "sample": "episode14:frame192",
+            "task_index": 8,
+            "action_loss": 0.0009817401878535748,
+            "alignment_loss": 0.6720113158226013
+          },
+          {
+            "sample": "episode27:frame58",
+            "task_index": 9,
+            "action_loss": 0.00247020972892642,
+            "alignment_loss": 0.6351380348205566
+          },
+          {
+            "sample": "episode27:frame174",
+            "task_index": 9,
+            "action_loss": 0.0013642845442518592,
+            "alignment_loss": 0.642327606678009
+          }
+        ],
+        "windows": 20,
+        "episodes": 10,
+        "mean_alignment_loss": 0.6260781347751617
+      },
+      "2000": {
+        "mean_action_loss": 0.0019445994694251567,
+        "samples": [
+          {
+            "sample": "episode33:frame64",
+            "task_index": 0,
+            "action_loss": 0.0011166350450366735,
+            "alignment_loss": 0.49833205342292786
+          },
+          {
+            "sample": "episode33:frame193",
+            "task_index": 0,
+            "action_loss": 0.0034573879092931747,
+            "alignment_loss": 0.4762970805168152
+          },
+          {
+            "sample": "episode19:frame62",
+            "task_index": 1,
+            "action_loss": 0.0004926098044961691,
+            "alignment_loss": 0.5009152889251709
+          },
+          {
+            "sample": "episode19:frame186",
+            "task_index": 1,
+            "action_loss": 0.00040688872104510665,
+            "alignment_loss": 0.511260986328125
+          },
+          {
+            "sample": "episode84:frame61",
+            "task_index": 2,
+            "action_loss": 0.0050869532860815525,
+            "alignment_loss": 0.5119789838790894
+          },
+          {
+            "sample": "episode84:frame184",
+            "task_index": 2,
+            "action_loss": 0.010070674121379852,
+            "alignment_loss": 0.5363085865974426
+          },
+          {
+            "sample": "episode48:frame69",
+            "task_index": 3,
+            "action_loss": 0.0010656479280442,
+            "alignment_loss": 0.5532383918762207
+          },
+          {
+            "sample": "episode48:frame207",
+            "task_index": 3,
+            "action_loss": 0.001401337911374867,
+            "alignment_loss": 0.5634299516677856
+          },
+          {
+            "sample": "episode41:frame58",
+            "task_index": 4,
+            "action_loss": 0.0010199726093560457,
+            "alignment_loss": 0.48944398760795593
+          },
+          {
+            "sample": "episode41:frame176",
+            "task_index": 4,
+            "action_loss": 0.0007420767797157168,
+            "alignment_loss": 0.4785044491291046
+          },
+          {
+            "sample": "episode92:frame69",
+            "task_index": 5,
+            "action_loss": 0.0032604672014713287,
+            "alignment_loss": 0.5364634394645691
+          },
+          {
+            "sample": "episode92:frame209",
+            "task_index": 5,
+            "action_loss": 0.0018657705513760448,
+            "alignment_loss": 0.5116183757781982
+          },
+          {
+            "sample": "episode10:frame95",
+            "task_index": 6,
+            "action_loss": 0.0011175981489941478,
+            "alignment_loss": 0.5158575773239136
+          },
+          {
+            "sample": "episode10:frame286",
+            "task_index": 6,
+            "action_loss": 0.0005481075495481491,
+            "alignment_loss": 0.5214864015579224
+          },
+          {
+            "sample": "episode17:frame62",
+            "task_index": 7,
+            "action_loss": 0.0006652450538240373,
+            "alignment_loss": 0.5216753482818604
+          },
+          {
+            "sample": "episode17:frame186",
+            "task_index": 7,
+            "action_loss": 0.0007183410925790668,
+            "alignment_loss": 0.5375994443893433
+          },
+          {
+            "sample": "episode14:frame64",
+            "task_index": 8,
+            "action_loss": 0.0009945962810888886,
+            "alignment_loss": 0.5616371035575867
+          },
+          {
+            "sample": "episode14:frame192",
+            "task_index": 8,
+            "action_loss": 0.0010331472149118781,
+            "alignment_loss": 0.5618489384651184
+          },
+          {
+            "sample": "episode27:frame58",
+            "task_index": 9,
+            "action_loss": 0.002393871545791626,
+            "alignment_loss": 0.533329963684082
+          },
+          {
+            "sample": "episode27:frame174",
+            "task_index": 9,
+            "action_loss": 0.0014346606330946088,
+            "alignment_loss": 0.5470013618469238
+          }
+        ],
+        "windows": 20,
+        "episodes": 10,
+        "mean_alignment_loss": 0.5234113857150078
+      }
+    }
+  },
+  "svam_late_validation": [
+    {
+      "seed": "0",
+      "step": "6000",
+      "split": "validation",
+      "fixed_cases": "30",
+      "raw_video_feature_RMS": "130.7371612548828",
+      "semantic_mse": "0.2504554033279419",
+      "semantic_future_mse": "0.26215527951717377",
+      "semantic_future_cosine": "0.8094199935595194",
+      "semantic_repeat_current_mse": "0.34575615425904593",
+      "semantic_reference_RMS": "0.8946587681770325",
+      "semantic_prediction_RMS": "0.7278356691201527",
+      "geometry_mse": "0.4460188647111257",
+      "geometry_future_mse": "0.46414192815621697",
+      "geometry_future_cosine": "0.8965741237004597",
+      "geometry_repeat_current_mse": "0.7010259687900543",
+      "geometry_reference_RMS": "1.410543143749237",
+      "geometry_prediction_RMS": "1.1682941516240437"
+    },
+    {
+      "seed": "0",
+      "step": "8000",
+      "split": "validation",
+      "fixed_cases": "30",
+      "raw_video_feature_RMS": "130.7371612548828",
+      "semantic_mse": "0.23132537206013998",
+      "semantic_future_mse": "0.24148252755403518",
+      "semantic_future_cosine": "0.8262292246023814",
+      "semantic_repeat_current_mse": "0.34575615425904593",
+      "semantic_reference_RMS": "0.8946587681770325",
+      "semantic_prediction_RMS": "0.7693661411603292",
+      "geometry_mse": "0.415171413620313",
+      "geometry_future_mse": "0.4397943586111069",
+      "geometry_future_cosine": "0.90216037829717",
+      "geometry_repeat_current_mse": "0.7010259687900543",
+      "geometry_reference_RMS": "1.410543143749237",
+      "geometry_prediction_RMS": "1.203254187107086"
+    },
+    {
+      "seed": "1",
+      "step": "6000",
+      "split": "validation",
+      "fixed_cases": "30",
+      "raw_video_feature_RMS": "130.7371612548828",
+      "semantic_mse": "0.25374992241462074",
+      "semantic_future_mse": "0.2660519555211067",
+      "semantic_future_cosine": "0.8057818392912547",
+      "semantic_repeat_current_mse": "0.34575615425904593",
+      "semantic_reference_RMS": "0.8946587681770325",
+      "semantic_prediction_RMS": "0.7178475320339203",
+      "geometry_mse": "0.45023656288782754",
+      "geometry_future_mse": "0.4681861937046051",
+      "geometry_future_cosine": "0.8961704552173615",
+      "geometry_repeat_current_mse": "0.7010259687900543",
+      "geometry_reference_RMS": "1.410543143749237",
+      "geometry_prediction_RMS": "1.1691352049509685"
+    },
+    {
+      "seed": "1",
+      "step": "8000",
+      "split": "validation",
+      "fixed_cases": "30",
+      "raw_video_feature_RMS": "130.7371612548828",
+      "semantic_mse": "0.23157986799875896",
+      "semantic_future_mse": "0.24179067661364873",
+      "semantic_future_cosine": "0.8257252911726634",
+      "semantic_repeat_current_mse": "0.34575615425904593",
+      "semantic_reference_RMS": "0.8946587681770325",
+      "semantic_prediction_RMS": "0.7612190922101338",
+      "geometry_mse": "0.41369993090629575",
+      "geometry_future_mse": "0.4363336473703384",
+      "geometry_future_cosine": "0.9018456657727559",
+      "geometry_repeat_current_mse": "0.7010259687900543",
+      "geometry_reference_RMS": "1.410543143749237",
+      "geometry_prediction_RMS": "1.2067512353261312"
+    },
+    {
+      "seed": "2",
+      "step": "6000",
+      "split": "validation",
+      "fixed_cases": "30",
+      "raw_video_feature_RMS": "130.7371612548828",
+      "semantic_mse": "0.24181636621554692",
+      "semantic_future_mse": "0.25188561926285424",
+      "semantic_future_cosine": "0.8172553737958272",
+      "semantic_repeat_current_mse": "0.34575615425904593",
+      "semantic_reference_RMS": "0.8946587681770325",
+      "semantic_prediction_RMS": "0.7426321645577748",
+      "geometry_mse": "0.4471398731072744",
+      "geometry_future_mse": "0.4650989691416422",
+      "geometry_future_cosine": "0.8963755051294963",
+      "geometry_repeat_current_mse": "0.7010259687900543",
+      "geometry_reference_RMS": "1.410543143749237",
+      "geometry_prediction_RMS": "1.160587441921234"
+    },
+    {
+      "seed": "2",
+      "step": "8000",
+      "split": "validation",
+      "fixed_cases": "30",
+      "raw_video_feature_RMS": "130.7371612548828",
+      "semantic_mse": "0.22893707205851874",
+      "semantic_future_mse": "0.2388442208369573",
+      "semantic_future_cosine": "0.8282319565614065",
+      "semantic_repeat_current_mse": "0.34575615425904593",
+      "semantic_reference_RMS": "0.8946587681770325",
+      "semantic_prediction_RMS": "0.7727271914482117",
+      "geometry_mse": "0.41427441835403445",
+      "geometry_future_mse": "0.4381125489870707",
+      "geometry_future_cosine": "0.9023534993330637",
+      "geometry_repeat_current_mse": "0.7010259687900543",
+      "geometry_reference_RMS": "1.410543143749237",
+      "geometry_prediction_RMS": "1.1922476847966512"
+    }
+  ],
+  "svam_success": {
+    "svam_cosmos:native:clean": {
+      "successes": 10,
+      "trials": 10
+    },
+    "svam_cosmos:repeat_predicted_current:clean": {
+      "successes": 10,
+      "trials": 10
+    },
+    "svam_cosmos:reverse_future_time:clean": {
+      "successes": 10,
+      "trials": 10
+    },
+    "svam_cosmos:native:plus": {
+      "successes": 5,
+      "trials": 10
+    },
+    "svam_cosmos:repeat_predicted_current:plus": {
+      "successes": 6,
+      "trials": 10
+    },
+    "svam_cosmos:reverse_future_time:plus": {
+      "successes": 7,
+      "trials": 10
+    },
+    "svam_structure_control:native:clean": {
+      "successes": 10,
+      "trials": 10
+    },
+    "svam_structure_control:repeat_predicted_current:clean": {
+      "successes": 10,
+      "trials": 10
+    },
+    "svam_structure_control:reverse_future_time:clean": {
+      "successes": 10,
+      "trials": 10
+    },
+    "svam_structure_control:native:plus": {
+      "successes": 6,
+      "trials": 10
+    },
+    "svam_structure_control:repeat_predicted_current:plus": {
+      "successes": 5,
+      "trials": 10
+    },
+    "svam_structure_control:reverse_future_time:plus": {
+      "successes": 6,
+      "trials": 10
+    }
+  },
+  "v11_smoke": {
+    "augmentation_only": {
+      "status": "completed",
+      "mode": "augmentation_only",
+      "seed": 0,
+      "updates_completed": 16,
+      "planned_updates": 16,
+      "small_fit": false,
+      "job_id": "6867859",
+      "no_new_final_evaluation": true,
+      "GPU": "NVIDIA H100 80GB HBM3",
+      "checkpoint_bytes": 98332173,
+      "resume_test": {
+        "passed": true,
+        "parameter_max_abs_difference": 0.0,
+        "loss_abs_difference": 0
+      },
+      "inference_test": {
+        "shape": [
+          8,
+          7
+        ],
+        "exact_repeat": true,
+        "routing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "elapsed_seconds": 167.23247015697416
+    },
+    "teacher_anchored": {
+      "status": "completed",
+      "mode": "teacher_anchored",
+      "seed": 0,
+      "updates_completed": 16,
+      "planned_updates": 16,
+      "small_fit": false,
+      "job_id": "6867859",
+      "no_new_final_evaluation": true,
+      "GPU": "NVIDIA H100 80GB HBM3",
+      "checkpoint_bytes": 117270253,
+      "resume_test": {
+        "passed": true,
+        "parameter_max_abs_difference": 0.0,
+        "loss_abs_difference": 0
+      },
+      "inference_test": {
+        "shape": [
+          8,
+          7
+        ],
+        "exact_repeat": true,
+        "routing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "elapsed_seconds": 105.27028757502558
+    }
+  },
+  "v11_full_training": "not submitted",
+  "v11_rollouts": "not run",
+  "Theia_decision": "Do not extend unchanged clean-only training; completed H17 did not improve OOD over H8.",
+  "SVAM_decision": "Hold expansion: distillation not demonstrably plateaued, but no net future-branch control benefit in limited paired tests.",
+  "source_sha256": {
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/status.json": "5423ee9c57c80759b378d14af2040e85494e977c0e317788820e1ab2778df422",
+    "alignment/v6/outputs/full_data500_attempt0/multilayer_baseline/seed0/updates.jsonl": "5e8a1b7aecbc013dd1b88077ee7051f87193c4c53577c3c386428204cbbcefeb",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/updates.jsonl": "ba98a97727fb01f75a1f95e0aef18d9f4cffc0965c1a272860ade6bcf9b9b266",
+    "alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task00_clean/metadata.json": "7996764ba74d77a8e5b56a5474202c28ff88573a8f877101c54557cc8afe627d",
+    "alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task01_clean/metadata.json": "7b41499d1df3a1a4a0c2856188e503aa92729f26cab11be5d569ad3ebf4792ad",
+    "alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task02_clean/metadata.json": "7f667ef32541050478214c97198fe3c3d356af53a3e225c857d58668ee0bb53a",
+    "alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task03_clean/metadata.json": "5287d2c7fb944584018c5002e06870c8502900c04a96fa79c13650b82f767d75",
+    "alignment/v6/figures/adequacy_validation_points.csv": "024e2d72c80bf7e3993bb84edaa3d74c623ce184fde5c994b99720766c8ab342",
+    "alignment/v6/outputs/full_data500_attempt0/multilayer_baseline/seed0/validation_00000.json": "f8ffabe7699c570f1dcf9d3150a636f2a5b1030c4f04c7931b46c28a76193ecf",
+    "alignment/v6/outputs/full_data500_attempt0/multilayer_baseline/seed0/validation_00250.json": "f3e10a52829075c7581b4285b1eed4ae3470c0f0937666f82339ff0cfd2dd0a2",
+    "alignment/v6/outputs/full_data500_attempt0/multilayer_baseline/seed0/validation_00500.json": "ac8377815f5b24d662b1c2d8e88b25df9c5a624414a371a38365385592281eba",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_01000.json": "084ee041a32aa431c9545ebb64003ef93dde225ea5b28742e9d146142ce2e2bb",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_02000.json": "2e48f0bf4512b586662df4af261d6ec29c43f759c5d69348ecfbb365219fda95",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_02500.json": "9c9c9d998ee4c20a2c6a244eaaa4bd5c3c672a6ba4393ae0f1eb6c9594dfcc8a",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_03500.json": "17db8f25400b69ec8c639df83880387e68693e2a97cdadf7358f3336e02413f6",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_05000.json": "f2ee563b1db7a62c0bed650922a5403c97e4e90c663ed6668a15a95c719f3e5c",
+    "alignment/v10/evaluation/closedloop_by_case.csv": "97b65f7db42deedd4359daabfa9ab7b609748c0d65ddaa0a51b47f092a83379c",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/clean/clean_case000/metadata.json": "ef3ea5c3c7c82d3b775a3c9447ba3fcb7f22b1ce61fab2fdcec6954945582f10",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/clean/clean_case001/metadata.json": "1da834cf128b1451dda1599e49a1e54e92dc378afa2f20ccfbd94a9442f0b355",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/clean/clean_case002/metadata.json": "176081ef10bb605b7691e0b9e3f2c30f2e664f307a561467ef5c5e90b3d0afaf",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/clean/clean_case003/metadata.json": "bbf3814952260fe5a1b4ecc9b23a6d323d62e884c855ef794dd82a84b807edd8",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/clean/clean_case004/metadata.json": "bed4a6ae1dd722968b36c94c8d863586cf244c29c0d24ac70b4d5d3f8b74d1f5",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/clean/clean_case005/metadata.json": "0cd3f0fb4ad6a5657463413d4a031f95d3f2ea5c68aa5242a73cce947ae6f8f4",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/clean/clean_case006/metadata.json": "5cfa4dbc8247d902e58a926fcf5264bd8c05a8f45b52568c676e963ebce81cd2",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/clean/clean_case007/metadata.json": "39ee40397d5b1090643cd0479390b2bf0d7398432e3e69babecd1b18df762187",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/clean/clean_case008/metadata.json": "c9cbe851c8d08c9c0aea3b0beff6783fd1f378049cf5843a9102d2490c5c5033",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/clean/clean_case009/metadata.json": "43171dbfc8364af08476e0cbcc068475c2b25a3a073cfa6b4350bab2a3af5f31",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case000/metadata.json": "8f29007ba801ec9deaf53adbe1d774eda0c5938968751e5880e952aa37588bc4",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case001/metadata.json": "b93f98814401115ac74cd5c5ad1135892f97267bbcd0b217f7718cbb8f1f06c8",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case002/metadata.json": "8c15b93afef7cf77138e74be93de752d07dfd855f1837fe822bd7b521496bda0",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case003/metadata.json": "2bae907d7e2908eb589b52d7ff331b74fda939faf2aa0274ca3034082f4565e1",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case004/metadata.json": "178a623bc953051a05fdbce2175b38060546c17d9dd4d99957bc08b6fbe13e3a",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case005/metadata.json": "349cbc3df16678e49f45e32a1848083bdedd4a117020901e6d6bcebe92114b75",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case006/metadata.json": "3a5711166400e25427379d9e0cde70589ddf136874be3c10f15b8ac5c04a6160",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case007/metadata.json": "6b9f3d37bdac1a187fe4b178eea7b8de81fd719eaacf5d3c0f0b5ec237b8f64a",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case008/metadata.json": "86e6b2eba1b4ea2251a4987bf85b87bf4ba49cdf80ddcea62733f8c9e5237480",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case009/metadata.json": "ccf734d181103658d1859b2083087aeb919704e4c62b96298023ffd0fe231a49",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case010/metadata.json": "bcd8cfcea2c3450711af9b9bf1315ba7924c079bd99fb5fa4e5edb8134a7b260",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case011/metadata.json": "fdd099f69411080986ccd1409b5cb0f9b844ca7e5a25a51e13fa62e5bf7e8771",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case012/metadata.json": "e2fecbfb71ad0aeccfbc4d47defa072751008099a0bcef5985c8fc7014a3b85f",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case013/metadata.json": "67ff5d46d84fa637e109ab4d14187e9f1bf5f21c728b1382b589dde387c867c3",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case014/metadata.json": "425ccb3863b290ef68c291c086ad93385b5d079d39048d938f8eab2027cd825e",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case015/metadata.json": "b2504bdad8bd72f3ab2aec8b4376dee65a3a147062b1dd8b6384ddedbd91e4a1",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case016/metadata.json": "6a951008440996892222e2073dd007a7bcbd36a5cdf52209b4f25360c1ed1718",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case017/metadata.json": "be72b2a2008742027f538b2cf7832078f29f9594e875cb50c8ce1ef77b366d83",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case018/metadata.json": "1636b8edd2efb194d5e4dd7d8e5cb10bc1e05460f42f6d7826f1118541a3409d",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case019/metadata.json": "758f980cf2442a05b009143ea4ce2098bfc40e5063f591be0a0a82bf8dad23ba",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case020/metadata.json": "640fb50a70ee5e69f9a3cd31fe05dfea2557b2c3cc2968a671bc881012b668fd",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case021/metadata.json": "3a203d5077701c521846294f7c1ebbc21d3f45cddd09cb84ab98c443f88536d7",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case022/metadata.json": "57316a0b864bfd5ba0f5d6c9eeaebd3b6a6c3d503265d7910e0208109928e482",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case023/metadata.json": "5bdf1d5c0e7b5eb607d77d5a926e2c5c9ad24a581f49325f8a3da15ec32cfe0d",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case024/metadata.json": "db927d932ceac7008fbd743b2d7dcb2fe450c3501ac98383a1b769367c8e1c2f",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case025/metadata.json": "917bc0e00864edd0cc53b738f2d0d80d73c2d6296aeafa843c92390404452ee8",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case026/metadata.json": "f2155559eac3b536923acc98ed3b9458b1013c1bf6489bc9092bdfb8e48a79d2",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case027/metadata.json": "299688491a969922a217e4cd72dbc9dd1967c32ef9381ac12b4410cae0c4dd7b",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case028/metadata.json": "a1863f30f0fda409931424a7be87f644272e206d8f2a38b541191113e6778cf3",
+    "alignment/v7/outputs/control2000_attempt0/warm_baseline/seed0/plus/plus_case029/metadata.json": "f651a56e3146655c86c1ded72badd8e16e50d701a3bd3cae0b05b09c66e554c5",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case000/metadata.json": "b8173e8d327db328290d3f21383179c156624a255e4b00d9ec68ebc4690326a2",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case001/metadata.json": "79be61c56957071863322af7b465a966b81b20a538916790c8fafbb2b31facba",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case002/metadata.json": "023e1034869a15ee3fbee2d13af612323bf88c862c86d6512f0fbc2ab1df916c",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case003/metadata.json": "7925e498cf670ebff3362a80147f09652d15358e55cebbc7d5c0524968eb4d02",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case004/metadata.json": "9c61c4b492d7ec6016d2609cd30e43b6407383b384efa2d9865098b2d280bac1",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case005/metadata.json": "18a61ae1c6810ae53f1f64b69e59afd3ecfb8f853731647bc467b0cdfadc5531",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case006/metadata.json": "0e6c08cc4b27ee3e1263675854e3e87cccaf4d4dad8710973ab53844de510869",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case007/metadata.json": "02d3f8721b49f77c9cb743e59c7bd1943f0157dbd95ac7963dc74b146165c1ca",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case008/metadata.json": "3ce44441c4c28543aef6c7050b7fd809eea32344cbd15c5fefe39e8b0bc20fa0",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case009/metadata.json": "3a47ddfd44c01fea5582186bba10a7554a43a4a2551458ba3af7313599791341",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case000/metadata.json": "8248b581723e4bdda62e2ecab9cd4152f28cb417a4170ba01930d209167aec33",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case001/metadata.json": "d4727570da9140201f9082dee817f4aff09830c40f6ecd18b21618f28f206f98",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case002/metadata.json": "00a01578635612f873a6d1776d01e6746eae2e7dc4e39c6dde56b2951c0a851d",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case003/metadata.json": "b71b7b9b6781e99e175f824b8fbc6525d1def3b9af54570fbe35dc64fdd09292",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case004/metadata.json": "2472d72d9f83616aa05da6b7ce0501888e104626a588b8e99426b21977950c4e",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case005/metadata.json": "c24350d5f6707028362bdc06bb46865a7592c30406f0de42bcdd1b490b915c7d",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case006/metadata.json": "36c98b6799128331003752be5c1f8cfd2807c71a8f46b23e114b248e6c36e986",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case007/metadata.json": "04e6aa6d0691d0c4edb289d7a479799ba59806d253a0bc0d29cfafa60984cde6",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case008/metadata.json": "e2407f2a240dc44f366121630b34df66df2e653d4231fca497467e512419e711",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case009/metadata.json": "0c760af4b989dcb18811738defcccd451ae75e0f96b6e0c96207df8528e858ee",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case010/metadata.json": "5d0cc1737b7d4b90e31fa9f2438a628119459af7a9df7fe84eaf935bb246e56e",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case011/metadata.json": "305fc1cabe1a6179f15a19a466304ac90cccacbcd5551f175c185c2895d2635f",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case012/metadata.json": "6b574d6d185212a445fdec98a584a94f05f50e8322f7a1105be6183c2f3488e0",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case013/metadata.json": "6f02898262853957980667322799a84d7d52a862ef13ae4381896f27f0f91504",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case014/metadata.json": "8004a3b68a13e18bb9f2d49377f49ae36f039e1359e2c33bd91345f4fa1c25b0",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case015/metadata.json": "1a9a26cf07fb2129f0f4cb19ff57159b73092ad0e9ac2746edb8513bde80e94f",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case016/metadata.json": "75d97c7e144bd7fd6af1025f0e76acdcbae7c35b5055d1834c5be44aae16c09b",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case017/metadata.json": "3c3dc7bab0fd7880d5d76fc3064d9de5a37dbe2d70292187ea8eefd26ad7773a",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case018/metadata.json": "1861334ec2a414498790ae24b5a65b68964b4416dae029f6eae082abe4a856ce",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case019/metadata.json": "90746e43ae0dd02f0de46fa55da44e514f17c81c221b8c91ce9b3723e082b1d6",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case020/metadata.json": "3ebc42d1940d255f06e6a9d9c78c8e9ea663e45aa44010ff6090120d5ad81376",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case021/metadata.json": "24d16a45530d618044b4289dd73bccfe38893b742c352087e93cc4b1a618b5d4",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case022/metadata.json": "a59448603ef8565091845c4d8a77c98d3d7bed2f935ccbb2a672680a65fe26cf",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case023/metadata.json": "0178d4a4ea670bb0495fcee558192197e344dc1119eb1d014e8b191d3f63bef6",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case024/metadata.json": "94fa4369038937a00501e82ef4ea58e210cf133bf452ebf46be6cd6ef2193fdd",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case025/metadata.json": "ca6e69a5e33420086c2c99e3c46630201a81a446d7ebe1be81c686a5595fd0d2",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case026/metadata.json": "c616f9dd8f222935779da5009ba9a14cc00bff46e09b1ed8a5aefd00247010ac",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case027/metadata.json": "9aa9750482a914f3e02cac7cb3a1813206685014552b14ececdbba67f9c9aa78",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case028/metadata.json": "3e88967996ad2a23fbb36dd5b12cd734df64e7d78d475eaf7e3f77d2683b83c1",
+    "alignment/v7/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case029/metadata.json": "b7c4678380e0e2766de27caa4bcaf1c3b3fdb1c9ef08604edba5c01fa36e7e84",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case000/metadata.json": "5bc034ed5556c6e74b070579d14844974353dd4f63e1cbbe624a05c969bdfb17",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case001/metadata.json": "63ac54f6211f38903d9090d5ff0681fda26b40f10b4c512f4eb54f698a15913b",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case002/metadata.json": "3b50287493f7149786f8a990fe83d1cca75f712385cc19b19169c0d6c22c6a87",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case003/metadata.json": "e4a9c0cfdcc2d828096307ad2d853d171fe43e7ceba48fb8ff293332ed79ead1",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case004/metadata.json": "3cdfba9881d58eb7967f4946063c6e5abb073b0ad4cc2ab7b4a5f3003c490519",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case005/metadata.json": "b9371e7d4ee53cef8ab7685e7fc029f13efa27ab08e9ca905c459eaf8793fcfb",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case006/metadata.json": "1d0fbd094d58ca828a3b8ec59b3b7b042629e60a89bfab3d0335c734c475ed0f",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case007/metadata.json": "4556428aef2e738d1ec285368595a21d34b231dcbc40d84b9a542f5b1f556dcd",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case008/metadata.json": "8f59e616939ef76a816180b1d287af9005352ceb68e7ae9d5397e319cb2bd3cd",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/clean/clean_case009/metadata.json": "2ebf957b1dbf106d4d71774c5cddd1d39ec2277513131752167a8fb7e81eda2b",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case000/metadata.json": "7a6a55289df541d9e0b7c8f3054a3574892f4244ea72eb9107444ce199cad68d",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case001/metadata.json": "3cb537e33e4d0fe1270c86c7a08ce06a4e16b701859130808d422586ab096e9d",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case002/metadata.json": "ca4de7c4c5c63030362ae729c3c14686f43d5ee0f528a88d940f668da26b3b0c",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case003/metadata.json": "902c87a679e809f4303515054bbe20ccf325024c8350e568e4c70bcead645024",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case004/metadata.json": "be94b63cdb72bb4d6c03a523f02ab50de516624697cefe30f59c4dfe05656c9a",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case005/metadata.json": "67f0e624ced876d18d815af6512f291e8ec063789566fd80e76b92b114d6e433",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case006/metadata.json": "b9c36d42975aa34e4e8ea48eefbc80817e6802a3d3bbcf9acf0c44c6bbd4ada1",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case007/metadata.json": "19c7a8ad7d9a738ab699fa3333043eca11486f5e526452a66baafe24079caa85",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case008/metadata.json": "14e47f05723488ee70ec0267edf647eccbd43ff929501a62a0a67651ce45fb1f",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case009/metadata.json": "5296c0974e50dfada13c60158965c77c5402991d77b7734b1839f748f4dca8bc",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case010/metadata.json": "b268a29ac71b76581c1c7d304c03f6014af919406dbad56e5b6195f09c8a8984",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case011/metadata.json": "05a352f9f114d274968ed43d939ef9e71772ef3c6c4eecd7cc3fade2050d5cb4",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case012/metadata.json": "09e66d25a44e6138dc0e29c96461beab1224fd90612768732c44a874ca4eb10c",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case013/metadata.json": "445182d082e1b171671517674874a10b2c7da0007f67816b24eda3e0c63baacb",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case014/metadata.json": "c8425309f1d9f084d35c29d9b5649e6c28f7115d28d8f8e72904c3ded4999f6a",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case015/metadata.json": "6e83311dd5932da1af3822bf48888222bd65a15744be79ae09c5511d695d094a",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case016/metadata.json": "09766bfeef9b7c80177a6c781cb05091a6d3b58a8eed513d07aac386b4abf16f",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case017/metadata.json": "9c37c2ef6ca236a83d2652b80e7413181fbe4a1e1dc471e242177eb2db2116e4",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case018/metadata.json": "04c03f30a16c936ffc2540f6f0ab0c47f92368bd6aadddbfa16de4df8316d8a1",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case019/metadata.json": "9c1024176d295ff5126b55ef869501d4e703b8bb21fe96c95900c1ba0804de67",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case020/metadata.json": "c3a6e9ad8dea3ca4040023c6f33a799d79780300895ad10ad492453ae6e08fdb",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case021/metadata.json": "465bb71017916b8d004b753445ee459f27ef5c2994e7ff6fb32ce215c6d7d75e",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case022/metadata.json": "de81190112a8f1aa9e931fed555fdde000b4aa58ec7b5db91f3dbfe9db593ed0",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case023/metadata.json": "7337d3316bf7929533b6b74db66318fc58bce1a19402490f3900fee9a70c9f96",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case024/metadata.json": "1a00d71627c9b5489e9c18fd025cb5af4abc003c5bd9f2a9b7893878e54ae126",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case025/metadata.json": "f80e41c2f2a92c24d2803eb1cb0689a8050239f1b53880b24625c38de282d1eb",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case026/metadata.json": "8950cfa407e304005fc7dfbc7e737e666114db9fad91b0040cd5ab336655c9bb",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case027/metadata.json": "c8af5bdeb0509f2de358e1302246c1a87572320a618fda9e75a0179e90c07007",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case028/metadata.json": "1956c7cedbebf7bab0c1cfacfd38ce1f4cc673cda68c1d6c7f02171b0ab928ca",
+    "alignment/v10/evaluation/outputs/control2000_attempt0/warm_theia/seed0/plus/plus_case029/metadata.json": "142dc8d6230e36146003593d1a45eba26b7c310b11f8b9d0a48397947ff57744",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_theia/seed0/validation_00000.json": "dc6d4e32e5f2ad943716be4320b99f1f09aeb18c4f3c60ed688460993e905f95",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_theia/seed0/validation_01000.json": "41983117ea53ab74401c69d11ffbe463f97d51172fdb2f940728e21de627507c",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_theia/seed0/validation_02000.json": "f01e6f87472df8835b076406e6cd498249206ee16c415d6d2704ef6ccee3e3a2",
+    "alignment/v10/outputs/H17_full2000_attempt0/warm_theia/seed0/validation_00000.json": "21e07dfd98a9b536eeec4f888a82275a453aa8617f1e0c07747083f8bac22063",
+    "alignment/v10/outputs/H17_full2000_attempt0/warm_theia/seed0/validation_01000.json": "505f0037a25b621eb7d27951020afefa80dbb4bae050a895a0736e6f0d579624",
+    "alignment/v10/outputs/H17_full2000_attempt0/warm_theia/seed0/validation_02000.json": "e58e4cfdc27f3b907f40542266878502d48073cbc79ca7549e7467e00c91120c",
+    "alignment/v5/learning/svam_measured_points.csv": "ddbd8492cd706e58bc3ed8ebbbc2f78963840d49768205fe857301210b47b9aa",
+    "alignment/v5/svam_closedloop_ablation.csv": "009ae6482763beb307b1eb5ef18d352ac4ea49ffd030e272ef00b760a43bb94a",
+    "alignment/v11/outputs/smoke16_attempt0/augmentation_only/seed0/status.json": "37b94f3c4b5ab7180a49dba3f5a4b1aa0a5263c4f875467d7d45d82c289a6cb8",
+    "alignment/v11/outputs/smoke16_attempt0/augmentation_only/seed0/restore_loss_checks.json": "a8e1e87b5c432f3a58a4dee836ebe7ae32f40413ca1d2fd093bb5ee0f87e4a7c",
+    "alignment/v11/outputs/smoke16_attempt0/teacher_anchored/seed0/status.json": "92ca58ace234aa5af1cc6ba0e6cd649ef030af6622da747e6302feb817272db3",
+    "alignment/v11/outputs/smoke16_attempt0/teacher_anchored/seed0/restore_loss_checks.json": "a8e1e87b5c432f3a58a4dee836ebe7ae32f40413ca1d2fd093bb5ee0f87e4a7c",
+    "alignment/v11/outputs/smoke16_attempt0/augmentation_only/seed0/old_control_prefix.json": "9b47427411dc81e71bbd8347717fc930f8e99f6394fb548ebcc381a01143ae91"
+  }
+}

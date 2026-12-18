@@ -1,0 +1,61 @@
+{
+  "utc": "2026-11-25T00:49:30.069214+00:00",
+  "qualification": {
+    "path": "/path/to/Conv_AI/alignment/teacher_mean_alignment/qualification_recovery_CPU_7297051/completed.json",
+    "sha256": "f8affb9a46ba6e20cb963aaad732f454734820b88f7643e4ef6c34538948b17c",
+    "job": "7297051"
+  },
+  "arms": {
+    "mean_none": {
+      "timing": "unavailable",
+      "reason": "Original failed before timing list was committed; not reconstructed from counts."
+    },
+    "mean_task": {
+      "all_observed": {
+        "n": 16,
+        "mean_seconds": 4.592277387841023,
+        "median_seconds": 6.064956632442772,
+        "max_seconds": 7.061913966899738
+      },
+      "by_video_validity": {
+        "True": {
+          "n": 16,
+          "mean_seconds": 4.592277387841023,
+          "median_seconds": 6.064956632442772,
+          "max_seconds": 7.061913966899738
+        },
+        "False": null
+      },
+      "observed_max_times2000_seconds": 14123.827933799475,
+      "remaining_6h_wall_seconds_if_all2000_take_observed_max": 7476.172066200525,
+      "conditional_20k_training_only_GPU_hours_at_observed_validity_means": null,
+      "estimate_scope": "Only16 measured windows, different phases/validity, not stationary throughput or measured20k cost. Loading, validation, saving, requeues, diagnostics and evaluation excluded."
+    },
+    "mean_teacher": {
+      "all_observed": {
+        "n": 16,
+        "mean_seconds": 4.7743772929679835,
+        "median_seconds": 6.059710288071074,
+        "max_seconds": 8.33190819597803
+      },
+      "by_video_validity": {
+        "True": {
+          "n": 16,
+          "mean_seconds": 4.7743772929679835,
+          "median_seconds": 6.059710288071074,
+          "max_seconds": 8.33190819597803
+        },
+        "False": null
+      },
+      "observed_max_times2000_seconds": 16663.81639195606,
+      "remaining_6h_wall_seconds_if_all2000_take_observed_max": 4936.183608043939,
+      "conditional_20k_training_only_GPU_hours_at_observed_validity_means": null,
+      "estimate_scope": "Only16 measured windows, different phases/validity, not stationary throughput or measured20k cost. Loading, validation, saving, requeues, diagnostics and evaluation excluded."
+    }
+  },
+  "resource_only_override": "All three original pending jobs90min to6h, no source/model/data/optimizer/update-count/boundary change.",
+  "actual_max_partition_wall": "16h",
+  "actual_coc_GPU_run_minutes_limit": 1920,
+  "new_three_job_requested_GPU_run_minutes": 1080,
+  "actual_new_training_completed": false
+}

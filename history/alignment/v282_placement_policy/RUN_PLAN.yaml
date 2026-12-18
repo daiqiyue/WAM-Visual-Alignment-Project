@@ -1,0 +1,20 @@
+arm: registered_object_placement
+common_checkpoint_step: 10000
+endpoint_step: 15000
+optimizer_updates: 5000
+clean_training_demonstrations: 308
+auxiliary_every_updates: 4
+auxiliary_windows: 340
+auxiliary_demonstrations: 129
+independent_validation_actions: 142
+independent_validation_placement_windows: 68
+fixed_validation_steps: [10000, 10750, 12500, 15000]
+paired_controls: [native_15000, native_10000]
+development_cases: {clean: 20, libero_plus: 120}
+training_job: '7226327'
+independent_terminal_audit: '7226351'
+development_controller: '7226328'
+control_readback_job: '7226386'
+control_readback_audit: '7226491'
+shared_archive_job: '7226492'
+status: running

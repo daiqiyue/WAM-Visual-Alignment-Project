@@ -1,0 +1,48 @@
+{
+  "utc": "2026-11-13T19:35:33.534600+00:00",
+  "status": "running",
+  "training_models_completed": 7,
+  "updates_per_model": 20000,
+  "planned_new_rollouts": 980,
+  "completed_rollouts": {
+    "baseline": 103,
+    "patch": 0,
+    "relation": 0,
+    "cross_view": 0,
+    "temporal_stage": 0,
+    "weighted": 0,
+    "projected": 0
+  },
+  "evaluation_jobs": {
+    "v34": {
+      "eval_baseline_0": 7019524,
+      "eval_baseline_1": 7019800,
+      "eval_baseline_2": 7019801,
+      "eval_baseline_3": 7019802,
+      "eval_baseline_4": 7019803,
+      "eval_baseline_5": 7019804,
+      "eval_baseline_6": 7019805,
+      "eval_patch_0": 7020358,
+      "eval_relation_0": 7020360,
+      "eval_cross_view_0": 7020361,
+      "eval_temporal_stage_0": 7020362,
+      "eval_weighted_0": 7020363
+    },
+    "v35": {
+      "eval_projected_0": 7020357
+    }
+  },
+  "policy_success_rates": "not summarized before complete paired verification",
+  "shared_cap_bytes": 400000000000,
+  "new_method_training_started_this_turn": false,
+  "latest_shared_storage_measurement": {
+    "utc": "2026-11-13T19:35:33.331724+00:00",
+    "used_bytes": 231238361600,
+    "anticipated_bytes": 100000000,
+    "cap_bytes": 400000000000,
+    "passed": true,
+    "implementation": "safe_storage atomic-rename retry"
+  },
+  "valid_rollouts_so_far": 103,
+  "scheduler": "7020363|PENDING|v34-eval-weighted-0|(Resources)\n7020362|RUNNING|v34-eval-temporal_stage-0|compute-node\n7020361|RUNNING|v34-eval-cross_view-0|compute-node\n7020358|RUNNING|v34-eval-patch-0|compute-node\n7020360|RUNNING|v34-eval-relation-0|compute-node\n7020357|RUNNING|v35-eval_projected_0|compute-node\n7020356|RUNNING|dit4dit-hook-profile|compute-node\n7020343|RUNNING|dit4dit-donor-search|compute-node\n7020098|RUNNING|dit4dit-paired-screen|compute-node\n7019804|RUNNING|v34-eval-baseline-5|compute-node\n7019805|RUNNING|v34-eval-baseline-6|compute-node\n7019803|RUNNING|v34-eval-baseline-4|compute-node\n7019802|RUNNING|v34-eval-baseline-3|compute-node\n7019801|RUNNING|v34-eval-baseline-2|compute-node\n7019800|RUNNING|v34-eval-baseline-1|compute-node\n7019662|RUNNING|v34-controller|compute-node\n7019572|RUNNING|v35-controller|compute-node\n"
+}

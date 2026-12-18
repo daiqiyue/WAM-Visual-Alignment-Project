@@ -1,0 +1,1 @@
+唯一新变量为CSA currentRGB/task空间目标，固定原uniform λ和eligibility；原动作DiT/readers/videoLoRA/point/action/video FM保留。340参数无新增，教师训练loss-only，推理移除。只用clean LIBERO10；主比较v56uniform20k，旧无对齐/Theia为上下文参考。已暴露140开发例，非完整或未见Plus。

@@ -1,0 +1,174 @@
+{
+  "created_UTC": "2026-10-26T23:25:53.511368+00:00",
+  "stage": "after initial seed0 validation curves and correctness fits, before any trained-policy development rollout; before all final outcomes",
+  "trained_checkpoint_candidates": [
+    500,
+    1000,
+    2500,
+    5000
+  ],
+  "zero_checkpoint": "C0 functional reference only; do not call it a trained alignment result",
+  "shortlist_rule": "lowest142-window independent episode-validation action FM loss among nonzero checkpoints; plus step5000 if different; max2 per setting",
+  "development_cases": {
+    "clean": [
+      {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      {
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      {
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      {
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      {
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      {
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      {
+        "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      {
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "policy_seed": 7,
+        "init_state_id": 0
+      },
+      {
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 0
+      }
+    ],
+    "plus": [
+      {
+        "id": 2413,
+        "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_50",
+        "category": "Light Conditions",
+        "difficulty_level": 4,
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "suite_index": 2412,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      {
+        "id": 183,
+        "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_tb_17",
+        "category": "Background Textures",
+        "difficulty_level": 1,
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "suite_index": 182,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      {
+        "id": 1588,
+        "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_25",
+        "category": "Sensor Noise",
+        "difficulty_level": 4,
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "suite_index": 1587,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      {
+        "id": 2330,
+        "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_49",
+        "category": "Light Conditions",
+        "difficulty_level": 4,
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "suite_index": 2329,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      {
+        "id": 210,
+        "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_27",
+        "category": "Background Textures",
+        "difficulty_level": 3,
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "suite_index": 209,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      {
+        "id": 1730,
+        "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_23",
+        "category": "Sensor Noise",
+        "difficulty_level": 2,
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "suite_index": 1729,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      {
+        "id": 2473,
+        "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_18",
+        "category": "Light Conditions",
+        "difficulty_level": 5,
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "suite_index": 2472,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      {
+        "id": 142,
+        "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_28",
+        "category": "Background Textures",
+        "difficulty_level": 3,
+        "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "suite_index": 141,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      {
+        "id": 1869,
+        "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_0_noise_34",
+        "category": "Sensor Noise",
+        "difficulty_level": 4,
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "suite_index": 1868,
+        "policy_seed": 7,
+        "trials": 1
+      },
+      {
+        "id": 2338,
+        "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_10",
+        "category": "Light Conditions",
+        "difficulty_level": 5,
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "suite_index": 2337,
+        "policy_seed": 7,
+        "trials": 1
+      }
+    ]
+  },
+  "dev_selection_rule": "highest clean success count, then highest exposed Plus success count, then lower independent action FM loss; report every shortlisted score, not just winner",
+  "C0_comparison": "also report commonC0 reference; if all trained models worsen, state that plainly",
+  "final_protocol": "c5243f996b34c4ab261122454e1800212999f1816af7c801811175bd617d666a",
+  "no_final_outcome_used": true,
+  "formal_training_seeds": "not launched before all single-seed development settings complete and configuration/selection rules locked",
+  "identity_sha256": "4f2aceb7b51f700b168887e4d142b00d64cdcbf84666ffdba4712a5a0c4052e5"
+}

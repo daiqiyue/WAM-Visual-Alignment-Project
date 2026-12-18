@@ -1,0 +1,75 @@
+{
+  "status": "completed_CPU_readback_of_committed_boundary",
+  "arm": "mean_none",
+  "retained_new_updates": 2000,
+  "source_digests_verified": 145,
+  "actual_unique_windows": 2000,
+  "actual_train_episodes": 308,
+  "actual_video_updates": 1939,
+  "validation": [
+    {
+      "new_updates": 0,
+      "action_fm": 0.003039511253185813,
+      "action_mae": 0.012050627030928492,
+      "teacher_mean_external": 0.5907550151918975,
+      "teacher_mean_wrist": 0.43695246868989834,
+      "task_mean_external": 1.083904117765561,
+      "task_mean_wrist": 1.0303464617947458
+    },
+    {
+      "new_updates": 16,
+      "action_fm": 0.0030483604953165204,
+      "action_mae": 0.012034007488617928,
+      "teacher_mean_external": 0.5907653163016682,
+      "teacher_mean_wrist": 0.4368804548407944,
+      "task_mean_external": 1.0841246893708134,
+      "task_mean_wrist": 1.0301725387992993
+    },
+    {
+      "new_updates": 1000,
+      "action_fm": 0.0030661001049300234,
+      "action_mae": 0.01206534083949308,
+      "teacher_mean_external": 0.5922571857210616,
+      "teacher_mean_wrist": 0.43752917720818185,
+      "task_mean_external": 1.0853166059708932,
+      "task_mean_wrist": 1.0322207239731935
+    },
+    {
+      "new_updates": 2000,
+      "action_fm": 0.0030533016370740576,
+      "action_mae": 0.012040774074817314,
+      "teacher_mean_external": 0.5914382498029253,
+      "teacher_mean_wrist": 0.43788448185987877,
+      "task_mean_external": 1.085325733876564,
+      "task_mean_wrist": 1.0328118878770882
+    }
+  ],
+  "latest_full_recovery": {
+    "path": "/path/to/shared/assets/cosmos_visual_alignment/teacher_mean_alignment/training/mean_none/recovery_latest.pt.gz",
+    "bytes": 90738011,
+    "sha256": "270ab9f7da61f3e48bb20b9be28e0b88a9fa04684ed96e42971131632786a379",
+    "format": "gzip_of_original_torch_serialization",
+    "uncompressed_bytes": 98453845,
+    "uncompressed_sha256": "509bd0d30c0fb41d5283db5002b57f19fb635561f4ba9970786998f9f7146936",
+    "exact_training_resume_available": true,
+    "tensor_or_optimizer_precision_changed": false,
+    "role": "rolling internal full recovery lease; replaced atomically at next boundary"
+  },
+  "GPU_hot_restore_and_physical_action_exact": true,
+  "next_allocation_cold_next_update_verified": false,
+  "actual_discarded_probe_updates_in_main_segments": 1,
+  "sources": {
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/qualification_recovery_CPU_7297051/completed.json": "f8affb9a46ba6e20cb963aaad732f454734820b88f7643e4ef6c34538948b17c",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/qualification_GPU_7295764/mean_none/updates.jsonl": "1d057fb164f175f1dbcc41c69de300909bee5c0ad3a8a393414d09847d0886b6",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_none/GPU_7296283_attempt_0/completed.json": "a585b240c0f42f1ac5bd567dcb08794cb951fb98f11684bcae4e45c483f0d61a",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_none/GPU_7296283_attempt_0/updates.jsonl": "814ef82b6f4bd66d608441851e78057cb6be3bc50230e34d4a29d4fdae177a6d",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_none/GPU_7296283_attempt_0/validation_10000.json": "3434263c5b512ec4e05a183ea0bab0b851f44b77bf0559e6c6db754b370b6ac7",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_none/GPU_7296283_attempt_0/validation_10016.json": "a7a1ff89a3d2c469f3c1230c5d56953a0ee714e2ce697c01fd5574e3a9afe44a",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_none/GPU_7296283_attempt_0/validation_11000.json": "a608c797fc1f473cca36964ddfd87152730694ad686b6c41d787f50322dbdb2a",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_none/GPU_7296283_attempt_0/validation_12000.json": "4cfa8268965f53e502b88b846c5ac65308a9679d922807fa03e8be4bce4aa9ef",
+    "/path/to/shared/assets/cosmos_visual_alignment/teacher_mean_alignment/training/mean_none/recovery_latest.pt.gz": "270ab9f7da61f3e48bb20b9be28e0b88a9fa04684ed96e42971131632786a379"
+  },
+  "source_scope": "Rolling checkpoint hash verified at CPU read time; lease may later be replaced by the declared next boundary. Not a new permanent checkpoint.",
+  "new_closedloop_success_rate": null,
+  "full_study_complete": false
+}

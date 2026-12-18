@@ -1,0 +1,1 @@
+GPU7096511 FAILED1:0/154s afterstrictweightrestoration butbeforefirstdepthforward. Processoractuallyreturns[2,3,504,504]; officialAPIadds[None], omittedbynewloader. CPUactualshapeconfirmed. Source/plan/log/partialmetadata preserved; no completeddepthlabel/training/rollout. Independentlayout_v3 addsAPIbatchonly, CPUparitybeforeGPU.

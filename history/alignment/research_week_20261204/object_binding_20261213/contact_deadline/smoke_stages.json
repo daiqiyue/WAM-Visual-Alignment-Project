@@ -1,0 +1,69 @@
+{
+  "summary": "smoke_verified.json",
+  "summary_sha256": "b75de3b8ba614af5056f1c04e516433ffef0780b5d344da359038b882da2fe63",
+  "verified_all": false,
+  "total": 4,
+  "evidence": {
+    "primary": {
+      "endpoints": {
+        "original": {
+          "mug_false_other_unresolved": 2,
+          "both": 1,
+          "mug_only": 1
+        },
+        "clean_goal": {
+          "mug_only": 2,
+          "both": 1,
+          "mug_false_other_unresolved": 1
+        },
+        "live_goal": {
+          "mug_only": 4
+        }
+      },
+      "paired": {
+        "original_to_clean_goal": {
+          "new_mug_without_whole": [
+            "plus_long_0215_i39"
+          ],
+          "inferred_other_failure": [
+            {
+              "case": "plus_long_0846_i29",
+              "command_budget": 212,
+              "last_command": 212,
+              "task": 4
+            }
+          ]
+        },
+        "original_to_live_goal": {
+          "new_mug_without_whole": [
+            "plus_long_0215_i39",
+            "plus_long_2450_i39"
+          ],
+          "inferred_other_failure": [
+            {
+              "case": "plus_long_0846_i29",
+              "command_budget": 212,
+              "last_command": 212,
+              "task": 4
+            }
+          ]
+        },
+        "clean_goal_to_live_goal": {
+          "new_mug_without_whole": [
+            "plus_long_2450_i39"
+          ],
+          "inferred_other_failure": [
+            {
+              "case": "plus_long_1682_i25",
+              "command_budget": 520,
+              "last_command": 520,
+              "task": 4
+            }
+          ]
+        }
+      }
+    }
+  },
+  "endpoint_scope": "the archived per-case action budget, including early successful tapes",
+  "method": "if the main predicate holds and the AND goal fails, the single other predicate is false"
+}

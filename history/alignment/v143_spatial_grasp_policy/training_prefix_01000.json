@@ -1,0 +1,157 @@
+{
+  "scope": "matched retained training samples only, no held-out accuracy or new rollout",
+  "total_updates_per_arm": 1000,
+  "unique_windows": 997,
+  "unique_episodes": 299,
+  "source_prefixes": {
+    "detached": {
+      "file": "/path/to/Conv_AI/alignment/v143_spatial_grasp_policy/production/detached/GPU_7197137/updates.jsonl",
+      "prefix_sha256": "d1a0d7e3d81db1cd243ebf45f13fc7bc446260c21a721f0b46e5d4280586a080"
+    },
+    "aligned": {
+      "file": "/path/to/Conv_AI/alignment/v143_spatial_grasp_policy/production/aligned/GPU_7197138/updates.jsonl",
+      "prefix_sha256": "811db37b13a6d5afce363f21f1f614cc50bc9bd030e7fa3399d35301919f2d4a"
+    }
+  },
+  "losses": {
+    "action": {
+      "samples": 1000,
+      "detached": 0.006316827820817707,
+      "aligned": 0.006332018792905728,
+      "aligned_minus_detached": 1.5190972088021227e-05,
+      "aligned_lower": 482
+    },
+    "auxiliary": {
+      "samples": 250,
+      "detached": 1.5043190141916276,
+      "aligned": 1.5034180663824082,
+      "aligned_minus_detached": -0.0009009478092193604,
+      "aligned_lower": 168
+    },
+    "video": {
+      "samples": 978,
+      "detached": 0.06430058431400248,
+      "aligned": 0.0642993760696119,
+      "aligned_minus_detached": -1.2082443905876215e-06,
+      "aligned_lower": 480
+    }
+  },
+  "groups": [
+    {
+      "cumulative_steps": [
+        5001,
+        5250
+      ],
+      "losses": {
+        "action": {
+          "samples": 250,
+          "detached": 0.007242570133763365,
+          "aligned": 0.007260117105033714,
+          "aligned_minus_detached": 1.7546971270348875e-05,
+          "aligned_lower": 122
+        },
+        "auxiliary": {
+          "samples": 62,
+          "detached": 2.498002209971028,
+          "aligned": 2.497631836322046,
+          "aligned_minus_detached": -0.0003703736489818942,
+          "aligned_lower": 41
+        },
+        "video": {
+          "samples": 246,
+          "detached": 0.0838240344206068,
+          "aligned": 0.08381927802182007,
+          "aligned_minus_detached": -4.756398786737667e-06,
+          "aligned_lower": 128
+        }
+      }
+    },
+    {
+      "cumulative_steps": [
+        5251,
+        5500
+      ],
+      "losses": {
+        "action": {
+          "samples": 250,
+          "detached": 0.007081634204369038,
+          "aligned": 0.007100284096319229,
+          "aligned_minus_detached": 1.864989195019007e-05,
+          "aligned_lower": 106
+        },
+        "auxiliary": {
+          "samples": 63,
+          "detached": 1.5001509738346888,
+          "aligned": 1.4993442349017612,
+          "aligned_minus_detached": -0.0008067389329274496,
+          "aligned_lower": 41
+        },
+        "video": {
+          "samples": 243,
+          "detached": 0.06897856891174406,
+          "aligned": 0.068976232405453,
+          "aligned_minus_detached": -2.336506291058819e-06,
+          "aligned_lower": 121
+        }
+      }
+    },
+    {
+      "cumulative_steps": [
+        5501,
+        5750
+      ],
+      "losses": {
+        "action": {
+          "samples": 250,
+          "detached": 0.006820798927685246,
+          "aligned": 0.006834194334922358,
+          "aligned_minus_detached": 1.3395407237112523e-05,
+          "aligned_lower": 130
+        },
+        "auxiliary": {
+          "samples": 62,
+          "detached": 1.0933643565062554,
+          "aligned": 1.0923375275827223,
+          "aligned_minus_detached": -0.0010268289235330398,
+          "aligned_lower": 39
+        },
+        "video": {
+          "samples": 245,
+          "detached": 0.054586136097810704,
+          "aligned": 0.054586157452657214,
+          "aligned_minus_detached": 2.1354846504269814e-08,
+          "aligned_lower": 119
+        }
+      }
+    },
+    {
+      "cumulative_steps": [
+        5751,
+        6000
+      ],
+      "losses": {
+        "action": {
+          "samples": 250,
+          "detached": 0.0041223080174531785,
+          "aligned": 0.004133479635347612,
+          "aligned_minus_detached": 1.117161789443344e-05,
+          "aligned_lower": 124
+        },
+        "auxiliary": {
+          "samples": 63,
+          "detached": 0.9350081757893638,
+          "aligned": 0.9336147497570704,
+          "aligned_minus_detached": -0.0013934260322934105,
+          "aligned_lower": 47
+        },
+        "video": {
+          "samples": 244,
+          "detached": 0.049712554926671024,
+          "aligned": 0.04971481291920741,
+          "aligned_minus_detached": 2.257992536379177e-06,
+          "aligned_lower": 112
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "status": "completed_CPU_existing2000_validation_point_full5000_running",
+  "checked_UTC": "2026-11-10T02:10:25.613218+00:00",
+  "common_comparisons": [
+    {
+      "metric": "mean_action_loss",
+      "moving_target": 0.026793638704111798,
+      "fixed_C0_target": 0.026680642366409303,
+      "difference_percent": -0.42172822792133635
+    },
+    {
+      "metric": "mean_photometric_action_loss",
+      "moving_target": 0.06185942543670535,
+      "fixed_C0_target": 0.06255405116826296,
+      "difference_percent": 1.1229100927688807
+    },
+    {
+      "metric": "mean_official_optical_action_loss",
+      "moving_target": 0.05611741049215198,
+      "fixed_C0_target": 0.05600379505194723,
+      "difference_percent": -0.2024602333007386
+    },
+    {
+      "metric": "mean_background_action_loss",
+      "moving_target": 0.3289604211691767,
+      "fixed_C0_target": 0.3347976377699524,
+      "difference_percent": 1.7744434360916106
+    },
+    {
+      "metric": "mean_video_loss",
+      "moving_target": 0.13251771656796335,
+      "fixed_C0_target": 0.1324956014752388,
+      "difference_percent": -0.016688404612830166
+    },
+    {
+      "metric": "mean_alignment_loss",
+      "moving_target": 0.07802340281195938,
+      "fixed_C0_target": 0.08087107380852103,
+      "difference_percent": 3.6497651908680373
+    }
+  ],
+  "validation_windows": 20,
+  "validation_episodes": 10,
+  "training_plan_sha256": "536566325bd171a79acd33fc444a8fa86df00fd2c7e783d18e01ae2c4adf4b13",
+  "actual_validation_steps": [
+    0,
+    500,
+    1000,
+    2000
+  ],
+  "coverage": [
+    {
+      "setting": "moving_target",
+      "updates": 2000,
+      "episodes": 308,
+      "windows": 1987,
+      "video_updates": 1940,
+      "norm_gt1": 266,
+      "mean_update_seconds_excluding_first10": 1.4541467711126466
+    },
+    {
+      "setting": "fixed_C0_target",
+      "updates": 2000,
+      "episodes": 308,
+      "windows": 1987,
+      "video_updates": 1940,
+      "norm_gt1": 267,
+      "mean_update_seconds_excluding_first10": 2.2458030180947683
+    }
+  ],
+  "all2000_sample_and_augmentation_exact": true,
+  "RNG_modes_and_fixed_C0_stability_passed": true,
+  "new_fixed_C0_optical_memory_MSE": 0.08534890320152044,
+  "new_fixed_C0_initial": 0.09706458309665322,
+  "new_fixed_C0_change_percent": -12.06998425313046,
+  "old_fixed_C0_at2000": null,
+  "old_fixed_C0_scope": "unavailable; existing old diagnostic only0/1000/5000, no interpolation",
+  "checkpoint2000": "/path/to/Conv_AI/alignment/v20/retry1/outputs/fixed_C0_5000_attempt0/native_official_memory/seed0/step_02000_locked.pt",
+  "checkpoint2000_sha256": "0e390b5a48b78b8536c71882a2803f411024d83ddd99461f32359dd0165b53ba",
+  "checkpoint2000_recovery": "not separately tested; final5000 exact recovery still required",
+  "new_GPU_jobs": 0,
+  "new_validation_computation": 0,
+  "new_policy_rollouts": 0,
+  "new_success_rate": null,
+  "full_training_completed": false,
+  "goal_achieved": false,
+  "selection": "fixed5000 unchanged;20-window curves separate from prospective142-window validation"
+}

@@ -1,0 +1,845 @@
+{
+  "utc": "2026-11-20T15:17:19.300250+00:00",
+  "status": "independent_CPU_recomputed_readout",
+  "GPU_job": "7195717",
+  "source": {
+    "/path/to/Conv_AI/alignment/v141_clean_carry_targets/vision_plan.json": "4f85aa5d898b0eafd429d5c240a195d2e08769f88103c0def66e1d506e695c32",
+    "/path/to/Conv_AI/alignment/v141_clean_carry_targets/GPU_7195717/completed.json": "247b2e1d2bacecdcfd5f929b5751759d961c3192eb7be6e7270c1d35b6d7a671",
+    "/path/to/Conv_AI/alignment/v141_clean_carry_targets/completed.json": "02f0a488bf22edac465564d939265fa78ca45347ba6734c98ae365177939865d",
+    "/path/to/Conv_AI/alignment/v141_clean_carry_targets/pose_probe.json": "0b8060986322f65349512ea42f237fd6dd34c70f79b444fc178e049044f9e3ce",
+    "/path/to/Conv_AI/alignment/v141_clean_carry_targets/audit_vision.py": "0395f5dd5b679ffa03ff06211e807cf60fb26e389f2a6615c950ae763aa6ea31"
+  },
+  "results": {
+    "pose": {
+      "accuracy": 0.8951612903225806,
+      "AUROC": 0.936965811965812,
+      "balanced_accuracy": 0.8963675213675213,
+      "matched_pair_wins": 14,
+      "matched_pair_ties": 0,
+      "matched_pair_losses": 20,
+      "matched_pair_count": 34
+    },
+    "pose_wrist": {
+      "accuracy": 0.9032258064516129,
+      "AUROC": 0.9444444444444444,
+      "balanced_accuracy": 0.9033119658119658,
+      "matched_pair_wins": 20,
+      "matched_pair_ties": 0,
+      "matched_pair_losses": 14,
+      "matched_pair_count": 34
+    },
+    "pose_external": {
+      "accuracy": 0.8709677419354839,
+      "AUROC": 0.9460470085470085,
+      "balanced_accuracy": 0.8701923076923077,
+      "matched_pair_wins": 28,
+      "matched_pair_ties": 0,
+      "matched_pair_losses": 6,
+      "matched_pair_count": 34
+    },
+    "pose_dual": {
+      "accuracy": 0.8790322580645161,
+      "AUROC": 0.9244123931623932,
+      "balanced_accuracy": 0.874465811965812,
+      "matched_pair_wins": 18,
+      "matched_pair_ties": 0,
+      "matched_pair_losses": 16,
+      "matched_pair_count": 34
+    }
+  },
+  "validation_events": 124,
+  "pairs": 34,
+  "distinct_negative_anchors": 10,
+  "per_group": {
+    "task": {
+      "0": {
+        "pairs": 8,
+        "wins": {
+          "pose": 8,
+          "pose_wrist": 8,
+          "pose_external": 7,
+          "pose_dual": 8,
+          "task_elapsed": 8
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "1": {
+        "pairs": 1,
+        "wins": {
+          "pose": 1,
+          "pose_wrist": 1,
+          "pose_external": 1,
+          "pose_dual": 1,
+          "task_elapsed": 0
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "2": {
+        "pairs": 4,
+        "wins": {
+          "pose": 1,
+          "pose_wrist": 3,
+          "pose_external": 3,
+          "pose_dual": 1,
+          "task_elapsed": 2
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "3": {
+        "pairs": 3,
+        "wins": {
+          "pose": 2,
+          "pose_wrist": 2,
+          "pose_external": 1,
+          "pose_dual": 2,
+          "task_elapsed": 2
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "6": {
+        "pairs": 2,
+        "wins": {
+          "pose": 0,
+          "pose_wrist": 2,
+          "pose_external": 0,
+          "pose_dual": 1,
+          "task_elapsed": 0
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "7": {
+        "pairs": 16,
+        "wins": {
+          "pose": 2,
+          "pose_wrist": 4,
+          "pose_external": 16,
+          "pose_dual": 5,
+          "task_elapsed": 6
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 1
+        }
+      }
+    },
+    "negative_anchor": {
+      "(346, 32)": {
+        "pairs": 6,
+        "wins": {
+          "pose": 6,
+          "pose_wrist": 6,
+          "pose_external": 6,
+          "pose_dual": 6,
+          "task_elapsed": 6
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "(125, 36)": {
+        "pairs": 1,
+        "wins": {
+          "pose": 1,
+          "pose_wrist": 1,
+          "pose_external": 0,
+          "pose_dual": 1,
+          "task_elapsed": 1
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "(129, 32)": {
+        "pairs": 1,
+        "wins": {
+          "pose": 1,
+          "pose_wrist": 1,
+          "pose_external": 1,
+          "pose_dual": 1,
+          "task_elapsed": 1
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "(62, 177)": {
+        "pairs": 1,
+        "wins": {
+          "pose": 1,
+          "pose_wrist": 1,
+          "pose_external": 1,
+          "pose_dual": 1,
+          "task_elapsed": 0
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "(84, 80)": {
+        "pairs": 3,
+        "wins": {
+          "pose": 0,
+          "pose_wrist": 2,
+          "pose_external": 2,
+          "pose_dual": 1,
+          "task_elapsed": 2
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "(342, 88)": {
+        "pairs": 1,
+        "wins": {
+          "pose": 1,
+          "pose_wrist": 1,
+          "pose_external": 1,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "(351, 186)": {
+        "pairs": 1,
+        "wins": {
+          "pose": 1,
+          "pose_wrist": 0,
+          "pose_external": 1,
+          "pose_dual": 0,
+          "task_elapsed": 1
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "(72, 186)": {
+        "pairs": 2,
+        "wins": {
+          "pose": 1,
+          "pose_wrist": 2,
+          "pose_external": 0,
+          "pose_dual": 2,
+          "task_elapsed": 1
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "(376, 104)": {
+        "pairs": 2,
+        "wins": {
+          "pose": 0,
+          "pose_wrist": 2,
+          "pose_external": 0,
+          "pose_dual": 1,
+          "task_elapsed": 0
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 0
+        }
+      },
+      "(347, 159)": {
+        "pairs": 16,
+        "wins": {
+          "pose": 2,
+          "pose_wrist": 4,
+          "pose_external": 16,
+          "pose_dual": 5,
+          "task_elapsed": 6
+        },
+        "ties": {
+          "pose": 0,
+          "pose_wrist": 0,
+          "pose_external": 0,
+          "pose_dual": 0,
+          "task_elapsed": 1
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "positive_episode": 33,
+      "positive_anchor": 176,
+      "negative_episode": 346,
+      "negative_anchor": 32,
+      "task": 0,
+      "normalized_pose_RMS": 0.8340750728193821,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 125,
+      "positive_anchor": 178,
+      "negative_episode": 346,
+      "negative_anchor": 32,
+      "task": 0,
+      "normalized_pose_RMS": 0.9049446119815291,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 129,
+      "positive_anchor": 181,
+      "negative_episode": 346,
+      "negative_anchor": 32,
+      "task": 0,
+      "normalized_pose_RMS": 0.9183539560844315,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 257,
+      "positive_anchor": 69,
+      "negative_episode": 125,
+      "negative_anchor": 36,
+      "task": 0,
+      "normalized_pose_RMS": 0.26845831273429765,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": -1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 257,
+      "positive_anchor": 220,
+      "negative_episode": 346,
+      "negative_anchor": 32,
+      "task": 0,
+      "normalized_pose_RMS": 0.7336314747523089,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 264,
+      "positive_anchor": 194,
+      "negative_episode": 346,
+      "negative_anchor": 32,
+      "task": 0,
+      "normalized_pose_RMS": 0.7465340507467565,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 346,
+      "positive_anchor": 172,
+      "negative_episode": 129,
+      "negative_anchor": 32,
+      "task": 0,
+      "normalized_pose_RMS": 0.8628242188093997,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 362,
+      "positive_anchor": 181,
+      "negative_episode": 346,
+      "negative_anchor": 32,
+      "task": 0,
+      "normalized_pose_RMS": 0.868846402070296,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 369,
+      "positive_anchor": 151,
+      "negative_episode": 62,
+      "negative_anchor": 177,
+      "task": 1,
+      "normalized_pose_RMS": 0.1289210938985438,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 142,
+      "positive_anchor": 86,
+      "negative_episode": 84,
+      "negative_anchor": 80,
+      "task": 2,
+      "normalized_pose_RMS": 0.31854937234973385,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 226,
+      "positive_anchor": 73,
+      "negative_episode": 84,
+      "negative_anchor": 80,
+      "task": 2,
+      "normalized_pose_RMS": 0.27902208722772,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 339,
+      "positive_anchor": 78,
+      "negative_episode": 342,
+      "negative_anchor": 88,
+      "task": 2,
+      "normalized_pose_RMS": 0.4370514362930099,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 342,
+      "positive_anchor": 156,
+      "negative_episode": 84,
+      "negative_anchor": 80,
+      "task": 2,
+      "normalized_pose_RMS": 0.9302621772126145,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": 1,
+        "pose_external": -1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 48,
+      "positive_anchor": 208,
+      "negative_episode": 351,
+      "negative_anchor": 186,
+      "task": 3,
+      "normalized_pose_RMS": 0.37000415102784334,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 184,
+      "positive_anchor": 160,
+      "negative_episode": 72,
+      "negative_anchor": 186,
+      "task": 3,
+      "normalized_pose_RMS": 0.2637475895616109,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": -1,
+        "pose_dual": 1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 345,
+      "positive_anchor": 199,
+      "negative_episode": 72,
+      "negative_anchor": 186,
+      "task": 3,
+      "normalized_pose_RMS": 0.2956857971502188,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": 1,
+        "pose_external": -1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 10,
+      "positive_anchor": 84,
+      "negative_episode": 376,
+      "negative_anchor": 104,
+      "task": 6,
+      "normalized_pose_RMS": 0.4381550357553616,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": 1,
+        "pose_external": -1,
+        "pose_dual": 1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 115,
+      "positive_anchor": 93,
+      "negative_episode": 376,
+      "negative_anchor": 104,
+      "task": 6,
+      "normalized_pose_RMS": 0.5165419719622801,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": 1,
+        "pose_external": -1,
+        "pose_dual": -1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 17,
+      "positive_anchor": 44,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.9306562113246133,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 17,
+      "positive_anchor": 159,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.8073405923872942,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": 0
+      }
+    },
+    {
+      "positive_episode": 42,
+      "positive_anchor": 44,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.8768137818384537,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 42,
+      "positive_anchor": 166,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.3679723814080795,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 128,
+      "positive_anchor": 47,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.8956324233591467,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 128,
+      "positive_anchor": 179,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.3226693287218279,
+      "sign": {
+        "pose": 1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 201,
+      "positive_anchor": 45,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.9009210300132207,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 201,
+      "positive_anchor": 170,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.4492513889999432,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 215,
+      "positive_anchor": 44,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.871167523935849,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 215,
+      "positive_anchor": 176,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.2711979430067173,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 305,
+      "positive_anchor": 36,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.8051925921730837,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 305,
+      "positive_anchor": 158,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.5202355119652681,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 320,
+      "positive_anchor": 36,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.9790651629972218,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 320,
+      "positive_anchor": 160,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.38265901234915106,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": 1,
+        "pose_external": 1,
+        "pose_dual": 1,
+        "task_elapsed": 1
+      }
+    },
+    {
+      "positive_episode": 328,
+      "positive_anchor": 53,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.7902122746023355,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": -1
+      }
+    },
+    {
+      "positive_episode": 328,
+      "positive_anchor": 184,
+      "negative_episode": 347,
+      "negative_anchor": 159,
+      "task": 7,
+      "normalized_pose_RMS": 0.12427241571940484,
+      "sign": {
+        "pose": -1,
+        "pose_wrist": -1,
+        "pose_external": 1,
+        "pose_dual": -1,
+        "task_elapsed": 1
+      }
+    }
+  ],
+  "raw_weights_unchanged": true,
+  "scope": "No policy or OOD score. Original plans remain; task and negative-anchor stratifications are descriptive."
+}

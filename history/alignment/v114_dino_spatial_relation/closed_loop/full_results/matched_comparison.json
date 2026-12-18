@@ -1,0 +1,179 @@
+{
+  "status": "verified_native_vs_spatial_same_cases",
+  "utc": "2026-11-20T15:23:03.903760+00:00",
+  "reference_sha256": "6f5c4b8406bfced5a4a569eba4ee7714195a18dfba8cef52b82a21363dad137f",
+  "spatial_sha256": "c578c1ed2116e0cd7b28975f07db8f8c57674ebc60b19bd6ac327f9ddc91df96",
+  "rates": [
+    {
+      "category": "Clean",
+      "arm": "none",
+      "successes": 20,
+      "trials": 20
+    },
+    {
+      "category": "Clean",
+      "arm": "spatial",
+      "successes": 20,
+      "trials": 20
+    },
+    {
+      "category": "Background Textures",
+      "arm": "none",
+      "successes": 11,
+      "trials": 40
+    },
+    {
+      "category": "Background Textures",
+      "arm": "spatial",
+      "successes": 11,
+      "trials": 40
+    },
+    {
+      "category": "Light Conditions",
+      "arm": "none",
+      "successes": 36,
+      "trials": 40
+    },
+    {
+      "category": "Light Conditions",
+      "arm": "spatial",
+      "successes": 32,
+      "trials": 40
+    },
+    {
+      "category": "Sensor Noise",
+      "arm": "none",
+      "successes": 21,
+      "trials": 40
+    },
+    {
+      "category": "Sensor Noise",
+      "arm": "spatial",
+      "successes": 23,
+      "trials": 40
+    },
+    {
+      "category": "OOD",
+      "arm": "none",
+      "successes": 68,
+      "trials": 120
+    },
+    {
+      "category": "OOD",
+      "arm": "spatial",
+      "successes": 66,
+      "trials": 120
+    }
+  ],
+  "contrasts": [
+    {
+      "arm": "spatial",
+      "reference_arm": "none",
+      "cases": 20,
+      "wins": [],
+      "losses": [],
+      "net_percentage_points": 0.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "spatial",
+      "reference_arm": "none",
+      "cases": 40,
+      "wins": [
+        "plus_t01_c1_v0_i08",
+        "plus_t02_c1_v1_i08",
+        "plus_t03_c1_v0_i07"
+      ],
+      "losses": [
+        "plus_t00_c1_v0_i08",
+        "plus_t01_c1_v1_i08",
+        "plus_t03_c1_v0_i08"
+      ],
+      "net_percentage_points": 0.0,
+      "category": "Background Textures",
+      "task_bootstrap_descriptive95_pp": [
+        -7.5,
+        7.5
+      ]
+    },
+    {
+      "arm": "spatial",
+      "reference_arm": "none",
+      "cases": 40,
+      "wins": [],
+      "losses": [
+        "plus_t04_c0_v0_i08",
+        "plus_t07_c0_v0_i08",
+        "plus_t07_c0_v1_i08",
+        "plus_t09_c0_v0_i07"
+      ],
+      "net_percentage_points": -10.0,
+      "category": "Light Conditions",
+      "task_bootstrap_descriptive95_pp": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "spatial",
+      "reference_arm": "none",
+      "cases": 40,
+      "wins": [
+        "plus_t01_c2_v0_i07",
+        "plus_t02_c2_v0_i07",
+        "plus_t02_c2_v1_i07",
+        "plus_t08_c2_v1_i07",
+        "plus_t08_c2_v1_i08"
+      ],
+      "losses": [
+        "plus_t05_c2_v0_i07",
+        "plus_t05_c2_v1_i07",
+        "plus_t05_c2_v1_i08"
+      ],
+      "net_percentage_points": 5.0,
+      "category": "Sensor Noise",
+      "task_bootstrap_descriptive95_pp": [
+        -17.5,
+        25.0
+      ]
+    },
+    {
+      "arm": "spatial",
+      "reference_arm": "none",
+      "cases": 120,
+      "wins": [
+        "plus_t01_c1_v0_i08",
+        "plus_t01_c2_v0_i07",
+        "plus_t02_c1_v1_i08",
+        "plus_t02_c2_v0_i07",
+        "plus_t02_c2_v1_i07",
+        "plus_t03_c1_v0_i07",
+        "plus_t08_c2_v1_i07",
+        "plus_t08_c2_v1_i08"
+      ],
+      "losses": [
+        "plus_t00_c1_v0_i08",
+        "plus_t01_c1_v1_i08",
+        "plus_t03_c1_v0_i08",
+        "plus_t04_c0_v0_i08",
+        "plus_t05_c2_v0_i07",
+        "plus_t05_c2_v1_i07",
+        "plus_t05_c2_v1_i08",
+        "plus_t07_c0_v0_i08",
+        "plus_t07_c0_v1_i08",
+        "plus_t09_c0_v0_i07"
+      ],
+      "net_percentage_points": -1.6666666666666667,
+      "category": "OOD",
+      "task_bootstrap_descriptive95_pp": [
+        -10.0,
+        7.5
+      ]
+    }
+  ],
+  "scope": "One training seed, exposed LIBERO-10/Long visual development subset"
+}

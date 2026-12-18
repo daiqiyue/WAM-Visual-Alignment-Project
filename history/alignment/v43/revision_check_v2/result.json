@@ -1,0 +1,111 @@
+{
+  "status": "completed",
+  "utc": "2026-11-15T16:44:34.589988+00:00",
+  "job": "7086883",
+  "plan_sha256": "e2c9f30f2821ce7b41860030a49b571c350043a89c621f80885fc236cfa57cee",
+  "teacher_identity": {
+    "kind": "theia",
+    "model": "theaiinstitute/theia-base-patch16-224-cdiv",
+    "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+    "grid": "native14",
+    "output": "encoder_patch768_no_CLS",
+    "assets": [
+      {
+        "repo": "theaiinstitute/theia-base-patch16-224-cdiv",
+        "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+        "file": "config.json",
+        "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia/config.json",
+        "bytes": 849,
+        "sha256": "108f6829f927154dea802eb7dd66293cc871fa202376f8ef628cd68bbbaffc5d",
+        "url": "https://huggingface.co/theaiinstitute/theia-base-patch16-224-cdiv/resolve/90eaf9cf0bf1c709d525862125e72ce12aed901c/config.json"
+      },
+      {
+        "repo": "theaiinstitute/theia-base-patch16-224-cdiv",
+        "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+        "file": "theia_model.py",
+        "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia/theia_model.py",
+        "bytes": 65472,
+        "sha256": "32f95ed833982018a72a0acdfef16d490c018fea62bdb87feb3c78b6ce60d5a4",
+        "url": "https://huggingface.co/theaiinstitute/theia-base-patch16-224-cdiv/resolve/90eaf9cf0bf1c709d525862125e72ce12aed901c/theia_model.py"
+      },
+      {
+        "repo": "theaiinstitute/theia-base-patch16-224-cdiv",
+        "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+        "file": "LICENSE",
+        "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia/LICENSE",
+        "bytes": 1596,
+        "sha256": "16b72918d61f08d14fdae53ba8786f9099d85e68bc604311eba8db1c455c2f27",
+        "url": "https://huggingface.co/theaiinstitute/theia-base-patch16-224-cdiv/resolve/90eaf9cf0bf1c709d525862125e72ce12aed901c/LICENSE"
+      },
+      {
+        "repo": "theaiinstitute/theia-base-patch16-224-cdiv",
+        "revision": "90eaf9cf0bf1c709d525862125e72ce12aed901c",
+        "file": "model.safetensors",
+        "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia/model.safetensors",
+        "bytes": 558749296,
+        "sha256": "b3bc8396ca75d79b3ba00e0e4251b7589e044741410f116c91befe34372fa645",
+        "url": "https://huggingface.co/theaiinstitute/theia-base-patch16-224-cdiv/resolve/90eaf9cf0bf1c709d525862125e72ce12aed901c/model.safetensors"
+      },
+      {
+        "repo": "facebook/deit-base-patch16-224",
+        "revision": "fb2c78a54a5637dec350432794f7b93e31f910c9",
+        "file": "config.json",
+        "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia_backbone/config.json",
+        "bytes": 69594,
+        "sha256": "a43a0550e4faa7730be2b6911bf67634855855ae47d11de54ee7b41ff769539e",
+        "url": "https://huggingface.co/facebook/deit-base-patch16-224/resolve/fb2c78a54a5637dec350432794f7b93e31f910c9/config.json"
+      },
+      {
+        "repo": "facebook/deit-base-patch16-224",
+        "revision": "fb2c78a54a5637dec350432794f7b93e31f910c9",
+        "file": "preprocessor_config.json",
+        "local_path": "/path/to/Conv_AI/alignment/v6/assets/theia_backbone/preprocessor_config.json",
+        "bytes": 160,
+        "sha256": "90d1ae427c27d2b9dcb01f6a62ba96aa67aac2de1697c59cd212055b5035c4a2",
+        "url": "https://huggingface.co/facebook/deit-base-patch16-224/resolve/fb2c78a54a5637dec350432794f7b93e31f910c9/preprocessor_config.json"
+      }
+    ],
+    "preprocess": "pinned_AutoImageProcessor",
+    "processor": {
+      "_processor_class": null,
+      "do_resize": true,
+      "do_rescale": true,
+      "do_normalize": true,
+      "size": {
+        "height": 224,
+        "width": 224
+      },
+      "resample": 2,
+      "rescale_factor": 0.00392156862745098,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "do_convert_rgb": null,
+      "image_processor_type": "ViTImageProcessor"
+    },
+    "dataset_split": "63d5558ae47b0470677a47c814ca54c7cb5130cf070e2328697563752c17b6ee"
+  },
+  "paired_sources": 30,
+  "independent_tasks": 10,
+  "measured_view_time_rows": 300,
+  "RGB_encodings_requested": 600,
+  "unique_RGB_encodings": 350,
+  "teacher_extraction_seconds": 16.32806177274324,
+  "total_program_seconds": 20.085965299978852,
+  "measurements": "/path/to/shared/assets/cosmos_visual_alignment/v43_teacher_sensitivity/revision_check_v2/probe/measurements.csv",
+  "measurements_sha256": "c4ee881610f5dae8180329fc001c2a0824156a8e40defecf8956d9f71c2c6bbe",
+  "online_policy_teacher_cost": "not measured, no policy loaded",
+  "new_training_updates": 0,
+  "new_rollouts": 0,
+  "all_new_features_stored_outside_training_cache": true,
+  "original_same_state_inputs_unchanged": true,
+  "peak_GPU_allocated_bytes": 388852736,
+  "interpretation": "Feature sensitivity is not semantic accuracy or control benefit. Time/view rows are correlated within10 tasks. Absolute and delta cosine have different targets and cannot be ranked as equivalent losses."
+}

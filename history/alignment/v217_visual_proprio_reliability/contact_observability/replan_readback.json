@@ -1,0 +1,7438 @@
+{
+  "utc": "2026-11-21T06:33:59.674438+00:00",
+  "source_sha256": "7b9864f944d71a92499fa8595c571b9aa19dfc592eff14bb1d2e7a29896f143a",
+  "source_job": "7213459",
+  "original_clean_only": true,
+  "training_episodes": 254,
+  "held_episodes": 56,
+  "training_windows": 3280,
+  "held_windows": 732,
+  "held_empty_windows": 46,
+  "coverage_step": 8,
+  "fit_results": {
+    "aperture_only": {
+      "roc_auc": 0.6612371656737229,
+      "balanced_accuracy": 0.6327481303080238,
+      "average_precision": 0.9709501793410352,
+      "center": [
+        0.03196538178703232
+      ],
+      "scale": [
+        0.019319257437769143
+      ],
+      "coefficient": [
+        0.3005667657816035
+      ],
+      "bias": 0.0305541612219808,
+      "fixed_decision_threshold": 0.5,
+      "empty_grip_detection": 0.717391304347826,
+      "stable_grip_detection": 0.5481049562682215
+    },
+    "fine_history_reference": {
+      "roc_auc": 0.9646976803143618,
+      "balanced_accuracy": 0.9048358473824312,
+      "average_precision": 0.997208875914094,
+      "center": [
+        0.03196538178703227,
+        -0.0010327613521687504,
+        -0.004099709993322493,
+        0.0028133380513319884,
+        0.04232836079376922,
+        0.00925538126087747,
+        3.472235297343053
+      ],
+      "scale": [
+        0.019319257437769168,
+        0.00373158853515221,
+        0.011062738996528888,
+        0.004258345484069303,
+        0.022869267659700522,
+        0.02873637392340275,
+        0.6487745459770513
+      ],
+      "coefficient": [
+        1.7773301076826509,
+        1.5706068353245732,
+        -1.0702475248163072,
+        -1.1507834191311577,
+        1.6782917934417332,
+        0.6977464863713684,
+        0.6690491832040952
+      ],
+      "bias": 3.029582202991642,
+      "fixed_decision_threshold": 0.5,
+      "empty_grip_detection": 0.8913043478260869,
+      "stable_grip_detection": 0.9183673469387755
+    },
+    "replan_history": {
+      "roc_auc": 0.9480289010013944,
+      "balanced_accuracy": 0.8714349093674737,
+      "average_precision": 0.9955887821484712,
+      "center": [
+        0.03196538178703227,
+        -0.005810383108084951,
+        -0.012543457009505097,
+        0.0028133380513319884,
+        0.05558015109542611,
+        0.012466800863632266,
+        3.472235297343053
+      ],
+      "scale": [
+        0.019319257437769168,
+        0.01392736940466244,
+        0.02110815769335289,
+        0.004258345484069303,
+        0.03025647419761773,
+        0.037512967730910236,
+        0.6487745459770513
+      ],
+      "coefficient": [
+        1.6863781601863124,
+        0.3223827193059731,
+        -0.70850322393228,
+        -1.0369629939442815,
+        1.3891281346585647,
+        1.102261596739724,
+        1.3816686741528348
+      ],
+      "bias": 2.752098521751958,
+      "fixed_decision_threshold": 0.5,
+      "empty_grip_detection": 0.8478260869565217,
+      "stable_grip_detection": 0.8950437317784257
+    }
+  },
+  "paired_episode_bootstrap_95pct": {
+    "roc_auc": [
+      0.17643527514147095,
+      0.3998144798588685
+    ],
+    "balanced_accuracy": [
+      0.12677131336405528,
+      0.35616550975557465
+    ]
+  },
+  "held_rows": [
+    {
+      "episode": 33,
+      "frame": 48,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.479780803885148,
+        "fine_history_reference": 0.009023869778220225,
+        "replan_history": 0.005057657143588658
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4584621208836107,
+        "fine_history_reference": 0.24277619168006556,
+        "replan_history": 0.4096178590787859
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4560118415667934,
+        "fine_history_reference": 0.9724246348803502,
+        "replan_history": 0.9543807632300558
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45336029706970826,
+        "fine_history_reference": 0.9964396659195637,
+        "replan_history": 0.9956578201768304
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45107173350672636,
+        "fine_history_reference": 0.9902831947342733,
+        "replan_history": 0.9857905080243992
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4486809895136715,
+        "fine_history_reference": 0.9382549795735314,
+        "replan_history": 0.8877934139567554
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44629182342546575,
+        "fine_history_reference": 0.8590451385149215,
+        "replan_history": 0.7753827075911967
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.444087179080218,
+        "fine_history_reference": 0.7385232644613875,
+        "replan_history": 0.7806825854289781
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 192,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.46839043057727714,
+        "fine_history_reference": 0.013255973736261447,
+        "replan_history": 0.08837133814161484
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4248472260289801,
+        "fine_history_reference": 0.925773679892588,
+        "replan_history": 0.9623724416985943
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4248384880569059,
+        "fine_history_reference": 0.9420642996142635,
+        "replan_history": 0.926565375248486
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42479815520635733,
+        "fine_history_reference": 0.948438609627935,
+        "replan_history": 0.8807863993614993
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4247558053748088,
+        "fine_history_reference": 0.8184216926178985,
+        "replan_history": 0.6826948455000447
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42472419418656787,
+        "fine_history_reference": 0.4803829805792855,
+        "replan_history": 0.47716074200382463
+      }
+    },
+    {
+      "episode": 33,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4258133293370512,
+        "fine_history_reference": 0.30745570468719396,
+        "replan_history": 0.319153597782573
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 56,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.42800258491453685,
+        "fine_history_reference": 0.16383583131015764,
+        "replan_history": 0.10387490545882339
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.41061849914224496,
+        "fine_history_reference": 0.9649619324097979,
+        "replan_history": 0.9794152094381964
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4098574669185448,
+        "fine_history_reference": 0.930646260563358,
+        "replan_history": 0.903202045921157
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40944367951041294,
+        "fine_history_reference": 0.8189372191437346,
+        "replan_history": 0.7015132196242009
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40901961896588096,
+        "fine_history_reference": 0.459780100407077,
+        "replan_history": 0.35494363115342653
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4081313258243825,
+        "fine_history_reference": 0.5530079849598963,
+        "replan_history": 0.48973788976348515
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 192,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5440262578665321,
+        "fine_history_reference": 0.02737906594560765,
+        "replan_history": 0.22292388544331365
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4273563434396151,
+        "fine_history_reference": 0.70241225096926,
+        "replan_history": 0.5643842014889385
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4260259969076,
+        "fine_history_reference": 0.981228897051918,
+        "replan_history": 0.9828155133709885
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42582119040147076,
+        "fine_history_reference": 0.9130046257647739,
+        "replan_history": 0.8623785334188765
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4258215517491819,
+        "fine_history_reference": 0.7007944009523531,
+        "replan_history": 0.5119973660509766
+      }
+    },
+    {
+      "episode": 125,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4278403789438881,
+        "fine_history_reference": 0.3907843772478215,
+        "replan_history": 0.29743430879084476
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 48,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.46844246008369733,
+        "fine_history_reference": 0.011319889328997353,
+        "replan_history": 0.07605690431089063
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42562645323602744,
+        "fine_history_reference": 0.2455707049326682,
+        "replan_history": 0.45612740332623963
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42551602693352664,
+        "fine_history_reference": 0.8624726660237386,
+        "replan_history": 0.8396795060112133
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42548624103326427,
+        "fine_history_reference": 0.9382928341421658,
+        "replan_history": 0.8994129554348026
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42544851666262434,
+        "fine_history_reference": 0.9619937155815014,
+        "replan_history": 0.921718584407359
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42539469426179743,
+        "fine_history_reference": 0.7854469888861975,
+        "replan_history": 0.7716180201433842
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 96,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.42542200634595734,
+        "fine_history_reference": 0.7833048293196102,
+        "replan_history": 0.6711628429418317
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4270778510124489,
+        "fine_history_reference": 0.12952302303569688,
+        "replan_history": 0.19998283795576954
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4267490032905272,
+        "fine_history_reference": 0.48538104734774984,
+        "replan_history": 0.6448431812621386
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42599661631156605,
+        "fine_history_reference": 0.9035659160975167,
+        "replan_history": 0.2366388445550211
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42543895731530906,
+        "fine_history_reference": 0.87024071689787,
+        "replan_history": 0.9451572649960003
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42496216234730677,
+        "fine_history_reference": 0.9482662139204013,
+        "replan_history": 0.9157334914449123
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4249083223352548,
+        "fine_history_reference": 0.7823458487697141,
+        "replan_history": 0.6398653594553146
+      }
+    },
+    {
+      "episode": 129,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4348944207960093,
+        "fine_history_reference": 0.5086152142380803,
+        "replan_history": 0.2568449932616508
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 56,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5083474147890379,
+        "fine_history_reference": 0.02018273765717551,
+        "replan_history": 0.12587171482128173
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 88,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4856629458405071,
+        "fine_history_reference": 0.0019433215196711382,
+        "replan_history": 0.002691626884674131
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40659448689056343,
+        "fine_history_reference": 0.6598826983027096,
+        "replan_history": 0.6559704453889158
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40659447246981933,
+        "fine_history_reference": 0.9396308399435718,
+        "replan_history": 0.948138372779655
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4065944637299744,
+        "fine_history_reference": 0.9204418604905169,
+        "replan_history": 0.8556802843848201
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4065944584860675,
+        "fine_history_reference": 0.6116671616116256,
+        "replan_history": 0.5010789632787787
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4076533881749614,
+        "fine_history_reference": 0.31910143765930404,
+        "replan_history": 0.3626709479165975
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40669728685173184,
+        "fine_history_reference": 0.3695832473276454,
+        "replan_history": 0.4821777097908788
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40659596611017396,
+        "fine_history_reference": 0.470144635503933,
+        "replan_history": 0.6817440849108346
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.406594712815576,
+        "fine_history_reference": 0.46573931966984766,
+        "replan_history": 0.549749687831132
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4248282100242654,
+        "fine_history_reference": 0.9495498056771348,
+        "replan_history": 0.4409956097878945
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 248,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4246439617446971,
+        "fine_history_reference": 0.9516143279235881,
+        "replan_history": 0.9784682060707093
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 256,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4246383861384234,
+        "fine_history_reference": 0.9649883486050304,
+        "replan_history": 0.9314366751728205
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 264,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42466913009304535,
+        "fine_history_reference": 0.9516059466026544,
+        "replan_history": 0.8938438335056343
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 272,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42466412789916863,
+        "fine_history_reference": 0.725398922906099,
+        "replan_history": 0.5952627585315297
+      }
+    },
+    {
+      "episode": 257,
+      "frame": 280,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42465571660157947,
+        "fine_history_reference": 0.6035343658824865,
+        "replan_history": 0.5396983540029331
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 48,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.46836833240593323,
+        "fine_history_reference": 0.02769898309934861,
+        "replan_history": 0.1292619547881123
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4153002922543881,
+        "fine_history_reference": 0.08508533977942295,
+        "replan_history": 0.24669780956729997
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.41511174720819816,
+        "fine_history_reference": 0.8150830033357578,
+        "replan_history": 0.7552899704477639
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.41487654470582896,
+        "fine_history_reference": 0.9557009315257177,
+        "replan_history": 0.9443487416120987
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4145249662459434,
+        "fine_history_reference": 0.902147124468487,
+        "replan_history": 0.8226867385313997
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.41444785692855624,
+        "fine_history_reference": 0.6025818568846788,
+        "replan_history": 0.6238153661601605
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.41398009994597235,
+        "fine_history_reference": 0.5463618529623064,
+        "replan_history": 0.49376935499803126
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 104,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.41724220232555104,
+        "fine_history_reference": 0.0737889666945515,
+        "replan_history": 0.18168408580038006
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.41167317044861534,
+        "fine_history_reference": 0.5298300330992194,
+        "replan_history": 0.5868299013645082
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4121623282899715,
+        "fine_history_reference": 0.4354791206880679,
+        "replan_history": 0.6726725730058707
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.41135216927517493,
+        "fine_history_reference": 0.6596615520889845,
+        "replan_history": 0.7596121310028158
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 136,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4087999821766097,
+        "fine_history_reference": 0.2203982371755271,
+        "replan_history": 0.5082426611081344
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 208,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5439086941256626,
+        "fine_history_reference": 0.028886020350491603,
+        "replan_history": 0.19815151871293504
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4251398795901419,
+        "fine_history_reference": 0.6283675814247943,
+        "replan_history": 0.4336006622185662
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42490669009649606,
+        "fine_history_reference": 0.9304728023920182,
+        "replan_history": 0.9431493480528701
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4249242942850811,
+        "fine_history_reference": 0.9445396145914433,
+        "replan_history": 0.9095973933782929
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4249293751754059,
+        "fine_history_reference": 0.9307584125989341,
+        "replan_history": 0.8614522598449014
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 248,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4249212121220599,
+        "fine_history_reference": 0.7688682640136151,
+        "replan_history": 0.6293605716534367
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 256,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4341329052327841,
+        "fine_history_reference": 0.36352167317503253,
+        "replan_history": 0.42272805823371323
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 264,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4267134441798324,
+        "fine_history_reference": 0.4444273761677736,
+        "replan_history": 0.5649166687378734
+      }
+    },
+    {
+      "episode": 264,
+      "frame": 272,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4254778042429843,
+        "fine_history_reference": 0.4587081075426234,
+        "replan_history": 0.6564707299747495
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 48,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4808972746243462,
+        "fine_history_reference": 0.035833182688842405,
+        "replan_history": 0.08622090114961238
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4704729182621898,
+        "fine_history_reference": 0.5787002630384449,
+        "replan_history": 0.7354213459406035
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4672645756937574,
+        "fine_history_reference": 0.9719004964507838,
+        "replan_history": 0.9487934156070925
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.46444122199878735,
+        "fine_history_reference": 0.9868367178722889,
+        "replan_history": 0.9804907035144365
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4619116999843938,
+        "fine_history_reference": 0.9410193693131217,
+        "replan_history": 0.9330391219649224
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4596011640814095,
+        "fine_history_reference": 0.8632655435279489,
+        "replan_history": 0.8056583983868851
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4574356754911309,
+        "fine_history_reference": 0.7554703214768964,
+        "replan_history": 0.7240983289455731
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4553294682513468,
+        "fine_history_reference": 0.665613377528503,
+        "replan_history": 0.7393335930613726
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4532532133814045,
+        "fine_history_reference": 0.6693850169481953,
+        "replan_history": 0.791101301634254
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42293534508103964,
+        "fine_history_reference": 0.9421866887246249,
+        "replan_history": 0.34741917114421866
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42273365268468754,
+        "fine_history_reference": 0.9910545469759906,
+        "replan_history": 0.9954392333171524
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42272921343239445,
+        "fine_history_reference": 0.9573581900751543,
+        "replan_history": 0.9267145663627956
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42274213874530486,
+        "fine_history_reference": 0.9194041696023493,
+        "replan_history": 0.7954783325155704
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4227448949568863,
+        "fine_history_reference": 0.829790588214675,
+        "replan_history": 0.6236095387519585
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42338301895109404,
+        "fine_history_reference": 0.2337314750615182,
+        "replan_history": 0.3373350984506088
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42288342420613373,
+        "fine_history_reference": 0.8190089368181068,
+        "replan_history": 0.8502722104446759
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 248,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42276871455344317,
+        "fine_history_reference": 0.5839109282850242,
+        "replan_history": 0.6348943525672853
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 256,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42384046051445934,
+        "fine_history_reference": 0.40000168276657,
+        "replan_history": 0.5380190778375173
+      }
+    },
+    {
+      "episode": 346,
+      "frame": 264,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.42484083540864725,
+        "fine_history_reference": 0.37735597931172987,
+        "replan_history": 0.5535000150114143
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40926871931404046,
+        "fine_history_reference": 0.6505022858741467,
+        "replan_history": 0.10743650799409712
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.406667520410531,
+        "fine_history_reference": 0.7252045193189028,
+        "replan_history": 0.8415398901361125
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675212845649,
+        "fine_history_reference": 0.9866262598102554,
+        "replan_history": 0.9756734536558199
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675125442259,
+        "fine_history_reference": 0.9391150529513193,
+        "replan_history": 0.933227592300665
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40666749943371755,
+        "fine_history_reference": 0.7058070972163657,
+        "replan_history": 0.6422116515462527
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40666749943371755,
+        "fine_history_reference": 0.507888866269415,
+        "replan_history": 0.42613424277467066
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40666749943371755,
+        "fine_history_reference": 0.6068203378581668,
+        "replan_history": 0.540310837610669
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4481149563704039,
+        "fine_history_reference": 0.12819314042934454,
+        "replan_history": 0.07473942286028451
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4256995695167206,
+        "fine_history_reference": 0.9196229287264903,
+        "replan_history": 0.9495436519302324
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4246547448446319,
+        "fine_history_reference": 0.9754045622182556,
+        "replan_history": 0.9692698400185339
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4244853689024312,
+        "fine_history_reference": 0.8967635665262611,
+        "replan_history": 0.8534825387610875
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42450623041728136,
+        "fine_history_reference": 0.7090111460650538,
+        "replan_history": 0.5147164647265522
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42450673837471786,
+        "fine_history_reference": 0.6702425150062412,
+        "replan_history": 0.5440213894290519
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 248,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42682784605447077,
+        "fine_history_reference": 0.6267854354303742,
+        "replan_history": 0.6886722633775572
+      }
+    },
+    {
+      "episode": 362,
+      "frame": 256,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4351724238770745,
+        "fine_history_reference": 0.4468021100077358,
+        "replan_history": 0.6395039711293993
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4255351642922585,
+        "fine_history_reference": 0.09746834212702225,
+        "replan_history": 0.05506284984718448
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4074884928316497,
+        "fine_history_reference": 0.1232406656206945,
+        "replan_history": 0.34146302842623727
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4067608181547416,
+        "fine_history_reference": 0.7289435694055468,
+        "replan_history": 0.6001770819962989
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40675804027760426,
+        "fine_history_reference": 0.9266731297027803,
+        "replan_history": 0.9036096340814038
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.406760369743082,
+        "fine_history_reference": 0.9457445840175148,
+        "replan_history": 0.9425936594557383
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4067573593577182,
+        "fine_history_reference": 0.9262790187042611,
+        "replan_history": 0.9148170238244884
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4067600463273616,
+        "fine_history_reference": 0.8466365379062138,
+        "replan_history": 0.8497142665223547
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40675676409942074,
+        "fine_history_reference": 0.7446180204650786,
+        "replan_history": 0.7440011558876529
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40675448708599354,
+        "fine_history_reference": 0.5781423532662118,
+        "replan_history": 0.6306944033163757
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4067587587839573,
+        "fine_history_reference": 0.5247199786288682,
+        "replan_history": 0.6014576520369785
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 136,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4073676913453256,
+        "fine_history_reference": 0.3251165236942241,
+        "replan_history": 0.4889756611184542
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 208,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5334939787390482,
+        "fine_history_reference": 0.0005657084923566287,
+        "replan_history": 0.058496139350849685
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4645593389103264,
+        "fine_history_reference": 0.5716680124380558,
+        "replan_history": 0.6185312646846446
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.46035577128740046,
+        "fine_history_reference": 0.7817209975489652,
+        "replan_history": 0.7888676184847739
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4563713750734228,
+        "fine_history_reference": 0.8257479008625633,
+        "replan_history": 0.7507594857674741
+      }
+    },
+    {
+      "episode": 19,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45252460886553636,
+        "fine_history_reference": 0.9071975133786779,
+        "replan_history": 0.8442956735581028
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 56,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5064671842171216,
+        "fine_history_reference": 0.05051634737516565,
+        "replan_history": 0.2035048600476927
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40666603280568836,
+        "fine_history_reference": 0.15975494621280914,
+        "replan_history": 0.18037906868937723
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675300249039,
+        "fine_history_reference": 0.7368763703652197,
+        "replan_history": 0.7267569683203746
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675230326327,
+        "fine_history_reference": 0.9618764267605672,
+        "replan_history": 0.9421039501853156
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675221585988,
+        "fine_history_reference": 0.9708215430276159,
+        "replan_history": 0.957139260875117
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.406667520410531,
+        "fine_history_reference": 0.9601911996285426,
+        "replan_history": 0.9430324346911831
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675125442259,
+        "fine_history_reference": 0.7756886402698613,
+        "replan_history": 0.7872228605883311
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675055519548,
+        "fine_history_reference": 0.5977640668395824,
+        "replan_history": 0.5260499253803693
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 120,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4099765853367948,
+        "fine_history_reference": 0.6999895572507271,
+        "replan_history": 0.5700580314345852
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5628900746969183,
+        "fine_history_reference": 0.3450333819499069,
+        "replan_history": 0.2857965526165167
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5624030648536793,
+        "fine_history_reference": 0.9217858911156304,
+        "replan_history": 0.8626659451079864
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5623583903977661,
+        "fine_history_reference": 0.9912838335661767,
+        "replan_history": 0.9772945939597949
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.562341030989228,
+        "fine_history_reference": 0.9569379089801807,
+        "replan_history": 0.9247747046388318
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5632527129599739,
+        "fine_history_reference": 0.415356722611849,
+        "replan_history": 0.4111395662040116
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5627610087123933,
+        "fine_history_reference": 0.1602824894775313,
+        "replan_history": 0.23209574106783343
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5625304998791993,
+        "fine_history_reference": 0.7656628372177839,
+        "replan_history": 0.8020687155112497
+      }
+    },
+    {
+      "episode": 62,
+      "frame": 248,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5622159160640133,
+        "fine_history_reference": 0.6427251304107009,
+        "replan_history": 0.8078270488295128
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4142920775002621,
+        "fine_history_reference": 0.17824093606732594,
+        "replan_history": 0.04435864609493758
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066679154739144,
+        "fine_history_reference": 0.2342518465961933,
+        "replan_history": 0.46346033113958796
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675064259887,
+        "fine_history_reference": 0.8964037647333881,
+        "replan_history": 0.8281087815036616
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675011817853,
+        "fine_history_reference": 0.9395715057984048,
+        "replan_history": 0.9220695060889544
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675055519548,
+        "fine_history_reference": 0.9351700522859244,
+        "replan_history": 0.8961883843184375
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675046779209,
+        "fine_history_reference": 0.877797163882575,
+        "replan_history": 0.8491116252511501
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675081740565,
+        "fine_history_reference": 0.6089524930573595,
+        "replan_history": 0.623493952735128
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675081740565,
+        "fine_history_reference": 0.5423732141408919,
+        "replan_history": 0.6134311959235611
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 120,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4068697430844246,
+        "fine_history_reference": 0.5400252371413079,
+        "replan_history": 0.5669232811957121
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.41111757202554666,
+        "fine_history_reference": 0.1321736817825155,
+        "replan_history": 0.30992877818964504
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5814809556207128,
+        "fine_history_reference": 0.008829977509208525,
+        "replan_history": 0.003223046437266578
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5754989322774843,
+        "fine_history_reference": 0.30451341065415327,
+        "replan_history": 0.3351049428769377
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5730538499816192,
+        "fine_history_reference": 0.9210720695923246,
+        "replan_history": 0.8524212598298132
+      }
+    },
+    {
+      "episode": 152,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5697286812841019,
+        "fine_history_reference": 0.9020968522558128,
+        "replan_history": 0.8647059222718891
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 64,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.41549454156592186,
+        "fine_history_reference": 0.14249327129068134,
+        "replan_history": 0.07422235913101415
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675029298531,
+        "fine_history_reference": 0.772088859741456,
+        "replan_history": 0.9005986544358356
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675134182598,
+        "fine_history_reference": 0.9864498499206438,
+        "replan_history": 0.97105227063433
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675081740565,
+        "fine_history_reference": 0.9908635336050879,
+        "replan_history": 0.9857358872838996
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40666750205581925,
+        "fine_history_reference": 0.9839189050696947,
+        "replan_history": 0.9727081142273937
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40666750205581925,
+        "fine_history_reference": 0.8294490623152591,
+        "replan_history": 0.8048226365523136
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675055519548,
+        "fine_history_reference": 0.5596809937750747,
+        "replan_history": 0.4990395263874924
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675073000226,
+        "fine_history_reference": 0.5412257174138363,
+        "replan_history": 0.5380363703896167
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675073000226,
+        "fine_history_reference": 0.432849428722274,
+        "replan_history": 0.5552076384835751
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5698327134529997,
+        "fine_history_reference": 0.608002523766305,
+        "replan_history": 0.5459119007074146
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5672091892291867,
+        "fine_history_reference": 0.9921485035050104,
+        "replan_history": 0.9780440144007702
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.564899993385704,
+        "fine_history_reference": 0.9946990307535988,
+        "replan_history": 0.9883473146480721
+      }
+    },
+    {
+      "episode": 252,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5630628790088609,
+        "fine_history_reference": 0.9832833600856935,
+        "replan_history": 0.9761851238185105
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 64,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.41182855312171934,
+        "fine_history_reference": 0.17700181027091388,
+        "replan_history": 0.064881773640838
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675125442259,
+        "fine_history_reference": 0.5025275159893279,
+        "replan_history": 0.7530426181191063
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675081740565,
+        "fine_history_reference": 0.9535312685519477,
+        "replan_history": 0.9204373951675118
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.406667511670192,
+        "fine_history_reference": 0.9645066494194618,
+        "replan_history": 0.9443205698955924
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675125442259,
+        "fine_history_reference": 0.9601819152831755,
+        "replan_history": 0.9381556408926858
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40666751079615815,
+        "fine_history_reference": 0.8374080727784252,
+        "replan_history": 0.8564598213416812
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675073000226,
+        "fine_history_reference": 0.6473724423303677,
+        "replan_history": 0.6728524102844312
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.406667495937582,
+        "fine_history_reference": 0.511323462906458,
+        "replan_history": 0.5992923516461861
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40666749418951426,
+        "fine_history_reference": 0.6808475659658579,
+        "replan_history": 0.6256330514412685
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 136,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.41181293062050617,
+        "fine_history_reference": 0.20490394113586288,
+        "replan_history": 0.4516341983523106
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5693593511671597,
+        "fine_history_reference": 0.8851276607916932,
+        "replan_history": 0.26195063057596646
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.568218165836303,
+        "fine_history_reference": 0.9342869137086147,
+        "replan_history": 0.9132656543077821
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.567092362592561,
+        "fine_history_reference": 0.9912976609150086,
+        "replan_history": 0.9796613491579387
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.565988474714434,
+        "fine_history_reference": 0.9842508746249884,
+        "replan_history": 0.9737524222403192
+      }
+    },
+    {
+      "episode": 355,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5649052997489719,
+        "fine_history_reference": 0.9267418596668039,
+        "replan_history": 0.90080345073236
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 48,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4217941612832002,
+        "fine_history_reference": 0.47408455410093164,
+        "replan_history": 0.06728151613424231
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40666750030775145,
+        "fine_history_reference": 0.5283748305241502,
+        "replan_history": 0.7311179383614351
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675064259887,
+        "fine_history_reference": 0.9562739972826693,
+        "replan_history": 0.9249782140738619
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675073000226,
+        "fine_history_reference": 0.9867495318484855,
+        "replan_history": 0.9765859377296194
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066675046779209,
+        "fine_history_reference": 0.9763608574593203,
+        "replan_history": 0.9609603139199829
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40666750030775145,
+        "fine_history_reference": 0.7519609423918039,
+        "replan_history": 0.7811485343245795
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066674985596837,
+        "fine_history_reference": 0.5550637069139199,
+        "replan_history": 0.501185677960464
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4066674985596837,
+        "fine_history_reference": 0.6290951623077101,
+        "replan_history": 0.5660466333227934
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 168,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5629312362639712,
+        "fine_history_reference": 0.04556416981190366,
+        "replan_history": 0.2237963829222717
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5625894613716328,
+        "fine_history_reference": 0.9880160087652383,
+        "replan_history": 0.9814193371558418
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5624606608864717,
+        "fine_history_reference": 0.9942407424498116,
+        "replan_history": 0.9886234436129768
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5623785881698075,
+        "fine_history_reference": 0.9616125916747792,
+        "replan_history": 0.9380634296846743
+      }
+    },
+    {
+      "episode": 369,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5623257112200402,
+        "fine_history_reference": 0.9340870372156804,
+        "replan_history": 0.8786413637003776
+      }
+    },
+    {
+      "episode": 140,
+      "frame": 96,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4846155101778704,
+        "fine_history_reference": 0.02823915121782594,
+        "replan_history": 0.06214738349909365
+      }
+    },
+    {
+      "episode": 140,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44904944927422613,
+        "fine_history_reference": 0.11856719993568905,
+        "replan_history": 0.27242121489913357
+      }
+    },
+    {
+      "episode": 140,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44823386191516407,
+        "fine_history_reference": 0.8656047541258151,
+        "replan_history": 0.7559968586319996
+      }
+    },
+    {
+      "episode": 140,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4481434692235935,
+        "fine_history_reference": 0.918867830247543,
+        "replan_history": 0.8957131152148519
+      }
+    },
+    {
+      "episode": 140,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44807624759166365,
+        "fine_history_reference": 0.8983709240175717,
+        "replan_history": 0.8591117826702397
+      }
+    },
+    {
+      "episode": 140,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44800645513075515,
+        "fine_history_reference": 0.8501890641864037,
+        "replan_history": 0.843255085868029
+      }
+    },
+    {
+      "episode": 142,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45885656232101435,
+        "fine_history_reference": 0.1354271734375835,
+        "replan_history": 0.04040055134669977
+      }
+    },
+    {
+      "episode": 142,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4582990429751916,
+        "fine_history_reference": 0.8537126012865364,
+        "replan_history": 0.8980215444284076
+      }
+    },
+    {
+      "episode": 142,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.457981988633089,
+        "fine_history_reference": 0.9404645604536385,
+        "replan_history": 0.9087490599237549
+      }
+    },
+    {
+      "episode": 142,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.457706528419415,
+        "fine_history_reference": 0.7220878897188743,
+        "replan_history": 0.6877751651161649
+      }
+    },
+    {
+      "episode": 142,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45741788922804383,
+        "fine_history_reference": 0.778758387088959,
+        "replan_history": 0.7172233976143694
+      }
+    },
+    {
+      "episode": 142,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45704979627778236,
+        "fine_history_reference": 0.8554844746679957,
+        "replan_history": 0.8371090773540637
+      }
+    },
+    {
+      "episode": 142,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4566033623582864,
+        "fine_history_reference": 0.9283391427812909,
+        "replan_history": 0.9256280928269499
+      }
+    },
+    {
+      "episode": 226,
+      "frame": 88,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5138046091420354,
+        "fine_history_reference": 0.03237097887799785,
+        "replan_history": 0.11694252836930823
+      }
+    },
+    {
+      "episode": 226,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45452556773815644,
+        "fine_history_reference": 0.5304956546886939,
+        "replan_history": 0.6119613758001614
+      }
+    },
+    {
+      "episode": 226,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4545071747677911,
+        "fine_history_reference": 0.9693862215874984,
+        "replan_history": 0.9693543866326545
+      }
+    },
+    {
+      "episode": 226,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45450270227715844,
+        "fine_history_reference": 0.9270916852981527,
+        "replan_history": 0.8763670077663984
+      }
+    },
+    {
+      "episode": 226,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4545029501499412,
+        "fine_history_reference": 0.9214068429206409,
+        "replan_history": 0.8710865853330734
+      }
+    },
+    {
+      "episode": 226,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45448940698891976,
+        "fine_history_reference": 0.9069538359818329,
+        "replan_history": 0.8853484042221418
+      }
+    },
+    {
+      "episode": 226,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.454487424017148,
+        "fine_history_reference": 0.9469582484034148,
+        "replan_history": 0.9414168813363251
+      }
+    },
+    {
+      "episode": 339,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45544479848132835,
+        "fine_history_reference": 0.10997879493230237,
+        "replan_history": 0.038428583095774904
+      }
+    },
+    {
+      "episode": 339,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4549361906851444,
+        "fine_history_reference": 0.9539660067257234,
+        "replan_history": 0.9727287936916346
+      }
+    },
+    {
+      "episode": 339,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45493794044154867,
+        "fine_history_reference": 0.9556347529431567,
+        "replan_history": 0.9200906021302139
+      }
+    },
+    {
+      "episode": 339,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.45493646015474404,
+        "fine_history_reference": 0.9524474435269461,
+        "replan_history": 0.9165283473743739
+      }
+    },
+    {
+      "episode": 339,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4552910905865103,
+        "fine_history_reference": 0.9686332691646303,
+        "replan_history": 0.9469287856721892
+      }
+    },
+    {
+      "episode": 93,
+      "frame": 56,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5189011902254148,
+        "fine_history_reference": 0.032846717034158104,
+        "replan_history": 0.13014193197348534
+      }
+    },
+    {
+      "episode": 93,
+      "frame": 72,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.43618857408459505,
+        "fine_history_reference": 0.053719578972970874,
+        "replan_history": 0.07533910105785367
+      }
+    },
+    {
+      "episode": 93,
+      "frame": 80,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4362536820929698,
+        "fine_history_reference": 0.0516769224684681,
+        "replan_history": 0.04971115054179237
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 48,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6258047166479072,
+        "fine_history_reference": 0.9508027663737849,
+        "replan_history": 0.7160664909673818
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6257664492601339,
+        "fine_history_reference": 0.999496926574257,
+        "replan_history": 0.9993218258532779
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6257580477326361,
+        "fine_history_reference": 0.9986882451004646,
+        "replan_history": 0.9980090148022092
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6257504672909906,
+        "fine_history_reference": 0.9979577987432882,
+        "replan_history": 0.9966111751945916
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6257443866056385,
+        "fine_history_reference": 0.9981619565582056,
+        "replan_history": 0.9968359096413475
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6257390252541419,
+        "fine_history_reference": 0.9983789775350767,
+        "replan_history": 0.9973900273636827
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6257332091708425,
+        "fine_history_reference": 0.9807760080772062,
+        "replan_history": 0.9705282583290145
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6257255063675088,
+        "fine_history_reference": 0.9694706961960384,
+        "replan_history": 0.9692301870419601
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5587414284581413,
+        "fine_history_reference": 0.7712799324810359,
+        "replan_history": 0.6968891021068402
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5522872275728764,
+        "fine_history_reference": 0.9988808504255484,
+        "replan_history": 0.9977339683784795
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5479823357104452,
+        "fine_history_reference": 0.9998255566229505,
+        "replan_history": 0.9997626863182221
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5481905032598663,
+        "fine_history_reference": 0.9979039532208499,
+        "replan_history": 0.9976931440560525
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5475819310278119,
+        "fine_history_reference": 0.9956948802091481,
+        "replan_history": 0.991536175292784
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5474493656651807,
+        "fine_history_reference": 0.9582385406101988,
+        "replan_history": 0.936652233325029
+      }
+    },
+    {
+      "episode": 41,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473827896827549,
+        "fine_history_reference": 0.9864851634696942,
+        "replan_history": 0.9741193604790214
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286836385769371,
+        "fine_history_reference": 0.9570809353815743,
+        "replan_history": 0.46724682000438966
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286754936848409,
+        "fine_history_reference": 0.9998745970479562,
+        "replan_history": 0.9996351827660677
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286680590392564,
+        "fine_history_reference": 0.9999196878025564,
+        "replan_history": 0.9998706438977004
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286617405573512,
+        "fine_history_reference": 0.9993877745883616,
+        "replan_history": 0.9991493979306075
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286553611460717,
+        "fine_history_reference": 0.9987827890464471,
+        "replan_history": 0.9971246450435401
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286489952201122,
+        "fine_history_reference": 0.9989261923517819,
+        "replan_history": 0.9972998948683085
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286422842274868,
+        "fine_history_reference": 0.9931714129750415,
+        "replan_history": 0.9889033262961494
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.555711688234548,
+        "fine_history_reference": 0.8392355182793378,
+        "replan_history": 0.43360383593227986
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5512060913947415,
+        "fine_history_reference": 0.9944815201504051,
+        "replan_history": 0.9948286970077724
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5489982356970837,
+        "fine_history_reference": 0.9905094461483847,
+        "replan_history": 0.9852535693414293
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5480832418668832,
+        "fine_history_reference": 0.9998007845973049,
+        "replan_history": 0.9993304974557926
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5476420983280352,
+        "fine_history_reference": 0.9995614192789619,
+        "replan_history": 0.9993503580517011
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5474286815585707,
+        "fine_history_reference": 0.9946606641312478,
+        "replan_history": 0.9877197557379328
+      }
+    },
+    {
+      "episode": 74,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5540669810989534,
+        "fine_history_reference": 0.044248229605639164,
+        "replan_history": 0.08687674043847438
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6313221503802303,
+        "fine_history_reference": 0.9994413050977813,
+        "replan_history": 0.995064348088544
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6312712650176422,
+        "fine_history_reference": 0.999933449818732,
+        "replan_history": 0.9998867520382257
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6312248626295969,
+        "fine_history_reference": 0.9998002367289968,
+        "replan_history": 0.9996055316321253
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6311803804339593,
+        "fine_history_reference": 0.9994319470283278,
+        "replan_history": 0.9988583915751286
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6311369484407625,
+        "fine_history_reference": 0.9989869237968949,
+        "replan_history": 0.996539429923296
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.631092846399913,
+        "fine_history_reference": 0.9929203726509003,
+        "replan_history": 0.9901167208303223
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5507822682698821,
+        "fine_history_reference": 0.9639432785518893,
+        "replan_history": 0.2910650981460501
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5487578286850419,
+        "fine_history_reference": 0.9960223278471116,
+        "replan_history": 0.9965509405098467
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5478937219504251,
+        "fine_history_reference": 0.9997884209091127,
+        "replan_history": 0.9994828302165936
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5474546497425009,
+        "fine_history_reference": 0.9990333340124468,
+        "replan_history": 0.9987635219563661
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 248,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5472082036590985,
+        "fine_history_reference": 0.9922023854566776,
+        "replan_history": 0.9893224767179998
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 256,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5470406788998001,
+        "fine_history_reference": 0.9531522388341478,
+        "replan_history": 0.91850913342258
+      }
+    },
+    {
+      "episode": 98,
+      "frame": 264,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5469288174632068,
+        "fine_history_reference": 0.9102718409661781,
+        "replan_history": 0.901160245530334
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6251577330900452,
+        "fine_history_reference": 0.9971531234966765,
+        "replan_history": 0.982724976862522
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6249752745791289,
+        "fine_history_reference": 0.9999025524811103,
+        "replan_history": 0.9998320612713949
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6248219034570085,
+        "fine_history_reference": 0.9997348259996293,
+        "replan_history": 0.999350745900434
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6246564948660078,
+        "fine_history_reference": 0.9995472635479267,
+        "replan_history": 0.9990608744669385
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6244942986675341,
+        "fine_history_reference": 0.9991862116192518,
+        "replan_history": 0.9983851979904902
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6243515469797276,
+        "fine_history_reference": 0.9956893011205589,
+        "replan_history": 0.9908249012899598
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6242341760601186,
+        "fine_history_reference": 0.9817380470408975,
+        "replan_history": 0.9822434715266621
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5475847021570363,
+        "fine_history_reference": 0.8138821990888275,
+        "replan_history": 0.2532214028964899
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5472368306480218,
+        "fine_history_reference": 0.9895086332659665,
+        "replan_history": 0.9885731566033114
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5470505378166111,
+        "fine_history_reference": 0.9982057169473627,
+        "replan_history": 0.9978613434785017
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5469331188091167,
+        "fine_history_reference": 0.9970273734943009,
+        "replan_history": 0.9960495909867495
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5468585228560761,
+        "fine_history_reference": 0.9792951851244618,
+        "replan_history": 0.9720702473138847
+      }
+    },
+    {
+      "episode": 196,
+      "frame": 248,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5467983232203861,
+        "fine_history_reference": 0.9200682608957546,
+        "replan_history": 0.9050159895075869
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6287579877774196,
+        "fine_history_reference": 0.9960780509765055,
+        "replan_history": 0.9737043241172929
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6287433294738916,
+        "fine_history_reference": 0.9995267316716346,
+        "replan_history": 0.9993464631384462
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6287295570816597,
+        "fine_history_reference": 0.9961096383722886,
+        "replan_history": 0.994649890593964
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6287140527434252,
+        "fine_history_reference": 0.9931729798134784,
+        "replan_history": 0.9858545305431782
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286987104933324,
+        "fine_history_reference": 0.9942405987563272,
+        "replan_history": 0.9894292816467373
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286823464934538,
+        "fine_history_reference": 0.955421629245752,
+        "replan_history": 0.929700473682707
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286636618134648,
+        "fine_history_reference": 0.9268004410376892,
+        "replan_history": 0.9046700765047625
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5483902857580011,
+        "fine_history_reference": 0.5685854756628739,
+        "replan_history": 0.29060310451324106
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5468395791126938,
+        "fine_history_reference": 0.9980000311266405,
+        "replan_history": 0.9964753445367366
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473711873537532,
+        "fine_history_reference": 0.9998099011418707,
+        "replan_history": 0.9996531708348594
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473621553070515,
+        "fine_history_reference": 0.9979607940095775,
+        "replan_history": 0.9975690981312391
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473603819206098,
+        "fine_history_reference": 0.9970174006068266,
+        "replan_history": 0.992869546057635
+      }
+    },
+    {
+      "episode": 222,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473513354771364,
+        "fine_history_reference": 0.9824224193667945,
+        "replan_history": 0.9691704653878842
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.630991302856933,
+        "fine_history_reference": 0.9998956790006417,
+        "replan_history": 0.999472078354697
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6308814878324078,
+        "fine_history_reference": 0.9999870131406069,
+        "replan_history": 0.9999631499629194
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6308505395986413,
+        "fine_history_reference": 0.9998883808447314,
+        "replan_history": 0.9998199163398921
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6308323048758622,
+        "fine_history_reference": 0.9998077045080112,
+        "replan_history": 0.9993700644942651
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6308276482805506,
+        "fine_history_reference": 0.9996489181735605,
+        "replan_history": 0.9989751109826216
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6257983988031479,
+        "fine_history_reference": 0.9958898860213481,
+        "replan_history": 0.9921850302755657
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 168,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5492218459239574,
+        "fine_history_reference": 0.9828375105851949,
+        "replan_history": 0.9499527015393786
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5482531110099387,
+        "fine_history_reference": 0.999394169517747,
+        "replan_history": 0.999233608828967
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5477208571649925,
+        "fine_history_reference": 0.999603897222063,
+        "replan_history": 0.9994037808812438
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473933652756583,
+        "fine_history_reference": 0.9989727486247212,
+        "replan_history": 0.998284699835816
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5471455060880462,
+        "fine_history_reference": 0.9974372332412816,
+        "replan_history": 0.9950722520893402
+      }
+    },
+    {
+      "episode": 223,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5469586610476929,
+        "fine_history_reference": 0.985170226516997,
+        "replan_history": 0.9625772265358061
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6251523955321139,
+        "fine_history_reference": 0.9979388721049818,
+        "replan_history": 0.9188262318373218
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6242888123130677,
+        "fine_history_reference": 0.999944842415496,
+        "replan_history": 0.9998950890185901
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6236480958298619,
+        "fine_history_reference": 0.9998122823596299,
+        "replan_history": 0.9997021720759219
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6233276704134445,
+        "fine_history_reference": 0.9992898639706638,
+        "replan_history": 0.9980598332735553
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6231247007250282,
+        "fine_history_reference": 0.9993353335456227,
+        "replan_history": 0.9983949681584213
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6229739425249804,
+        "fine_history_reference": 0.995298926121525,
+        "replan_history": 0.990975864702012
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 168,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5594051310684381,
+        "fine_history_reference": 0.6070582724319347,
+        "replan_history": 0.30442779742278214
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5540908917680764,
+        "fine_history_reference": 0.9993805493751728,
+        "replan_history": 0.9989742034859275
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5505069257914976,
+        "fine_history_reference": 0.9998701489856466,
+        "replan_history": 0.999761637808004
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5484657707198733,
+        "fine_history_reference": 0.9975066328723113,
+        "replan_history": 0.9969254803349772
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5475426467232329,
+        "fine_history_reference": 0.9729508429211882,
+        "replan_history": 0.9546430471732038
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5470618615232933,
+        "fine_history_reference": 0.8834814256502186,
+        "replan_history": 0.889194562076253
+      }
+    },
+    {
+      "episode": 266,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5468303441681315,
+        "fine_history_reference": 0.9952122956169084,
+        "replan_history": 0.9963185287755865
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6016892066449019,
+        "fine_history_reference": 0.986403599100195,
+        "replan_history": 0.9498083305657373
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6000157985900778,
+        "fine_history_reference": 0.9999330836484309,
+        "replan_history": 0.9998073910052119
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5985162622367156,
+        "fine_history_reference": 0.9999247870770521,
+        "replan_history": 0.9998948132959019
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5972934898132312,
+        "fine_history_reference": 0.9996433204343537,
+        "replan_history": 0.9993908710865371
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.59631671404864,
+        "fine_history_reference": 0.9993881929001417,
+        "replan_history": 0.9988052979143437
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5953767679354423,
+        "fine_history_reference": 0.9988557670236398,
+        "replan_history": 0.9967362368044145
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 168,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5486239101499983,
+        "fine_history_reference": 0.9093197773555982,
+        "replan_history": 0.7589957820152681
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5479833262723534,
+        "fine_history_reference": 0.9986588855703908,
+        "replan_history": 0.997955788820622
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5476080125495446,
+        "fine_history_reference": 0.9980698685007865,
+        "replan_history": 0.9979558916029095
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473248565009258,
+        "fine_history_reference": 0.9978966284940568,
+        "replan_history": 0.996906400028184
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5471258607326979,
+        "fine_history_reference": 0.9921039642259114,
+        "replan_history": 0.9887345596088112
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5469794206664215,
+        "fine_history_reference": 0.9895946818476947,
+        "replan_history": 0.9762421081150984
+      }
+    },
+    {
+      "episode": 297,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5468494459618498,
+        "fine_history_reference": 0.9332225879720396,
+        "replan_history": 0.9302535175822395
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5378818974998616,
+        "fine_history_reference": 0.36860046581571154,
+        "replan_history": 0.25101722481222793
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5371807507229562,
+        "fine_history_reference": 0.9871364844085728,
+        "replan_history": 0.9851583263813776
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5371268235299663,
+        "fine_history_reference": 0.999480009367745,
+        "replan_history": 0.9989026796466889
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5371019093777334,
+        "fine_history_reference": 0.9994190621858333,
+        "replan_history": 0.9992645419518117
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5371101804933552,
+        "fine_history_reference": 0.9980995486550921,
+        "replan_history": 0.997429789588219
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5371070247913722,
+        "fine_history_reference": 0.9981290986017102,
+        "replan_history": 0.9969259287164415
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5370938111576385,
+        "fine_history_reference": 0.9983090141466903,
+        "replan_history": 0.9969370060804222
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5370741635263153,
+        "fine_history_reference": 0.9976494931672945,
+        "replan_history": 0.994777273922494
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6199808171238333,
+        "fine_history_reference": 0.9476811735830534,
+        "replan_history": 0.6685416521427175
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6195579510953448,
+        "fine_history_reference": 0.9934522804395829,
+        "replan_history": 0.990407424528227
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6192131156406375,
+        "fine_history_reference": 0.9986826719096175,
+        "replan_history": 0.9970287583827709
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6188919394311524,
+        "fine_history_reference": 0.9977439765637381,
+        "replan_history": 0.9974205642882138
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6187414468952289,
+        "fine_history_reference": 0.9998037070572003,
+        "replan_history": 0.9997608957008232
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 248,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6185877112522464,
+        "fine_history_reference": 0.9994938053403151,
+        "replan_history": 0.9992879853532078
+      }
+    },
+    {
+      "episode": 92,
+      "frame": 256,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6184736811707416,
+        "fine_history_reference": 0.9977883317160838,
+        "replan_history": 0.995620001036105
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6008114371263665,
+        "fine_history_reference": 0.7493938760622731,
+        "replan_history": 0.6441425445557326
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6003959724361109,
+        "fine_history_reference": 0.9982320562506626,
+        "replan_history": 0.9930944579768881
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6002526356522598,
+        "fine_history_reference": 0.9998142067986256,
+        "replan_history": 0.9997647378437317
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6000157707707794,
+        "fine_history_reference": 0.9980280159739097,
+        "replan_history": 0.9987091407160567
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5997462828092589,
+        "fine_history_reference": 0.9950163011856267,
+        "replan_history": 0.9928108848120404
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.599524388476903,
+        "fine_history_reference": 0.998176934397277,
+        "replan_history": 0.9971622446794192
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.599301158952982,
+        "fine_history_reference": 0.9985250240216212,
+        "replan_history": 0.9980169519988566
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5990573831812568,
+        "fine_history_reference": 0.9961613513555219,
+        "replan_history": 0.9962893446409923
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5987907514702641,
+        "fine_history_reference": 0.9892867749684902,
+        "replan_history": 0.9904445247161728
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5985126273095077,
+        "fine_history_reference": 0.9823442172178299,
+        "replan_history": 0.9868634285553978
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 248,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286066583085639,
+        "fine_history_reference": 0.9575864862113558,
+        "replan_history": 0.6021240428740318
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 256,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6280974461114007,
+        "fine_history_reference": 0.9995538005495055,
+        "replan_history": 0.99896368044755
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 264,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6276210618052072,
+        "fine_history_reference": 0.9993775409795875,
+        "replan_history": 0.9992820252778126
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 272,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6271676107515419,
+        "fine_history_reference": 0.9962142454006752,
+        "replan_history": 0.9941514397041483
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 280,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6267368771690897,
+        "fine_history_reference": 0.9962067394157982,
+        "replan_history": 0.993167154718742
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 288,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.626329483877913,
+        "fine_history_reference": 0.9944260750728411,
+        "replan_history": 0.990163706053303
+      }
+    },
+    {
+      "episode": 132,
+      "frame": 296,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6259984995930045,
+        "fine_history_reference": 0.9916727284791024,
+        "replan_history": 0.9875067290097456
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6287961780722727,
+        "fine_history_reference": 0.8921059955328713,
+        "replan_history": 0.34383650185951864
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6287224746354365,
+        "fine_history_reference": 0.999525966074362,
+        "replan_history": 0.998664769770404
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.628668559645149,
+        "fine_history_reference": 0.999894533870806,
+        "replan_history": 0.9998120427540369
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286263995431323,
+        "fine_history_reference": 0.9986634975400972,
+        "replan_history": 0.9979423021356197
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6286002311518805,
+        "fine_history_reference": 0.998657558768084,
+        "replan_history": 0.9974837642454524
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6285940610386497,
+        "fine_history_reference": 0.9987002687231594,
+        "replan_history": 0.9978163066334783
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.628590482083138,
+        "fine_history_reference": 0.9977739331612082,
+        "replan_history": 0.9963172549041118
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.621874312013712,
+        "fine_history_reference": 0.9146124755583145,
+        "replan_history": 0.3925484500457534
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6215271715092532,
+        "fine_history_reference": 0.9994499243293256,
+        "replan_history": 0.9978299921337301
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6212958798381084,
+        "fine_history_reference": 0.9999433524291815,
+        "replan_history": 0.9998872504517997
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6211249697162552,
+        "fine_history_reference": 0.9996212344173288,
+        "replan_history": 0.9995530899903247
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6209836856789304,
+        "fine_history_reference": 0.9967949690751484,
+        "replan_history": 0.9902935126261978
+      }
+    },
+    {
+      "episode": 234,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6212793111111601,
+        "fine_history_reference": 0.9826986336416447,
+        "replan_history": 0.9725373666038711
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 48,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6055304486618225,
+        "fine_history_reference": 0.8529000763126959,
+        "replan_history": 0.33491163886469805
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6044417855335413,
+        "fine_history_reference": 0.9163709349175793,
+        "replan_history": 0.8761254380082751
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6042445528591124,
+        "fine_history_reference": 0.9998017652591549,
+        "replan_history": 0.9993169124483482
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6040457891695128,
+        "fine_history_reference": 0.999824057670582,
+        "replan_history": 0.9997690127213891
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6036183378332883,
+        "fine_history_reference": 0.999604627309317,
+        "replan_history": 0.9993832147023187
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6032089561831842,
+        "fine_history_reference": 0.9993756089557542,
+        "replan_history": 0.9990315260550476
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6027917351643568,
+        "fine_history_reference": 0.9991847579215491,
+        "replan_history": 0.9987902179447519
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6023280187104859,
+        "fine_history_reference": 0.9978472179243028,
+        "replan_history": 0.9972587113229737
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6018443903555316,
+        "fine_history_reference": 0.9932028994196563,
+        "replan_history": 0.9897110910131098
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6103100985347284,
+        "fine_history_reference": 0.9983041353270881,
+        "replan_history": 0.9890224653582445
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6099489620091654,
+        "fine_history_reference": 0.999977445780012,
+        "replan_history": 0.9999385705978967
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 248,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6096951775041174,
+        "fine_history_reference": 0.9998235796756055,
+        "replan_history": 0.9997362104582805
+      }
+    },
+    {
+      "episode": 340,
+      "frame": 256,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6095415513070949,
+        "fine_history_reference": 0.9933817601007966,
+        "replan_history": 0.9767450102781038
+      }
+    },
+    {
+      "episode": 350,
+      "frame": 48,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4388476860477831,
+        "fine_history_reference": 0.01869197830479468,
+        "replan_history": 0.0823117493276143
+      }
+    },
+    {
+      "episode": 350,
+      "frame": 56,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.3931856680153884,
+        "fine_history_reference": 0.5786733539116631,
+        "replan_history": 0.8718869834451696
+      }
+    },
+    {
+      "episode": 350,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6327171575501069,
+        "fine_history_reference": 0.9988244948106849,
+        "replan_history": 0.992132443393289
+      }
+    },
+    {
+      "episode": 350,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6317410744929661,
+        "fine_history_reference": 0.9999532896847381,
+        "replan_history": 0.9998919696303757
+      }
+    },
+    {
+      "episode": 350,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6308197725052067,
+        "fine_history_reference": 0.9997942840417385,
+        "replan_history": 0.9996920548844697
+      }
+    },
+    {
+      "episode": 350,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.629938211554553,
+        "fine_history_reference": 0.9994817777659019,
+        "replan_history": 0.9989677045101544
+      }
+    },
+    {
+      "episode": 350,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6290870100001312,
+        "fine_history_reference": 0.9994675742338648,
+        "replan_history": 0.9988825747428897
+      }
+    },
+    {
+      "episode": 350,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6282651306497287,
+        "fine_history_reference": 0.9991084305581635,
+        "replan_history": 0.9981253785863119
+      }
+    },
+    {
+      "episode": 350,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6275595024627568,
+        "fine_history_reference": 0.9944013474701435,
+        "replan_history": 0.991390889773836
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.625236353286013,
+        "fine_history_reference": 0.9938099973161448,
+        "replan_history": 0.9744128275867127
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6252324149638486,
+        "fine_history_reference": 0.9999570268728283,
+        "replan_history": 0.9998855266400708
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6252316680388093,
+        "fine_history_reference": 0.9999499075044596,
+        "replan_history": 0.9999342575721658
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6252348730220408,
+        "fine_history_reference": 0.999288053604846,
+        "replan_history": 0.9986575043477721
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6252340989381134,
+        "fine_history_reference": 0.999771073636128,
+        "replan_history": 0.9994579676853311
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6252336643643998,
+        "fine_history_reference": 0.9997506178994946,
+        "replan_history": 0.9995516539657336
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6252331347274134,
+        "fine_history_reference": 0.9994695671004411,
+        "replan_history": 0.9992111393225314
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6252333927557262,
+        "fine_history_reference": 0.9985691622368393,
+        "replan_history": 0.9976755085668744
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6252338952317104,
+        "fine_history_reference": 0.9983817914149812,
+        "replan_history": 0.9972744373848124
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6192537156855183,
+        "fine_history_reference": 0.6077287683928553,
+        "replan_history": 0.23333399263180296
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6187650312173107,
+        "fine_history_reference": 0.9982673374912723,
+        "replan_history": 0.9944613974585554
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6184639507100755,
+        "fine_history_reference": 0.9999278986616688,
+        "replan_history": 0.9998476480279801
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6181638120093678,
+        "fine_history_reference": 0.9996907477316365,
+        "replan_history": 0.9996658081262078
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 240,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6179627686153517,
+        "fine_history_reference": 0.9959813521228701,
+        "replan_history": 0.9938775277217057
+      }
+    },
+    {
+      "episode": 363,
+      "frame": 248,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.6177623212051568,
+        "fine_history_reference": 0.9919752983904204,
+        "replan_history": 0.9723616554273481
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4615942616480218,
+        "fine_history_reference": 0.0066320905153867266,
+        "replan_history": 0.02947992968773862
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44119366278845956,
+        "fine_history_reference": 0.5801022761682321,
+        "replan_history": 0.9181086767776303
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4407843057092827,
+        "fine_history_reference": 0.982183793042489,
+        "replan_history": 0.9760543562909855
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44081053351560223,
+        "fine_history_reference": 0.9906028842280279,
+        "replan_history": 0.9863106278844447
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44081939822097266,
+        "fine_history_reference": 0.9662072770750639,
+        "replan_history": 0.9610778365314826
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44085825050524097,
+        "fine_history_reference": 0.8294337818668926,
+        "replan_history": 0.8259720961980793
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44088140399668924,
+        "fine_history_reference": 0.751294907795164,
+        "replan_history": 0.6994672314798404
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 160,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44089843398684186,
+        "fine_history_reference": 0.7075293184202868,
+        "replan_history": 0.7288666734773135
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 168,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44090220574843975,
+        "fine_history_reference": 0.7764520302562022,
+        "replan_history": 0.84701478273647
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44074001009325836,
+        "fine_history_reference": 0.7027147661443774,
+        "replan_history": 0.7681598066827428
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 288,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4764486481654237,
+        "fine_history_reference": 0.021574114606219878,
+        "replan_history": 0.00837602306714519
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 296,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44367138036175074,
+        "fine_history_reference": 0.04382364233077945,
+        "replan_history": 0.10176476696250013
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 304,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4349029510359318,
+        "fine_history_reference": 0.8027766325917369,
+        "replan_history": 0.7520042436721499
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 312,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.43477576525976874,
+        "fine_history_reference": 0.9289708762415374,
+        "replan_history": 0.9173559826928038
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 320,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.43476438170017906,
+        "fine_history_reference": 0.969182073661247,
+        "replan_history": 0.9558592258243473
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 328,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4348732778607657,
+        "fine_history_reference": 0.982255990171835,
+        "replan_history": 0.9805887869659318
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 336,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4348909435458368,
+        "fine_history_reference": 0.975030494747658,
+        "replan_history": 0.9766667243112155
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 344,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4344918982905715,
+        "fine_history_reference": 0.9562802619061563,
+        "replan_history": 0.9568303257019679
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 352,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.43451544008608795,
+        "fine_history_reference": 0.9361366875428767,
+        "replan_history": 0.946894469030316
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 360,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4344862020214998,
+        "fine_history_reference": 0.8384608615495874,
+        "replan_history": 0.8639978010949567
+      }
+    },
+    {
+      "episode": 10,
+      "frame": 368,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4348835457307626,
+        "fine_history_reference": 0.8499152891131615,
+        "replan_history": 0.8353006640933633
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5967165417551672,
+        "fine_history_reference": 0.17753943568815644,
+        "replan_history": 0.1114974517373454
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5961181440848613,
+        "fine_history_reference": 0.735537322474422,
+        "replan_history": 0.584182087846768
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5954865966760539,
+        "fine_history_reference": 0.984978165766632,
+        "replan_history": 0.975540911406501
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.594896482380683,
+        "fine_history_reference": 0.9848758924984206,
+        "replan_history": 0.9835279430635789
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5943549806528816,
+        "fine_history_reference": 0.9824101534759625,
+        "replan_history": 0.9717459781600295
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 160,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5938611066548036,
+        "fine_history_reference": 0.9810348917567251,
+        "replan_history": 0.9741114968094727
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 168,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5933398012961788,
+        "fine_history_reference": 0.8130402747964844,
+        "replan_history": 0.8773726009520083
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5928010846684489,
+        "fine_history_reference": 0.7437378462596828,
+        "replan_history": 0.8128425716132222
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5922548178470968,
+        "fine_history_reference": 0.7207510184199485,
+        "replan_history": 0.8412826497640067
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 312,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4419188927215158,
+        "fine_history_reference": 0.4485157252554751,
+        "replan_history": 0.1290151354381246
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 320,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4403216707496199,
+        "fine_history_reference": 0.3532249223354829,
+        "replan_history": 0.5356041224063036
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 328,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.439345704855633,
+        "fine_history_reference": 0.6772847247101702,
+        "replan_history": 0.5661241059177037
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 336,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.438617283049369,
+        "fine_history_reference": 0.9156942847640617,
+        "replan_history": 0.8652909438785344
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 344,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4381588001450813,
+        "fine_history_reference": 0.9597077736251076,
+        "replan_history": 0.955106470573766
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 352,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4381600842438245,
+        "fine_history_reference": 0.9392043912751549,
+        "replan_history": 0.9544698455169707
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 360,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.43816361016921745,
+        "fine_history_reference": 0.9165145251898984,
+        "replan_history": 0.9221308951763347
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 368,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.438166349587491,
+        "fine_history_reference": 0.9345620918669711,
+        "replan_history": 0.9423629949238252
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 376,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4381679921701778,
+        "fine_history_reference": 0.9232582324014829,
+        "replan_history": 0.9433463119120198
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 384,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.43817034636271107,
+        "fine_history_reference": 0.8241857274911917,
+        "replan_history": 0.8807150232014163
+      }
+    },
+    {
+      "episode": 54,
+      "frame": 392,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.43841249883234046,
+        "fine_history_reference": 0.7462112870629005,
+        "replan_history": 0.8066805283458198
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5533325240682773,
+        "fine_history_reference": 0.659698886090649,
+        "replan_history": 0.14538844028086806
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5523060368765538,
+        "fine_history_reference": 0.8245465698309146,
+        "replan_history": 0.8484415829998287
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5513282146185194,
+        "fine_history_reference": 0.9407524352599275,
+        "replan_history": 0.9177236574582827
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5504838214268821,
+        "fine_history_reference": 0.9855637437500887,
+        "replan_history": 0.9770265615373114
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5496282983308317,
+        "fine_history_reference": 0.9796293363598019,
+        "replan_history": 0.9714799311817793
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5486238814452378,
+        "fine_history_reference": 0.8572028588462317,
+        "replan_history": 0.8824513554761176
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 160,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5475161840452624,
+        "fine_history_reference": 0.8208493149190481,
+        "replan_history": 0.815652270065755
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 168,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5463479567732415,
+        "fine_history_reference": 0.8316170338511378,
+        "replan_history": 0.8360140323603852
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5309946207453284,
+        "fine_history_reference": 0.8046608441512342,
+        "replan_history": 0.7503064724209267
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 296,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5950587112771081,
+        "fine_history_reference": 0.33303467127768105,
+        "replan_history": 0.28438956992113756
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 304,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5943234422553483,
+        "fine_history_reference": 0.8638342419141778,
+        "replan_history": 0.7466145446367769
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 312,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5935519561450937,
+        "fine_history_reference": 0.977357316205942,
+        "replan_history": 0.9683207291550866
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 320,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5927414987224862,
+        "fine_history_reference": 0.9902891163653511,
+        "replan_history": 0.9895869180116584
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 328,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5920599701722321,
+        "fine_history_reference": 0.9883376436167912,
+        "replan_history": 0.9875887160370761
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 336,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5914733560952102,
+        "fine_history_reference": 0.9886277080107251,
+        "replan_history": 0.9860043151576202
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 344,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5909237001549549,
+        "fine_history_reference": 0.9683451691847472,
+        "replan_history": 0.9694291815343091
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 352,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5903707823679414,
+        "fine_history_reference": 0.9364787901207668,
+        "replan_history": 0.93686952709746
+      }
+    },
+    {
+      "episode": 115,
+      "frame": 360,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5897902650647154,
+        "fine_history_reference": 0.9500098678884765,
+        "replan_history": 0.9553281943384994
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 120,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.53164887335868,
+        "fine_history_reference": 0.006685131599069699,
+        "replan_history": 0.00556718862546902
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 128,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4886369791063517,
+        "fine_history_reference": 0.0019782565504561063,
+        "replan_history": 0.0046554540984143
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4301672545263589,
+        "fine_history_reference": 0.8791764746556873,
+        "replan_history": 0.6029239474251875
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.43001842537417356,
+        "fine_history_reference": 0.9761837402448718,
+        "replan_history": 0.9771494012676633
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42979684856537326,
+        "fine_history_reference": 0.9846265547214182,
+        "replan_history": 0.9813351973075549
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 160,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.42959407142266676,
+        "fine_history_reference": 0.9677229945529505,
+        "replan_history": 0.9627326653938639
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 168,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4294750174101149,
+        "fine_history_reference": 0.8671116392185743,
+        "replan_history": 0.8602002063861326
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4293740750878805,
+        "fine_history_reference": 0.7485015236818423,
+        "replan_history": 0.7083573124017246
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.429289026164265,
+        "fine_history_reference": 0.6337777269630201,
+        "replan_history": 0.6784761050743761
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4296575187429135,
+        "fine_history_reference": 0.44517870355352657,
+        "replan_history": 0.6084064460817087
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 376,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5005818572278745,
+        "fine_history_reference": 0.00028916201603201196,
+        "replan_history": 0.0014968897262082196
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 384,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4722377217042583,
+        "fine_history_reference": 0.8034635653773156,
+        "replan_history": 0.8738392359063967
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 392,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.47142573436649277,
+        "fine_history_reference": 0.9907415362506713,
+        "replan_history": 0.983906917585618
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 400,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.47061419421876993,
+        "fine_history_reference": 0.9973157586881428,
+        "replan_history": 0.9953191458884124
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 408,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4698501327161028,
+        "fine_history_reference": 0.9947235632829955,
+        "replan_history": 0.9924215473618976
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 416,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.46916219391135666,
+        "fine_history_reference": 0.9796910229196103,
+        "replan_history": 0.9759403272315363
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 424,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4685592755161913,
+        "fine_history_reference": 0.944515827873736,
+        "replan_history": 0.9438679046050887
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 432,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4679603052945408,
+        "fine_history_reference": 0.9224284995732496,
+        "replan_history": 0.9294423329206846
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 440,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4673159336240972,
+        "fine_history_reference": 0.9239687455886118,
+        "replan_history": 0.9126278713125299
+      }
+    },
+    {
+      "episode": 376,
+      "frame": 448,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4667744687557492,
+        "fine_history_reference": 0.8485819088655435,
+        "replan_history": 0.8763951795516816
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5544836295005815,
+        "fine_history_reference": 0.6599397803397422,
+        "replan_history": 0.5382399707433411
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5508675177514194,
+        "fine_history_reference": 0.9987437708492176,
+        "replan_history": 0.9976561185587268
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5487131445095049,
+        "fine_history_reference": 0.9966054409340901,
+        "replan_history": 0.9958258480919889
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5477624861784334,
+        "fine_history_reference": 0.9972135845477981,
+        "replan_history": 0.9939529046319041
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.547261228321721,
+        "fine_history_reference": 0.9973079817141763,
+        "replan_history": 0.9958544752624938
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5469876641500834,
+        "fine_history_reference": 0.9968636586783861,
+        "replan_history": 0.9952303603237398
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5468302292697069,
+        "fine_history_reference": 0.9947709472147849,
+        "replan_history": 0.9930973504603169
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5344722838119134,
+        "fine_history_reference": 0.9881077251374083,
+        "replan_history": 0.7109109518017483
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5343022905449857,
+        "fine_history_reference": 0.9991887482882786,
+        "replan_history": 0.99913592379024
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5342264990693915,
+        "fine_history_reference": 0.9980707908435191,
+        "replan_history": 0.9976419804321193
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5341798740160553,
+        "fine_history_reference": 0.9950059970499174,
+        "replan_history": 0.9908919273921271
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5336407079342854,
+        "fine_history_reference": 0.999196951878712,
+        "replan_history": 0.997988169843557
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5335905487670309,
+        "fine_history_reference": 0.9967862809884726,
+        "replan_history": 0.9947478491123571
+      }
+    },
+    {
+      "episode": 17,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5335573589632979,
+        "fine_history_reference": 0.9855263191907128,
+        "replan_history": 0.9783171770191006
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.563436134495224,
+        "fine_history_reference": 0.9820855528243198,
+        "replan_history": 0.9427360329780862
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5583010966972815,
+        "fine_history_reference": 0.9998273781288104,
+        "replan_history": 0.9997555664263005
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5538774589927098,
+        "fine_history_reference": 0.9999261991938179,
+        "replan_history": 0.9998959536001716
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5502724730831631,
+        "fine_history_reference": 0.9996084755203923,
+        "replan_history": 0.9995078743436366
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5482498381904775,
+        "fine_history_reference": 0.9989772140655179,
+        "replan_history": 0.998036247864241
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473014933206352,
+        "fine_history_reference": 0.9990679581117013,
+        "replan_history": 0.9982166033336789
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5468583433291979,
+        "fine_history_reference": 0.9965678175211963,
+        "replan_history": 0.9941263009617591
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473700027071158,
+        "fine_history_reference": 0.9918957310727679,
+        "replan_history": 0.9858222846983017
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5490391192635203,
+        "fine_history_reference": 0.9678765606215889,
+        "replan_history": 0.6296141688150179
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5440143751942592,
+        "fine_history_reference": 0.9993627927055703,
+        "replan_history": 0.9993763416586532
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5393548883172444,
+        "fine_history_reference": 0.9987758522316905,
+        "replan_history": 0.9987801252611263
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5363952953201636,
+        "fine_history_reference": 0.9974182708622708,
+        "replan_history": 0.9937184871094729
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5352064157347448,
+        "fine_history_reference": 0.9952175320883442,
+        "replan_history": 0.9909683548643324
+      }
+    },
+    {
+      "episode": 42,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5347592914910018,
+        "fine_history_reference": 0.9714649226158032,
+        "replan_history": 0.9563649723759794
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5523148789889271,
+        "fine_history_reference": 0.844863950195439,
+        "replan_history": 0.2854771038143543
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5498659968065304,
+        "fine_history_reference": 0.9990529061916559,
+        "replan_history": 0.9989481808783189
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5485828691881309,
+        "fine_history_reference": 0.999296072395512,
+        "replan_history": 0.9989894696498337
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.547974727033839,
+        "fine_history_reference": 0.9987309594459781,
+        "replan_history": 0.9980099808248882
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5476136552556058,
+        "fine_history_reference": 0.9985284544544021,
+        "replan_history": 0.9976663128784002
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473650056463029,
+        "fine_history_reference": 0.9985402511440471,
+        "replan_history": 0.997864236679361
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5471717930095845,
+        "fine_history_reference": 0.9962526835036742,
+        "replan_history": 0.9918821486515312
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5470272727242859,
+        "fine_history_reference": 0.9920219431079516,
+        "replan_history": 0.985082137434841
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5469231086543904,
+        "fine_history_reference": 0.962475515833505,
+        "replan_history": 0.9732117946289204
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5351144809009655,
+        "fine_history_reference": 0.9919042892674669,
+        "replan_history": 0.9670297633079917
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5345382499472815,
+        "fine_history_reference": 0.9996807286236107,
+        "replan_history": 0.9997070201103346
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5342381876876164,
+        "fine_history_reference": 0.9997574975433252,
+        "replan_history": 0.9996951055119234
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5341199297318794,
+        "fine_history_reference": 0.9967797114757372,
+        "replan_history": 0.9938937805150099
+      }
+    },
+    {
+      "episode": 128,
+      "frame": 232,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5347311519531796,
+        "fine_history_reference": 0.9913700370121818,
+        "replan_history": 0.9741852156457114
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5623253831417462,
+        "fine_history_reference": 0.9973104481471854,
+        "replan_history": 0.979775942461255
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5573312428247059,
+        "fine_history_reference": 0.9998163325910402,
+        "replan_history": 0.9998134347053534
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5526930166435791,
+        "fine_history_reference": 0.9998672701539142,
+        "replan_history": 0.9998019324680891
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.54931199183309,
+        "fine_history_reference": 0.9993287591743703,
+        "replan_history": 0.9989178559498757
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5478883095575154,
+        "fine_history_reference": 0.9990081404302467,
+        "replan_history": 0.9978579449304869
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5474295646390144,
+        "fine_history_reference": 0.9990409537140397,
+        "replan_history": 0.9981673050230573
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473903785545029,
+        "fine_history_reference": 0.9971298136669949,
+        "replan_history": 0.9964300873166593
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473761844027537,
+        "fine_history_reference": 0.9927991586837184,
+        "replan_history": 0.9829188552045944
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 184,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5557317787096927,
+        "fine_history_reference": 0.002227345037484617,
+        "replan_history": 0.18000007240187266
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5344143055843472,
+        "fine_history_reference": 0.998295327231594,
+        "replan_history": 0.9965839084839031
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5342188340266703,
+        "fine_history_reference": 0.999587380759988,
+        "replan_history": 0.9993850239584323
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5340994865802398,
+        "fine_history_reference": 0.9974845124002709,
+        "replan_history": 0.9963949538200871
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5347404669361263,
+        "fine_history_reference": 0.9965449460559702,
+        "replan_history": 0.9926382478422169
+      }
+    },
+    {
+      "episode": 201,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.534731209631167,
+        "fine_history_reference": 0.9774395927380473,
+        "replan_history": 0.9598754416118261
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5627691660541582,
+        "fine_history_reference": 0.7252556444110905,
+        "replan_history": 0.28834566150069274
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5576244362464179,
+        "fine_history_reference": 0.9977943475863489,
+        "replan_history": 0.9984839509076975
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.55270055341514,
+        "fine_history_reference": 0.9995358680289107,
+        "replan_history": 0.9993756762610586
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5491932769238654,
+        "fine_history_reference": 0.9991006300913193,
+        "replan_history": 0.9989476829286827
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5478535522498958,
+        "fine_history_reference": 0.9981898992101733,
+        "replan_history": 0.9970170850970751
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5474718731757021,
+        "fine_history_reference": 0.9984253049893931,
+        "replan_history": 0.9971844744342208
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473880092780822,
+        "fine_history_reference": 0.9977135240402778,
+        "replan_history": 0.9967850429922708
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.547353941717631,
+        "fine_history_reference": 0.9824616942590316,
+        "replan_history": 0.9711543667784139
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473630096911833,
+        "fine_history_reference": 0.9719151110228529,
+        "replan_history": 0.9704778162913954
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5436922013000555,
+        "fine_history_reference": 0.8619936343675653,
+        "replan_history": 0.2716222518177432
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.538511749416086,
+        "fine_history_reference": 0.9989949386067343,
+        "replan_history": 0.9985300573709072
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5358175233848768,
+        "fine_history_reference": 0.9994394510810432,
+        "replan_history": 0.999190452552543
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.534801460729987,
+        "fine_history_reference": 0.9974885921269196,
+        "replan_history": 0.9951060527099433
+      }
+    },
+    {
+      "episode": 215,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5343559442704351,
+        "fine_history_reference": 0.9913239484155282,
+        "replan_history": 0.9775798197240052
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5517926577539792,
+        "fine_history_reference": 0.9878056762888202,
+        "replan_history": 0.9182926006311134
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5489200399084224,
+        "fine_history_reference": 0.9995701337674456,
+        "replan_history": 0.9996546964149124
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5478017958732424,
+        "fine_history_reference": 0.998495530426556,
+        "replan_history": 0.9983893541118459
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5474438518339654,
+        "fine_history_reference": 0.9973542647753649,
+        "replan_history": 0.9947656072856549
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473778788022583,
+        "fine_history_reference": 0.9984922437687112,
+        "replan_history": 0.996780972710784
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473596065123951,
+        "fine_history_reference": 0.9987219686847574,
+        "replan_history": 0.9976355446794046
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473723863591973,
+        "fine_history_reference": 0.9917174636670103,
+        "replan_history": 0.9835820171313412
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473530729710879,
+        "fine_history_reference": 0.9849937207407714,
+        "replan_history": 0.975940871848066
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.535158549076379,
+        "fine_history_reference": 0.972336473979816,
+        "replan_history": 0.3813238900867995
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.534832043751279,
+        "fine_history_reference": 0.9993270648798703,
+        "replan_history": 0.9993917146740803
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5347524639063237,
+        "fine_history_reference": 0.9999035286617654,
+        "replan_history": 0.9998304995287812
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5347193207363545,
+        "fine_history_reference": 0.9993075677861596,
+        "replan_history": 0.9991086964501597
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5346865738009209,
+        "fine_history_reference": 0.9959027071836739,
+        "replan_history": 0.9922902919994219
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5347164079871572,
+        "fine_history_reference": 0.9845546623466952,
+        "replan_history": 0.9604664338031474
+      }
+    },
+    {
+      "episode": 305,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5347239710364767,
+        "fine_history_reference": 0.9422751646143486,
+        "replan_history": 0.9318227215051433
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5494609963145461,
+        "fine_history_reference": 0.9936280769163387,
+        "replan_history": 0.9721740956166264
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5479084301068252,
+        "fine_history_reference": 0.9998719986984999,
+        "replan_history": 0.9998256382306087
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5472465667686909,
+        "fine_history_reference": 0.9997195220896038,
+        "replan_history": 0.9996762534744348
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5468588172801296,
+        "fine_history_reference": 0.9992142620313055,
+        "replan_history": 0.998796607027459
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5474343820888607,
+        "fine_history_reference": 0.998948485443223,
+        "replan_history": 0.9980471969288474
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473712806895261,
+        "fine_history_reference": 0.9985638697349809,
+        "replan_history": 0.9973953632686635
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473419300146425,
+        "fine_history_reference": 0.9975742685028869,
+        "replan_history": 0.9953932037792478
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473719842975528,
+        "fine_history_reference": 0.9894786121877979,
+        "replan_history": 0.9815452086531552
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5352671564370353,
+        "fine_history_reference": 0.29210871293430324,
+        "replan_history": 0.27377778755669446
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5345404995089236,
+        "fine_history_reference": 0.9914099490635302,
+        "replan_history": 0.9880758147436522
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5343045114110889,
+        "fine_history_reference": 0.9996825066374587,
+        "replan_history": 0.9995161082465678
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5341781434117929,
+        "fine_history_reference": 0.9990394480892533,
+        "replan_history": 0.9989466791300885
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5341096180330275,
+        "fine_history_reference": 0.9983494593089298,
+        "replan_history": 0.9967124120934687
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5340722072333703,
+        "fine_history_reference": 0.9845003800013179,
+        "replan_history": 0.9588692962499016
+      }
+    },
+    {
+      "episode": 320,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5346909501700222,
+        "fine_history_reference": 0.9623920197707779,
+        "replan_history": 0.9478690276320985
+      }
+    },
+    {
+      "episode": 347,
+      "frame": 48,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5477106849110143,
+        "fine_history_reference": 0.021954167968300704,
+        "replan_history": 0.12637656659203125
+      }
+    },
+    {
+      "episode": 347,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473942052903683,
+        "fine_history_reference": 0.9966763223401001,
+        "replan_history": 0.9948461078303253
+      }
+    },
+    {
+      "episode": 347,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473541930078994,
+        "fine_history_reference": 0.999750249558279,
+        "replan_history": 0.9995164719789537
+      }
+    },
+    {
+      "episode": 347,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473666067171143,
+        "fine_history_reference": 0.999657406928427,
+        "replan_history": 0.9995636867699774
+      }
+    },
+    {
+      "episode": 347,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473718048057272,
+        "fine_history_reference": 0.9988757116532422,
+        "replan_history": 0.9983808323232124
+      }
+    },
+    {
+      "episode": 347,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473722571251041,
+        "fine_history_reference": 0.9984633587986966,
+        "replan_history": 0.9972701981391903
+      }
+    },
+    {
+      "episode": 347,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473512852190298,
+        "fine_history_reference": 0.9985729533908976,
+        "replan_history": 0.997037351698564
+      }
+    },
+    {
+      "episode": 347,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473731833026315,
+        "fine_history_reference": 0.992743953122875,
+        "replan_history": 0.9883024400061107
+      }
+    },
+    {
+      "episode": 347,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5473449455101167,
+        "fine_history_reference": 0.9710977587460115,
+        "replan_history": 0.9659670460414218
+      }
+    },
+    {
+      "episode": 347,
+      "frame": 176,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.43595480739878345,
+        "fine_history_reference": 0.04792332231194076,
+        "replan_history": 0.11097433144737298
+      }
+    },
+    {
+      "episode": 347,
+      "frame": 184,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.3931428357025432,
+        "fine_history_reference": 0.979907494741583,
+        "replan_history": 0.9937987560313808
+      }
+    },
+    {
+      "episode": 14,
+      "frame": 96,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4384934517646289,
+        "fine_history_reference": 0.0140959052672855,
+        "replan_history": 0.06725949204822335
+      }
+    },
+    {
+      "episode": 14,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4146385631759903,
+        "fine_history_reference": 0.3932464754231044,
+        "replan_history": 0.6334054475841792
+      }
+    },
+    {
+      "episode": 14,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4135625633752323,
+        "fine_history_reference": 0.9167233593028057,
+        "replan_history": 0.8955930111751635
+      }
+    },
+    {
+      "episode": 14,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4128109386935581,
+        "fine_history_reference": 0.9336900831678778,
+        "replan_history": 0.9339598545364902
+      }
+    },
+    {
+      "episode": 14,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.412123866256242,
+        "fine_history_reference": 0.9203116507967268,
+        "replan_history": 0.9023376024527824
+      }
+    },
+    {
+      "episode": 14,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.41140569318566106,
+        "fine_history_reference": 0.9189439823387736,
+        "replan_history": 0.9020199918901846
+      }
+    },
+    {
+      "episode": 14,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.41064688533031474,
+        "fine_history_reference": 0.8094602374353896,
+        "replan_history": 0.7401047421884684
+      }
+    },
+    {
+      "episode": 177,
+      "frame": 80,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4826477651757772,
+        "fine_history_reference": 1.3712623242659596e-05,
+        "replan_history": 0.005729930400889232
+      }
+    },
+    {
+      "episode": 177,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4013708675582257,
+        "fine_history_reference": 0.6930686424400923,
+        "replan_history": 0.682397377584308
+      }
+    },
+    {
+      "episode": 177,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4007814765895554,
+        "fine_history_reference": 0.986445321420998,
+        "replan_history": 0.9896111253730694
+      }
+    },
+    {
+      "episode": 177,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4006832560846305,
+        "fine_history_reference": 0.9463585648713917,
+        "replan_history": 0.9627679159186034
+      }
+    },
+    {
+      "episode": 177,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4006200290781468,
+        "fine_history_reference": 0.8482471002559256,
+        "replan_history": 0.8257267668698822
+      }
+    },
+    {
+      "episode": 177,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40057554421631286,
+        "fine_history_reference": 0.7540870767932644,
+        "replan_history": 0.6904727123648536
+      }
+    },
+    {
+      "episode": 177,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4005401037994532,
+        "fine_history_reference": 0.6387276949478616,
+        "replan_history": 0.5149154677862552
+      }
+    },
+    {
+      "episode": 177,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4009766546761121,
+        "fine_history_reference": 0.5893776276783708,
+        "replan_history": 0.5146515087044794
+      }
+    },
+    {
+      "episode": 192,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.3993088341872811,
+        "fine_history_reference": 0.9491799913119425,
+        "replan_history": 0.944519197966465
+      }
+    },
+    {
+      "episode": 192,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.39899156068869496,
+        "fine_history_reference": 0.9403775856423916,
+        "replan_history": 0.9497037119699806
+      }
+    },
+    {
+      "episode": 192,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.39874839781435145,
+        "fine_history_reference": 0.8472831379994611,
+        "replan_history": 0.8389200317202546
+      }
+    },
+    {
+      "episode": 192,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.3985569443707689,
+        "fine_history_reference": 0.7771640503540895,
+        "replan_history": 0.7835414488613753
+      }
+    },
+    {
+      "episode": 192,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.39837849509209416,
+        "fine_history_reference": 0.6921190710550621,
+        "replan_history": 0.5676907471197046
+      }
+    },
+    {
+      "episode": 192,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.3983062842402712,
+        "fine_history_reference": 0.7221566615884609,
+        "replan_history": 0.5987167167057377
+      }
+    },
+    {
+      "episode": 274,
+      "frame": 88,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.45927093145914194,
+        "fine_history_reference": 3.254098012118188e-05,
+        "replan_history": 0.005938022291226408
+      }
+    },
+    {
+      "episode": 274,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4004452738171253,
+        "fine_history_reference": 0.15512504578566544,
+        "replan_history": 0.30472026553996157
+      }
+    },
+    {
+      "episode": 274,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40001165670899436,
+        "fine_history_reference": 0.5599568548636357,
+        "replan_history": 0.5952432322630697
+      }
+    },
+    {
+      "episode": 274,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.39988014474237765,
+        "fine_history_reference": 0.8785090010227079,
+        "replan_history": 0.8583491274528623
+      }
+    },
+    {
+      "episode": 274,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.3997510835258763,
+        "fine_history_reference": 0.9614662706745596,
+        "replan_history": 0.9504737026096151
+      }
+    },
+    {
+      "episode": 274,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.3996312898994191,
+        "fine_history_reference": 0.8747051807634566,
+        "replan_history": 0.9003741695687993
+      }
+    },
+    {
+      "episode": 274,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40474878882239773,
+        "fine_history_reference": 0.6498592621130906,
+        "replan_history": 0.5051938519166203
+      }
+    },
+    {
+      "episode": 274,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.41832344811292826,
+        "fine_history_reference": 0.5502373180085095,
+        "replan_history": 0.4840818584190267
+      }
+    },
+    {
+      "episode": 274,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4230982248256788,
+        "fine_history_reference": 0.7433152294523578,
+        "replan_history": 0.6901234127133017
+      }
+    },
+    {
+      "episode": 304,
+      "frame": 88,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.47546269998705604,
+        "fine_history_reference": 0.016771042374119624,
+        "replan_history": 0.006851835793926503
+      }
+    },
+    {
+      "episode": 304,
+      "frame": 96,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4594381965769601,
+        "fine_history_reference": 0.036080577321030545,
+        "replan_history": 0.10886132116226095
+      }
+    },
+    {
+      "episode": 304,
+      "frame": 104,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.4542451957649068,
+        "fine_history_reference": 0.03888189910213427,
+        "replan_history": 0.05685559336884955
+      }
+    },
+    {
+      "episode": 304,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44993375725376344,
+        "fine_history_reference": 0.34385059848788446,
+        "replan_history": 0.36717977687901443
+      }
+    },
+    {
+      "episode": 304,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4466836558544103,
+        "fine_history_reference": 0.6374346749799648,
+        "replan_history": 0.7426352601321068
+      }
+    },
+    {
+      "episode": 304,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.44459448165017296,
+        "fine_history_reference": 0.31558759813997744,
+        "replan_history": 0.4417410098437694
+      }
+    },
+    {
+      "episode": 304,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4426011100436054,
+        "fine_history_reference": 0.1106349259743234,
+        "replan_history": 0.09602695118849043
+      }
+    },
+    {
+      "episode": 371,
+      "frame": 88,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.43583901065952907,
+        "fine_history_reference": 0.009875023061239822,
+        "replan_history": 0.04716803855787182
+      }
+    },
+    {
+      "episode": 371,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40183683314328966,
+        "fine_history_reference": 0.42603968443542933,
+        "replan_history": 0.6669455679842674
+      }
+    },
+    {
+      "episode": 371,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4016959085861403,
+        "fine_history_reference": 0.9563203393107703,
+        "replan_history": 0.9440962669556403
+      }
+    },
+    {
+      "episode": 371,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40168228491290203,
+        "fine_history_reference": 0.9720185772797162,
+        "replan_history": 0.973207785877664
+      }
+    },
+    {
+      "episode": 371,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40167029543996996,
+        "fine_history_reference": 0.8719262094152899,
+        "replan_history": 0.8829055370145569
+      }
+    },
+    {
+      "episode": 371,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4016428159456263,
+        "fine_history_reference": 0.7746971714967489,
+        "replan_history": 0.709839545335787
+      }
+    },
+    {
+      "episode": 371,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4020918901426444,
+        "fine_history_reference": 0.5536521043531275,
+        "replan_history": 0.512308419506185
+      }
+    },
+    {
+      "episode": 371,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.40428979892631184,
+        "fine_history_reference": 0.7099275383258642,
+        "replan_history": 0.5909265900343647
+      }
+    },
+    {
+      "episode": 371,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4026936428591999,
+        "fine_history_reference": 0.753429394287667,
+        "replan_history": 0.7116531473332338
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 64,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5522044576941072,
+        "fine_history_reference": 0.03553197511355045,
+        "replan_history": 0.021409529399446153
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5090085139088047,
+        "fine_history_reference": 0.032455091462550906,
+        "replan_history": 0.04323792777415271
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5083208848101919,
+        "fine_history_reference": 0.8326755556288876,
+        "replan_history": 0.8383211197731987
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5076340300117428,
+        "fine_history_reference": 0.7159516011538304,
+        "replan_history": 0.7998518359409102
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.506887023234357,
+        "fine_history_reference": 0.7549354431278354,
+        "replan_history": 0.8219053914816715
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5058250238255599,
+        "fine_history_reference": 0.826025425824097,
+        "replan_history": 0.8819706495190462
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5045551139792173,
+        "fine_history_reference": 0.9456882323185019,
+        "replan_history": 0.9637499885530767
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5031816264858638,
+        "fine_history_reference": 0.9637594372881353,
+        "replan_history": 0.9779022260823963
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5017727408913477,
+        "fine_history_reference": 0.9659990202946913,
+        "replan_history": 0.9807815191791679
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5004255845884608,
+        "fine_history_reference": 0.9204018046686157,
+        "replan_history": 0.9537403905936394
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4991341771725974,
+        "fine_history_reference": 0.9226206619140231,
+        "replan_history": 0.9513392812881912
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4978830140385442,
+        "fine_history_reference": 0.9747758176704795,
+        "replan_history": 0.9852636608196637
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 160,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49753748875037734,
+        "fine_history_reference": 0.9728857230954441,
+        "replan_history": 0.9855555371287824
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 168,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975227171588071,
+        "fine_history_reference": 0.9507617205513743,
+        "replan_history": 0.9765243072667134
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975172366748526,
+        "fine_history_reference": 0.9646971444278502,
+        "replan_history": 0.9753730791277955
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975152082077108,
+        "fine_history_reference": 0.9696130409272266,
+        "replan_history": 0.9854934944814471
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 192,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751447288839196,
+        "fine_history_reference": 0.9761620764512141,
+        "replan_history": 0.9795796289598431
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 200,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975141939741704,
+        "fine_history_reference": 0.9575066619663029,
+        "replan_history": 0.9800219091503177
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 208,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49942111756830593,
+        "fine_history_reference": 0.9151740724288218,
+        "replan_history": 0.9710281874644409
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 216,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49769785026001806,
+        "fine_history_reference": 0.9611766067143059,
+        "replan_history": 0.9838173387284264
+      }
+    },
+    {
+      "episode": 27,
+      "frame": 224,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751440406540215,
+        "fine_history_reference": 0.9674541829384261,
+        "replan_history": 0.9830044409355273
+      }
+    },
+    {
+      "episode": 55,
+      "frame": 72,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5597276656311309,
+        "fine_history_reference": 0.018306839209343704,
+        "replan_history": 0.01571990481269325
+      }
+    },
+    {
+      "episode": 55,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49773907901359393,
+        "fine_history_reference": 0.9671010503397155,
+        "replan_history": 0.9398577260480505
+      }
+    },
+    {
+      "episode": 55,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49753384113038096,
+        "fine_history_reference": 0.9990945190721555,
+        "replan_history": 0.9990809601005968
+      }
+    },
+    {
+      "episode": 55,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975209639834389,
+        "fine_history_reference": 0.998524077785228,
+        "replan_history": 0.9983624600203245
+      }
+    },
+    {
+      "episode": 55,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751647962192763,
+        "fine_history_reference": 0.9929949089555177,
+        "replan_history": 0.9933103233385661
+      }
+    },
+    {
+      "episode": 55,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751489307085855,
+        "fine_history_reference": 0.9833862038038742,
+        "replan_history": 0.9797627118536043
+      }
+    },
+    {
+      "episode": 55,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751432799788714,
+        "fine_history_reference": 0.9818000914180749,
+        "replan_history": 0.9784279342400088
+      }
+    },
+    {
+      "episode": 55,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751412515118093,
+        "fine_history_reference": 0.9865559543527768,
+        "replan_history": 0.9852579592956315
+      }
+    },
+    {
+      "episode": 55,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975140563281916,
+        "fine_history_reference": 0.9411107908460761,
+        "replan_history": 0.9530024838496156
+      }
+    },
+    {
+      "episode": 55,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751402735009076,
+        "fine_history_reference": 0.957288159691205,
+        "replan_history": 0.9536542428857385
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 56,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5067303529615991,
+        "fine_history_reference": 0.8865709900850479,
+        "replan_history": 0.4195446161893213
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5043331211814871,
+        "fine_history_reference": 0.9871912677755432,
+        "replan_history": 0.9859615451907517
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5027536896612567,
+        "fine_history_reference": 0.9993248346619164,
+        "replan_history": 0.9990051865992532
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5012616353771604,
+        "fine_history_reference": 0.9991502818531399,
+        "replan_history": 0.998895038462404
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4998758927564241,
+        "fine_history_reference": 0.9954206109891361,
+        "replan_history": 0.9956052161693764
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49856329031919017,
+        "fine_history_reference": 0.9627138306845692,
+        "replan_history": 0.9665401708852183
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975693755527849,
+        "fine_history_reference": 0.9600037001474975,
+        "replan_history": 0.9607561746382194
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975286069591468,
+        "fine_history_reference": 0.9570256488045309,
+        "replan_history": 0.9684293782874424
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975193412095988,
+        "fine_history_reference": 0.8655399458073473,
+        "replan_history": 0.9416556662336866
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975159580160911,
+        "fine_history_reference": 0.8789653537401532,
+        "replan_history": 0.929111819315559
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975147409358271,
+        "fine_history_reference": 0.9430241430808135,
+        "replan_history": 0.9632342835754222
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751429901978617,
+        "fine_history_reference": 0.9771299070358098,
+        "replan_history": 0.9794650908141235
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751413239570624,
+        "fine_history_reference": 0.9803453093341071,
+        "replan_history": 0.9843566778793109
+      }
+    },
+    {
+      "episode": 141,
+      "frame": 160,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751407081724197,
+        "fine_history_reference": 0.9790524341651821,
+        "replan_history": 0.9834718569552428
+      }
+    },
+    {
+      "episode": 290,
+      "frame": 56,
+      "held": 0,
+      "score": {
+        "aperture_only": 0.5334654327636084,
+        "fine_history_reference": 0.022124517615011486,
+        "replan_history": 0.0442765680771684
+      }
+    },
+    {
+      "episode": 290,
+      "frame": 64,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975149437825358,
+        "fine_history_reference": 0.5844828692749773,
+        "replan_history": 0.6242798272871085
+      }
+    },
+    {
+      "episode": 290,
+      "frame": 72,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975152371858121,
+        "fine_history_reference": 0.9904024006617805,
+        "replan_history": 0.9884074281283469
+      }
+    },
+    {
+      "episode": 290,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751532774237933,
+        "fine_history_reference": 0.9964525712396839,
+        "replan_history": 0.9962080097155019
+      }
+    },
+    {
+      "episode": 290,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751522269676146,
+        "fine_history_reference": 0.9809347359447067,
+        "replan_history": 0.9871498360104982
+      }
+    },
+    {
+      "episode": 290,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.497515027094577,
+        "fine_history_reference": 0.964576311166028,
+        "replan_history": 0.9698775849293286
+      }
+    },
+    {
+      "episode": 290,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975147699139283,
+        "fine_history_reference": 0.9723303283058109,
+        "replan_history": 0.9748624944323885
+      }
+    },
+    {
+      "episode": 290,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751450186649304,
+        "fine_history_reference": 0.9706826775422225,
+        "replan_history": 0.9664548894546978
+      }
+    },
+    {
+      "episode": 290,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49751433886467494,
+        "fine_history_reference": 0.9503258564926663,
+        "replan_history": 0.9413253555344002
+      }
+    },
+    {
+      "episode": 290,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975142157077461,
+        "fine_history_reference": 0.9562419902796516,
+        "replan_history": 0.9488061074877765
+      }
+    },
+    {
+      "episode": 290,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.497514143262494,
+        "fine_history_reference": 0.9573290483262633,
+        "replan_history": 0.9565762902885148
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 80,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5229780146805241,
+        "fine_history_reference": 0.5328958773666601,
+        "replan_history": 0.09526053216126859
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5205769390243493,
+        "fine_history_reference": 0.9921056227157511,
+        "replan_history": 0.9918423167659345
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.518414474215951,
+        "fine_history_reference": 0.9982922048055594,
+        "replan_history": 0.9975707404356737
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5163417385456329,
+        "fine_history_reference": 0.9990395402177081,
+        "replan_history": 0.9987260640853322
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5143440277287609,
+        "fine_history_reference": 0.9953557288540621,
+        "replan_history": 0.9956640089045993
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5124164582656932,
+        "fine_history_reference": 0.987372004798843,
+        "replan_history": 0.9875112095532803
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5105610936902063,
+        "fine_history_reference": 0.9734984286530429,
+        "replan_history": 0.9783709164826697
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5087766679873423,
+        "fine_history_reference": 0.9286142650335645,
+        "replan_history": 0.9526263137919578
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5070631620442646,
+        "fine_history_reference": 0.9222312236514267,
+        "replan_history": 0.9425088870390528
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5054180062373868,
+        "fine_history_reference": 0.9439591652375399,
+        "replan_history": 0.9668342983092755
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 160,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5038392899598302,
+        "fine_history_reference": 0.929386213297639,
+        "replan_history": 0.9561347386971726
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 168,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5023133751136186,
+        "fine_history_reference": 0.944687784829134,
+        "replan_history": 0.9621806842403383
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 176,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5008753966185769,
+        "fine_history_reference": 0.8906073434474719,
+        "replan_history": 0.9550806234385021
+      }
+    },
+    {
+      "episode": 348,
+      "frame": 184,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.49951062578732114,
+        "fine_history_reference": 0.9333120774189131,
+        "replan_history": 0.9656389924595679
+      }
+    },
+    {
+      "episode": 374,
+      "frame": 88,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5026445151496727,
+        "fine_history_reference": 0.9156274306282113,
+        "replan_history": 0.6820283697379398
+      }
+    },
+    {
+      "episode": 374,
+      "frame": 96,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5011797381059283,
+        "fine_history_reference": 0.9986421426448168,
+        "replan_history": 0.9980578402644297
+      }
+    },
+    {
+      "episode": 374,
+      "frame": 104,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4997923287242814,
+        "fine_history_reference": 0.9996091118881092,
+        "replan_history": 0.9994263416741824
+      }
+    },
+    {
+      "episode": 374,
+      "frame": 112,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4984773109220062,
+        "fine_history_reference": 0.9988480880702969,
+        "replan_history": 0.9986049592089592
+      }
+    },
+    {
+      "episode": 374,
+      "frame": 120,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975583566191577,
+        "fine_history_reference": 0.9933072175917957,
+        "replan_history": 0.9913662512110996
+      }
+    },
+    {
+      "episode": 374,
+      "frame": 128,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975274442125309,
+        "fine_history_reference": 0.9825791908767229,
+        "replan_history": 0.9804158022981088
+      }
+    },
+    {
+      "episode": 374,
+      "frame": 136,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.497518805114681,
+        "fine_history_reference": 0.9782180699054678,
+        "replan_history": 0.9745368907739669
+      }
+    },
+    {
+      "episode": 374,
+      "frame": 144,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4975157406803276,
+        "fine_history_reference": 0.9569318644338582,
+        "replan_history": 0.9539975607151583
+      }
+    },
+    {
+      "episode": 374,
+      "frame": 152,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.4981988456848822,
+        "fine_history_reference": 0.9718767775717424,
+        "replan_history": 0.9561257198919451
+      }
+    },
+    {
+      "episode": 374,
+      "frame": 160,
+      "held": 1,
+      "score": {
+        "aperture_only": 0.5001117803234203,
+        "fine_history_reference": 0.9195982352704039,
+        "replan_history": 0.9385502709744646
+      }
+    }
+  ],
+  "policy_updates": 0,
+  "new_rollouts": 0
+}

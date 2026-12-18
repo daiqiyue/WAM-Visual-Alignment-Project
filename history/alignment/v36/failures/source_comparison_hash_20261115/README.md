@@ -1,0 +1,1 @@
+CPU-only analysis failed because the case-list digest was compared with the whole-file SHA. The real40 cases are identical. Original script, failed log, and execution receipt are retained. The new v2 changes only this provenance check; models, cases,160 valid outcomes, and main summary remain unchanged. No GPU work or rollout rerun.

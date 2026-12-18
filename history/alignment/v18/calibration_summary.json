@@ -1,0 +1,1577 @@
+{
+  "status": "completed_train_only_C0_current_Theia_gradient_calibration",
+  "GPU_job": "6901755",
+  "checked_UTC": "2026-11-09T17:13:02.428941+00:00",
+  "plan_sha256": "6fe135e78a47a447742e1d931c9a6332153dfc91f5d621fc67904abeb3c9d0d7",
+  "windows": 10,
+  "episodes": 10,
+  "optimizer_updates": 0,
+  "training_seed": 0,
+  "semantic_weight": 1.741900182239548,
+  "median_unweighted_clean_ratio": 0.0574085708352305,
+  "selected_median_weighted_clean_ratio": 0.1,
+  "weighted_clean_ratios": [
+    0.04808769600684762,
+    0.05761972549001526,
+    0.06550694364008612,
+    0.5379606799450869,
+    0.009632442148769457,
+    0.04836770977848752,
+    0.29523821768186576,
+    0.16516323934508112,
+    0.2587698076081579,
+    0.13449305635991388
+  ],
+  "weighted_augmented_ratios": [
+    0.04451107179021026,
+    0.07271241854710594,
+    0.007033148685034863,
+    0.08039612414113625,
+    0.0006329812846412857,
+    0.027933540189786048,
+    0.1328320770500499,
+    0.08161077297672327,
+    0.04139423132325569,
+    0.07630742005145326
+  ],
+  "same_weight_for_both_new_settings": true,
+  "validation_or_OOD_used": false,
+  "C0_initial_action_bridge_hash_exact": true,
+  "C0_first_clean_aug_action_losses_exact": true,
+  "expected_trainable_tensors": 340,
+  "parameter_gradients": {
+    "semantic_nonzero": {
+      "backbone_interface.extractor.transformer.transformer_blocks.0.attn1.to_q.lora_B": 8.7927226559259e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.0.attn1.to_v.lora_B": 0.0001625234290258959,
+      "backbone_interface.extractor.transformer.transformer_blocks.0.attn2.to_q.lora_B": 4.976256241207011e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.0.attn2.to_v.lora_B": 7.863597420509905e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.1.attn1.to_q.lora_B": 7.773951074341312e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.1.attn1.to_v.lora_B": 0.0006155810551717877,
+      "backbone_interface.extractor.transformer.transformer_blocks.1.attn2.to_q.lora_B": 0.00023330537078436464,
+      "backbone_interface.extractor.transformer.transformer_blocks.1.attn2.to_v.lora_B": 0.00038297538412734866,
+      "backbone_interface.extractor.transformer.transformer_blocks.2.attn1.to_q.lora_B": 0.00010942949302261695,
+      "backbone_interface.extractor.transformer.transformer_blocks.2.attn1.to_v.lora_B": 0.0003796880482695997,
+      "backbone_interface.extractor.transformer.transformer_blocks.2.attn2.to_q.lora_B": 1.4559786905010697e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.2.attn2.to_v.lora_B": 2.0774374206666835e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.3.attn1.to_q.lora_B": 2.1874153389944695e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.3.attn1.to_v.lora_B": 0.0002938718826044351,
+      "backbone_interface.extractor.transformer.transformer_blocks.3.attn2.to_q.lora_B": 6.226151981536532e-06,
+      "backbone_interface.extractor.transformer.transformer_blocks.3.attn2.to_v.lora_B": 7.5370376180217136e-06,
+      "backbone_interface.extractor.transformer.transformer_blocks.4.attn1.to_q.lora_B": 6.125924119260162e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.4.attn1.to_v.lora_B": 0.0003694100596476346,
+      "backbone_interface.extractor.transformer.transformer_blocks.4.attn2.to_q.lora_B": 9.620076525607146e-06,
+      "backbone_interface.extractor.transformer.transformer_blocks.4.attn2.to_v.lora_B": 1.6854985005920753e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.5.attn1.to_q.lora_B": 5.3729712817585096e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.5.attn1.to_v.lora_B": 0.0002544340386521071,
+      "backbone_interface.extractor.transformer.transformer_blocks.5.attn2.to_q.lora_B": 3.166588430758566e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.5.attn2.to_v.lora_B": 4.682753933593631e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.6.attn1.to_q.lora_B": 5.225224595051259e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.6.attn1.to_v.lora_B": 0.0003393087536096573,
+      "backbone_interface.extractor.transformer.transformer_blocks.6.attn2.to_q.lora_B": 8.640700798423495e-06,
+      "backbone_interface.extractor.transformer.transformer_blocks.6.attn2.to_v.lora_B": 1.2467792657844257e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.7.attn1.to_q.lora_B": 3.4363005397608504e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.7.attn1.to_v.lora_B": 0.00023224887263495475,
+      "backbone_interface.extractor.transformer.transformer_blocks.7.attn2.to_q.lora_B": 1.018446528178174e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.7.attn2.to_v.lora_B": 1.3338913959159981e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.8.attn1.to_q.lora_B": 4.711038855020888e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.8.attn1.to_v.lora_B": 0.00034805727773346007,
+      "backbone_interface.extractor.transformer.transformer_blocks.8.attn2.to_q.lora_B": 9.4142924353946e-06,
+      "backbone_interface.extractor.transformer.transformer_blocks.8.attn2.to_v.lora_B": 1.9133307432639413e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.9.attn1.to_q.lora_B": 3.6333560274215415e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.9.attn1.to_v.lora_B": 0.000199389411136508,
+      "backbone_interface.extractor.transformer.transformer_blocks.9.attn2.to_q.lora_B": 0.00011642751633189619,
+      "backbone_interface.extractor.transformer.transformer_blocks.9.attn2.to_v.lora_B": 8.59826395753771e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.10.attn1.to_q.lora_B": 4.073078162036836e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.10.attn1.to_v.lora_B": 0.0001592492772033438,
+      "backbone_interface.extractor.transformer.transformer_blocks.10.attn2.to_q.lora_B": 8.030893695831764e-06,
+      "backbone_interface.extractor.transformer.transformer_blocks.10.attn2.to_v.lora_B": 1.1880638339789584e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.11.attn1.to_q.lora_B": 3.906977872247808e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.11.attn1.to_v.lora_B": 0.00012132387928431854,
+      "backbone_interface.extractor.transformer.transformer_blocks.11.attn2.to_q.lora_B": 5.373595195123926e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.11.attn2.to_v.lora_B": 7.011981506366283e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.12.attn1.to_q.lora_B": 4.763581819133833e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.12.attn1.to_v.lora_B": 0.00020399746426846832,
+      "backbone_interface.extractor.transformer.transformer_blocks.12.attn2.to_q.lora_B": 5.238361336523667e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.12.attn2.to_v.lora_B": 7.855724106775597e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.13.attn1.to_q.lora_B": 3.771223782678135e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.13.attn1.to_v.lora_B": 0.00031361065339297056,
+      "backbone_interface.extractor.transformer.transformer_blocks.13.attn2.to_q.lora_B": 4.874676596955396e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.13.attn2.to_v.lora_B": 6.478364230133593e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.14.attn1.to_q.lora_B": 5.2298546506790444e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.14.attn1.to_v.lora_B": 0.00035267305793240666,
+      "backbone_interface.extractor.transformer.transformer_blocks.14.attn2.to_q.lora_B": 1.5925130355753936e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.14.attn2.to_v.lora_B": 7.006990927038714e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.15.attn1.to_q.lora_B": 5.7374763855477795e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.15.attn1.to_v.lora_B": 0.0003424581664148718,
+      "backbone_interface.extractor.transformer.transformer_blocks.15.attn2.to_q.lora_B": 2.3043967303237878e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.15.attn2.to_v.lora_B": 0.00017666630446910858,
+      "backbone_interface.extractor.transformer.transformer_blocks.16.attn1.to_q.lora_B": 6.371010385919362e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.16.attn1.to_v.lora_B": 0.0004338619182817638,
+      "backbone_interface.extractor.transformer.transformer_blocks.16.attn2.to_q.lora_B": 5.386970588006079e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.16.attn2.to_v.lora_B": 7.408730016322806e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.17.attn1.to_q.lora_B": 8.839190559228882e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.17.attn1.to_v.lora_B": 0.000702913268469274,
+      "backbone_interface.extractor.transformer.transformer_blocks.17.attn2.to_q.lora_B": 7.261212158482522e-05,
+      "backbone_interface.extractor.transformer.transformer_blocks.17.attn2.to_v.lora_B": 0.00014019936497788876,
+      "theia_projector.0.weight": 0.019109651446342468,
+      "theia_projector.0.bias": 0.0178382508456707,
+      "theia_projector.1.weight": 1.258858561515808,
+      "theia_projector.1.bias": 0.030779264867305756
+    },
+    "semantic_direct_action_or_bridge_gradient": false,
+    "action_direct_projector_gradient": false,
+    "semantic_updates_actual_video_LoRA": true
+  },
+  "rows": [
+    {
+      "split": "train",
+      "index": 0,
+      "sample": "episode190:frame12",
+      "task_index": 0,
+      "episode_index": 190,
+      "branches": [
+        {
+          "branch": "clean",
+          "action_FM": 0.03138987347483635,
+          "semantic_current_cosine_loss": 1.0104814767837524,
+          "action_H17_gradient_norm": 0.0006649408605881035,
+          "semantic_H17_gradient_norm": 1.8356662621954456e-05,
+          "unweighted_ratio": 0.027606459025121422,
+          "action_current_gradient_norm": 0.0006395950331352651,
+          "action_future_gradient_norm": 0.00018183652719017118,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100000,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        },
+        {
+          "branch": "augmented",
+          "action_FM": 0.04134777560830116,
+          "semantic_current_cosine_loss": 1.0111918449401855,
+          "action_H17_gradient_norm": 0.0008518386748619378,
+          "semantic_H17_gradient_norm": 2.1767178623122163e-05,
+          "unweighted_ratio": 0.025553170178203157,
+          "action_current_gradient_norm": 0.0008085356093943119,
+          "action_future_gradient_norm": 0.0002681405167095363,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100000,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "index": 1,
+      "sample": "episode168:frame50",
+      "task_index": 1,
+      "episode_index": 168,
+      "branches": [
+        {
+          "branch": "clean",
+          "action_FM": 0.014864197932183743,
+          "semantic_current_cosine_loss": 1.0010489225387573,
+          "action_H17_gradient_norm": 0.0005719897453673184,
+          "semantic_H17_gradient_norm": 1.8920654838439077e-05,
+          "unweighted_ratio": 0.033078660923000776,
+          "action_current_gradient_norm": 0.0005671218386851251,
+          "action_future_gradient_norm": 7.446546078426763e-05,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100001,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        },
+        {
+          "branch": "augmented",
+          "action_FM": 0.02278430573642254,
+          "semantic_current_cosine_loss": 0.9934131503105164,
+          "action_H17_gradient_norm": 0.000554374186322093,
+          "semantic_H17_gradient_norm": 2.3141330530052073e-05,
+          "unweighted_ratio": 0.041743160307624594,
+          "action_current_gradient_norm": 0.0005469419411383569,
+          "action_future_gradient_norm": 9.047236380865797e-05,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100001,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "index": 2,
+      "sample": "episode139:frame43",
+      "task_index": 2,
+      "episode_index": 139,
+      "branches": [
+        {
+          "branch": "clean",
+          "action_FM": 0.01142254937440157,
+          "semantic_current_cosine_loss": 0.9880825281143188,
+          "action_H17_gradient_norm": 0.0005045009893365204,
+          "semantic_H17_gradient_norm": 1.8972566977026872e-05,
+          "unweighted_ratio": 0.037606600141613364,
+          "action_current_gradient_norm": 0.0004845215880777687,
+          "action_future_gradient_norm": 0.00014057062799111009,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100002,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        },
+        {
+          "branch": "augmented",
+          "action_FM": 0.24469628930091858,
+          "semantic_current_cosine_loss": 0.9900383949279785,
+          "action_H17_gradient_norm": 0.00511970603838563,
+          "semantic_H17_gradient_norm": 2.0671479433076456e-05,
+          "unweighted_ratio": 0.004037630144795322,
+          "action_current_gradient_norm": 0.005070728715509176,
+          "action_future_gradient_norm": 0.0007064716191962361,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100002,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "index": 3,
+      "sample": "episode50:frame16",
+      "task_index": 3,
+      "episode_index": 50,
+      "branches": [
+        {
+          "branch": "clean",
+          "action_FM": 0.001310492167249322,
+          "semantic_current_cosine_loss": 0.9862865209579468,
+          "action_H17_gradient_norm": 6.0411352023947984e-05,
+          "semantic_H17_gradient_norm": 1.8657172404346056e-05,
+          "unweighted_ratio": 0.30883553801196284,
+          "action_current_gradient_norm": 5.87483482377138e-05,
+          "action_future_gradient_norm": 1.4077031664783135e-05,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100003,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        },
+        {
+          "branch": "augmented",
+          "action_FM": 0.009340809658169746,
+          "semantic_current_cosine_loss": 0.9857850074768066,
+          "action_H17_gradient_norm": 0.00045111426152288914,
+          "semantic_H17_gradient_norm": 2.0820847566938028e-05,
+          "unweighted_ratio": 0.04615426587634405,
+          "action_current_gradient_norm": 0.0004381098842713982,
+          "action_future_gradient_norm": 0.00010753518290584907,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100003,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "index": 4,
+      "sample": "episode237:frame61",
+      "task_index": 4,
+      "episode_index": 237,
+      "branches": [
+        {
+          "branch": "clean",
+          "action_FM": 0.04068092629313469,
+          "semantic_current_cosine_loss": 1.000888705253601,
+          "action_H17_gradient_norm": 0.003413827158510685,
+          "semantic_H17_gradient_norm": 1.8877943148254417e-05,
+          "unweighted_ratio": 0.005529847374138913,
+          "action_current_gradient_norm": 0.003254698123782873,
+          "action_future_gradient_norm": 0.00103012437466532,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100004,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        },
+        {
+          "branch": "augmented",
+          "action_FM": 0.1925152987241745,
+          "semantic_current_cosine_loss": 1.0043057203292847,
+          "action_H17_gradient_norm": 0.05457653850317001,
+          "semantic_H17_gradient_norm": 1.9832323232549243e-05,
+          "unweighted_ratio": 0.0003633855091670445,
+          "action_current_gradient_norm": 0.0525972954928875,
+          "action_future_gradient_norm": 0.014564435929059982,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100004,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "index": 5,
+      "sample": "episode219:frame42",
+      "task_index": 5,
+      "episode_index": 219,
+      "branches": [
+        {
+          "branch": "clean",
+          "action_FM": 0.020073993131518364,
+          "semantic_current_cosine_loss": 1.0059945583343506,
+          "action_H17_gradient_norm": 0.0006571775302290916,
+          "semantic_H17_gradient_norm": 1.824798710003961e-05,
+          "unweighted_ratio": 0.027767210929561716,
+          "action_current_gradient_norm": 0.000638382276520133,
+          "action_future_gradient_norm": 0.0001560461096232757,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100005,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        },
+        {
+          "branch": "augmented",
+          "action_FM": 0.053808730095624924,
+          "semantic_current_cosine_loss": 1.0077199935913086,
+          "action_H17_gradient_norm": 0.0012492823880165815,
+          "semantic_H17_gradient_norm": 2.0033799955854192e-05,
+          "unweighted_ratio": 0.016036246206640903,
+          "action_current_gradient_norm": 0.0012298119254410267,
+          "action_future_gradient_norm": 0.00021970247325953096,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100005,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "index": 6,
+      "sample": "episode283:frame118",
+      "task_index": 6,
+      "episode_index": 283,
+      "branches": [
+        {
+          "branch": "clean",
+          "action_FM": 0.0018230247078463435,
+          "semantic_current_cosine_loss": 0.9918810725212097,
+          "action_H17_gradient_norm": 0.00011013673793058842,
+          "semantic_H17_gradient_norm": 1.8667300537345e-05,
+          "unweighted_ratio": 0.16949204133056592,
+          "action_current_gradient_norm": 0.00010856685548787937,
+          "action_future_gradient_norm": 1.852942477853503e-05,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100006,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        },
+        {
+          "branch": "augmented",
+          "action_FM": 0.005266209132969379,
+          "semantic_current_cosine_loss": 0.993744969367981,
+          "action_H17_gradient_norm": 0.0002635268901940435,
+          "semantic_H17_gradient_norm": 2.0095769286854193e-05,
+          "unweighted_ratio": 0.07625699704518585,
+          "action_current_gradient_norm": 0.00026033943868242204,
+          "action_future_gradient_norm": 4.086313128937036e-05,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100006,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "index": 7,
+      "sample": "episode273:frame82",
+      "task_index": 7,
+      "episode_index": 273,
+      "branches": [
+        {
+          "branch": "clean",
+          "action_FM": 0.007112007588148117,
+          "semantic_current_cosine_loss": 1.011688470840454,
+          "action_H17_gradient_norm": 0.00019568156858440489,
+          "semantic_H17_gradient_norm": 1.8554106645751745e-05,
+          "unweighted_ratio": 0.09481785525318219,
+          "action_current_gradient_norm": 0.000191917919437401,
+          "action_future_gradient_norm": 3.819408084382303e-05,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100007,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        },
+        {
+          "branch": "augmented",
+          "action_FM": 0.016531161963939667,
+          "semantic_current_cosine_loss": 1.011907696723938,
+          "action_H17_gradient_norm": 0.00042718503391370177,
+          "semantic_H17_gradient_norm": 2.0014293113490567e-05,
+          "unweighted_ratio": 0.046851578413521326,
+          "action_current_gradient_norm": 0.0004184698627796024,
+          "action_future_gradient_norm": 8.584883471485227e-05,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100007,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "index": 8,
+      "sample": "episode338:frame58",
+      "task_index": 8,
+      "episode_index": 338,
+      "branches": [
+        {
+          "branch": "clean",
+          "action_FM": 0.0018980528693646193,
+          "semantic_current_cosine_loss": 0.9875884056091309,
+          "action_H17_gradient_norm": 0.00012392090866342187,
+          "semantic_H17_gradient_norm": 1.840920049289707e-05,
+          "unweighted_ratio": 0.148556048300919,
+          "action_current_gradient_norm": 0.00012160545156802982,
+          "action_future_gradient_norm": 2.3843347662477754e-05,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100008,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        },
+        {
+          "branch": "augmented",
+          "action_FM": 0.025860467925667763,
+          "semantic_current_cosine_loss": 0.9903523921966553,
+          "action_H17_gradient_norm": 0.0009184991358779371,
+          "semantic_H17_gradient_norm": 2.18270633922657e-05,
+          "unweighted_ratio": 0.023763836610910413,
+          "action_current_gradient_norm": 0.0008894784841686487,
+          "action_future_gradient_norm": 0.00022906031517777592,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100008,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "index": 9,
+      "sample": "episode258:frame47",
+      "task_index": 9,
+      "episode_index": 258,
+      "branches": [
+        {
+          "branch": "clean",
+          "action_FM": 0.004903330933302641,
+          "semantic_current_cosine_loss": 0.9897208213806152,
+          "action_H17_gradient_norm": 0.00024361591204069555,
+          "semantic_H17_gradient_norm": 1.880971649370622e-05,
+          "unweighted_ratio": 0.07721054152884764,
+          "action_current_gradient_norm": 0.0002406936400802806,
+          "action_future_gradient_norm": 3.762031701626256e-05,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100009,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        },
+        {
+          "branch": "augmented",
+          "action_FM": 0.01636411063373089,
+          "semantic_current_cosine_loss": 0.9938988089561462,
+          "action_H17_gradient_norm": 0.0004906162503175437,
+          "semantic_H17_gradient_norm": 2.1492425730684772e-05,
+          "unweighted_ratio": 0.04380699929277543,
+          "action_current_gradient_norm": 0.0004857578896917403,
+          "action_future_gradient_norm": 6.887358904350549e-05,
+          "semantic_future_output_gradient_norm": 0.0,
+          "mapping": {
+            "seed": 100009,
+            "sigma": 0.99609375,
+            "latent_shape": [
+              1,
+              16,
+              2,
+              28,
+              56
+            ],
+            "layers_zero_based": [
+              0,
+              4,
+              8,
+              12,
+              15,
+              17,
+              19,
+              23,
+              27
+            ],
+            "camera_order": [
+              "external",
+              "wrist"
+            ],
+            "rgb_indices": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "latent_rgb_groups": [
+              [
+                0
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ]
+            ],
+            "grid_hw": [
+              14,
+              28
+            ],
+            "views_split_token_column": 14,
+            "condition_input_fields": [
+              "current_rgb",
+              "instruction"
+            ],
+            "GT_future_in_condition": false
+          }
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 116.75315159000456,
+  "allocation": {
+    "JobId": "6901755",
+    "JobName": "v18-native-Theia-gradient10",
+    "MCS_label": "N/A",
+    "Priority": "583339",
+    "Nice": "0",
+    "QOS": "coe-ice",
+    "JobState": "RUNNING",
+    "Reason": "None",
+    "Dependency": "(null)",
+    "Requeue": "0",
+    "Restarts": "0",
+    "BatchFlag": "1",
+    "Reboot": "0",
+    "ExitCode": "0:0",
+    "RunTime": "00:00:29",
+    "TimeLimit": "01:00:00",
+    "TimeMin": "N/A",
+    "SubmitTime": "2026-11-09T12:07:06",
+    "EligibleTime": "2026-11-09T12:07:53",
+    "AccrueTime": "2026-11-09T12:07:53",
+    "StartTime": "2026-11-09T12:08:06",
+    "EndTime": "2026-11-09T13:08:06",
+    "Deadline": "N/A",
+    "PreemptEligibleTime": "2026-11-09T12:38:06",
+    "PreemptTime": "None",
+    "SuspendTime": "None",
+    "SecsPreSuspend": "0",
+    "LastSchedEval": "2026-11-09T12:08:06",
+    "Scheduler": "Backfill",
+    "NumNodes": "1",
+    "NumCPUs": "8",
+    "NumTasks": "1",
+    "CPUs/Task": "8",
+    "ReqB:S:C:T": "0:0:*:*",
+    "ReqTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+    "AllocTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+    "Socks/Node": "*",
+    "NtasksPerN:B:S:C": "0:0:*:*",
+    "CoreSpec": "*",
+    "MinCPUsNode": "8",
+    "MinMemoryNode": "96G",
+    "MinTmpDiskNode": "0",
+    "Features": "(null)",
+    "DelayBoot": "00:00:00",
+    "OverSubscribe": "NO",
+    "Exclusive": "NO",
+    "Contiguous": "0",
+    "Licenses": "(null)",
+    "LicensesAlloc": "(null)",
+    "SubmitLine": "sbatch",
+    "--dependency": "afterok:6901754",
+    "TresPerNode": "gres/gpu:h100:1",
+    "TresPerTask": "cpu=8"
+  },
+  "new_policy_training": 0,
+  "new_rollouts": 0,
+  "checkpoint_recovery": "not_run",
+  "goal_achieved": false
+}

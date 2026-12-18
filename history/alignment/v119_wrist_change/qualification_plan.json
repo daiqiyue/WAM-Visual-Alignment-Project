@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-20T07:37:07.385919+00:00",
+  "status": "frozen_before_GPU",
+  "sources": {
+    "alignment/v119_wrist_change/objective.py": "aa866f1c3db26509579b217ef62e1eebc1e6782de153f8aeb88ad1a85833f02d",
+    "alignment/v119_wrist_change/runtime.py": "a51406af57da222e53e05223200abd2426a231a09b03f4527124debcea5851ef",
+    "alignment/v119_wrist_change/test_cpu.py": "0a5aafe1ea1fc8556bda052f4b7656242fc06df009e5cb1486272bbe489e78e9",
+    "alignment/v119_wrist_change/qualify.py": "01f580c52511ce986b310f8527422c87c13d49a7a8cd28727d09147985dab20f",
+    "alignment/v119_wrist_change/QUALIFY_GPU.sbatch": "d103f9453cbe1790246621d8a1e12c39ddd8eef6d54df252aced19900840a92f",
+    "alignment/v119_wrist_change/submit_qualification.py": "b6937a9a04cba13756525411128fb052b135f117bf1fae4e78599bb29b4cb63b",
+    "alignment/v117_wrist_spatial/production_plan.json": "1bfddb4ffbb6ee12927920411bca739fa0a1dd93c4b7316d372e12df269d4895",
+    "alignment/v117_wrist_spatial/objective.py": "60f165b70c1f4c61b388caa9838ccc6b54f9f31d65299767a4499c39102d4102",
+    "alignment/v117_wrist_spatial/runtime.py": "874e60b12765d17b537c2f8b838d7e4970f84d1f6a3f88a3584803611bfb8598",
+    "alignment/v114_dino_spatial_relation/train.py": "9f82525018533b09c790e802c32e9886ef2dcaa3a9402c1c4522eff970f06983",
+    "alignment/v113_grouped_patch_alignment/teacher.py": "bd4e0ec18bbb0490b58423b7ceecd22ac7edbef8450391e706d339fb1169fc60"
+  },
+  "clean_calibration_indices": [
+    0,
+    2,
+    5,
+    7,
+    10,
+    12,
+    15,
+    17
+  ],
+  "dataset_split": "train",
+  "data": "LIBERO-10 clean demonstrations only",
+  "matched_reference": "uniform wrist affinity on identical H17, clean observation and teacher",
+  "recipe": "3x3 DINOv2 local best match; high change quartile x4, base x1; mean endpoints across edges",
+  "no_action_innovation_weighting": true,
+  "zero_retained_updates": true,
+  "no_new_policy_rollouts": true,
+  "identity_sha256": "fc43f4e2ab0742477d48e9ee0cd55a9a9de889a40a34fa9552733b4599e78be6"
+}

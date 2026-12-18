@@ -1,0 +1,222 @@
+{
+  "utc": "2026-11-20T11:47:08.625695+00:00",
+  "scope": "read-only exposed 120-case Plus development, exact shared starts and specifications",
+  "case_manifest_sha256": "04ec8c29e9851b1587e2b9ef933af8e08a4991da69d984a236e5aaaa3f181ca0",
+  "source_sha256": {
+    "alignment/v100_native_relation_evaluation/full_results/rollouts.csv": "83aee0edb136e4b8d0b80092dd95fb201ede6d7e49e8a1a9b9a213af9217b0a1",
+    "alignment/v110_key_selected_evaluation/full_results/rollouts.csv": "50f03f519e45686d3931d78d036757467fb305f1b162e1ef1a1c08574a6339a2",
+    "alignment/v121_adapter_interpolation/evaluation/summary.json": "7bf0c46c4e0f05e458da24608b20bc857c50968b0f762d29ec4b545ca4f69096",
+    "alignment/v122_effective_video_merge/evaluation/summary.json": "1e25d842e98262677eed1f890281a4c346422b1367aa8a53a5f072b90d4ecb7a"
+  },
+  "results": {
+    "all": {
+      "cases": 120,
+      "successes": {
+        "5k_native": 65,
+        "5k_current_relation": 68,
+        "5k_future_relation": 67,
+        "selected_native": 68,
+        "selected_current_key": 63,
+        "selected_future_key": 66,
+        "interpolated": 66,
+        "merged_video_only": 63
+      },
+      "oracle_successes": 79,
+      "failed_by_all": 41,
+      "failures_by_task": {
+        "0": 2,
+        "1": 1,
+        "2": 6,
+        "3": 4,
+        "4": 4,
+        "5": 2,
+        "6": 6,
+        "7": 2,
+        "8": 6,
+        "9": 8
+      },
+      "failed_by_all_ids": [
+        "plus_t00_c2_v0_i07",
+        "plus_t00_c2_v0_i08",
+        "plus_t01_c2_v0_i08",
+        "plus_t02_c0_v0_i07",
+        "plus_t02_c0_v0_i08",
+        "plus_t02_c1_v0_i07",
+        "plus_t02_c1_v0_i08",
+        "plus_t02_c2_v1_i07",
+        "plus_t02_c2_v1_i08",
+        "plus_t03_c1_v1_i07",
+        "plus_t03_c1_v1_i08",
+        "plus_t03_c2_v1_i07",
+        "plus_t03_c2_v1_i08",
+        "plus_t04_c1_v0_i07",
+        "plus_t04_c1_v0_i08",
+        "plus_t04_c1_v1_i07",
+        "plus_t04_c1_v1_i08",
+        "plus_t05_c1_v1_i07",
+        "plus_t05_c1_v1_i08",
+        "plus_t06_c1_v0_i07",
+        "plus_t06_c1_v0_i08",
+        "plus_t06_c1_v1_i07",
+        "plus_t06_c1_v1_i08",
+        "plus_t06_c2_v1_i07",
+        "plus_t06_c2_v1_i08",
+        "plus_t07_c1_v1_i07",
+        "plus_t07_c1_v1_i08",
+        "plus_t08_c1_v0_i07",
+        "plus_t08_c1_v0_i08",
+        "plus_t08_c1_v1_i07",
+        "plus_t08_c1_v1_i08",
+        "plus_t08_c2_v0_i07",
+        "plus_t08_c2_v0_i08",
+        "plus_t09_c1_v0_i07",
+        "plus_t09_c1_v0_i08",
+        "plus_t09_c1_v1_i07",
+        "plus_t09_c1_v1_i08",
+        "plus_t09_c2_v0_i07",
+        "plus_t09_c2_v0_i08",
+        "plus_t09_c2_v1_i07",
+        "plus_t09_c2_v1_i08"
+      ]
+    },
+    "Light Conditions": {
+      "cases": 40,
+      "successes": {
+        "5k_native": 32,
+        "5k_current_relation": 36,
+        "5k_future_relation": 36,
+        "selected_native": 36,
+        "selected_current_key": 33,
+        "selected_future_key": 35,
+        "interpolated": 34,
+        "merged_video_only": 33
+      },
+      "oracle_successes": 38,
+      "failed_by_all": 2,
+      "failures_by_task": {
+        "2": 2
+      },
+      "failed_by_all_ids": [
+        "plus_t02_c0_v0_i07",
+        "plus_t02_c0_v0_i08"
+      ]
+    },
+    "Background Textures": {
+      "cases": 40,
+      "successes": {
+        "5k_native": 12,
+        "5k_current_relation": 9,
+        "5k_future_relation": 11,
+        "selected_native": 11,
+        "selected_current_key": 10,
+        "selected_future_key": 11,
+        "interpolated": 13,
+        "merged_video_only": 12
+      },
+      "oracle_successes": 16,
+      "failed_by_all": 24,
+      "failures_by_task": {
+        "2": 2,
+        "3": 2,
+        "4": 4,
+        "5": 2,
+        "6": 4,
+        "7": 2,
+        "8": 4,
+        "9": 4
+      },
+      "failed_by_all_ids": [
+        "plus_t02_c1_v0_i07",
+        "plus_t02_c1_v0_i08",
+        "plus_t03_c1_v1_i07",
+        "plus_t03_c1_v1_i08",
+        "plus_t04_c1_v0_i07",
+        "plus_t04_c1_v0_i08",
+        "plus_t04_c1_v1_i07",
+        "plus_t04_c1_v1_i08",
+        "plus_t05_c1_v1_i07",
+        "plus_t05_c1_v1_i08",
+        "plus_t06_c1_v0_i07",
+        "plus_t06_c1_v0_i08",
+        "plus_t06_c1_v1_i07",
+        "plus_t06_c1_v1_i08",
+        "plus_t07_c1_v1_i07",
+        "plus_t07_c1_v1_i08",
+        "plus_t08_c1_v0_i07",
+        "plus_t08_c1_v0_i08",
+        "plus_t08_c1_v1_i07",
+        "plus_t08_c1_v1_i08",
+        "plus_t09_c1_v0_i07",
+        "plus_t09_c1_v0_i08",
+        "plus_t09_c1_v1_i07",
+        "plus_t09_c1_v1_i08"
+      ]
+    },
+    "Sensor Noise": {
+      "cases": 40,
+      "successes": {
+        "5k_native": 21,
+        "5k_current_relation": 23,
+        "5k_future_relation": 20,
+        "selected_native": 21,
+        "selected_current_key": 20,
+        "selected_future_key": 20,
+        "interpolated": 19,
+        "merged_video_only": 18
+      },
+      "oracle_successes": 25,
+      "failed_by_all": 15,
+      "failures_by_task": {
+        "0": 2,
+        "1": 1,
+        "2": 2,
+        "3": 2,
+        "6": 2,
+        "8": 2,
+        "9": 4
+      },
+      "failed_by_all_ids": [
+        "plus_t00_c2_v0_i07",
+        "plus_t00_c2_v0_i08",
+        "plus_t01_c2_v0_i08",
+        "plus_t02_c2_v1_i07",
+        "plus_t02_c2_v1_i08",
+        "plus_t03_c2_v1_i07",
+        "plus_t03_c2_v1_i08",
+        "plus_t06_c2_v1_i07",
+        "plus_t06_c2_v1_i08",
+        "plus_t08_c2_v0_i07",
+        "plus_t08_c2_v0_i08",
+        "plus_t09_c2_v0_i07",
+        "plus_t09_c2_v0_i08",
+        "plus_t09_c2_v1_i07",
+        "plus_t09_c2_v1_i08"
+      ]
+    }
+  },
+  "selected_native_vs_5k": {
+    "all": {
+      "wins": 6,
+      "losses": 3,
+      "both_fail": 49
+    },
+    "Light Conditions": {
+      "wins": 4,
+      "losses": 0,
+      "both_fail": 4
+    },
+    "Background Textures": {
+      "wins": 1,
+      "losses": 2,
+      "both_fail": 27
+    },
+    "Sensor Noise": {
+      "wins": 1,
+      "losses": 1,
+      "both_fail": 18
+    }
+  },
+  "deployable_oracle": false,
+  "Plus_used_for_fitting": false,
+  "no_new_rollouts_or_training_updates": true
+}

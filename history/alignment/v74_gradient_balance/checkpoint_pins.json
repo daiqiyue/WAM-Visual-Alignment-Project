@@ -1,0 +1,36 @@
+{
+  "status": "completed_CPU_pinned_checkpoint_verification",
+  "utc": "2026-11-18T10:19:06.280527+00:00",
+  "models": {
+    "current": {
+      "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/v74_gradient_balance/current_1000.pt",
+      "sha256": "2a6bccbdb1fd4023d7740646fd04e096930a5f5af420b63fd4f5d52cbbf612af",
+      "source": "/path/to/Conv_AI/alignment/v72_native_anchor/main_outputs/current_to02500_attempt0/latest.pt",
+      "bytes": 98361101,
+      "expected_step": 1000,
+      "verified_step": 1000,
+      "verified_FP32_tensors": 336
+    },
+    "future": {
+      "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/v74_gradient_balance/future_1000.pt",
+      "sha256": "731213b017db07b9cba6aecf0a9addb0845b302f06ed7312e33a971d5178650e",
+      "source": "/path/to/Conv_AI/alignment/v72_native_anchor/main_outputs/future_to02500_attempt0/latest.pt",
+      "bytes": 98361101,
+      "expected_step": 1000,
+      "verified_step": 1000,
+      "verified_FP32_tensors": 336
+    }
+  },
+  "capacity": {
+    "utc": "2026-11-18T10:19:04.861362+00:00",
+    "used_bytes": 383486489088,
+    "anticipated_bytes": 250000000,
+    "cap_bytes": 400000000000,
+    "passed": true,
+    "implementation": "safe_storage atomic-rename retry"
+  },
+  "no_original_checkpoint_changed": true,
+  "new_training_updates": 0,
+  "new_scored_rollouts": 0,
+  "CPU_verified_utc": "2026-11-18T10:21:55.440171+00:00"
+}

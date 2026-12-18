@@ -1,0 +1,30 @@
+{
+  "utc": "2026-11-21T17:48:36.266765+00:00",
+  "cohort": "371f8ea34bff2b982968e5b578412c86b3e4cc80d7c8ce15e0dada24c1ea9959",
+  "original_clean_only": true,
+  "sources": {
+    "/path/to/Conv_AI/alignment/v272_local_contrast_templates/screen.py": "8807dbbdc809aec049631d3987b925f3ace00b7aa81c0b5072408b0f4a7aadf9",
+    "/path/to/Conv_AI/alignment/v272_local_contrast_templates/SCREEN_CPU.sbatch": "88206314640716a2fd66ece6f9ab69dc72f6d44b244f72734835f204ebf0a996",
+    "/path/to/Conv_AI/alignment/v257_clean_target_gallery/plan.json": "2698253297d6b8d8506011fbe1e4c3100e887ee84eb7e198c2d1d0cf239e4d8e",
+    "/path/to/Conv_AI/alignment/v257_clean_target_gallery/verified.json": "f0249d1d3427fd84cff82c4fb006b910618b07069fcda1ea0dd2183ce5398546",
+    "/path/to/Conv_AI/alignment/v257_clean_target_gallery/screen.py": "a1d41927a98d72beeb85eb54f3c20897ad9370430c3d09575509eebb763206cc",
+    "/path/to/Conv_AI/alignment/v268_clean_target_map_selection/verified.json": "f469c9275c89feb97e7fb6c11b815efe664ec50153379b766b80f2878a125a67",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/comparison_GPU_7221536/train.npz": "b95bf9a2d7e1442088914ea88c6338aa26eac8c9ed5c17f410796d0b355ccd0d",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/comparison_GPU_7221536/validation.npz": "6528b306e1e7f5d849636b54506bb91d6aad3bab54a9f301d20ef9a1ebfd13cc"
+  },
+  "arms": [
+    "raw_gallery",
+    "frame_centered",
+    "local_contrast",
+    "shifted_local_contrast"
+  ],
+  "descriptor": "projected current DINOv2 patch minus mean of distance-two Chebyshev neighbors; unit norm",
+  "control": "image-wide mean subtraction; raw descriptor; fixed within-frame displaced candidate scores",
+  "templates": "original target support averaged, one nearest match per distinct clean training episode",
+  "gate": "episode paired upper 95% difference below zero versus both raw and shifted, and mean improves on frame centering",
+  "splits": "same frozen 148 train and 24 held-out demonstration groups as v257",
+  "inputs_changed": false,
+  "optimizer_updates": 0,
+  "added_rollouts": 0,
+  "identity_sha256": "0002f882c3b4f7c0eb9acf6b2e0ab80dd31a7f015723f70fdfa61edc0fb69c75"
+}

@@ -1,0 +1,76 @@
+{
+  "utc": "2026-11-20T14:51:37.574303+00:00",
+  "status": "independent_CPU_readback_complete",
+  "GPU_job": "7195244",
+  "source_sha256": "52e0ba6231241ed3dffd31ec01e68535e2860427a8ee411386f02eee10293a18",
+  "plan_sha256": "f51d95138b28c9be8e3cd593146ee0d2eadd8f4745aef87e906aa9da8d40ecac",
+  "historical_sha256": "a208950d62e0a6f2d0899f6c6b91a7ad418fb118b755851f94675eb656440170",
+  "validation_windows": 142,
+  "validation_episodes": 71,
+  "exact_replay_both_MAEs_all142": true,
+  "metrics": {
+    "native": {
+      "full": 0.011980753651319483,
+      "first_four": 0.01186671051770769,
+      "median_planning_seconds": 0.25180402700789273,
+      "changed_actions": 0,
+      "changed_gripper_chunks": 0
+    },
+    "wrist": {
+      "full": 0.01586671742716391,
+      "first_four": 0.0164993834367064,
+      "median_planning_seconds": 0.25353636301588267,
+      "changed_actions": 142,
+      "changed_gripper_chunks": 0
+    },
+    "external": {
+      "full": 0.016417915198782256,
+      "first_four": 0.016395135853403225,
+      "median_planning_seconds": 0.25340273894835263,
+      "changed_actions": 142,
+      "changed_gripper_chunks": 4
+    }
+  },
+  "paired_clean": {
+    "native": {
+      "full": {
+        "worse_windows": 0,
+        "better_windows": 0,
+        "relative_change": 0.0
+      },
+      "first_four": {
+        "worse_windows": 0,
+        "better_windows": 0,
+        "relative_change": 0.0
+      }
+    },
+    "wrist": {
+      "full": {
+        "worse_windows": 123,
+        "better_windows": 19,
+        "relative_change": 0.3243505282671806
+      },
+      "first_four": {
+        "worse_windows": 117,
+        "better_windows": 25,
+        "relative_change": 0.39039234268719736
+      }
+    },
+    "external": {
+      "full": {
+        "worse_windows": 122,
+        "better_windows": 20,
+        "relative_change": 0.37035746469706377
+      },
+      "first_four": {
+        "worse_windows": 113,
+        "better_windows": 29,
+        "relative_change": 0.3816074664447362
+      }
+    }
+  },
+  "eligible_for_Plus": false,
+  "new_model_updates": 0,
+  "new_rollouts": 0,
+  "scope": "Source and aggregate check of the saved output, without rerunning the model."
+}

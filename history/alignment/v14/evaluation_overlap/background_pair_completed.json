@@ -1,0 +1,265 @@
+{
+  "status": "completed_two_background_models80_valid_development_trials",
+  "checked_UTC": "2026-11-09T06:44:24.775888+00:00",
+  "protocol_sha256": "bc72c05558b0ac7994adc047392efddcb315035f0bf444afe414f46a39b5f5c3",
+  "selection": "All predeclared40 cases of both completed fixed2000 background models; no outcome selection",
+  "valid_trials": 80,
+  "paired_initial_cases": 40,
+  "summary": [
+    {
+      "model": "native_background_aug",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_aug",
+      "group": "OOD",
+      "successes": 18,
+      "trials": 30,
+      "rate": 0.6
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Background",
+      "successes": 5,
+      "trials": 10,
+      "rate": 0.5
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Sensor",
+      "successes": 4,
+      "trials": 10,
+      "rate": 0.4
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_readout",
+      "group": "OOD",
+      "successes": 17,
+      "trials": 30,
+      "rate": 0.5666666666666667
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Background",
+      "successes": 5,
+      "trials": 10,
+      "rate": 0.5
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Sensor",
+      "successes": 3,
+      "trials": 10,
+      "rate": 0.3
+    }
+  ],
+  "paired_differences": [
+    {
+      "group": "Clean",
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "group": "OOD",
+      "difference_pp": -3.3333333333333335,
+      "descriptive_task_percentile95_pp": [
+        -16.666666666666668,
+        10.0
+      ],
+      "gains": [
+        "plus_case001",
+        "plus_case005"
+      ],
+      "losses": [
+        "plus_case011",
+        "plus_case013",
+        "plus_case026"
+      ]
+    },
+    {
+      "group": "Light",
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "group": "Background",
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        30.0
+      ],
+      "gains": [
+        "plus_case001"
+      ],
+      "losses": [
+        "plus_case013"
+      ]
+    },
+    {
+      "group": "Sensor",
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -40.0,
+        20.0
+      ],
+      "gains": [
+        "plus_case005"
+      ],
+      "losses": [
+        "plus_case011",
+        "plus_case026"
+      ]
+    }
+  ],
+  "accounting": [
+    {
+      "model": "native_background_aug",
+      "job_id": "6889471",
+      "state": "COMPLETED",
+      "GPU_seconds": 1492
+    },
+    {
+      "model": "native_background_readout",
+      "job_id": "6889472",
+      "state": "COMPLETED",
+      "GPU_seconds": 1450
+    }
+  ],
+  "all336_restore_exact": {
+    "native_background_aug": {
+      "passed": true,
+      "checkpoint_step": 2000,
+      "all_loaded_trainable_parameters_exact": true,
+      "tensors": 336,
+      "inference_no_teacher_or_auxiliary_capture": true
+    },
+    "native_background_readout": {
+      "passed": true,
+      "checkpoint_step": 2000,
+      "all_loaded_trainable_parameters_exact": true,
+      "tensors": 336,
+      "inference_no_teacher_or_auxiliary_capture": true
+    }
+  },
+  "all_metadata_initial_inputs_physics_counter_cache_RNG_actions_verified": true,
+  "metadata_sha256": {
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case000/metadata.json": "a9adec47e3cdc21ce8266e25aa41ffd79562f8ca888b609b04f4755dba686073",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case001/metadata.json": "35c09e7b6d4579e50b41ac5f69eda1bd410eb7e2f21705255f8ba2a893dc1869",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case002/metadata.json": "cb13bb6e56f98cb47096e4d9601d181305ed0a4f8c60b52896406a4657c4c14d",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case003/metadata.json": "7d88f18d8f725ce824bbed2dcb4ec35728576d180ccea39bd6deaf464fd06d45",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case004/metadata.json": "09be467d126b46826cc93daed9305da39b4a734c0ee72988e26da2986f1757f2",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case005/metadata.json": "ca40bb2ed438129a5fc727907fafe53f33e831bab6fe158d4324f30aa6c6da37",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case006/metadata.json": "dca96edc9524587dd1c74e9d6710af1eebf4e770ff76e5ad9372652ca6f35540",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case007/metadata.json": "d3615872a1da011e1d829ad5c7e2c78b4336f36ee7b052f8412e3a905b009b97",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case008/metadata.json": "c1a8b886323128f1b4a3b7f97464a9ad0b3562425c1d4ba7edd229a4bdc2f579",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case009/metadata.json": "b08b45b85d0650a5d369f13416c38c817bc404c79f9044d64eaf5cc6a8c5724b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case000/metadata.json": "f56f6817a92943831da608b866eba8ea21492d3d4b1ab10debb0eebf8113737b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case001/metadata.json": "62388b7acf5e40f9d57c69623c15c01cdba688fe6ba8bbce7b5ff2365495fef9",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case002/metadata.json": "75337680efa627f661dc2a3a6ce7e6235a4a464529f9418f4560cc938206342d",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case003/metadata.json": "293918a57a864524f38dff637384f07f8de9da907d851736d545de633bc0a0c4",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case004/metadata.json": "7a283bc87fd66fafe8db1daeb0744da8198abde2c30c74b92c420511ecd0aba4",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case005/metadata.json": "2235b662b672f5d238074e11751c7e05dc513dd52d07b88d1d0af0bd60c62b0a",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case006/metadata.json": "1cb24557bb8e39111400e3f860269333f364261d7f77d0ee8eb2f1aeb4f0e3bc",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case007/metadata.json": "cdc96c40966fe18ffa8b29b175638e33a70125a81c4e702761a3c6b9982730be",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case008/metadata.json": "72f25e3c513e61f6330eed45d67bf7c533a145ed2442852a45c00248b567a931",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case009/metadata.json": "3805f2cd3a49a036340d24ce7272ffc63a95c28b0ce178630dae5d171aba3587",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case010/metadata.json": "dd90e17783fbb4daaccc2a86201881f54c716733da766d8196443931246ec22e",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case011/metadata.json": "c7440ac624f2746f4aa92c22c719217a774050ba148b2a4920a37968b048fcfb",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case012/metadata.json": "6e48155f3c2632993dda229015af2ad82d99670a3168e605e476970fff9a4d53",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case013/metadata.json": "80304d11b307d270da6aae4c1a8fe79f8be6a3168e806e40db6a373311d00814",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case014/metadata.json": "e458e5136a188023f2664b09eb7453819100077797926c48fba2e1d5be480a8c",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case015/metadata.json": "19fbebb5121d4439d087f0e6e519dea5f0496a74731b7f4bb46b50a4e5430bee",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case016/metadata.json": "dad74be66e9de985e4f3ef677fc43a0cd1e42c829bb8432a585ccf292e980d59",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case017/metadata.json": "4de5f4bac3383b7bd912dafedc43ee60438afc086220c632a6d29bfbf7812033",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case018/metadata.json": "2f4f1ea551cadd798b90e998e0ffa4c6403394cf964239bc9b2ce4769e4bbe5f",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case019/metadata.json": "dc444fdc7a9033f35edba483840d495113832395106bafa1725c63a7a8279af3",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case020/metadata.json": "e04106ed31786b4c80dc04d3b06173961dea769134a48aca01deeaf6bad8caa3",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case021/metadata.json": "772f0053b9496b6fac71d58419d27acbe5354dc89667f38ca628162e7916c8e2",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case022/metadata.json": "8b5b453477fad0ff347dd83dfe69f3dc5f927a043656c75a5e12c55a315c8c0b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case023/metadata.json": "e826ee1e29c81ab9be9e82fc03b8cbcf0669d52839cacb4577c88c44f7e53ad8",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case024/metadata.json": "3109f25fae6e24303267d65444dc317495fa890c2f46557e312686ebb5f4bbba",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case025/metadata.json": "3d5c774205f178e722ecff58f5399e09e6833c4334e951e87a6b9fd2dd8eed67",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case026/metadata.json": "17a9844f68f5d2304856ebc45e604145b643c7a45fa4c6bc0355553855d1e3d3",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case027/metadata.json": "7b83fb60acd8748f5dcc8b62bd89e9e27e0cc71d44a360228309c74dec73d5fd",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case028/metadata.json": "402f6edc8683a2e03414c3c2adab401b65b1b96b88d3e7cb37b98fdf79406cea",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case029/metadata.json": "305e6bbe1352e334324c5734abc6746b54fff8d09a21324d2c5d17f56bb29ee5",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case000/metadata.json": "3e4673cbb790344b3930a6c82dd16ff93a9b7d0ddfc617ade127be98d819427c",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case001/metadata.json": "0cd1f0202a3e14072213217fcb1f0371475710af7c953db4a140c483814b3d75",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case002/metadata.json": "cdfa09477bd7dd3d0496a659213dccc75d58ef04167afd608089bdee113a19a3",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case003/metadata.json": "5879e8dd15e27ea0592ea94f16411951cd4c3f42e7e207463832d4b5538f1cf2",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case004/metadata.json": "e54c7c848d0cdb815c5c97f8bc85b61f52e316726f909f4cb542c1af5b5dd787",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case005/metadata.json": "f8b809e541cd9d46739e70fb154a5724bcc5b8541e1dbbb8144eb1eb58ed3fc5",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case006/metadata.json": "7513abcbadfb2af96765465b4812efe8ce32340b02784b9ac0d3d47d9ffab937",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case007/metadata.json": "17eab62328e1db2d0fc09b3d7d2c25083dd62c0c86a8d11a97e5f3f467d43e42",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case008/metadata.json": "e22f5315e2094f028a3141559d1567eab1cc73bcc97859057bd419a1d91f51bf",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case009/metadata.json": "ac22160acfb949c8206fa93ecb7a7d99d9179ceb33630ed22a4fa50ad9c36036",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case000/metadata.json": "adeec4fc1d16f50813c15aa673d84833cee178d675a884dd8d19555de34b2a2b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case001/metadata.json": "e05dab1820748b3422d77f3cac60b8b05eeab63478fe9101730d18e3d975f5de",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case002/metadata.json": "1f10bbe1f6b8c5212a8a1b842090381ab3f800bfcea97359ca85867e334a8c86",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case003/metadata.json": "6ea37e07669cd3c9fbbefce7b9fca3cb03309bf66599fc42ff9b6a38cca672a4",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case004/metadata.json": "657b18ebf0cec055541a014846de6f1a464bafa3d8184bd03a962ec0d3ada4af",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case005/metadata.json": "ed27b7de625c6e6fc829afeb3290516638b03117f104aeca1e9534e653b2d560",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case006/metadata.json": "c9c9c24c8edd677e52eada93084707dc2704937662b29654ebec60826a93139b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case007/metadata.json": "ca2079320543cbb9f265ecd8ba2c7da6adf8b4e249161e0c14afac0f3a16dd9e",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case008/metadata.json": "ba85cba125dafa2d0f5def86757950601913b7996e64fe9c14eab8978880bd35",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case009/metadata.json": "ce896d2f51ae42f7aa4bee5adcb9321e289a5a4a6d09377878a9ac16620bbb35",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case010/metadata.json": "ed812515d53377636c22073f2cd6882b1e056f4394567d17674253a4c5ea03c8",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case011/metadata.json": "58b82119238b88502c91bc1f1a1e7c602af44b7413e309237244d6508ded26f9",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case012/metadata.json": "42f446e4c0c1598503924763724e37591e8b46c520d3152871f383bef5fe7ebb",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case013/metadata.json": "264bb688770428aae7b18b32aee0de9b65d967cc1819cb421c43764328b1ee9b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case014/metadata.json": "8d6f47f8fa5b32be8b75bb363aa251b84ed0f70b33dc53eed7bd703d6f2b3bcc",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case015/metadata.json": "e156aa52f463a47da717c3120e761ab34b0ac321c423d30e57cdf030dc79ecce",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case016/metadata.json": "881d13d5cf82f72862bcbd52c23c1ebfd4488ccb3c9e52c13c3dcfdbf6d20008",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case017/metadata.json": "41c499228dcb18e4d4bbda04909d25540a5e81e3994eed51eb5b08f496bbd977",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case018/metadata.json": "e5c19ad49f797956a68e14facfe85a8ce053d069bac29bf368e54638754ee739",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case019/metadata.json": "85db5f3c8b3a19abccc35c065893ee9e725aebfc9d8190de6c38f4da69b095a9",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case020/metadata.json": "2e9b5f449724a5893a47c21f26392a09c266063e4c2b43b1a9504efab0e98a5b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case021/metadata.json": "f9d34c407e0abe742cd49d72b4fb781fdc8b4967d377a2d82f44cc0c329776d8",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case022/metadata.json": "9098cec6446b3990bd70837e65eebb54b39abd72cd68d9e3d7b7ee87f663ac3c",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case023/metadata.json": "5472f1e849a2cef12a1b91131faa0d6cc83402ae2a6cdead2f8a6c567d40d3fe",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case024/metadata.json": "d2863addfad94b03898b338282c69659200679df232d4b6c54c44d98b13e7dd6",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case025/metadata.json": "11537af37bc39a04062beece3f21e0ad564f8f9efa4ae7c8b84dcfad5814c7b7",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case026/metadata.json": "2c9d22134148b492f2229595ac40af4457fc442d8b2c8e9bd3d641f7fb8db334",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case027/metadata.json": "e38163b0bad7fd9583d832b8a0c4e61e76e3e9da807cf81df437064168618eca",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case028/metadata.json": "0001d60938a42dc1a37458f26831334bed8bdaee700eba6ac66964fcd1f31dde",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case029/metadata.json": "0b6cdb2d62fb4a1f242a6277b81fdd8cd95dd817a4686e2eab3f6b255ffb24ac"
+  },
+  "new_GPU_measurements": 0,
+  "photometric_results": "not_complete_do_not_impute",
+  "complete_three_model_results": null,
+  "scope": "Single training seed, exposed40-case development subset; not full LIBERO-Plus or a general significance claim"
+}

@@ -1,0 +1,41 @@
+{
+  "utc": "2026-11-18T06:04:10.220935+00:00",
+  "source": "readout_completed.json",
+  "validation_windows": 142,
+  "episode_count": 71,
+  "aggregation": "arithmetic mean across fixed windows; two windows per heldout episode, not independent demonstrations",
+  "metrics": {
+    "current": {
+      "external": {
+        "MSE": 0.5124844646369907,
+        "cosine": 0.7389534632085075
+      },
+      "wrist": {
+        "MSE": 0.6569323275290745,
+        "cosine": 0.6325470200726684
+      }
+    },
+    "near_future": {
+      "external": {
+        "MSE": 0.3361384316649235,
+        "cosine": 0.8082947113984068,
+        "repeat_current_teacher_MSE": 0.30164859118595927,
+        "repeat_current_teacher_cosine": 0.8509032344314414,
+        "repeat_predicted_current_MSE": 0.3398405978797187,
+        "zero_delta_MSE": 0.30164859118595927,
+        "predicted_delta_MSE": 0.3497529829471884
+      },
+      "wrist": {
+        "MSE": 0.41024547752360224,
+        "cosine": 0.7300062083022695,
+        "repeat_current_teacher_MSE": 0.4381765444094027,
+        "repeat_current_teacher_cosine": 0.7716731395519955,
+        "repeat_predicted_current_MSE": 0.416602041309988,
+        "zero_delta_MSE": 0.4381765444094027,
+        "predicted_delta_MSE": 0.5062336999345833
+      }
+    }
+  },
+  "policy_updates": 0,
+  "auxiliary_readout_fits": 1
+}

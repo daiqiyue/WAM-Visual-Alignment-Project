@@ -1,0 +1,2811 @@
+{
+  "utc": "2026-11-20T06:19:24.946694+00:00",
+  "source_summary_sha256": "1243563afe8b0c2687e40b5ab9c36ef4ddf72f7748aecfef27cd95285eb93338",
+  "source_csv_sha256": "83aee0edb136e4b8d0b80092dd95fb201ede6d7e49e8a1a9b9a213af9217b0a1",
+  "sources": {
+    "alignment/v116_view_intervention/common.py": "76f5871e0f2d8ecd817fe0ec7a9b956f77768fd42288e17c693613de8b902497",
+    "alignment/v116_view_intervention/probe.py": "e088f9c702dd0e423f9d0c48119fe491e88cd260f932af49c9ed9bb5f1163146",
+    "alignment/v116_view_intervention/audit.py": "4a1859d7aa798a11b2e12c654c2052b2ed426450c605eb4637bddff532142a4f",
+    "alignment/v116_view_intervention/CPU.sbatch": "c84e43e64893f5ee17fa03860b0af7622a2949173030884827a3616da60c3224",
+    "alignment/v116_view_intervention/GPU.sbatch": "e4e5639e1e3abea5838086132787cde93626fe666f99cc703fba24d8224bc8fe",
+    "alignment/v100_native_relation_evaluation/inference.py": "e601571663470716c8600d174eccc41dce6462387036fd89e40a93088fb7d6db"
+  },
+  "checkpoint_sha256": "2d2526a7fba22642db0dbb5451a05e095a9d537950ecd84b3254bff1c977da55",
+  "model": "v100 native no-alignment 5000",
+  "source_protocol_sha256": "9c2b36f3385ca65bd50461449d747eac7916068133e751e32c42a1fc2d6bc80c",
+  "cases": {
+    "clean_t00_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t00_i07/first_current_before_guard.npz",
+      "obs_sha256": "9092fd241f95ced3542416e0943114f3132e0c8d38c879dfbc2799685d3a5436",
+      "first_action_sha256": "99694b3da97db6d62b78c0126415601f98c57aec45a2abf50adfee08fb208848",
+      "canonical": {
+        "image_sha256": "fbea5c55ea4a2080a9703ac1b4e8e69ea110f29dec38091f7adfbd684691402e",
+        "wrist_sha256": "47d9786eab001ec89674066d020952653a7e23c96d6865ff3cee3878e0ffc35f",
+        "proprio_sha256": "fcbd598750c18d49bbab8a4adf1f31f16221b572ebec3a3c265517d31c8953de",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+      },
+      "policy_success": 1
+    },
+    "clean_t00_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t00_i08/first_current_before_guard.npz",
+      "obs_sha256": "2413a2c498408db140878284e63e7effef220861ff920ae5dee5c3f51cc8ccff",
+      "first_action_sha256": "a8e75689c331c3edda1f5e6c8a38797e05ab9d292aed547eae969f4502d72af5",
+      "canonical": {
+        "image_sha256": "0b3183ebbc9010d33f43e947588bcb45ed93ef89c8711be477a7d8597fe578d5",
+        "wrist_sha256": "9ce4fee9c6136caa2a74a196592dc264029f6b95f5d59c11380f8281ce98097d",
+        "proprio_sha256": "78f7dabbd949a38980c09174566452e2cca8e123f5079c9dad7b3eba7b01b2cb",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+      },
+      "policy_success": 1
+    },
+    "clean_t01_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t01_i07/first_current_before_guard.npz",
+      "obs_sha256": "ca357e1b0576af5244f8fee9c14a4bc0c72cf1fef8fdad46e1cb37c7ea08e84b",
+      "first_action_sha256": "7b62923412f385e99b039d06e1bc6badfe33d75cd8716a3dd6fc28a6b4430833",
+      "canonical": {
+        "image_sha256": "51783ce10869ef6f5cfb510fd4010df8ded3397f6771f572205bbbe2558c2004",
+        "wrist_sha256": "8a46ec5328e47e0f175df5785eecd6fa62fb0981dd350476c1bd3616b5708ff7",
+        "proprio_sha256": "5defada94b13b6ceb8dfb62bd7eb6f09017cead477f35fdcfeedbd9d22ab9ee7",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+      },
+      "policy_success": 1
+    },
+    "clean_t01_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t01_i08/first_current_before_guard.npz",
+      "obs_sha256": "aff8f3907424c2ed1dd6cb1f98bc6163786a6e0bc48982d996614f09242885a2",
+      "first_action_sha256": "d0c8567b2f28332163b3baf745d1d7773401ec2d4185eb829da57a0fe6bedb6f",
+      "canonical": {
+        "image_sha256": "82d9212ac5fd9d0c7348eeead43e53b82eb91148397abac8aada18394330a260",
+        "wrist_sha256": "7cf9c5ed822f418515e3caeb5b3b02e49b6607938e71d19959f4ea85eee9c0fb",
+        "proprio_sha256": "a5f238c70b249db944ba7777f127d641938528a9f6d36931bd825821b1b89532",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+      },
+      "policy_success": 1
+    },
+    "clean_t02_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t02_i07/first_current_before_guard.npz",
+      "obs_sha256": "2cf5ab84760b2d5820b4bed3ee72278a2fdbc7026bfe24aecc9c0b36f919625b",
+      "first_action_sha256": "c7741c6cf2e83bb5e26dd64686a367b8a04c8e818d02909bb63521b3aa250fdf",
+      "canonical": {
+        "image_sha256": "9fe22028d748477fe337cef2055c05e5eb133dec21f0573182db9fc3e953a3b7",
+        "wrist_sha256": "d37aba6f7934cfd4ba95bc94626895ac8a48d689d3773d4e43b5fc5023b01c5d",
+        "proprio_sha256": "4951463b538adf6c2808d3601b7cde1eee8df7b8026b7ff53d0d5d43cefd13e7",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+      },
+      "policy_success": 1
+    },
+    "clean_t02_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t02_i08/first_current_before_guard.npz",
+      "obs_sha256": "443a67182a15a40f6a5e7cbce0bbfde54aec5c34ebf66fb2496174e326563868",
+      "first_action_sha256": "6a400c36b1d970919e54edbc8bd3e5e02f9ae1a5bf75446cf4f23a0bcb33620a",
+      "canonical": {
+        "image_sha256": "8dc2e98b50c76e33a5644a445355d2927975bfa2b900db03bf42743fe6699f67",
+        "wrist_sha256": "c6c95156e8a64a06fe669e5920b2e22df7ded6197e77dcd173da1634d0c81af9",
+        "proprio_sha256": "b2c70437480dda4d7e1aca6d44036d00a4de2f09b5d82e24366d784f08b5686a",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+      },
+      "policy_success": 1
+    },
+    "clean_t03_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t03_i07/first_current_before_guard.npz",
+      "obs_sha256": "02ac84097bef7fad09bfd15d4dd1e955b809f6249bd211c9adda7e5b292227f5",
+      "first_action_sha256": "7c2c50c95174c80854cbd834f244f23562a7e69f394205aefa995dec1626af34",
+      "canonical": {
+        "image_sha256": "22f14f933067bb0dfe3c485f3b1daf341f4f4ec98d642dedf75c7212da6bf7ae",
+        "wrist_sha256": "dd2148876f46860cf99090418941261e60e1fc34f22d7f950f9dc4e7b55ecd09",
+        "proprio_sha256": "8bff99e24da3f709c196d73d1b4391d9f26ff5db3e0a9d0adf02e9b5662b5fc0",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+      },
+      "policy_success": 1
+    },
+    "clean_t03_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t03_i08/first_current_before_guard.npz",
+      "obs_sha256": "18bfd61db07af4e2b95bb5fb79413624c1aee741a9ca72e8ca6feea08d125a92",
+      "first_action_sha256": "eba7c078b970f4126f5f38b38f98cbccc3bedfdcc28f5cddeb240849e995a42f",
+      "canonical": {
+        "image_sha256": "358d707f79e5bab53802769a7b4a8d4e04c0be093fba297dfa64463e9d8c555b",
+        "wrist_sha256": "41fd35ceb381eac8757bfbf04c638e14ca30a7005e829c3e172d61a996cfbf14",
+        "proprio_sha256": "d1d0f17b9df7d41af67fbe2de0528720609c913b08f6df8a0ea016ad72a7d8b8",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+      },
+      "policy_success": 1
+    },
+    "clean_t04_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t04_i07/first_current_before_guard.npz",
+      "obs_sha256": "a70e46699fa338d29bed4bbb1d4da3dfb672e5a4e527e71c29ad0a11340e300d",
+      "first_action_sha256": "4b9484643d0efb9eb19a65b7ad84d3c014b9d4d312572733948413c07a31f346",
+      "canonical": {
+        "image_sha256": "f11e8186f4cfffac5fe52af929ac82415c5d29bbda069b655fa0df14fab7ba78",
+        "wrist_sha256": "85f0cc155afd290bdec139f2ab06f9281cabb1e806fa983d0a915b6bcca5f71b",
+        "proprio_sha256": "5d1613bbf0401f754a19c38971a63a0ccaad8dc9d0075868b0404c0d2e2af8bb",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+      },
+      "policy_success": 1
+    },
+    "clean_t04_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t04_i08/first_current_before_guard.npz",
+      "obs_sha256": "27a75a61df7798caee3e7550e175ad308dcfb68010bfd2f42c079372f13b6de7",
+      "first_action_sha256": "eadc2debd36d44509e2f57b97c0995a96789bd94108842dc803897fd376d4333",
+      "canonical": {
+        "image_sha256": "91c29658e61a6b540db4dc7a27eb4ec0e95a17acc56b63d4d401c56f77ea5856",
+        "wrist_sha256": "dbd3e29434e3f0307952a858a8f73da5df5a0b45529d82284cb035f3abeb7f35",
+        "proprio_sha256": "8f16fe2bbc8c0b0d5130f65b9404efbf42ceddebd725d5a4475070eebb87ac80",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+      },
+      "policy_success": 1
+    },
+    "clean_t05_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t05_i07/first_current_before_guard.npz",
+      "obs_sha256": "ba98c02c130211ff187198cb157ddcba78e0f4e96a403ac0b20149017ecc581d",
+      "first_action_sha256": "95a0bca3e90588bf2daeb18c81b8ab048f8704f57507b031dde226c1caee7405",
+      "canonical": {
+        "image_sha256": "8d49ee8aa4568ac22e8bda589cc664953207d0a14cee30afe3bf2174c51f38db",
+        "wrist_sha256": "c0e3366f467d8db19f3843b5385293594fb427a7178c23bf845a1850e5733a07",
+        "proprio_sha256": "b17fa327d7c2e84e8ae0f9c4e024e2f6a3ff3e8c1e43457612977e6c6917b287",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+      },
+      "policy_success": 1
+    },
+    "clean_t05_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t05_i08/first_current_before_guard.npz",
+      "obs_sha256": "cceb12bcf03d82c0dd23657d5710c26cbf647ed3d315e89271f4df0e010c3bad",
+      "first_action_sha256": "4231c18abc2065fbdfa814a734cba6495c87a8cad116af3acfa8372e065913d1",
+      "canonical": {
+        "image_sha256": "14a8d9bd6a0162c3f3bb222b7a2d36d11581c67e7de39eda50d043859def9557",
+        "wrist_sha256": "c9e51335e53a2b17bc4a1a0869a1a4c5fa84fa067cf2d326ff592f4f7d4be43f",
+        "proprio_sha256": "cfa15027768bad3d9b19a361da3b447f4ada6f4523daecc464cf7b63a1b13993",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+      },
+      "policy_success": 1
+    },
+    "clean_t06_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t06_i07/first_current_before_guard.npz",
+      "obs_sha256": "d8e4d525ffa04752e5175a7a2590723b18eca87b9a464f07ddc5abdfa0d20707",
+      "first_action_sha256": "2eddcbc74d55988cb58b3464769e36aad550daff144a6634a7c03be92c25484f",
+      "canonical": {
+        "image_sha256": "46fc0a4f265942dfee59bee135701d60bad2cd4f1fe0d2bcc6d5fcce682341fd",
+        "wrist_sha256": "2fa9472d06404e91439de8a8f75843d1764c5a18f1f472ee1a365a8ed85ecc26",
+        "proprio_sha256": "b506e588d695a30d58b626e9eed2c018b4a8cc3ee4afb9fc389f7b5abf187e39",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa"
+      },
+      "policy_success": 1
+    },
+    "clean_t06_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t06_i08/first_current_before_guard.npz",
+      "obs_sha256": "c0491c8afae41a8c9910ae1133e20c94b7171ce04559730ebe9d1dc4d767d4fa",
+      "first_action_sha256": "fffc3aec112f93bc2d9893b30187f6d4ddfa5c92510b600710fdf968302f2f6d",
+      "canonical": {
+        "image_sha256": "98e8433e08154f3c0d58185bcd22428ae8a6c608825e390e637126a3ea097ca7",
+        "wrist_sha256": "e4587c987539d315c4a0249a7206ab22cb8fdf03da36ae41375deff77970001f",
+        "proprio_sha256": "2eb7a1946ba33ffe43a40b8c0f035d769d78036c3ecc8d31bea33b054b806977",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670"
+      },
+      "policy_success": 1
+    },
+    "clean_t07_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t07_i07/first_current_before_guard.npz",
+      "obs_sha256": "630d9851f197d0194c6329704c55d1de4ca335991273a77f5140f4af46463399",
+      "first_action_sha256": "e7921b6128ed656866bad98d4543b36acae5564ce6c57d682d4e263b43420ddc",
+      "canonical": {
+        "image_sha256": "2536ba0cb2ae2c35aa06ec86e9d841a89274aae46eff7bb7df5dc83cad6ab0b2",
+        "wrist_sha256": "066967cf50f869c856b0bdde615ae7872d9425fdb7f1558d19b182a255afe767",
+        "proprio_sha256": "b9ca7ee941b014d8f6a80786c064d9874f4c03c65538e41f5094b6ad6ed1addf",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046"
+      },
+      "policy_success": 1
+    },
+    "clean_t07_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t07_i08/first_current_before_guard.npz",
+      "obs_sha256": "405764e542ac24487b8d4bf0dcd3dde83ebbc809d01675775c6ec067a2e4cd1e",
+      "first_action_sha256": "22b634855ea4088e40562b25bd3eca38d5d61864bd5278f63e4ee351b7309e44",
+      "canonical": {
+        "image_sha256": "ccb4d3377e676b29de541ffc355087786939325e48c412bab60c91960a636818",
+        "wrist_sha256": "93c29b697216c952e6c2f668b158e3d5273022f2d6421b5c188d0fd5a2863902",
+        "proprio_sha256": "0b873567810e1ed0dc67b80535a2ee03eb35aa7d48102e7de79befab247c95d7",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250"
+      },
+      "policy_success": 1
+    },
+    "clean_t08_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t08_i07/first_current_before_guard.npz",
+      "obs_sha256": "ea6b04d790e8e72ed2152a0ee2ef78e9863fa282bc1f7b78624d9003f571c9c4",
+      "first_action_sha256": "8d8ac8fc7c6d22b8e917dab4b4ed8305d71748bcab7de972ff1144c7c3b20802",
+      "canonical": {
+        "image_sha256": "811dca5c5afad71c652c551b380c65a39f1967b2e06ea43e1d6f3ae1aff58b79",
+        "wrist_sha256": "d80831865faf006e9b56558fbdb5775fa54461954a6140420ae01e44f93fd2c0",
+        "proprio_sha256": "dbf995fad7cd587f938f542444987a273392ca4b54b4f2750bfe3f025fc2c9fe",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c"
+      },
+      "policy_success": 1
+    },
+    "clean_t08_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t08_i08/first_current_before_guard.npz",
+      "obs_sha256": "016fc78d40967eee0f44045606f9d63cb6ef8daf65c90db659f322685b212c66",
+      "first_action_sha256": "422723cccf21d760e7b5dd4f090880c8ab4f6652a3e8c819ffb17f4faea065a0",
+      "canonical": {
+        "image_sha256": "4939c42b60b7010c04b8c81f0d85a7dc9ef84ebe97c30a6566f4ad0ad8fa40c8",
+        "wrist_sha256": "164e50b0015085baeda21af9be8f872726b11e9bcfa086978cc19727342b0387",
+        "proprio_sha256": "cf1a77551425034adf90f9a94b0ccd4b0d9820d4324a62c5f096618d2966cbb3",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1"
+      },
+      "policy_success": 1
+    },
+    "clean_t09_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t09_i07/first_current_before_guard.npz",
+      "obs_sha256": "5de827af470379724d6eda9febfc80dc0234bf2893deafcf80dddb6832cb600f",
+      "first_action_sha256": "4ad573659d763d7321bdd1a6c4707acececd39615a73e68d8a8cb7c2de652ac4",
+      "canonical": {
+        "image_sha256": "b153346bc25f8d1d081aa37d2cbe388ff87b543760144a2346b7c276e04caad2",
+        "wrist_sha256": "ec9bb29afe2215f12d31f35a71f23acae233124d6dfff8ecccdfbe304bc8900b",
+        "proprio_sha256": "4cf39b548d0bb5a74272646c008ec5d08e2ffb053a6dcb7595472461d2a9996a",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935"
+      },
+      "policy_success": 1
+    },
+    "clean_t09_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/clean/clean_t09_i08/first_current_before_guard.npz",
+      "obs_sha256": "30cb3a8a5ead5df499c667bb8ae11abce70890443ff345032aead9a53a7c7fc1",
+      "first_action_sha256": "24e925beb26fad8802623caf3ddd38762dbf57d3f93bc54e787a36251fc02b24",
+      "canonical": {
+        "image_sha256": "3a5af46c6a461bbc189321eba4612e92e7b64096ae7af2fcb7ac540971feac79",
+        "wrist_sha256": "880976d99d19aead3811ad966f45aa067ab2cece37d168dc7497d5a010257cab",
+        "proprio_sha256": "87ae3f91f399ee1ed0005908ae8ad83c5d907d44de9787f696de73eef5fbe116",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449"
+      },
+      "policy_success": 1
+    },
+    "plus_t00_c0_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c0_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "49b8206764047a0200def7355d62c0aa29690c3b112bc594dd2aa8f90c22102d",
+      "first_action_sha256": "4864fd7f18f66ac52972a4a009d4b4be06e2513703817fb5a30c08450035f2dd",
+      "canonical": {
+        "image_sha256": "297298451a075b80812b1696ab113ce90ed43854e5ad61401350f3df99456810",
+        "wrist_sha256": "b71741301286a20a237f1cf33e6b15969add00fb0462a7436a53723598e40201",
+        "proprio_sha256": "fcbd598750c18d49bbab8a4adf1f31f16221b572ebec3a3c265517d31c8953de",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+      },
+      "policy_success": 1
+    },
+    "plus_t00_c0_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c0_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "087c8b50e3ae5777b6f9a265530893f67b6b372ac55e795596ab9dab0e823952",
+      "first_action_sha256": "6be238a5a7b1d9ea8adb51274a31b2dfda001257dde067b62486f41eda2aa0d3",
+      "canonical": {
+        "image_sha256": "2ef285f8f92f8ec23ba76904f1f3fe1eca33f0ce6a60b5644db6cc2bb231252c",
+        "wrist_sha256": "30cef73852075eafd2d1ba4231de4527ad882966606738af2ab841eeacee0914",
+        "proprio_sha256": "78f7dabbd949a38980c09174566452e2cca8e123f5079c9dad7b3eba7b01b2cb",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+      },
+      "policy_success": 1
+    },
+    "plus_t00_c0_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c0_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "5a4126395928c04cff325e1129ea74ce4c0faad6cb27991f7e909ad089d19208",
+      "first_action_sha256": "17e3a2918f2c1f56fac346f50ba0915270ad73ca4918e3e15f426c536d3d8679",
+      "canonical": {
+        "image_sha256": "d0c1afd44a5a7010536d3a353953c97b77d569337f4fa23332f2aceba13d2600",
+        "wrist_sha256": "00f4821432a0d119763e2b22fe07c1be515ab4b9c1fa6d7078bc48f0608afce4",
+        "proprio_sha256": "fcbd598750c18d49bbab8a4adf1f31f16221b572ebec3a3c265517d31c8953de",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+      },
+      "policy_success": 1
+    },
+    "plus_t00_c0_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c0_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "8477c450657f8c4ce60e9ae90125513a4e9a6aacc31ae7555398c8a20c5b0224",
+      "first_action_sha256": "da0241737ef50838c270f8207b8b2743103b0c101ef687c5682a42617c8e27c6",
+      "canonical": {
+        "image_sha256": "282bbd84b72ce0547318f9b3a66b4999a518f010981ebb393d32e16b82afcb3d",
+        "wrist_sha256": "c1aa5604a3dcc6b3ac3032970d0e54bb8fbafa39490dde0e31791bda91e9fca0",
+        "proprio_sha256": "78f7dabbd949a38980c09174566452e2cca8e123f5079c9dad7b3eba7b01b2cb",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+      },
+      "policy_success": 1
+    },
+    "plus_t00_c1_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c1_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "82dd8b3c1c0c85c4267532af94693629c52edd231ac13b410ebb53b5b49eb437",
+      "first_action_sha256": "32eb7935d65de5ed64fc678e7edbeec55a6369719e8c6c42c74465b142923175",
+      "canonical": {
+        "image_sha256": "01bd1af5b39d890382a3e95053257cf00555685f5cf658a668f0f55e7e87547e",
+        "wrist_sha256": "5bc147066bb5ac6cedf0171740da0cf362330168d35c2d3822b684cf1f39c8de",
+        "proprio_sha256": "fcbd598750c18d49bbab8a4adf1f31f16221b572ebec3a3c265517d31c8953de",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+      },
+      "policy_success": 1
+    },
+    "plus_t00_c1_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c1_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "2956af13c49d74c3caeb9c0a3bb1146eb8ab97c4d660043b32bf177dea678556",
+      "first_action_sha256": "3fae0f9d3513787a0ba07e52d7f8336f5b416f88b4e35465736cc476f7573cf4",
+      "canonical": {
+        "image_sha256": "9cd64e88f1fd29d13080977dc56845e63c364da3856dc8a61f3fc5f94e394088",
+        "wrist_sha256": "56a5e20ee66790d60a53b82cfd8ce8a03bfb44a99017c0ab617c360ca838e421",
+        "proprio_sha256": "78f7dabbd949a38980c09174566452e2cca8e123f5079c9dad7b3eba7b01b2cb",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+      },
+      "policy_success": 1
+    },
+    "plus_t00_c1_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c1_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "8ff4a64af01e909988e65204f12a22e93746d2ca6858a43ae94230e23a58f6a1",
+      "first_action_sha256": "6b834ef0cc6789bae959c7e2a17500adff2120c31a1ec00eed5d863486abd7d6",
+      "canonical": {
+        "image_sha256": "f0967b483da8244e2eaa1d7566b863b1c4f93d83ee17a7b19e44aa6266db1387",
+        "wrist_sha256": "a51a2f92cadc71797de7e54152049140a082b6bad4dffb287c39d077711af9ba",
+        "proprio_sha256": "fcbd598750c18d49bbab8a4adf1f31f16221b572ebec3a3c265517d31c8953de",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+      },
+      "policy_success": 1
+    },
+    "plus_t00_c1_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c1_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "ebc2f0684d40ae36834264f2be57fecb731705896d5446d51e88c4dff6946c83",
+      "first_action_sha256": "ece84719ef9172762bfa4db6348ed05bfdd2d626b0b2f504ce86ea044424c14d",
+      "canonical": {
+        "image_sha256": "55ec7af938ebe39945fa3ffcf6e2335e4fae5885c6ca60cf5c04134b78d1b263",
+        "wrist_sha256": "4dad72949bb17c533ee8dae2b9b56206d4cbd88b93b62444676696d08feb3bc2",
+        "proprio_sha256": "78f7dabbd949a38980c09174566452e2cca8e123f5079c9dad7b3eba7b01b2cb",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+      },
+      "policy_success": 1
+    },
+    "plus_t00_c2_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c2_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "8e45e3984e69a57b779e5ee31f6384920c2dce8254b7e86f9f1b4dc4f30f4235",
+      "first_action_sha256": "8f16796f8db7d699424330afc88223e6fc22a93a1fdf66f4650e07b238757289",
+      "canonical": {
+        "image_sha256": "cfcfe7a722616a0064ed0586e6502a4dd43218a1da05328b673b17e0533e5099",
+        "wrist_sha256": "47d9786eab001ec89674066d020952653a7e23c96d6865ff3cee3878e0ffc35f",
+        "proprio_sha256": "fcbd598750c18d49bbab8a4adf1f31f16221b572ebec3a3c265517d31c8953de",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+      },
+      "policy_success": 0
+    },
+    "plus_t00_c2_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c2_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "3357f55e0b052df38ee8c6c57912e44feb5ca0ff8e2515e2650f20eb516c9c4b",
+      "first_action_sha256": "10a7d3bd7b3568758765ed54fcd8c41d1e1e2c5650db2cd29069e19f0922c338",
+      "canonical": {
+        "image_sha256": "cef031b0715e2722067e818c1bb8dac1b864a9a99d7ed8ac566c9faa87e53959",
+        "wrist_sha256": "9ce4fee9c6136caa2a74a196592dc264029f6b95f5d59c11380f8281ce98097d",
+        "proprio_sha256": "78f7dabbd949a38980c09174566452e2cca8e123f5079c9dad7b3eba7b01b2cb",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+      },
+      "policy_success": 0
+    },
+    "plus_t00_c2_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c2_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "4a97dd7dcf8dc7beffa2dcf42c86eec9a7efb13f35778874248d3a0f5f32cf1e",
+      "first_action_sha256": "77adf54d0c540b9e36453a3aa8ac655c9abbe7df73172397309d6687bae1b67c",
+      "canonical": {
+        "image_sha256": "b9bde3a55990b22077fbb340f1487a8a117c55843e5fa8deda5859944a70f319",
+        "wrist_sha256": "47d9786eab001ec89674066d020952653a7e23c96d6865ff3cee3878e0ffc35f",
+        "proprio_sha256": "fcbd598750c18d49bbab8a4adf1f31f16221b572ebec3a3c265517d31c8953de",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "d869eec22141d460df6cbb430c95191c32f771d5182c1c153a1d5b68a8adddf8"
+      },
+      "policy_success": 1
+    },
+    "plus_t00_c2_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t00_c2_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "5b86f91b6aa072f4dc97450c32e0da1a8d36b54106fce4051416cd3e9d4c0b5c",
+      "first_action_sha256": "9564ea888647954d4699d47694eba5a535029ee2535cb42c872dc4efc939074c",
+      "canonical": {
+        "image_sha256": "ff6c055532759c7bf4de3398804ef49662d5e9619eb04fe1ebad3cd807ddd17f",
+        "wrist_sha256": "9ce4fee9c6136caa2a74a196592dc264029f6b95f5d59c11380f8281ce98097d",
+        "proprio_sha256": "78f7dabbd949a38980c09174566452e2cca8e123f5079c9dad7b3eba7b01b2cb",
+        "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+        "post_warmup_simulator_state_sha256": "6926c863df5391d54dcf4e2457684a67ee976e5efa952c60923a2a72601cd0c3"
+      },
+      "policy_success": 1
+    },
+    "plus_t01_c0_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c0_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "0e2a3a9202509d42c9e452f01241cff5dbea3ce15d495d13cea8fb1e8869f33d",
+      "first_action_sha256": "ab75094375258f3a3113191b08f41b589db39c9d6f3a42ff562b982e5570ee3a",
+      "canonical": {
+        "image_sha256": "0a07fdf6eb6d404855ec9e7432da4b3d8c038e0a13c045bc86273946d2b0a23a",
+        "wrist_sha256": "828c6097ba733713b96412ab38a5b1e3e4412e8403e428d9fd6a211e06cd0e40",
+        "proprio_sha256": "5defada94b13b6ceb8dfb62bd7eb6f09017cead477f35fdcfeedbd9d22ab9ee7",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+      },
+      "policy_success": 1
+    },
+    "plus_t01_c0_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c0_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "40107d7ea90f95f134d95adc6126eac84c5f4011a9634fc6f9d17bd1d0165486",
+      "first_action_sha256": "0a22810828efd082d937231d347c8b1a0344cf060243e69aa09e3106df3a4de2",
+      "canonical": {
+        "image_sha256": "8333164f59177abc6c5a8bf49b8528c8af18a24820a054d436dc3a5e9374c38c",
+        "wrist_sha256": "08380bb834ea6797400fc753e602ada4f550c60426d9e951b0bc9d86a6951cbf",
+        "proprio_sha256": "a5f238c70b249db944ba7777f127d641938528a9f6d36931bd825821b1b89532",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+      },
+      "policy_success": 1
+    },
+    "plus_t01_c0_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c0_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "bcdbceea56ce1c9cd105d528d01252a204f0befbae33a9b322f037ee62ff8e1f",
+      "first_action_sha256": "536c4166e45cf0b860cb901fc5f6ed0a2774aadcf08e0f9ac45001ae676460eb",
+      "canonical": {
+        "image_sha256": "a923e3f3f213d592488a853897a81f9916a4b22df6251a3586f258b05c0794cf",
+        "wrist_sha256": "3149f86af04f2e32eb2cdf009b0647b4d4e0f00fddd73181055d4f43e16eb905",
+        "proprio_sha256": "5defada94b13b6ceb8dfb62bd7eb6f09017cead477f35fdcfeedbd9d22ab9ee7",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+      },
+      "policy_success": 1
+    },
+    "plus_t01_c0_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c0_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "246d088818ff8e7aae127d1464b04057004dc4235a9ad02e8072a59ca5588bb7",
+      "first_action_sha256": "cdbe5df36122217ab4721e896bb2a4c79dbd9d521fb14e866178ddb7823ab77c",
+      "canonical": {
+        "image_sha256": "40ee8982484e0d21813e9213cce378cdb0b5b0c1e48f8d493c6f89770f781aba",
+        "wrist_sha256": "b88825bb6d75406cd3ef94407b88556f1d93c791266ff45b0b7a7bbc9c4a6f1f",
+        "proprio_sha256": "a5f238c70b249db944ba7777f127d641938528a9f6d36931bd825821b1b89532",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+      },
+      "policy_success": 1
+    },
+    "plus_t01_c1_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c1_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "462e383f8fe3f680afa83f14948648f7c594c2006bbfa4707f31c2399731a8c5",
+      "first_action_sha256": "81e0e639ccc68d6af83f3695b805a8f2992e9f7761a4f8fa36d35b5339873d07",
+      "canonical": {
+        "image_sha256": "f6b57a2285e0db9c7cb6026f6b7c82444c0918bea310c9f34858137f5100575f",
+        "wrist_sha256": "309d08e671c3e7725a18d6c37e17c4009605e8b8a99c5b3563dda4c31872a272",
+        "proprio_sha256": "5defada94b13b6ceb8dfb62bd7eb6f09017cead477f35fdcfeedbd9d22ab9ee7",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+      },
+      "policy_success": 1
+    },
+    "plus_t01_c1_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c1_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "9cb97667df8c29c02f2f2242912cd03e421616cff063f203bd673d1a1efef1c6",
+      "first_action_sha256": "282494645e330449fc9d1026704439f7d64ee019cd4cd7ac99751c9e5b2c2ebe",
+      "canonical": {
+        "image_sha256": "d182769d9eb9d2aa1cafe69017b10a5f39418610315d4c39a2cb52ae3292277e",
+        "wrist_sha256": "8115f37909cbe014f714e8bf81241adc0b8b54c3801b0c82636e127f58c731f0",
+        "proprio_sha256": "a5f238c70b249db944ba7777f127d641938528a9f6d36931bd825821b1b89532",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+      },
+      "policy_success": 1
+    },
+    "plus_t01_c1_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c1_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "5c36fbd5b2dc52bee059ce2e4b30ac191ea76ec4d422a8e9175c600d3ac33371",
+      "first_action_sha256": "7db011915c625d6cc1da7637e975519cd2dfa63bc9672dce122446077472b80b",
+      "canonical": {
+        "image_sha256": "119d8dbc7e2d0f795ec637c4a04ce05aac9937a2972421b1fa935eca846cdd1c",
+        "wrist_sha256": "415f1e1337d6075d9188761a1642c5305512def5822c0ce2892fcaaaffb43d37",
+        "proprio_sha256": "5defada94b13b6ceb8dfb62bd7eb6f09017cead477f35fdcfeedbd9d22ab9ee7",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+      },
+      "policy_success": 1
+    },
+    "plus_t01_c1_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c1_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "e175b4edfb6c37150afe01db4174e58f49cf01b00946b232189cffee16c7cd54",
+      "first_action_sha256": "d93ff75752facdc5cab372b5d3f891c5988a25284c84e52c2c3a49d8ff175d06",
+      "canonical": {
+        "image_sha256": "483f457ff7fd7fa3963f01da31cdc4c1fdba72083d0e650319f14c131d518a43",
+        "wrist_sha256": "51c975412073d17d1dd3834422a1c42637a364c57fcb323be2370e155f2806ce",
+        "proprio_sha256": "a5f238c70b249db944ba7777f127d641938528a9f6d36931bd825821b1b89532",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+      },
+      "policy_success": 1
+    },
+    "plus_t01_c2_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c2_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "1807e9c3576b26dae982ae09e30adaac693caf0d5f5dfa0ba0e008e8e3ec61c8",
+      "first_action_sha256": "6460e38a6fd5e733341f71e13488e7020416ae1bcc0837e31762a5fa7c958011",
+      "canonical": {
+        "image_sha256": "765e6baa1f55428ff120806d68fcec0df21ba3489fa02086951806abf7e45ac1",
+        "wrist_sha256": "8a46ec5328e47e0f175df5785eecd6fa62fb0981dd350476c1bd3616b5708ff7",
+        "proprio_sha256": "5defada94b13b6ceb8dfb62bd7eb6f09017cead477f35fdcfeedbd9d22ab9ee7",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+      },
+      "policy_success": 0
+    },
+    "plus_t01_c2_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c2_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "7a0e56985046505b4306b6f61716e779d51c469a074c99c6264c0e12969fb1b1",
+      "first_action_sha256": "3ed9b0a6ef4204f94630ab4797efc19f02caa1445e7206761995088c94430f2d",
+      "canonical": {
+        "image_sha256": "b5f22d912f1cdeee5d1cc5930088914ec0b4e01c46d9b59b662c0b2ef1f6d3ce",
+        "wrist_sha256": "7cf9c5ed822f418515e3caeb5b3b02e49b6607938e71d19959f4ea85eee9c0fb",
+        "proprio_sha256": "a5f238c70b249db944ba7777f127d641938528a9f6d36931bd825821b1b89532",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+      },
+      "policy_success": 0
+    },
+    "plus_t01_c2_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c2_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "a4ea093937421034cbe59077b53808524e0ad6b5eb15f1119df8b4baf387ba57",
+      "first_action_sha256": "a4df38635889ed2c2a56393175dee26e362b643420c34cdbb232c4c0af849d5e",
+      "canonical": {
+        "image_sha256": "8348f4f6506afc01ea637adf164d580b03319e722cf636a60adbbed43e2e4e80",
+        "wrist_sha256": "8a46ec5328e47e0f175df5785eecd6fa62fb0981dd350476c1bd3616b5708ff7",
+        "proprio_sha256": "5defada94b13b6ceb8dfb62bd7eb6f09017cead477f35fdcfeedbd9d22ab9ee7",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "51e8011042094fb7fe9ca14f2f6f67fee229923f57b1e807379af4849d40adc1"
+      },
+      "policy_success": 1
+    },
+    "plus_t01_c2_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t01_c2_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "53f4d230e97afebb281f8b0d29d9bfd4db80c3dc68ebb1ae41a05f0441b183f0",
+      "first_action_sha256": "90c4611050186862008f38656ca908ef3b773e609a3ff6c1fa20798c51293cab",
+      "canonical": {
+        "image_sha256": "d576dac95d3b4d74fd4fbb2bebc05d9e477b668da998a39e6faf797892501dda",
+        "wrist_sha256": "7cf9c5ed822f418515e3caeb5b3b02e49b6607938e71d19959f4ea85eee9c0fb",
+        "proprio_sha256": "a5f238c70b249db944ba7777f127d641938528a9f6d36931bd825821b1b89532",
+        "instruction": "put both the cream cheese box and the butter in the basket",
+        "post_warmup_simulator_state_sha256": "0b2563b911a547e7625441e9c2ed2382906458d976a69f4e3423689c8a335a1e"
+      },
+      "policy_success": 1
+    },
+    "plus_t02_c0_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c0_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "9bc7c3deb65d3cfa4f50599721bd277ae84f2ded5d33d72202ad5a7eca5509fe",
+      "first_action_sha256": "adbd0c93396596f6aef5a0ab4af83333ab55d306bd40407364f4bb71b46f8f90",
+      "canonical": {
+        "image_sha256": "090860d65e3d3cd017c242f0c59f01a02fdaf2a011ad1b93124f09615d9525ed",
+        "wrist_sha256": "c86a98cf0e6df8c7180c314bf47b8d81e431d1ae77d5ebeb394f4c00b6fa73a3",
+        "proprio_sha256": "4951463b538adf6c2808d3601b7cde1eee8df7b8026b7ff53d0d5d43cefd13e7",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+      },
+      "policy_success": 0
+    },
+    "plus_t02_c0_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c0_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "90a8ac3faf5e78b15677115a3122b6e0d820bf311003d61ed7d235339ebfcbf9",
+      "first_action_sha256": "b38f0e063f624bb0a9ce81e7067597c031fe80369066e03c6076ee4cfccb1e73",
+      "canonical": {
+        "image_sha256": "c03e88b63572708610cb687ea66c50ad2df54cab8560fa5e712dcd65b64bb9e0",
+        "wrist_sha256": "dc83cf8666d54faa649bd6e823f6e3dd029e21aef0669106dcdb70d9a1948556",
+        "proprio_sha256": "b2c70437480dda4d7e1aca6d44036d00a4de2f09b5d82e24366d784f08b5686a",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+      },
+      "policy_success": 0
+    },
+    "plus_t02_c0_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c0_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "dc17d349d91edaefd45ed4d56cd2c9637725df159d820506489fa4988453d9d6",
+      "first_action_sha256": "34aeea3a51d5b1a9680454bdfe80181744e661e3be8a6bfeb0f61b153956ee1c",
+      "canonical": {
+        "image_sha256": "d04f89ab2e4a0dd3ce81f4a976f19adfd9dafed225e66f0ad89163d84940bdf1",
+        "wrist_sha256": "20f1555cd41e6909cf5f9557f661576e680417dcf66533001e7d96835b785537",
+        "proprio_sha256": "4951463b538adf6c2808d3601b7cde1eee8df7b8026b7ff53d0d5d43cefd13e7",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+      },
+      "policy_success": 1
+    },
+    "plus_t02_c0_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c0_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "8b75f010af38ca356024de930e32382e3f056eb28ce4f63be6e8576cc8b42e3b",
+      "first_action_sha256": "12552dcd6163863f24a1d902a70cfe586d97efd440daa0ccbf54a3b0cd37eb2f",
+      "canonical": {
+        "image_sha256": "94802e6cb2bf98b5301ce1b310a0b0c8a2e5dbb0a0b3f0dae9ad6027545343d6",
+        "wrist_sha256": "9bcf4710997a3060cba24d9a7a37c84823a7a2b2eadaafa11fc2641d3afcef3b",
+        "proprio_sha256": "b2c70437480dda4d7e1aca6d44036d00a4de2f09b5d82e24366d784f08b5686a",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+      },
+      "policy_success": 1
+    },
+    "plus_t02_c1_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c1_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "8de79ce86ea84b45d7323af506a57f58c0ff94a89bcbaab81de62f8b0f0a01b6",
+      "first_action_sha256": "0bb6a939af0f6e0ada13f2909248b3c9614deac89176e47d1e8eea51efd2f1e6",
+      "canonical": {
+        "image_sha256": "957c37ee8fefcd947dc2466c264cc79b6fa0117169d67f0aed3423a047738cc2",
+        "wrist_sha256": "29fc4d2d88bd601587c9c61bc9f352a2a4492e31f3d1a95ba75d9f3b31fb1d34",
+        "proprio_sha256": "4951463b538adf6c2808d3601b7cde1eee8df7b8026b7ff53d0d5d43cefd13e7",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+      },
+      "policy_success": 0
+    },
+    "plus_t02_c1_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c1_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "3c7969b8559da72b99df32356e8f20db117f369d4e4c6b05235b2445d469f34b",
+      "first_action_sha256": "80c7b41511d140feb658ffe176d7710deb6b7732c39ecd2e4793340422211565",
+      "canonical": {
+        "image_sha256": "9588a16c9ea4a2816bc61583270c13617bf524e7c67c9dfb3249d5eb88f7715b",
+        "wrist_sha256": "acf6adbf83bbd0e028f57d4112cc888243387672f8f991b06c942bff56918125",
+        "proprio_sha256": "b2c70437480dda4d7e1aca6d44036d00a4de2f09b5d82e24366d784f08b5686a",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+      },
+      "policy_success": 0
+    },
+    "plus_t02_c1_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c1_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "30d8d55aa1e108c0cf96c8cbf00c13cf12ec27b8d1074e796ec00d1cbb430ae8",
+      "first_action_sha256": "d96b3ec40c1195e8b9af7d0801b6bfe947af86e9161582bc68d15350f2269e64",
+      "canonical": {
+        "image_sha256": "3c9a9f7b0a99baf9d73b5d74477b142d35dff6cbccacaa2b2082c830006a69c1",
+        "wrist_sha256": "6e6631093904fadb40e5e15384c699acbf6c2bcf2b8d4069a40ba03107b4a6ad",
+        "proprio_sha256": "4951463b538adf6c2808d3601b7cde1eee8df7b8026b7ff53d0d5d43cefd13e7",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+      },
+      "policy_success": 0
+    },
+    "plus_t02_c1_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c1_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "0ebcc175ff292165cf52577b52bdc6a081216f30795f340d55d732394e2529a0",
+      "first_action_sha256": "f83481be969517838307cd4861b31fc6742c7fd477b616e797a6cbb7f80b2c89",
+      "canonical": {
+        "image_sha256": "6929ac732c9edac75f08fa47a91197ca2c60e9b10fa552ffc23edc6064307353",
+        "wrist_sha256": "f361ddd59373093c437e126afcb7cd0e2479f1b6687878cd448c0da780db0396",
+        "proprio_sha256": "b2c70437480dda4d7e1aca6d44036d00a4de2f09b5d82e24366d784f08b5686a",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+      },
+      "policy_success": 0
+    },
+    "plus_t02_c2_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c2_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "32b538693cc6f9769f7c1cfb97495b0a2700e18a554df17e5192018e2cad287b",
+      "first_action_sha256": "f7f8bb3288e92c0b00e6195954781e81639c999e31a48b3c905c6f7f81dfc161",
+      "canonical": {
+        "image_sha256": "93668042eaf7d9d5f5b7417c66a83402e34cb9fa0d4893ea80d7693e3fa3ed6f",
+        "wrist_sha256": "5ef8b8c79af6f9325816b8a46c6f8efb24fe25ddffc5499e9473fbb2cfcbb009",
+        "proprio_sha256": "4951463b538adf6c2808d3601b7cde1eee8df7b8026b7ff53d0d5d43cefd13e7",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+      },
+      "policy_success": 0
+    },
+    "plus_t02_c2_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c2_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "b356202de4a6d7d9ecbf6119992cb2fffffecce3edf59bf924f8e7384896e087",
+      "first_action_sha256": "85eda74666708541e898be0da98dedabced7df5a7075a6c9bf3850ac902ef443",
+      "canonical": {
+        "image_sha256": "5cd3677489ed95ff329cdbdb4efd97b8ff54e8130109900a5f0e38230779191e",
+        "wrist_sha256": "2eef5c95e1201293991969d6d51061b7d73cfebcbcd64fac9f0256adde5b5940",
+        "proprio_sha256": "b2c70437480dda4d7e1aca6d44036d00a4de2f09b5d82e24366d784f08b5686a",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+      },
+      "policy_success": 1
+    },
+    "plus_t02_c2_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c2_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "dc0c789469c4644607891fcf207ade898952e5b9e8f3caec4c7fdc4115b22e99",
+      "first_action_sha256": "45357540e98d0858b879e8668100df6022a5c1bf3c1f588ba2a71bf9e4630995",
+      "canonical": {
+        "image_sha256": "909698655803abc69dc2b75fe3424d52924d8408342971ec09232272829118ef",
+        "wrist_sha256": "5ef8b8c79af6f9325816b8a46c6f8efb24fe25ddffc5499e9473fbb2cfcbb009",
+        "proprio_sha256": "4951463b538adf6c2808d3601b7cde1eee8df7b8026b7ff53d0d5d43cefd13e7",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "f011e3d7aa30e94b3899af2402382b1ab0753ec499309d760d1d2d3c6f171883"
+      },
+      "policy_success": 0
+    },
+    "plus_t02_c2_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t02_c2_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "d7db363c9d00d27ebc6942cc65e014b06dab21948cb3e2b2585d43c2af6dc4a9",
+      "first_action_sha256": "97e3517a9bb9e7b09d37b1f9a07a5f513c95797b6f9d82f9e9352ad3323cedf4",
+      "canonical": {
+        "image_sha256": "4939bc1b8853d7139706c2dda251048f87d7f4d457f1b356c833123d495f34c1",
+        "wrist_sha256": "2eef5c95e1201293991969d6d51061b7d73cfebcbcd64fac9f0256adde5b5940",
+        "proprio_sha256": "b2c70437480dda4d7e1aca6d44036d00a4de2f09b5d82e24366d784f08b5686a",
+        "instruction": "turn on the stove and put the moka pot on it",
+        "post_warmup_simulator_state_sha256": "cd6b3dec2d26982801a5553525a343a362c3c68da13479bd33c82298bc36e976"
+      },
+      "policy_success": 0
+    },
+    "plus_t03_c0_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c0_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "d28888b42eebd87a6947e6866b668539f65d32279bb9b7996de2db0d1aedf903",
+      "first_action_sha256": "5c86d19f858c7f5746f31da8ccaa91b36db1db7adbf716c1df75db39cc60b35e",
+      "canonical": {
+        "image_sha256": "ad6adb22088cccf6a2831abcaf01803b261e013ec814e79f4cc4f0fe3228d407",
+        "wrist_sha256": "1444cdf57828d631c8928f036431c45a4f882412db9615a531805b0f32b9bb54",
+        "proprio_sha256": "8bff99e24da3f709c196d73d1b4391d9f26ff5db3e0a9d0adf02e9b5662b5fc0",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+      },
+      "policy_success": 1
+    },
+    "plus_t03_c0_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c0_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "616267e149efe1a434ada02570efcd89025023f27beb897840ace720695f929e",
+      "first_action_sha256": "9abfa505172022810ab8020d39434c5dc20f98f77ca848ab53899c2bfc6fcf16",
+      "canonical": {
+        "image_sha256": "266546d0e86d4df54ec08e053a6c2c53687b1143cee00f581ec37c0ded332f28",
+        "wrist_sha256": "711ce7681fb105e74107000379bd6ca9fb342d65304e929c7edae92289ac44c1",
+        "proprio_sha256": "d1d0f17b9df7d41af67fbe2de0528720609c913b08f6df8a0ea016ad72a7d8b8",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+      },
+      "policy_success": 1
+    },
+    "plus_t03_c0_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c0_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "3e058a1e6eefa8e05c07b6323702f5d66c25d6e1fa124da4400a9f46e0b11c03",
+      "first_action_sha256": "c48e7d6677c6bc5f167ffb50ad53fcb3e611b524f596a8d6c11aeb5769d41818",
+      "canonical": {
+        "image_sha256": "9c881040b7eb1f85be2ef0fd0d4fa393cb270f357fa8b0228e389742d6873d5b",
+        "wrist_sha256": "3fbfcf950696478d5a06d64c3f9b141450df7dc8b72871355fb469bb8cc8381b",
+        "proprio_sha256": "8bff99e24da3f709c196d73d1b4391d9f26ff5db3e0a9d0adf02e9b5662b5fc0",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+      },
+      "policy_success": 1
+    },
+    "plus_t03_c0_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c0_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "955ef9ee77decb9b736c926d58a36d529730d4625a6de8dd7c97e1a11e08c56f",
+      "first_action_sha256": "70540b2aeb93c866434de49aada5660d9e48215fa6ca714fbda1418fe7887ef5",
+      "canonical": {
+        "image_sha256": "f1f7a17b404755320282cf914b75953a559ccfa9549a611dfe89c8d54e746121",
+        "wrist_sha256": "5f48a6f61aa02956706a60b78cfffc07d848880fe1e3f0730891607ab84e075c",
+        "proprio_sha256": "d1d0f17b9df7d41af67fbe2de0528720609c913b08f6df8a0ea016ad72a7d8b8",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+      },
+      "policy_success": 1
+    },
+    "plus_t03_c1_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c1_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "6baf7f6e6cd681e545964dbfeb8c2027708134e64f10d13019c4e582d44f5cd7",
+      "first_action_sha256": "cb7954140eb0bb0c719312f474cff08b1e573f1ac1482398582a478c73339a8d",
+      "canonical": {
+        "image_sha256": "8f763fb725df2ac60f3475087d280920c730ce95d5f329e59135a363df42753d",
+        "wrist_sha256": "9d5851e91215befbaa982eb0b3649f8124b055fb5a998b9b9ece675d4e79c8cb",
+        "proprio_sha256": "8bff99e24da3f709c196d73d1b4391d9f26ff5db3e0a9d0adf02e9b5662b5fc0",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+      },
+      "policy_success": 0
+    },
+    "plus_t03_c1_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c1_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "673700d301d3d9cfc2db2209ebf75cf2f7d81a0a614efa77fe91a7b36eed9aa8",
+      "first_action_sha256": "8dc5127217ed347bf2f7820b3b785be4b47ce9aa5c9f890cccd98c89a9b7fac5",
+      "canonical": {
+        "image_sha256": "d74f02ce2ddd7c54e12d2e00bb6f2c528e30edc065808b186cbb9b3babfbce5a",
+        "wrist_sha256": "ea6aa3568dc903c0cd67dcb00207b3409f8401172e73d873addf9a603473b1cd",
+        "proprio_sha256": "d1d0f17b9df7d41af67fbe2de0528720609c913b08f6df8a0ea016ad72a7d8b8",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+      },
+      "policy_success": 1
+    },
+    "plus_t03_c1_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c1_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "5f4bf8212b0e8420fb1592ce5ba6bbd4d007abdf4073942dd56d1ab4e6f88e72",
+      "first_action_sha256": "4f706e8782dfb772a7cad323dd58d10e2ba0044486eae96ce771854d800e0307",
+      "canonical": {
+        "image_sha256": "7f9c712da397da56f3f30b504d84b881c341ab27714e240a2ea1219da885ee67",
+        "wrist_sha256": "a2df4822119410c3148ce8227d988c2242be375770cb5ece82a2109165696d99",
+        "proprio_sha256": "8bff99e24da3f709c196d73d1b4391d9f26ff5db3e0a9d0adf02e9b5662b5fc0",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+      },
+      "policy_success": 0
+    },
+    "plus_t03_c1_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c1_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "9dbd1e58c805bf32f8f03d4c218407a2cc90872f6f949479adb90749e185dbb5",
+      "first_action_sha256": "b60e2960b0f62584e10c8a3fc4cde9153f37c6c4f637c337b2416e948a35d59b",
+      "canonical": {
+        "image_sha256": "ba888b489c3636b04801b72a37b8f35ab20da85dc1e07ed498d7299a8dc34c80",
+        "wrist_sha256": "c234573b15870b169846edf62ecfda75d2a188dac2ba8a22e47a8603dc297a50",
+        "proprio_sha256": "d1d0f17b9df7d41af67fbe2de0528720609c913b08f6df8a0ea016ad72a7d8b8",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+      },
+      "policy_success": 0
+    },
+    "plus_t03_c2_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c2_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "3009fa9b359e55843bd167fd91a8437cbbcfdf899dd359e77c4cafa7b7420c6b",
+      "first_action_sha256": "a83f70d13ae4e64bae907982260773bb37337dda5942c5a4091dc6076fcfd2bc",
+      "canonical": {
+        "image_sha256": "d423068456ba8f20dc3d143752c9a7a43f05e58fe97fcee7db5f442c777fd518",
+        "wrist_sha256": "0cbd2e5e32eddc50e5738743fb142dee71fcc090990eb58aba8898d457198ba7",
+        "proprio_sha256": "8bff99e24da3f709c196d73d1b4391d9f26ff5db3e0a9d0adf02e9b5662b5fc0",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+      },
+      "policy_success": 1
+    },
+    "plus_t03_c2_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c2_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "9567d509da2932f47b99ce45e9512b5e8625013d155529109926ef8648f73f68",
+      "first_action_sha256": "a8be95a40502d65847b207f28ca3197959c006777ea91f059007184e3457bddd",
+      "canonical": {
+        "image_sha256": "f97f10f873aa7a43b21782b22bb7f943fe075eba5ceb9ca5448637c9de969519",
+        "wrist_sha256": "43370e592729f1573e7972f57229dcb33d78d822566d6c980c8ec017b25ff3c8",
+        "proprio_sha256": "d1d0f17b9df7d41af67fbe2de0528720609c913b08f6df8a0ea016ad72a7d8b8",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+      },
+      "policy_success": 1
+    },
+    "plus_t03_c2_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c2_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "44fe85a5cd9ab076d9cb1561ec676d352295325f759cbe4b2335bc1fe23acfef",
+      "first_action_sha256": "54a6c429c0e70aa90325890ec79aa65a12a9d9c857da254c238fb8638c4922f7",
+      "canonical": {
+        "image_sha256": "fe7fe62b4e2e04a3ead7485b27df4e2b86176e2ea247ba035918f1cf0fd2c25e",
+        "wrist_sha256": "0cbd2e5e32eddc50e5738743fb142dee71fcc090990eb58aba8898d457198ba7",
+        "proprio_sha256": "8bff99e24da3f709c196d73d1b4391d9f26ff5db3e0a9d0adf02e9b5662b5fc0",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "250499b0fd129a19fdff62867f653a9ac2561dd3b95d264d91190c3e7ffb2a61"
+      },
+      "policy_success": 0
+    },
+    "plus_t03_c2_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t03_c2_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "963a8a374718ea8cd949ca98f7566b09ab39b7be42dd754c473d52f3b162dc2d",
+      "first_action_sha256": "fcac4b4b03b201c5de1f7f6e8994c748e38d00886976984d9770af6cfb4f17cd",
+      "canonical": {
+        "image_sha256": "ec7687b13670b9bcae6e043bfd663730c02d687a235e6302a11ca52b2985064c",
+        "wrist_sha256": "43370e592729f1573e7972f57229dcb33d78d822566d6c980c8ec017b25ff3c8",
+        "proprio_sha256": "d1d0f17b9df7d41af67fbe2de0528720609c913b08f6df8a0ea016ad72a7d8b8",
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "post_warmup_simulator_state_sha256": "6352638453318841dda6e57128f06bcaf6b28e0a93d92a18b2420408f87f525f"
+      },
+      "policy_success": 0
+    },
+    "plus_t04_c0_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c0_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "05586224173e195be54edc9283ea224cbd6068cbe9779c523a21b2cb77b6964e",
+      "first_action_sha256": "9db007435ff4a948bac074319ad986aefed1db2a1b47a41929dad8c223984e14",
+      "canonical": {
+        "image_sha256": "55e625e63f66a613e077318f86b518dedcc9ad35d0bae4f8b621d4c57b870ce3",
+        "wrist_sha256": "a301feccec239ff372cd0ddfcd85c339f9a5ef707925a0491709505cba6e3e7b",
+        "proprio_sha256": "5d1613bbf0401f754a19c38971a63a0ccaad8dc9d0075868b0404c0d2e2af8bb",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+      },
+      "policy_success": 1
+    },
+    "plus_t04_c0_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c0_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "b5b6d97a3d55899053e3f437f85d29f8e1e7204473f0e71ef5059fd9b8e659f2",
+      "first_action_sha256": "447e9e7e1442f8216f9b733e9299f3db4f5cb67ca9f555747ff8508ccb0d3408",
+      "canonical": {
+        "image_sha256": "749ce37ffae4cc1b999a24a6ec871d02e13d023252dbb9b37fe42ddebbe5149d",
+        "wrist_sha256": "a278936d30f6483b074e55684fb63ad668e09f8dc2060ca3419d4c2ec3f2fd46",
+        "proprio_sha256": "8f16fe2bbc8c0b0d5130f65b9404efbf42ceddebd725d5a4475070eebb87ac80",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+      },
+      "policy_success": 1
+    },
+    "plus_t04_c0_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c0_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "b151f525a546dd9a6f2eb5c9da3d1fbd776eac70d8b0e64532decb050d35625c",
+      "first_action_sha256": "df0d64066732403e104f84fba081de39fade96ef7c488d7afc98e8014fa22b34",
+      "canonical": {
+        "image_sha256": "26b4d848546ba2b76d7e6db14aa056ce139ba2c363e5dc6691291467d8c5c73e",
+        "wrist_sha256": "a301feccec239ff372cd0ddfcd85c339f9a5ef707925a0491709505cba6e3e7b",
+        "proprio_sha256": "5d1613bbf0401f754a19c38971a63a0ccaad8dc9d0075868b0404c0d2e2af8bb",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+      },
+      "policy_success": 1
+    },
+    "plus_t04_c0_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c0_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "f4c149c37993d10ba4e0e9bf53b09d9f5cbae5f9d78c80bcb6e3b7953195804b",
+      "first_action_sha256": "c447ce797784fc5b56d07a78aec0826472039f0b8117a33b8a94af79cc9ecb36",
+      "canonical": {
+        "image_sha256": "83ccb5e60b05dc6836a6aee60fcdd9fa36e1b72cdccee0a7d1fd03c95a04cef6",
+        "wrist_sha256": "a278936d30f6483b074e55684fb63ad668e09f8dc2060ca3419d4c2ec3f2fd46",
+        "proprio_sha256": "8f16fe2bbc8c0b0d5130f65b9404efbf42ceddebd725d5a4475070eebb87ac80",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+      },
+      "policy_success": 1
+    },
+    "plus_t04_c1_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c1_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "835d46f569f3174a03a2d9b5b7920b3872490a933bbd1ed4e39f8f971e7980b4",
+      "first_action_sha256": "202dc495748a99ce6ac00e03861a3fc527720ef062af3aa4197ea793215ac12d",
+      "canonical": {
+        "image_sha256": "e366742e7b949bb8367b682fce22dbcce6cb436181f35697e8c8640fd23b292e",
+        "wrist_sha256": "d8cb2ebef87629ae814e980877d545425cc6111c49123cf2ce4ac3667c322d59",
+        "proprio_sha256": "5d1613bbf0401f754a19c38971a63a0ccaad8dc9d0075868b0404c0d2e2af8bb",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+      },
+      "policy_success": 0
+    },
+    "plus_t04_c1_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c1_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "703df949bb7dbf9c4ba0195513ea8e47f9e50e4c0b925968655f768889f60ad6",
+      "first_action_sha256": "5e0d38418406f8d8d516fab749eb60279a24e0103726eb3b1b4831724453ea7e",
+      "canonical": {
+        "image_sha256": "bd191ad944a391a2ac22cce9e5adb7eec76446919977fd6af31f6cb7856e6e96",
+        "wrist_sha256": "8316340e9f50f2af7732ad473b1d5602cb2c3257d9bbf08d2c7bcc0ea892ac67",
+        "proprio_sha256": "8f16fe2bbc8c0b0d5130f65b9404efbf42ceddebd725d5a4475070eebb87ac80",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+      },
+      "policy_success": 0
+    },
+    "plus_t04_c1_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c1_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "05bab065d0d9c1ffedd9f5e9b968ca8f3be69ca6a14fe57b7adb87848af79497",
+      "first_action_sha256": "5627f8b553599e3017686139f3b4b85ac0b92a6b1d2d7976ef70cda41977fabb",
+      "canonical": {
+        "image_sha256": "6b154ea527e665ab359a952f807fce166809d02d28e8aa2a81e1d6255afb2b43",
+        "wrist_sha256": "25295a1d3c78d933a914d2bdeb4377fbb00f54616b83f5672e3395a1a24223f6",
+        "proprio_sha256": "5d1613bbf0401f754a19c38971a63a0ccaad8dc9d0075868b0404c0d2e2af8bb",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+      },
+      "policy_success": 0
+    },
+    "plus_t04_c1_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c1_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "24502eca23013dca0b48b9daea780f57879e4264a9544508076810e2a70fcd81",
+      "first_action_sha256": "28c4ef71259c73a412f043c9c907b625c8480ee7ed017a9f949dd06469f8e62a",
+      "canonical": {
+        "image_sha256": "49423647b2985d732c83295ed3c1d649259da36daa0b9a7d9c67e5b2bee50ca7",
+        "wrist_sha256": "328ceec670f9d8ff7f353c5390ce1bf90d0d427bfa4c3b48a8890f61a065bbd7",
+        "proprio_sha256": "8f16fe2bbc8c0b0d5130f65b9404efbf42ceddebd725d5a4475070eebb87ac80",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+      },
+      "policy_success": 0
+    },
+    "plus_t04_c2_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c2_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "70af9ab368c28d27477fa701c1c7ba3ad9f90b85e88f0ade6723c844f434e851",
+      "first_action_sha256": "4f9c6dd12bd8108cff6c656119670ec2f417b548e66648ebbddfe5a52884b67b",
+      "canonical": {
+        "image_sha256": "d6e7a39f74ea6e043ce6eda7890e8d8d00ad313854995db307bb5b7fa00cda8c",
+        "wrist_sha256": "85f0cc155afd290bdec139f2ab06f9281cabb1e806fa983d0a915b6bcca5f71b",
+        "proprio_sha256": "5d1613bbf0401f754a19c38971a63a0ccaad8dc9d0075868b0404c0d2e2af8bb",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+      },
+      "policy_success": 1
+    },
+    "plus_t04_c2_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c2_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "07a237c2173fe7b70984c4a34eaf157b59ea319c0a7ea1f528c16c4cd81b2e18",
+      "first_action_sha256": "1cb18cc30abd8b649353ba3c6aca9b9fddad8980e660314d1c933ba12106effe",
+      "canonical": {
+        "image_sha256": "b36f12311446af3fe7022123fc0545a8f0040260971409a897d1db2298ecf6c7",
+        "wrist_sha256": "dbd3e29434e3f0307952a858a8f73da5df5a0b45529d82284cb035f3abeb7f35",
+        "proprio_sha256": "8f16fe2bbc8c0b0d5130f65b9404efbf42ceddebd725d5a4475070eebb87ac80",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+      },
+      "policy_success": 1
+    },
+    "plus_t04_c2_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c2_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "2a52400a90e5a4594e57bc1796a4205838977d059f855af2572c84891407126b",
+      "first_action_sha256": "f823ed80b7b6a893685dd728169887fabfc0ebb1cbb670fc14ca826f43a9845a",
+      "canonical": {
+        "image_sha256": "e1d6d59c0c6e60731dd0131d06b15d7230df43a91c6277bba24371bfca94fa16",
+        "wrist_sha256": "85f0cc155afd290bdec139f2ab06f9281cabb1e806fa983d0a915b6bcca5f71b",
+        "proprio_sha256": "5d1613bbf0401f754a19c38971a63a0ccaad8dc9d0075868b0404c0d2e2af8bb",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "46d255b1d4e61d1c8283e399504ec9dcadc9377673a7feb716c264287e3fa1ac"
+      },
+      "policy_success": 1
+    },
+    "plus_t04_c2_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t04_c2_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "a6835625e6331b4bde9c57069ab74975f124539c7e3537d29092a3edecb9c80e",
+      "first_action_sha256": "9392dd109047d7c03b5a1b6598f13bb37bcb167797f434318fc24d39bfca8378",
+      "canonical": {
+        "image_sha256": "075ce1b8aa8f9fb5deff961e25bdd40a79a53942a0c4c05f4206575bbcd83364",
+        "wrist_sha256": "dbd3e29434e3f0307952a858a8f73da5df5a0b45529d82284cb035f3abeb7f35",
+        "proprio_sha256": "8f16fe2bbc8c0b0d5130f65b9404efbf42ceddebd725d5a4475070eebb87ac80",
+        "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "post_warmup_simulator_state_sha256": "7d57d65ad4f04c4013ab08a164216cf454e5689f4be605a20e0fdd5b20e98bfa"
+      },
+      "policy_success": 1
+    },
+    "plus_t05_c0_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c0_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "779495f4fca8c970dcfb943fdc1e1e607471b7a2303e782ba3fccb32d2eafa98",
+      "first_action_sha256": "7b45a335f141c787303423bceced7cbe62eabc9b08a3084798295bd0f174196d",
+      "canonical": {
+        "image_sha256": "a430a32e85c5e786dd1f2942daac42b8729df30077a6d271f6519b382a566d8f",
+        "wrist_sha256": "8df78e8217f8cb9adf85225849ee0d265f9bab50c864f63c7e3a8e856aea4570",
+        "proprio_sha256": "b17fa327d7c2e84e8ae0f9c4e024e2f6a3ff3e8c1e43457612977e6c6917b287",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+      },
+      "policy_success": 1
+    },
+    "plus_t05_c0_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c0_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "42ae250ff0d336016d82d03ec1f37a6cec5c9cea6bc9f41456b16985b59a61e1",
+      "first_action_sha256": "4035a2a93c6fce3f903b2730c58176edd6db66834a8a7a2b22bff5f57e7db65a",
+      "canonical": {
+        "image_sha256": "c86f6c8b1a90ca57604ef40f6541db726e0ff67cb7cc69ac91598064efed7d98",
+        "wrist_sha256": "9dd38ab00a94c386875b1adc575285902d3ea8c96894510c03ea533f4c3b6a7a",
+        "proprio_sha256": "cfa15027768bad3d9b19a361da3b447f4ada6f4523daecc464cf7b63a1b13993",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+      },
+      "policy_success": 1
+    },
+    "plus_t05_c0_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c0_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "a54d8fe7e9992b20c00b8830a5f36fc4fbacefcd58fefeaebe9dd12b42f6764a",
+      "first_action_sha256": "97c31703e45c86b11e1d69a455048861e56eaec31373a46e65a5945cad70e3f7",
+      "canonical": {
+        "image_sha256": "e843ad677855083257c60921ded65ef22096a5815e359d97db227375f5be127e",
+        "wrist_sha256": "8df78e8217f8cb9adf85225849ee0d265f9bab50c864f63c7e3a8e856aea4570",
+        "proprio_sha256": "b17fa327d7c2e84e8ae0f9c4e024e2f6a3ff3e8c1e43457612977e6c6917b287",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+      },
+      "policy_success": 0
+    },
+    "plus_t05_c0_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c0_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "24ea23ad229d39d3a2efcb8db65d190cf47f15c7ec253c741c751ea4aa6f6ff3",
+      "first_action_sha256": "b6bb845c46cd6540f13237cc83b22244fa443afdd5863041f6057fbb5ebab663",
+      "canonical": {
+        "image_sha256": "61ed9cea9c51d42a733351dc6bd51a99d4ed2323b4c7f98cd91bfe04d835d4ef",
+        "wrist_sha256": "9dd38ab00a94c386875b1adc575285902d3ea8c96894510c03ea533f4c3b6a7a",
+        "proprio_sha256": "cfa15027768bad3d9b19a361da3b447f4ada6f4523daecc464cf7b63a1b13993",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+      },
+      "policy_success": 1
+    },
+    "plus_t05_c1_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c1_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "b170e812533910a854672b3ed779872a8b4d3aaa80d555ac3d811f10eec4c5ae",
+      "first_action_sha256": "7ae22819796c3d34f50d79751e1d49fd0b2d7f1a8c066a4707291df104b0ce61",
+      "canonical": {
+        "image_sha256": "9b48da5aad90a1fdfca2caa2db7379eca988e65aa50d6b7cf428a0ab7c8d1e2f",
+        "wrist_sha256": "c41b3b3a4773b06191de8ce93dafc39c914db2087b2715a6ac2017b48e24d1c5",
+        "proprio_sha256": "b17fa327d7c2e84e8ae0f9c4e024e2f6a3ff3e8c1e43457612977e6c6917b287",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+      },
+      "policy_success": 0
+    },
+    "plus_t05_c1_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c1_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "4b1bb32f32427056a5447c321e15c01b71d29e56cd8b04471ebbc20993d1b7c8",
+      "first_action_sha256": "e24e564ef0da12df7bd4287e8308452b336e8f0aa708edb8182d413d96e9074d",
+      "canonical": {
+        "image_sha256": "4937cd4022906b6346713fdc8c9640bf4d5603a61c6c22d39e2d12de5d4febae",
+        "wrist_sha256": "cfa59593a0942dfddc85185ade24bf2f6303dd4dd1079469c0aadb61117a1d47",
+        "proprio_sha256": "cfa15027768bad3d9b19a361da3b447f4ada6f4523daecc464cf7b63a1b13993",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+      },
+      "policy_success": 1
+    },
+    "plus_t05_c1_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c1_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "fa6ae30903b4c78c78b54a5efed7a3c3b1e94bac6c06c6420ef35fa149a6c164",
+      "first_action_sha256": "3a31b0a8c3a4f91d5e4fdd231c0beb9ed7748e54d37efbbf7f8d0da7e5651e6f",
+      "canonical": {
+        "image_sha256": "361c1a6b670c52838f120537f724808e7358c7077fedf31204c9c3b186899d99",
+        "wrist_sha256": "3b16af1da1860d4798b4061c836ca7866c1e06490cdbc9526d695cc4fbd15bce",
+        "proprio_sha256": "b17fa327d7c2e84e8ae0f9c4e024e2f6a3ff3e8c1e43457612977e6c6917b287",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+      },
+      "policy_success": 0
+    },
+    "plus_t05_c1_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c1_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "aa79e8de9778113025252f1ed87c3e9cd320f1c422f86aaeb02fe9a27b1bbbbe",
+      "first_action_sha256": "50db13cec06d2cacb88b67a50b17998fdce41bed11afbb43fcdfee42b24703c7",
+      "canonical": {
+        "image_sha256": "f8f3fbf7fe4a06b5068d5142f85ff93fe42d48e14180b78afd6ff8f40f5b5401",
+        "wrist_sha256": "7efb40e265f2382f485be2bf37f619e3472a9715ae892ae7634095b6a22c923c",
+        "proprio_sha256": "cfa15027768bad3d9b19a361da3b447f4ada6f4523daecc464cf7b63a1b13993",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+      },
+      "policy_success": 0
+    },
+    "plus_t05_c2_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c2_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "84a78f59f8912d718f1f9f8fcf38b20454290d7208f419caa9901bcefaee03a0",
+      "first_action_sha256": "1fd33227d6198254503d03dbc12dc11bc1012624e8620000a6d6ff024eba9aa8",
+      "canonical": {
+        "image_sha256": "78eab2002fc9100b1a2acc9607f814f7841de20e1fec87c7c7e047828df92ea5",
+        "wrist_sha256": "c0e3366f467d8db19f3843b5385293594fb427a7178c23bf845a1850e5733a07",
+        "proprio_sha256": "b17fa327d7c2e84e8ae0f9c4e024e2f6a3ff3e8c1e43457612977e6c6917b287",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+      },
+      "policy_success": 0
+    },
+    "plus_t05_c2_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c2_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "9852e7a46919120128dc4ff8deff094be62a2bcb705443a3dcef572a6e7da6d9",
+      "first_action_sha256": "5b37b3e3c637e262722c2ac0d0774d82a9fc4a371766078af65b31ff9f90fb9d",
+      "canonical": {
+        "image_sha256": "b7717dd489547afad84d5a396da53c9cbb1eb8cbb2c2b99c88e1ade13aba2bc7",
+        "wrist_sha256": "c9e51335e53a2b17bc4a1a0869a1a4c5fa84fa067cf2d326ff592f4f7d4be43f",
+        "proprio_sha256": "cfa15027768bad3d9b19a361da3b447f4ada6f4523daecc464cf7b63a1b13993",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+      },
+      "policy_success": 1
+    },
+    "plus_t05_c2_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c2_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "1109031558bc8216a77fdf5c61dc85c4465c3679cd7872ff1ac9b0ecb26dd3fa",
+      "first_action_sha256": "7808b13762bf5c586131abfd238b5fccac937ed0179e21ced5765fbc7eb3bae0",
+      "canonical": {
+        "image_sha256": "d0c1674687a79c5c15409ac91cbcf21ce114260fdb11494d00b25b2940f41fd0",
+        "wrist_sha256": "c0e3366f467d8db19f3843b5385293594fb427a7178c23bf845a1850e5733a07",
+        "proprio_sha256": "b17fa327d7c2e84e8ae0f9c4e024e2f6a3ff3e8c1e43457612977e6c6917b287",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "05aecf4caf015b8b7508805d4c9387e8745a56f2f51d88ce62b2dc49075152e1"
+      },
+      "policy_success": 1
+    },
+    "plus_t05_c2_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t05_c2_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "9573291499ecf97a10a6f045130893bc4ccb6d0fc57e6fa0822a7d3fa103b2e6",
+      "first_action_sha256": "1f102cbbdcfb26bc3883761b3071c04b7a1776129eaca82ff2316be970894aed",
+      "canonical": {
+        "image_sha256": "7dadc4da96084dd84c4ada47d855bcdc143b6f1ec9b6fb914d1de9a117df2484",
+        "wrist_sha256": "c9e51335e53a2b17bc4a1a0869a1a4c5fa84fa067cf2d326ff592f4f7d4be43f",
+        "proprio_sha256": "cfa15027768bad3d9b19a361da3b447f4ada6f4523daecc464cf7b63a1b13993",
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "post_warmup_simulator_state_sha256": "4ab7819a32aaef38f5330222316c0a84cca012336bb8e7baf1ce01c08be80a1d"
+      },
+      "policy_success": 1
+    },
+    "plus_t06_c0_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c0_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "50e91cef92999298a250aea575bf74ecc662f8b07d4e36ac13967ef9fb793e89",
+      "first_action_sha256": "ded8a3b8a1a237492b24d2c8276ecd123ba061e07b39e6e1fff9a2931f7535a0",
+      "canonical": {
+        "image_sha256": "70e85333bbd4858c7860794187b4cecf3397f1a9ad8ffde00360c66c43cf60ed",
+        "wrist_sha256": "ae5dbfa8f0275cb9d266082559dace7ddee66f9dc75f5e973d8023f8f2716b36",
+        "proprio_sha256": "b506e588d695a30d58b626e9eed2c018b4a8cc3ee4afb9fc389f7b5abf187e39",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa"
+      },
+      "policy_success": 0
+    },
+    "plus_t06_c0_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c0_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "638f6e9e952f9300a280d57ddc98ac13a19edfc38f021a1c8e77f4453f5caaf2",
+      "first_action_sha256": "4b49d5ec84ff8d7f65a53251fa70b726c255fd7b04f172edddb05efefe245996",
+      "canonical": {
+        "image_sha256": "24598411608e09fd51378049239c8d0afeaa453cd055d012d85feff4add18242",
+        "wrist_sha256": "c55a25ea4e28d588b9ac2567064414618e5a4f3ef0358095678a3fd9348875df",
+        "proprio_sha256": "2eb7a1946ba33ffe43a40b8c0f035d769d78036c3ecc8d31bea33b054b806977",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670"
+      },
+      "policy_success": 1
+    },
+    "plus_t06_c0_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c0_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "50e91cef92999298a250aea575bf74ecc662f8b07d4e36ac13967ef9fb793e89",
+      "first_action_sha256": "ded8a3b8a1a237492b24d2c8276ecd123ba061e07b39e6e1fff9a2931f7535a0",
+      "canonical": {
+        "image_sha256": "70e85333bbd4858c7860794187b4cecf3397f1a9ad8ffde00360c66c43cf60ed",
+        "wrist_sha256": "ae5dbfa8f0275cb9d266082559dace7ddee66f9dc75f5e973d8023f8f2716b36",
+        "proprio_sha256": "b506e588d695a30d58b626e9eed2c018b4a8cc3ee4afb9fc389f7b5abf187e39",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa"
+      },
+      "policy_success": 0
+    },
+    "plus_t06_c0_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c0_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "638f6e9e952f9300a280d57ddc98ac13a19edfc38f021a1c8e77f4453f5caaf2",
+      "first_action_sha256": "4b49d5ec84ff8d7f65a53251fa70b726c255fd7b04f172edddb05efefe245996",
+      "canonical": {
+        "image_sha256": "24598411608e09fd51378049239c8d0afeaa453cd055d012d85feff4add18242",
+        "wrist_sha256": "c55a25ea4e28d588b9ac2567064414618e5a4f3ef0358095678a3fd9348875df",
+        "proprio_sha256": "2eb7a1946ba33ffe43a40b8c0f035d769d78036c3ecc8d31bea33b054b806977",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670"
+      },
+      "policy_success": 1
+    },
+    "plus_t06_c1_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c1_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "4b261bea32374fb4f183d41c858ea3e610658841608df7189ee728c783da0e26",
+      "first_action_sha256": "227afb3f9e6a9589232f4962b7e5599b253811984d4bf95cd1209ec75e97ef7f",
+      "canonical": {
+        "image_sha256": "40788a49774178e564a4e2e9a2329dc288d59733f888111491ff2429b309c20a",
+        "wrist_sha256": "3f670ac2831d9f329a9cbe753301417f42ad2810b4f00d06dbfb36cb54507e1d",
+        "proprio_sha256": "b506e588d695a30d58b626e9eed2c018b4a8cc3ee4afb9fc389f7b5abf187e39",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa"
+      },
+      "policy_success": 0
+    },
+    "plus_t06_c1_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c1_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "73e7e51295a3424e96bb6d42d38378411dd10883713ffd0e16cc31698ea790e0",
+      "first_action_sha256": "606cad394e9ca020344aa781004593b8bb6631ff2092702dc69353f508afcdbc",
+      "canonical": {
+        "image_sha256": "185dfe09d785091ce93264003213720d937f132f2c83c445a2b2092ad8d65798",
+        "wrist_sha256": "a5c5c92171e0401574f16bdd93107edad40cffa5d63b5dae3512634128be7da7",
+        "proprio_sha256": "2eb7a1946ba33ffe43a40b8c0f035d769d78036c3ecc8d31bea33b054b806977",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670"
+      },
+      "policy_success": 0
+    },
+    "plus_t06_c1_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c1_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "bae8311ecfbdcd0f8d048760542978ee24e947dea3282723823ad1555298172e",
+      "first_action_sha256": "41ca11c6c128828599fd06e588739e4685212d7fe94b039365b8cffbf2bd4b12",
+      "canonical": {
+        "image_sha256": "7e84af87a529c12757d14fcfdfe012db5c55419503b9ab3f9616650ebce1b4e2",
+        "wrist_sha256": "91f1e9c441f6a6a422d03bf4d51dfb01e2e8f54d600ac4d31b6171858e061fab",
+        "proprio_sha256": "b506e588d695a30d58b626e9eed2c018b4a8cc3ee4afb9fc389f7b5abf187e39",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa"
+      },
+      "policy_success": 0
+    },
+    "plus_t06_c1_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c1_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "733577238fd8e14d0fa0d9a8c264155076a7782fe99cdda1c74348bb16261ccf",
+      "first_action_sha256": "4ac33fe3069acc79e7d506eeac405d40196d4a6929f8316aa29a7791dc3fc0d9",
+      "canonical": {
+        "image_sha256": "9ffa42b7889ade9f48ff672e7016ff16221afe48e1c551bea568cc75242e0b61",
+        "wrist_sha256": "4a80f1c96c1bb9ad8754787597b1513c476ad98f85ea6cb67dc1a52a34561a52",
+        "proprio_sha256": "2eb7a1946ba33ffe43a40b8c0f035d769d78036c3ecc8d31bea33b054b806977",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670"
+      },
+      "policy_success": 0
+    },
+    "plus_t06_c2_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c2_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "7e2bbf650f10f0dfea98e2856aa63025bab6b2f93866692a6bcdbe066de97f5a",
+      "first_action_sha256": "91ccaac5285eab8ccb5c647859fea707fb76a391fd1dc57f4501fc58475eb4c4",
+      "canonical": {
+        "image_sha256": "f662124aa74e48aa26673480c32d13294c5d4b859dbc784478fe187bebef6e62",
+        "wrist_sha256": "2fa9472d06404e91439de8a8f75843d1764c5a18f1f472ee1a365a8ed85ecc26",
+        "proprio_sha256": "b506e588d695a30d58b626e9eed2c018b4a8cc3ee4afb9fc389f7b5abf187e39",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa"
+      },
+      "policy_success": 1
+    },
+    "plus_t06_c2_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c2_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "afbcb5b2e9b3deab9fa1cb8326e11e3ad68ef035b964e3ecb10219fe18b297da",
+      "first_action_sha256": "2b75ce80d03b93cb731ca5774ee0f3769faaca016c4b1b3bbbb1930b9adee909",
+      "canonical": {
+        "image_sha256": "271357ca05d62bbb3ddca6674e059acefd8b7ef66fe187871654a79bd55775f5",
+        "wrist_sha256": "e4587c987539d315c4a0249a7206ab22cb8fdf03da36ae41375deff77970001f",
+        "proprio_sha256": "2eb7a1946ba33ffe43a40b8c0f035d769d78036c3ecc8d31bea33b054b806977",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670"
+      },
+      "policy_success": 1
+    },
+    "plus_t06_c2_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c2_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "53188b0d47a27df707124319d49b539c365a85b41555bf16bc8e198f15dff517",
+      "first_action_sha256": "7038fb6262b41dd4bffed9a171b48498bd478c44959086a6261fb4b7fc125e60",
+      "canonical": {
+        "image_sha256": "834f41cad0abb476788fe00876aadb9909ffce66e5416e937aa2c5ea04b4f988",
+        "wrist_sha256": "2fa9472d06404e91439de8a8f75843d1764c5a18f1f472ee1a365a8ed85ecc26",
+        "proprio_sha256": "b506e588d695a30d58b626e9eed2c018b4a8cc3ee4afb9fc389f7b5abf187e39",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "5f40003db27ccbb49eda224512ff844496b53bf95e86f0cbed497213dc7c1eaa"
+      },
+      "policy_success": 0
+    },
+    "plus_t06_c2_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t06_c2_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "c7551bb0990c1ecac69c40699971ea2d039efcab7e74b6936ceaf281d6175be5",
+      "first_action_sha256": "75eb71d1e4e75ddf79d9ee427e4c63eb3a31e2239b8fec4b0aa225a7bd7ad1e8",
+      "canonical": {
+        "image_sha256": "ca562a2822083cda31b3a3aeeff0af09db033ce6f612b34d06aa719941a08895",
+        "wrist_sha256": "e4587c987539d315c4a0249a7206ab22cb8fdf03da36ae41375deff77970001f",
+        "proprio_sha256": "2eb7a1946ba33ffe43a40b8c0f035d769d78036c3ecc8d31bea33b054b806977",
+        "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "post_warmup_simulator_state_sha256": "c1957905ae17ceb79ebf6fa38ea7c2a59362ec58e922c1f9295bb9092a164670"
+      },
+      "policy_success": 0
+    },
+    "plus_t07_c0_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c0_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "c886baa2c63157aae5249805213abf7d3203eeda5311e0512d5ffc3126b3903c",
+      "first_action_sha256": "ff519ad18d49cf4a0c3aba14c6b0137baf5d57e3864b722f50422e3aeed07a73",
+      "canonical": {
+        "image_sha256": "4fcfcad1715cecb05516d0277bb8830d4b0947bfb81cefb5b345498328d8501e",
+        "wrist_sha256": "ea3ea53c420a755e171c325a6ba41077533dabc4c18217f44914952533804fd9",
+        "proprio_sha256": "b9ca7ee941b014d8f6a80786c064d9874f4c03c65538e41f5094b6ad6ed1addf",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046"
+      },
+      "policy_success": 1
+    },
+    "plus_t07_c0_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c0_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "7b648064d01a7606d3542823e3941078ccf412e7d7f507701281bd0e4882c6b6",
+      "first_action_sha256": "9323e4bd27c49a74b93a1ef53fd7db2e5f9a8026aca832ee3134cc14b18e933c",
+      "canonical": {
+        "image_sha256": "d5753d620a8cf8df3a4cecec25d5e5d82ee7ff5a4490da356fc75d36b095d4d5",
+        "wrist_sha256": "9cff628370d94c8f603c07b546015b7c345d6695000fedb4efbbab8eab3daa30",
+        "proprio_sha256": "0b873567810e1ed0dc67b80535a2ee03eb35aa7d48102e7de79befab247c95d7",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250"
+      },
+      "policy_success": 1
+    },
+    "plus_t07_c0_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c0_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "c886baa2c63157aae5249805213abf7d3203eeda5311e0512d5ffc3126b3903c",
+      "first_action_sha256": "ff519ad18d49cf4a0c3aba14c6b0137baf5d57e3864b722f50422e3aeed07a73",
+      "canonical": {
+        "image_sha256": "4fcfcad1715cecb05516d0277bb8830d4b0947bfb81cefb5b345498328d8501e",
+        "wrist_sha256": "ea3ea53c420a755e171c325a6ba41077533dabc4c18217f44914952533804fd9",
+        "proprio_sha256": "b9ca7ee941b014d8f6a80786c064d9874f4c03c65538e41f5094b6ad6ed1addf",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046"
+      },
+      "policy_success": 1
+    },
+    "plus_t07_c0_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c0_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "7b648064d01a7606d3542823e3941078ccf412e7d7f507701281bd0e4882c6b6",
+      "first_action_sha256": "9323e4bd27c49a74b93a1ef53fd7db2e5f9a8026aca832ee3134cc14b18e933c",
+      "canonical": {
+        "image_sha256": "d5753d620a8cf8df3a4cecec25d5e5d82ee7ff5a4490da356fc75d36b095d4d5",
+        "wrist_sha256": "9cff628370d94c8f603c07b546015b7c345d6695000fedb4efbbab8eab3daa30",
+        "proprio_sha256": "0b873567810e1ed0dc67b80535a2ee03eb35aa7d48102e7de79befab247c95d7",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250"
+      },
+      "policy_success": 1
+    },
+    "plus_t07_c1_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c1_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "54bbc8496b168fa39776b1b15df02d66877dbd44a5e60f40b6e9e7f25947f904",
+      "first_action_sha256": "5de49181d0735634273105d5bdb171d96222db6e2b6791ee920b66fcd338b16e",
+      "canonical": {
+        "image_sha256": "f00148988e18e5da696cac8017a01d3dcfe08124a9bc8747f58bb088640c5990",
+        "wrist_sha256": "c18646d762cd5960f0297daf392fd1b29d378f6ed5efe9647658116f1425ce03",
+        "proprio_sha256": "b9ca7ee941b014d8f6a80786c064d9874f4c03c65538e41f5094b6ad6ed1addf",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046"
+      },
+      "policy_success": 1
+    },
+    "plus_t07_c1_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c1_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "a84f67585440b1e369a0262e33e6e12fec3b624f478279376a86cd1c3aa4ac5a",
+      "first_action_sha256": "07e9ef8719d369ebf1c1d290af0c8777875346c3448610938a093a9814ee51ac",
+      "canonical": {
+        "image_sha256": "706d515213faa148302ef4bffe0097e2ed0d90e376ab70e07fa2b62ada908dad",
+        "wrist_sha256": "fa21e63ce96ba8522b9d229eb8227254727d2157cdbbd988fda9dc739561caf1",
+        "proprio_sha256": "0b873567810e1ed0dc67b80535a2ee03eb35aa7d48102e7de79befab247c95d7",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250"
+      },
+      "policy_success": 1
+    },
+    "plus_t07_c1_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c1_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "05f1f1effcdae689d10547323fb03a69a78e6d248d1f6937ad7837bc1647673f",
+      "first_action_sha256": "7d230464e5011d9e67e9a2c68db11993084e410c5c65be407ceab178a266c2cb",
+      "canonical": {
+        "image_sha256": "21e83448a6ba2d6aa41dc83715b83df3e1a47e42687235ffc7462e1d1a7e6a20",
+        "wrist_sha256": "e91d7ba58d55461be9afe57e97df09b84f0284202c9ee920f2834f045cc1a0cd",
+        "proprio_sha256": "b9ca7ee941b014d8f6a80786c064d9874f4c03c65538e41f5094b6ad6ed1addf",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046"
+      },
+      "policy_success": 0
+    },
+    "plus_t07_c1_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c1_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "bf08615384df9ff332d5e4ff4a2222c2c627d7c9378d2c2297a19dcb218f9416",
+      "first_action_sha256": "fa14defe438f0b77369dcb0fb3db6016c1a99b5ab7813657a577bfb9478c1d7e",
+      "canonical": {
+        "image_sha256": "ce9fabbb08e35d3328a282386fbd03022ac28977814bfee191c77d13ba9f978b",
+        "wrist_sha256": "216a2533265066c528dbcb147ed27416770330ea48804ddadf187783ed94cab6",
+        "proprio_sha256": "0b873567810e1ed0dc67b80535a2ee03eb35aa7d48102e7de79befab247c95d7",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250"
+      },
+      "policy_success": 0
+    },
+    "plus_t07_c2_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c2_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "beb34886f0416ff0b77361ac350864abb00b5e88c8c3c2bbee806f1f8317c7d8",
+      "first_action_sha256": "2f762ba3f59ffaaf2d430294466323785bb522a6e7cd7b127a41c1b4f837850d",
+      "canonical": {
+        "image_sha256": "0486d09204eac543755a97cec339725d4341aa11ee5e9937904c48c286382df9",
+        "wrist_sha256": "066967cf50f869c856b0bdde615ae7872d9425fdb7f1558d19b182a255afe767",
+        "proprio_sha256": "b9ca7ee941b014d8f6a80786c064d9874f4c03c65538e41f5094b6ad6ed1addf",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046"
+      },
+      "policy_success": 1
+    },
+    "plus_t07_c2_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c2_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "34b5ed421b64062ce5fa2d7e431955cc6b5793c66b2b42e6a83bcc947697daa5",
+      "first_action_sha256": "a2561e3cb1737559eb9e2c46f2ffd6dd9ecf4e231bb326f1c2feb5f670197609",
+      "canonical": {
+        "image_sha256": "6ff97898c54daf135ab7dc7d909425fcc1b49758fc5ccb0631a6376427aabfb2",
+        "wrist_sha256": "93c29b697216c952e6c2f668b158e3d5273022f2d6421b5c188d0fd5a2863902",
+        "proprio_sha256": "0b873567810e1ed0dc67b80535a2ee03eb35aa7d48102e7de79befab247c95d7",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250"
+      },
+      "policy_success": 1
+    },
+    "plus_t07_c2_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c2_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "a876c2806dd438482ddd0fe0d8d23376d0cd034e01e43539cc9567d2a9f8240f",
+      "first_action_sha256": "e0c1cbc29cf2eb905a904d5b539e855add96a124da2cb5c78a16556d4a3b5586",
+      "canonical": {
+        "image_sha256": "a8577ce9a4fe83436660499e48f24fa436dbb8a7d95533bc1d09768082ffe9d0",
+        "wrist_sha256": "066967cf50f869c856b0bdde615ae7872d9425fdb7f1558d19b182a255afe767",
+        "proprio_sha256": "b9ca7ee941b014d8f6a80786c064d9874f4c03c65538e41f5094b6ad6ed1addf",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "3fe6f78d74a1447675f1f3f5bb9a19757b638a72cc0ba97cc14bc4e5d4aad046"
+      },
+      "policy_success": 1
+    },
+    "plus_t07_c2_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t07_c2_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "88af18fe031da3cc1509173bb888f73be59fde42def3b78e3f81ab75aebd7136",
+      "first_action_sha256": "ae4feac5d8994c0253fbf42a31fc9d668515dc20cff92f57bc4fdf54eee390d5",
+      "canonical": {
+        "image_sha256": "6c0b9ad56792bfe903aba3e28b2bb31e90142e8aac90443fc2a127d290ba81c0",
+        "wrist_sha256": "93c29b697216c952e6c2f668b158e3d5273022f2d6421b5c188d0fd5a2863902",
+        "proprio_sha256": "0b873567810e1ed0dc67b80535a2ee03eb35aa7d48102e7de79befab247c95d7",
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "post_warmup_simulator_state_sha256": "e28995b7800721aeb414f20671347592d3c5bb30c23db6753da950c0f4932250"
+      },
+      "policy_success": 1
+    },
+    "plus_t08_c0_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c0_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "ae82563013f949cfc99894564dfc8babf3ff34c6dd8b46630deb5a054dc8c0ae",
+      "first_action_sha256": "030ec7ea5a21561e1e372aa80ef49530fe17abfbf9d991e1c61ffb6b5406fcf3",
+      "canonical": {
+        "image_sha256": "1921dbf4b42010125b2925ed98fb77c8eee357e58f7c3bd7fd1eb20470034fca",
+        "wrist_sha256": "8cb3a9a752081e81197a6b34d833e4833a867f066825b1d90bd0265ca1fa5d9d",
+        "proprio_sha256": "dbf995fad7cd587f938f542444987a273392ca4b54b4f2750bfe3f025fc2c9fe",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c"
+      },
+      "policy_success": 1
+    },
+    "plus_t08_c0_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c0_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "9b920f99a782335bdb0d13b287d9bbd635ee229b38defdf8ca81c1a75b5ccbd7",
+      "first_action_sha256": "a94292b54e48e83b04a98033bd666584dbc761503882f4d0baa176e244239705",
+      "canonical": {
+        "image_sha256": "d3c1598e397a4a23b5c2e28827428c2cab8d8a8829e2ae518a2642a7dd702218",
+        "wrist_sha256": "13f047d5eca111bd935c24b3ff98e9ed2c754ca4de2572847940ce1699b9b032",
+        "proprio_sha256": "cf1a77551425034adf90f9a94b0ccd4b0d9820d4324a62c5f096618d2966cbb3",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1"
+      },
+      "policy_success": 1
+    },
+    "plus_t08_c0_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c0_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "d31059d65f0e10c40e521c6404e0917d1e40221268ab8443ef25e60f71ea41e5",
+      "first_action_sha256": "9ad62309e1547b35749eca5e4febe4bd6aff9ae1d9e959b8ac99284cdf1ecf1a",
+      "canonical": {
+        "image_sha256": "e5d6705ee8e79cc38c3f97d4687330d50f7e9dcf3bcd80a1132fbffb78046810",
+        "wrist_sha256": "b0ab01c3d547632e371a068e6951993b7d1d1c8f2b39469e370b0f1e83dfaf13",
+        "proprio_sha256": "dbf995fad7cd587f938f542444987a273392ca4b54b4f2750bfe3f025fc2c9fe",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c"
+      },
+      "policy_success": 1
+    },
+    "plus_t08_c0_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c0_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "4e03d6d74909cf5f97264da22d16d01dcd45c92019b71f9db3e234195ae71615",
+      "first_action_sha256": "4776bdbaa39a0769e370bd886c7b16ab020cf286b066edc59e72bf26702f956b",
+      "canonical": {
+        "image_sha256": "84576579d946ea3f937f0d16fad0334e20d112fcd66751acbbb9303ed10035b4",
+        "wrist_sha256": "c91868e456370c229f13ee6147380f2f7ccfe8b742003e0c0560504485ed5311",
+        "proprio_sha256": "cf1a77551425034adf90f9a94b0ccd4b0d9820d4324a62c5f096618d2966cbb3",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1"
+      },
+      "policy_success": 1
+    },
+    "plus_t08_c1_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c1_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "c6e5018f153d9549d897529fbef5e5ee91c353d1e77e28d87b3fde2de33f02c1",
+      "first_action_sha256": "fa5bbbc406f11104a33286cf2ac7a5c034290e6e38895976909b1dc59f6e1b17",
+      "canonical": {
+        "image_sha256": "80bced98c2ed4a16fe1bad01029e493a8fce791d006a338220e3bd88436426f8",
+        "wrist_sha256": "509adbb9716f9ac4cd20ed73dabb0f41cc11991b12ecc2826bc39fc6029ffac1",
+        "proprio_sha256": "dbf995fad7cd587f938f542444987a273392ca4b54b4f2750bfe3f025fc2c9fe",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c"
+      },
+      "policy_success": 0
+    },
+    "plus_t08_c1_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c1_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "f0ca5b6542eea777ecde4ca3651af0f47fc05017df600254d31295e92122e723",
+      "first_action_sha256": "282fa14f17850626b6622625f9be7755c7b0b723c1a3b87bba477b7aee793064",
+      "canonical": {
+        "image_sha256": "f53ae63010dae0ac8bdddeff9b2350ba7a8be9b29280a039d49cc80edd6a5878",
+        "wrist_sha256": "dda858b259e7e77779bb2d6db05e8dc0c769e6295e50c2a0edfca5099f61ae35",
+        "proprio_sha256": "cf1a77551425034adf90f9a94b0ccd4b0d9820d4324a62c5f096618d2966cbb3",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1"
+      },
+      "policy_success": 0
+    },
+    "plus_t08_c1_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c1_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "efd0c94e970e695dad0c7ae2315c6bd3804bee05aca697f6c1a7644f4e14e15d",
+      "first_action_sha256": "13e6156330c10333976bc87b30f7a35650a7a65d27ea3c28acf2448ee11de39e",
+      "canonical": {
+        "image_sha256": "858114e5cb049e53efe5a576d0f1b8c1fe73fbd9d3e56458c8207aa06cc0a4d3",
+        "wrist_sha256": "509adbb9716f9ac4cd20ed73dabb0f41cc11991b12ecc2826bc39fc6029ffac1",
+        "proprio_sha256": "dbf995fad7cd587f938f542444987a273392ca4b54b4f2750bfe3f025fc2c9fe",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c"
+      },
+      "policy_success": 0
+    },
+    "plus_t08_c1_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c1_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "41259a0fa38ca20d2a5763bed6ce29d06e6c615fa9cb4a067b44cd1bd58f8657",
+      "first_action_sha256": "7c9fe70f6ccaa30dc6477db0efc321b9f50ca157a53105af2ae30db4e7b693e2",
+      "canonical": {
+        "image_sha256": "b5aa290281b56482d071b5b8fb0dff34d0f0497cf2468b40cfa96033dd51cfb2",
+        "wrist_sha256": "dda858b259e7e77779bb2d6db05e8dc0c769e6295e50c2a0edfca5099f61ae35",
+        "proprio_sha256": "cf1a77551425034adf90f9a94b0ccd4b0d9820d4324a62c5f096618d2966cbb3",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1"
+      },
+      "policy_success": 0
+    },
+    "plus_t08_c2_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c2_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "e7988aad07fce01cb1316c5866220e58c284485e1c9aab990607de3503c52379",
+      "first_action_sha256": "e2d89b97bd690ee5b4d1e734a7c2605a1ca6dcda714e30dcd58649d363197d9b",
+      "canonical": {
+        "image_sha256": "4e82dcfd783133a29dadc0aad2bdcf81998a1d9d938ae21e1e92eb1070d73b75",
+        "wrist_sha256": "70faf896bf1fecdf0154dae2eeb3e0fa57a6e06da19b9c721812878a68f46973",
+        "proprio_sha256": "dbf995fad7cd587f938f542444987a273392ca4b54b4f2750bfe3f025fc2c9fe",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c"
+      },
+      "policy_success": 0
+    },
+    "plus_t08_c2_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c2_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "9a0f2d1b64022bfb95866564c9216d97a43485caa8a82ee6bc7fed0f99615abb",
+      "first_action_sha256": "264b7cf61a0054bf56879d92b81f62bcc8dcfacaf99231cc0dbd262beae3be8f",
+      "canonical": {
+        "image_sha256": "270ce3feef55aa01caf0c3d9db2ab356791dd941b4fd470c0039b70648219230",
+        "wrist_sha256": "b7982dd4cb4f2751c250d15d0b1bdfefa49c437aa7e147ac240e628b4311d83d",
+        "proprio_sha256": "cf1a77551425034adf90f9a94b0ccd4b0d9820d4324a62c5f096618d2966cbb3",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1"
+      },
+      "policy_success": 0
+    },
+    "plus_t08_c2_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c2_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "3ab09cf974498ee6b635f852d4e6cc807ea5c9c7e9037f854a16ebe5031fcc43",
+      "first_action_sha256": "7b5af0af7b8e4b8faa9a78c87446dbeaa15eff2b706aef41e4ba5c8338c6bb16",
+      "canonical": {
+        "image_sha256": "410c51d3bd65745d2431e30730fa00e718702503e3771be65d051a8b59cd34e6",
+        "wrist_sha256": "70faf896bf1fecdf0154dae2eeb3e0fa57a6e06da19b9c721812878a68f46973",
+        "proprio_sha256": "dbf995fad7cd587f938f542444987a273392ca4b54b4f2750bfe3f025fc2c9fe",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "7b122462ae622ad75be1cae1c8be92851110f7f72c23666aeeada38e8608e96c"
+      },
+      "policy_success": 1
+    },
+    "plus_t08_c2_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t08_c2_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "1f460c1a824372e284672f9e969c07dec19e73b92bdf56b189730d85808c3987",
+      "first_action_sha256": "c59ebd8bac09960220a07b69d426058f58ea35161e2e3c7efe8edef201767479",
+      "canonical": {
+        "image_sha256": "666576e2a5a4f964412f1e77709d4589c60e1ee20b1ac1aaa7ac8b93995e82f8",
+        "wrist_sha256": "b7982dd4cb4f2751c250d15d0b1bdfefa49c437aa7e147ac240e628b4311d83d",
+        "proprio_sha256": "cf1a77551425034adf90f9a94b0ccd4b0d9820d4324a62c5f096618d2966cbb3",
+        "instruction": "put both moka pots on the stove",
+        "post_warmup_simulator_state_sha256": "a9fb39f4c0480122225fb9055be9989b6d02303b28731ad77871ea5c4dbd5ea1"
+      },
+      "policy_success": 0
+    },
+    "plus_t09_c0_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c0_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "c89c66a14500b1af757e8bb85127f3ddec486df6f31e083fbfe66b911eb44923",
+      "first_action_sha256": "a3d8d0878fc5b3cca5e1b4cc4fa8d862df322428c4bfeb6dae5f9682b9a03376",
+      "canonical": {
+        "image_sha256": "00b87a9e2e10866f0819d5434d5bdf0c0195df331564a4424e3df1f7b35069c4",
+        "wrist_sha256": "e583f90165a8f5ab4fda99bbbbf685e192145c2b50aab6ff94e7a3b5ea402749",
+        "proprio_sha256": "4cf39b548d0bb5a74272646c008ec5d08e2ffb053a6dcb7595472461d2a9996a",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935"
+      },
+      "policy_success": 0
+    },
+    "plus_t09_c0_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c0_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "9624890ba09cca3bd768d40feed9d54bd5c7a0a16b1af9a2063c3b04691ae594",
+      "first_action_sha256": "085108d7577fda147f7aeaa88eb30f6d0f262e26bdeacc21207de9afa58f988f",
+      "canonical": {
+        "image_sha256": "262fa545861e459b742086d41d040b3c77aafe25de725120432d894f1db18ce4",
+        "wrist_sha256": "71f16bc5792978918fd96d03447150c2995fce3cbc22f269d7c16fee1bc33904",
+        "proprio_sha256": "87ae3f91f399ee1ed0005908ae8ad83c5d907d44de9787f696de73eef5fbe116",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449"
+      },
+      "policy_success": 0
+    },
+    "plus_t09_c0_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c0_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "49b555b56d6f032489e9d47261fd636c84f45721a9899bbb5903cbb446545bf4",
+      "first_action_sha256": "0bef742b03ad2ae44f48cbbe4513dcbc3e29fbc7ac3f1424550572c38a117167",
+      "canonical": {
+        "image_sha256": "c435410b9cfae10dcd52de719336782470eaa36ed3c805268f526baf14def017",
+        "wrist_sha256": "935138a5e907a8625ecdd504b5f57359c4314f4833d5870f77a6fb78d9054406",
+        "proprio_sha256": "4cf39b548d0bb5a74272646c008ec5d08e2ffb053a6dcb7595472461d2a9996a",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935"
+      },
+      "policy_success": 0
+    },
+    "plus_t09_c0_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c0_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "30c096affc9f2eafdee16c3868daa4bf44033382707f095e870cd0e23d600e69",
+      "first_action_sha256": "c6fd58017e262a1cc4eb2c4ce92eb1c690e83ce7db6efb6192e91350659abfe0",
+      "canonical": {
+        "image_sha256": "626c60b95556096d2460b2bc8ae6d30fcbe2a7e0e50d606339c447b7cc40ebc6",
+        "wrist_sha256": "aee2572970718a01d00d76d308c9b6e94a919519dbff44e7a5f261a4979eecba",
+        "proprio_sha256": "87ae3f91f399ee1ed0005908ae8ad83c5d907d44de9787f696de73eef5fbe116",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449"
+      },
+      "policy_success": 1
+    },
+    "plus_t09_c1_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c1_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "88d9c48995319ec0183f7781baaf05c2cd73393cbde38537fd226a39e5969710",
+      "first_action_sha256": "a58793e50f3ba373e318ba796c63f4ea43375642e1aa96b493ab02be0518daad",
+      "canonical": {
+        "image_sha256": "806feb5898674b60add09675b8d814bdf294bc2ab6bf3853b591e4399a7bc3df",
+        "wrist_sha256": "1357d7960c42b71866b82daff5f8c3b253597dfd037cc341ee26db5ea7d7fa75",
+        "proprio_sha256": "4cf39b548d0bb5a74272646c008ec5d08e2ffb053a6dcb7595472461d2a9996a",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935"
+      },
+      "policy_success": 0
+    },
+    "plus_t09_c1_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c1_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "5d4353f941c2b169d9d45ca2e3ec37d5ba72c0f43769a908eddce66a55bfe25c",
+      "first_action_sha256": "739efd7b4b768d3445b195a4141ed54a024d10a5252f16aa21a6a4b81a0bdcef",
+      "canonical": {
+        "image_sha256": "cbacaba0d86a4431c51ea4bdc97e90c2517bf8d8b11ac277ee167f067f78e8cc",
+        "wrist_sha256": "ca74b50eacd35b409cf1132e8118319c9f5f0b4e6aa386afb798f2db77376ad3",
+        "proprio_sha256": "87ae3f91f399ee1ed0005908ae8ad83c5d907d44de9787f696de73eef5fbe116",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449"
+      },
+      "policy_success": 0
+    },
+    "plus_t09_c1_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c1_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "9b0eeb8ffb58096233b03af71839334205fd6bb0d243edb0bdc148a822dfb4dc",
+      "first_action_sha256": "6306f65c437f4d0d6e2380e2eab435b0c7e17e1d7059d41e199c78b211c034c5",
+      "canonical": {
+        "image_sha256": "cbac58b2fb5bdfc02aac1ed018e40f04d2b08b6127962aa03c6da671bf9d5066",
+        "wrist_sha256": "a391c017506d5e83ecedeebcfc23971f77715af3c7eddf91c3f33cc51530e28f",
+        "proprio_sha256": "4cf39b548d0bb5a74272646c008ec5d08e2ffb053a6dcb7595472461d2a9996a",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935"
+      },
+      "policy_success": 0
+    },
+    "plus_t09_c1_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c1_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "4cd47f02fac74cf16b6d83a222efdb2df63f15a9677ac4c0964a583035fa05de",
+      "first_action_sha256": "969f494b5d8f4614e428231be0992d7a5f080d67e416478ab38e3379b820b6c9",
+      "canonical": {
+        "image_sha256": "87ff5c26b34eac68f1d20bc146f6312ed7d8eb5f9c38e52286eb6d5d2f8f2087",
+        "wrist_sha256": "2244134b45e8a1511796d5305c1c02c1e53ca91e62c80ab89c602129adf90701",
+        "proprio_sha256": "87ae3f91f399ee1ed0005908ae8ad83c5d907d44de9787f696de73eef5fbe116",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449"
+      },
+      "policy_success": 0
+    },
+    "plus_t09_c2_v0_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c2_v0_i07/first_current_before_guard.npz",
+      "obs_sha256": "bb06ae3e8244df7066e8ffd48e3891eb6aa11294627be79face9a3ed5e89ffc5",
+      "first_action_sha256": "9f2f9aa1d89c1849fab91bedc1bf1e6aaaab7a3b7a692a25418e57c447873854",
+      "canonical": {
+        "image_sha256": "237f861db6fbefe7c9a57d2ff851e14d3f027d46199a8631bf350f4103e11607",
+        "wrist_sha256": "a468fcadbd0dbf45dcfefcfc70e907b20382c29175c80d0e18267107ebad616a",
+        "proprio_sha256": "4cf39b548d0bb5a74272646c008ec5d08e2ffb053a6dcb7595472461d2a9996a",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935"
+      },
+      "policy_success": 0
+    },
+    "plus_t09_c2_v0_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c2_v0_i08/first_current_before_guard.npz",
+      "obs_sha256": "ceb3e4a7c9b0ecd2bd22e9dd5faa7bc8b6444c50d446de8f5c822cf7f750366a",
+      "first_action_sha256": "6b3975d0ef7cf9f1a8dd506a8efca69ed50cd791429e96c2a209ab68b8f64859",
+      "canonical": {
+        "image_sha256": "5bba85cf6df0ac672c26ccd848f33be464a193c7d1e0414a33fde9d44925bf84",
+        "wrist_sha256": "3707cc2f1ea752d8a9ed4f88ff19f12dc5bf23581cb61a58797ce624be089a19",
+        "proprio_sha256": "87ae3f91f399ee1ed0005908ae8ad83c5d907d44de9787f696de73eef5fbe116",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449"
+      },
+      "policy_success": 0
+    },
+    "plus_t09_c2_v1_i07": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c2_v1_i07/first_current_before_guard.npz",
+      "obs_sha256": "7ca10b8267b7e69002fc539f1c9fff6f25d7cbea32a321dd8dc22e4cac1bf824",
+      "first_action_sha256": "456e59ac0db39fb5cb2e9bb754a3332cc930e1f4fedb22d9491c531d38da8223",
+      "canonical": {
+        "image_sha256": "4964afddbb1b74176ddd5ec60611bbd374699e5adfdb29af0506a8f0c56051ed",
+        "wrist_sha256": "a468fcadbd0dbf45dcfefcfc70e907b20382c29175c80d0e18267107ebad616a",
+        "proprio_sha256": "4cf39b548d0bb5a74272646c008ec5d08e2ffb053a6dcb7595472461d2a9996a",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "f8034f3af1cc4fc615ad925fd608cd24acdd62b3409668c65a2c94c4b676f935"
+      },
+      "policy_success": 0
+    },
+    "plus_t09_c2_v1_i08": {
+      "obs": "/path/to/shared/assets/cosmos_visual_alignment/v100_native_relation_evaluation/rollouts/none/plus/plus_t09_c2_v1_i08/first_current_before_guard.npz",
+      "obs_sha256": "e17d9013820d1b93f5f1980d2f825f29f9263fb1568560075dd0f954bcfb9e41",
+      "first_action_sha256": "93d36ef106ed919f3761525f463c8dad5e1e3808214f909b537f3b0e887c6e67",
+      "canonical": {
+        "image_sha256": "a21e6fbeb1992ab04c235c21404e09f4674b6fdea05a157b58987743ab73b6f8",
+        "wrist_sha256": "3707cc2f1ea752d8a9ed4f88ff19f12dc5bf23581cb61a58797ce624be089a19",
+        "proprio_sha256": "87ae3f91f399ee1ed0005908ae8ad83c5d907d44de9787f696de73eef5fbe116",
+        "instruction": "put the yellow and white mug in the microwave and close it",
+        "post_warmup_simulator_state_sha256": "a6e7df418d09e99a6d2b88bae3546ce11aebc8d852c9c516714b8435368f6449"
+      },
+      "policy_success": 0
+    }
+  },
+  "pairs": [
+    {
+      "case_id": "plus_t00_c0_v0_i07",
+      "clean_case_id": "clean_t00_i07",
+      "category": "Light Conditions",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t00_c0_v0_i08",
+      "clean_case_id": "clean_t00_i08",
+      "category": "Light Conditions",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t00_c0_v1_i07",
+      "clean_case_id": "clean_t00_i07",
+      "category": "Light Conditions",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t00_c0_v1_i08",
+      "clean_case_id": "clean_t00_i08",
+      "category": "Light Conditions",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t00_c1_v0_i07",
+      "clean_case_id": "clean_t00_i07",
+      "category": "Background Textures",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t00_c1_v0_i08",
+      "clean_case_id": "clean_t00_i08",
+      "category": "Background Textures",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t00_c1_v1_i07",
+      "clean_case_id": "clean_t00_i07",
+      "category": "Background Textures",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t00_c1_v1_i08",
+      "clean_case_id": "clean_t00_i08",
+      "category": "Background Textures",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t00_c2_v0_i07",
+      "clean_case_id": "clean_t00_i07",
+      "category": "Sensor Noise",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t00_c2_v0_i08",
+      "clean_case_id": "clean_t00_i08",
+      "category": "Sensor Noise",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t00_c2_v1_i07",
+      "clean_case_id": "clean_t00_i07",
+      "category": "Sensor Noise",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t00_c2_v1_i08",
+      "clean_case_id": "clean_t00_i08",
+      "category": "Sensor Noise",
+      "task_index": 0,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c0_v0_i07",
+      "clean_case_id": "clean_t01_i07",
+      "category": "Light Conditions",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c0_v0_i08",
+      "clean_case_id": "clean_t01_i08",
+      "category": "Light Conditions",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c0_v1_i07",
+      "clean_case_id": "clean_t01_i07",
+      "category": "Light Conditions",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c0_v1_i08",
+      "clean_case_id": "clean_t01_i08",
+      "category": "Light Conditions",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i07",
+      "clean_case_id": "clean_t01_i07",
+      "category": "Background Textures",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i08",
+      "clean_case_id": "clean_t01_i08",
+      "category": "Background Textures",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c1_v1_i07",
+      "clean_case_id": "clean_t01_i07",
+      "category": "Background Textures",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c1_v1_i08",
+      "clean_case_id": "clean_t01_i08",
+      "category": "Background Textures",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c2_v0_i07",
+      "clean_case_id": "clean_t01_i07",
+      "category": "Sensor Noise",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c2_v0_i08",
+      "clean_case_id": "clean_t01_i08",
+      "category": "Sensor Noise",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c2_v1_i07",
+      "clean_case_id": "clean_t01_i07",
+      "category": "Sensor Noise",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t01_c2_v1_i08",
+      "clean_case_id": "clean_t01_i08",
+      "category": "Sensor Noise",
+      "task_index": 1,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c0_v0_i07",
+      "clean_case_id": "clean_t02_i07",
+      "category": "Light Conditions",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c0_v0_i08",
+      "clean_case_id": "clean_t02_i08",
+      "category": "Light Conditions",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c0_v1_i07",
+      "clean_case_id": "clean_t02_i07",
+      "category": "Light Conditions",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c0_v1_i08",
+      "clean_case_id": "clean_t02_i08",
+      "category": "Light Conditions",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c1_v0_i07",
+      "clean_case_id": "clean_t02_i07",
+      "category": "Background Textures",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c1_v0_i08",
+      "clean_case_id": "clean_t02_i08",
+      "category": "Background Textures",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c1_v1_i07",
+      "clean_case_id": "clean_t02_i07",
+      "category": "Background Textures",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c1_v1_i08",
+      "clean_case_id": "clean_t02_i08",
+      "category": "Background Textures",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c2_v0_i07",
+      "clean_case_id": "clean_t02_i07",
+      "category": "Sensor Noise",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c2_v0_i08",
+      "clean_case_id": "clean_t02_i08",
+      "category": "Sensor Noise",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i07",
+      "clean_case_id": "clean_t02_i07",
+      "category": "Sensor Noise",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i08",
+      "clean_case_id": "clean_t02_i08",
+      "category": "Sensor Noise",
+      "task_index": 2,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i07",
+      "clean_case_id": "clean_t03_i07",
+      "category": "Light Conditions",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i08",
+      "clean_case_id": "clean_t03_i08",
+      "category": "Light Conditions",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c0_v1_i07",
+      "clean_case_id": "clean_t03_i07",
+      "category": "Light Conditions",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c0_v1_i08",
+      "clean_case_id": "clean_t03_i08",
+      "category": "Light Conditions",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c1_v0_i07",
+      "clean_case_id": "clean_t03_i07",
+      "category": "Background Textures",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c1_v0_i08",
+      "clean_case_id": "clean_t03_i08",
+      "category": "Background Textures",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c1_v1_i07",
+      "clean_case_id": "clean_t03_i07",
+      "category": "Background Textures",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c1_v1_i08",
+      "clean_case_id": "clean_t03_i08",
+      "category": "Background Textures",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c2_v0_i07",
+      "clean_case_id": "clean_t03_i07",
+      "category": "Sensor Noise",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c2_v0_i08",
+      "clean_case_id": "clean_t03_i08",
+      "category": "Sensor Noise",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c2_v1_i07",
+      "clean_case_id": "clean_t03_i07",
+      "category": "Sensor Noise",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t03_c2_v1_i08",
+      "clean_case_id": "clean_t03_i08",
+      "category": "Sensor Noise",
+      "task_index": 3,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c0_v0_i07",
+      "clean_case_id": "clean_t04_i07",
+      "category": "Light Conditions",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c0_v0_i08",
+      "clean_case_id": "clean_t04_i08",
+      "category": "Light Conditions",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c0_v1_i07",
+      "clean_case_id": "clean_t04_i07",
+      "category": "Light Conditions",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c0_v1_i08",
+      "clean_case_id": "clean_t04_i08",
+      "category": "Light Conditions",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c1_v0_i07",
+      "clean_case_id": "clean_t04_i07",
+      "category": "Background Textures",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c1_v0_i08",
+      "clean_case_id": "clean_t04_i08",
+      "category": "Background Textures",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c1_v1_i07",
+      "clean_case_id": "clean_t04_i07",
+      "category": "Background Textures",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c1_v1_i08",
+      "clean_case_id": "clean_t04_i08",
+      "category": "Background Textures",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c2_v0_i07",
+      "clean_case_id": "clean_t04_i07",
+      "category": "Sensor Noise",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c2_v0_i08",
+      "clean_case_id": "clean_t04_i08",
+      "category": "Sensor Noise",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c2_v1_i07",
+      "clean_case_id": "clean_t04_i07",
+      "category": "Sensor Noise",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t04_c2_v1_i08",
+      "clean_case_id": "clean_t04_i08",
+      "category": "Sensor Noise",
+      "task_index": 4,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c0_v0_i07",
+      "clean_case_id": "clean_t05_i07",
+      "category": "Light Conditions",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c0_v0_i08",
+      "clean_case_id": "clean_t05_i08",
+      "category": "Light Conditions",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c0_v1_i07",
+      "clean_case_id": "clean_t05_i07",
+      "category": "Light Conditions",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c0_v1_i08",
+      "clean_case_id": "clean_t05_i08",
+      "category": "Light Conditions",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c1_v0_i07",
+      "clean_case_id": "clean_t05_i07",
+      "category": "Background Textures",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c1_v0_i08",
+      "clean_case_id": "clean_t05_i08",
+      "category": "Background Textures",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c1_v1_i07",
+      "clean_case_id": "clean_t05_i07",
+      "category": "Background Textures",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c1_v1_i08",
+      "clean_case_id": "clean_t05_i08",
+      "category": "Background Textures",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c2_v0_i07",
+      "clean_case_id": "clean_t05_i07",
+      "category": "Sensor Noise",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c2_v0_i08",
+      "clean_case_id": "clean_t05_i08",
+      "category": "Sensor Noise",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c2_v1_i07",
+      "clean_case_id": "clean_t05_i07",
+      "category": "Sensor Noise",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t05_c2_v1_i08",
+      "clean_case_id": "clean_t05_i08",
+      "category": "Sensor Noise",
+      "task_index": 5,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c0_v0_i07",
+      "clean_case_id": "clean_t06_i07",
+      "category": "Light Conditions",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c0_v0_i08",
+      "clean_case_id": "clean_t06_i08",
+      "category": "Light Conditions",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c0_v1_i07",
+      "clean_case_id": "clean_t06_i07",
+      "category": "Light Conditions",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c0_v1_i08",
+      "clean_case_id": "clean_t06_i08",
+      "category": "Light Conditions",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c1_v0_i07",
+      "clean_case_id": "clean_t06_i07",
+      "category": "Background Textures",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c1_v0_i08",
+      "clean_case_id": "clean_t06_i08",
+      "category": "Background Textures",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c1_v1_i07",
+      "clean_case_id": "clean_t06_i07",
+      "category": "Background Textures",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c1_v1_i08",
+      "clean_case_id": "clean_t06_i08",
+      "category": "Background Textures",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c2_v0_i07",
+      "clean_case_id": "clean_t06_i07",
+      "category": "Sensor Noise",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c2_v0_i08",
+      "clean_case_id": "clean_t06_i08",
+      "category": "Sensor Noise",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c2_v1_i07",
+      "clean_case_id": "clean_t06_i07",
+      "category": "Sensor Noise",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t06_c2_v1_i08",
+      "clean_case_id": "clean_t06_i08",
+      "category": "Sensor Noise",
+      "task_index": 6,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c0_v0_i07",
+      "clean_case_id": "clean_t07_i07",
+      "category": "Light Conditions",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c0_v0_i08",
+      "clean_case_id": "clean_t07_i08",
+      "category": "Light Conditions",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c0_v1_i07",
+      "clean_case_id": "clean_t07_i07",
+      "category": "Light Conditions",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c0_v1_i08",
+      "clean_case_id": "clean_t07_i08",
+      "category": "Light Conditions",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c1_v0_i07",
+      "clean_case_id": "clean_t07_i07",
+      "category": "Background Textures",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c1_v0_i08",
+      "clean_case_id": "clean_t07_i08",
+      "category": "Background Textures",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c1_v1_i07",
+      "clean_case_id": "clean_t07_i07",
+      "category": "Background Textures",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c1_v1_i08",
+      "clean_case_id": "clean_t07_i08",
+      "category": "Background Textures",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c2_v0_i07",
+      "clean_case_id": "clean_t07_i07",
+      "category": "Sensor Noise",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c2_v0_i08",
+      "clean_case_id": "clean_t07_i08",
+      "category": "Sensor Noise",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c2_v1_i07",
+      "clean_case_id": "clean_t07_i07",
+      "category": "Sensor Noise",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t07_c2_v1_i08",
+      "clean_case_id": "clean_t07_i08",
+      "category": "Sensor Noise",
+      "task_index": 7,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c0_v0_i07",
+      "clean_case_id": "clean_t08_i07",
+      "category": "Light Conditions",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c0_v0_i08",
+      "clean_case_id": "clean_t08_i08",
+      "category": "Light Conditions",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c0_v1_i07",
+      "clean_case_id": "clean_t08_i07",
+      "category": "Light Conditions",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c0_v1_i08",
+      "clean_case_id": "clean_t08_i08",
+      "category": "Light Conditions",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c1_v0_i07",
+      "clean_case_id": "clean_t08_i07",
+      "category": "Background Textures",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c1_v0_i08",
+      "clean_case_id": "clean_t08_i08",
+      "category": "Background Textures",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c1_v1_i07",
+      "clean_case_id": "clean_t08_i07",
+      "category": "Background Textures",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c1_v1_i08",
+      "clean_case_id": "clean_t08_i08",
+      "category": "Background Textures",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c2_v0_i07",
+      "clean_case_id": "clean_t08_i07",
+      "category": "Sensor Noise",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c2_v0_i08",
+      "clean_case_id": "clean_t08_i08",
+      "category": "Sensor Noise",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c2_v1_i07",
+      "clean_case_id": "clean_t08_i07",
+      "category": "Sensor Noise",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t08_c2_v1_i08",
+      "clean_case_id": "clean_t08_i08",
+      "category": "Sensor Noise",
+      "task_index": 8,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c0_v0_i07",
+      "clean_case_id": "clean_t09_i07",
+      "category": "Light Conditions",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c0_v0_i08",
+      "clean_case_id": "clean_t09_i08",
+      "category": "Light Conditions",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c0_v1_i07",
+      "clean_case_id": "clean_t09_i07",
+      "category": "Light Conditions",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c0_v1_i08",
+      "clean_case_id": "clean_t09_i08",
+      "category": "Light Conditions",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c1_v0_i07",
+      "clean_case_id": "clean_t09_i07",
+      "category": "Background Textures",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c1_v0_i08",
+      "clean_case_id": "clean_t09_i08",
+      "category": "Background Textures",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c1_v1_i07",
+      "clean_case_id": "clean_t09_i07",
+      "category": "Background Textures",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c1_v1_i08",
+      "clean_case_id": "clean_t09_i08",
+      "category": "Background Textures",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c2_v0_i07",
+      "clean_case_id": "clean_t09_i07",
+      "category": "Sensor Noise",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c2_v0_i08",
+      "clean_case_id": "clean_t09_i08",
+      "category": "Sensor Noise",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c2_v1_i07",
+      "clean_case_id": "clean_t09_i07",
+      "category": "Sensor Noise",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    },
+    {
+      "case_id": "plus_t09_c2_v1_i08",
+      "clean_case_id": "clean_t09_i08",
+      "category": "Sensor Noise",
+      "task_index": 9,
+      "exact_physical_pair": true,
+      "unmatched_fields": []
+    }
+  ],
+  "conditions": [
+    "clean",
+    "ood",
+    "restore_external",
+    "restore_wrist"
+  ],
+  "case_policy": "All old 120 visual dev pairs; match declared physical and observation fields only",
+  "seed": 7,
+  "no_training": true,
+  "no_new_rollouts": true,
+  "identity_sha256": "cc2543ae8d877644c51fa817a3f6f77987ebeb904d4e0463f56eb43cfd279d17"
+}

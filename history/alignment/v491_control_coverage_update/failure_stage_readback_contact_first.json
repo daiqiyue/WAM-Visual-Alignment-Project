@@ -1,0 +1,1067 @@
+{
+  "inputs": {
+    "/path/to/Conv_AI/alignment/v491_control_coverage_update/verified.json": "aed19080acd8fbd6b2f3c01ea5cc27993351790ad20172b0dcc5717d25b4a21a",
+    "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/verified_mechanics.json": "73cbe67a33c4dc22d3e3e6ff48feabf7032180c153bca8c64761a3d1bfb563ff",
+    "/path/to/Conv_AI/alignment/v434_background_gripper_and_rotation/paired_summary.json": "881e88acbd7df0396a8ca6d4371ed2dba3e0bbff2cc8ef384e40e8e8aeb621ad",
+    "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part0/plan.json": "3fb1e87acf52053f1e6b2d6ecae4a9b4e69100d46c87f64471dcfb4df2c73895",
+    "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part0/verified.json": "60e4052bb780e38cb91424d9ca21678cb29356dd2d9edd258bf3539df349c1b6",
+    "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part1/plan.json": "35dd37f28d348f2f2066836d0c0e511616998deb324c7559807f3a3ca6e1b0d6",
+    "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part1/verified.json": "6072d7e4f4c2a0d91bcfd6090c0f6d160b38607af909078bcbdaa1a112ac12af",
+    "/path/to/Conv_AI/alignment/v419_background_command_components/verified.json": "010eeab1f1c8e476df06f67f85f757200d42afcf0e57255d125e8cf7bef5f146",
+    "/path/to/Conv_AI/alignment/v434_background_gripper_and_rotation/verified.json": "9b54c3b536c480ba429d98209b2bab6f25a33a68dba1ac8ded8a2ae1dc462d4a"
+  },
+  "rows": {
+    "plus_t02_c1_v0_i07": {
+      "stage": "no_contact",
+      "reference_first_object": "moka_pot_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": null,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 6.630449633782121e-09,
+        "goals": [
+          {
+            "predicate": [
+              "turnon",
+              "flat_stove_1"
+            ],
+            "initial": false,
+            "first_true": 99,
+            "final": true
+          },
+          {
+            "predicate": [
+              "on",
+              "moka_pot_1",
+              "flat_stove_1_cook_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": true,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": true
+      },
+      "only_full_visual": false
+    },
+    "plus_t03_c1_v1_i07": {
+      "stage": "contact_without_bilateral",
+      "reference_first_object": "akita_black_bowl_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 108,
+        "first_bilateral": null,
+        "first_move_2cm": 291,
+        "max_rise_m": 0.01028167742194086,
+        "goals": [
+          {
+            "predicate": [
+              "close",
+              "white_cabinet_1_bottom_region"
+            ],
+            "initial": false,
+            "first_true": 360,
+            "final": true
+          },
+          {
+            "predicate": [
+              "in",
+              "akita_black_bowl_1",
+              "white_cabinet_1_bottom_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": false,
+        "clean_xyz_rotation": true
+      },
+      "only_full_visual": false
+    },
+    "plus_t03_c1_v1_i08": {
+      "stage": "contact_without_bilateral",
+      "reference_first_object": "akita_black_bowl_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 152,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 0.001470664156151713,
+        "goals": [
+          {
+            "predicate": [
+              "close",
+              "white_cabinet_1_bottom_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "in",
+              "akita_black_bowl_1",
+              "white_cabinet_1_bottom_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    },
+    "plus_t04_c1_v0_i07": {
+      "stage": "bilateral_without_two_cm_move",
+      "reference_first_object": "porcelain_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 247,
+        "first_bilateral": 251,
+        "first_move_2cm": null,
+        "max_rise_m": 0.009920990000301888,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "porcelain_mug_1",
+              "plate_1"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "on",
+              "white_yellow_mug_1",
+              "plate_2"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    },
+    "plus_t04_c1_v0_i08": {
+      "stage": "no_contact",
+      "reference_first_object": "porcelain_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": null,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 4.440892098500626e-16,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "porcelain_mug_1",
+              "plate_1"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "on",
+              "white_yellow_mug_1",
+              "plate_2"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": true,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": true
+      },
+      "only_full_visual": false
+    },
+    "plus_t04_c1_v1_i07": {
+      "stage": "no_contact",
+      "reference_first_object": "porcelain_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": null,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 4.440892098500626e-16,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "porcelain_mug_1",
+              "plate_1"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "on",
+              "white_yellow_mug_1",
+              "plate_2"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": true
+      },
+      "only_full_visual": false
+    },
+    "plus_t04_c1_v1_i08": {
+      "stage": "contact_without_bilateral",
+      "reference_first_object": "porcelain_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 236,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 0.002885189109739672,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "porcelain_mug_1",
+              "plate_1"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "on",
+              "white_yellow_mug_1",
+              "plate_2"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    },
+    "plus_t05_c1_v1_i07": {
+      "stage": "no_contact",
+      "reference_first_object": "black_book_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": null,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 1.9649290305956413e-08,
+        "goals": [
+          {
+            "predicate": [
+              "in",
+              "black_book_1",
+              "desk_caddy_1_back_contain_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": false,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": true
+    },
+    "plus_t05_c1_v1_i08": {
+      "stage": "no_contact",
+      "reference_first_object": "black_book_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": null,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 8.43769498715119e-15,
+        "goals": [
+          {
+            "predicate": [
+              "in",
+              "black_book_1",
+              "desk_caddy_1_back_contain_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    },
+    "plus_t06_c1_v0_i07": {
+      "stage": "moved_two_cm",
+      "reference_first_object": "porcelain_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 49,
+        "first_bilateral": 54,
+        "first_move_2cm": 71,
+        "max_rise_m": 0.12381096076675996,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "porcelain_mug_1",
+              "plate_1"
+            ],
+            "initial": false,
+            "first_true": 161,
+            "final": true
+          },
+          {
+            "predicate": [
+              "on",
+              "chocolate_pudding_1",
+              "living_room_table_plate_right_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    },
+    "plus_t06_c1_v0_i08": {
+      "stage": "moved_two_cm",
+      "reference_first_object": "porcelain_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 45,
+        "first_bilateral": 51,
+        "first_move_2cm": 55,
+        "max_rise_m": 0.06790336926737511,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "porcelain_mug_1",
+              "plate_1"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "on",
+              "chocolate_pudding_1",
+              "living_room_table_plate_right_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    },
+    "plus_t06_c1_v1_i07": {
+      "stage": "no_contact",
+      "reference_first_object": "porcelain_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": null,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 4.440892098500626e-16,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "porcelain_mug_1",
+              "plate_1"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "on",
+              "chocolate_pudding_1",
+              "living_room_table_plate_right_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": false,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": false,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    },
+    "plus_t06_c1_v1_i08": {
+      "stage": "no_contact",
+      "reference_first_object": "porcelain_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": null,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 4.440892098500626e-16,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "porcelain_mug_1",
+              "plate_1"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "on",
+              "chocolate_pudding_1",
+              "living_room_table_plate_right_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": false,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": false,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    },
+    "plus_t07_c1_v1_i07": {
+      "stage": "moved_two_cm",
+      "reference_first_object": "alphabet_soup_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 62,
+        "first_bilateral": 66,
+        "first_move_2cm": 435,
+        "max_rise_m": 0.008784565982019432,
+        "goals": [
+          {
+            "predicate": [
+              "in",
+              "alphabet_soup_1",
+              "basket_1_contain_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "in",
+              "cream_cheese_1",
+              "basket_1_contain_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    },
+    "plus_t07_c1_v1_i08": {
+      "stage": "moved_two_cm",
+      "reference_first_object": "alphabet_soup_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 84,
+        "first_bilateral": 93,
+        "first_move_2cm": 102,
+        "max_rise_m": 0.044273264245577315,
+        "goals": [
+          {
+            "predicate": [
+              "in",
+              "alphabet_soup_1",
+              "basket_1_contain_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "in",
+              "cream_cheese_1",
+              "basket_1_contain_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": false,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": true
+    },
+    "plus_t08_c1_v0_i07": {
+      "stage": "contact_without_bilateral",
+      "reference_first_object": "moka_pot_2",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 323,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 0.0007246595708104708,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "moka_pot_1",
+              "flat_stove_1_cook_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "on",
+              "moka_pot_2",
+              "flat_stove_1_cook_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "turnon",
+              "flat_stove_1"
+            ],
+            "initial": true,
+            "first_true": 0,
+            "final": true
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": true,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": true
+      },
+      "only_full_visual": false
+    },
+    "plus_t08_c1_v0_i08": {
+      "stage": "bilateral_without_two_cm_move",
+      "reference_first_object": "moka_pot_2",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 490,
+        "first_bilateral": 497,
+        "first_move_2cm": null,
+        "max_rise_m": 0.003820540072692391,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "moka_pot_1",
+              "flat_stove_1_cook_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "on",
+              "moka_pot_2",
+              "flat_stove_1_cook_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "turnon",
+              "flat_stove_1"
+            ],
+            "initial": true,
+            "first_true": 0,
+            "final": true
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": true
+      },
+      "only_full_visual": false
+    },
+    "plus_t08_c1_v1_i07": {
+      "stage": "contact_without_bilateral",
+      "reference_first_object": "moka_pot_2",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 247,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 0.001281560960416206,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "moka_pot_1",
+              "flat_stove_1_cook_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "on",
+              "moka_pot_2",
+              "flat_stove_1_cook_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "turnon",
+              "flat_stove_1"
+            ],
+            "initial": true,
+            "first_true": 0,
+            "final": true
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": true
+      },
+      "only_full_visual": false
+    },
+    "plus_t08_c1_v1_i08": {
+      "stage": "contact_without_bilateral",
+      "reference_first_object": "moka_pot_2",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 440,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 0.0014723792052460105,
+        "goals": [
+          {
+            "predicate": [
+              "on",
+              "moka_pot_1",
+              "flat_stove_1_cook_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "on",
+              "moka_pot_2",
+              "flat_stove_1_cook_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "turnon",
+              "flat_stove_1"
+            ],
+            "initial": true,
+            "first_true": 0,
+            "final": true
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": true,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": true,
+        "clean_xyz_rotation": true
+      },
+      "only_full_visual": false
+    },
+    "plus_t09_c1_v0_i07": {
+      "stage": "no_contact",
+      "reference_first_object": "white_yellow_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": null,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 3.223658211481961e-07,
+        "goals": [
+          {
+            "predicate": [
+              "in",
+              "white_yellow_mug_1",
+              "microwave_1_heating_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "close",
+              "microwave_1"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": true,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": false,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": true
+    },
+    "plus_t09_c1_v0_i08": {
+      "stage": "no_contact",
+      "reference_first_object": "white_yellow_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": null,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 3.223658211481961e-07,
+        "goals": [
+          {
+            "predicate": [
+              "in",
+              "white_yellow_mug_1",
+              "microwave_1_heating_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "close",
+              "microwave_1"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": false,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": false,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    },
+    "plus_t09_c1_v1_i07": {
+      "stage": "no_contact",
+      "reference_first_object": "white_yellow_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": null,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 3.223658211481961e-07,
+        "goals": [
+          {
+            "predicate": [
+              "in",
+              "white_yellow_mug_1",
+              "microwave_1_heating_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "close",
+              "microwave_1"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": false,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": false,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    },
+    "plus_t09_c1_v1_i08": {
+      "stage": "contact_without_bilateral",
+      "reference_first_object": "white_yellow_mug_1",
+      "native_physical_trace": {
+        "success": false,
+        "steps": 520,
+        "first_contact": 488,
+        "first_bilateral": null,
+        "first_move_2cm": null,
+        "max_rise_m": 0.005738742138936992,
+        "goals": [
+          {
+            "predicate": [
+              "in",
+              "white_yellow_mug_1",
+              "microwave_1_heating_region"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          },
+          {
+            "predicate": [
+              "close",
+              "microwave_1"
+            ],
+            "initial": false,
+            "first_true": null,
+            "final": false
+          }
+        ]
+      },
+      "privileged_control": {
+        "native": false,
+        "full_visual": false,
+        "clean_translation": false,
+        "clean_rotation_gripper": false,
+        "clean_xyz_gripper": false,
+        "clean_xyz_rotation": false
+      },
+      "only_full_visual": false
+    }
+  },
+  "stages": {
+    "no_contact": {
+      "native": 0,
+      "full_visual": 6,
+      "clean_translation": 2,
+      "clean_rotation_gripper": 0,
+      "clean_xyz_gripper": 4,
+      "clean_xyz_rotation": 3,
+      "cases": 10,
+      "only_full_visual": 2
+    },
+    "contact_without_bilateral": {
+      "native": 0,
+      "full_visual": 6,
+      "clean_translation": 2,
+      "clean_rotation_gripper": 0,
+      "clean_xyz_gripper": 5,
+      "clean_xyz_rotation": 4,
+      "cases": 7,
+      "only_full_visual": 0
+    },
+    "bilateral_without_two_cm_move": {
+      "native": 0,
+      "full_visual": 2,
+      "clean_translation": 0,
+      "clean_rotation_gripper": 0,
+      "clean_xyz_gripper": 2,
+      "clean_xyz_rotation": 1,
+      "cases": 2,
+      "only_full_visual": 0
+    },
+    "moved_two_cm": {
+      "native": 0,
+      "full_visual": 4,
+      "clean_translation": 0,
+      "clean_rotation_gripper": 0,
+      "clean_xyz_gripper": 3,
+      "clean_xyz_rotation": 0,
+      "cases": 4,
+      "only_full_visual": 1
+    }
+  },
+  "totals": {
+    "full_visual": 18,
+    "clean_translation": 4,
+    "clean_xyz_gripper": 14,
+    "clean_xyz_rotation": 8,
+    "cases": 23,
+    "only_full_visual": 3
+  },
+  "scope": "Known failed background cases only. Stage from native v184; clean camera interventions are privileged diagnostics.",
+  "new_rollouts": 0,
+  "new_fits": 0,
+  "formal_holdout_opened": false
+}

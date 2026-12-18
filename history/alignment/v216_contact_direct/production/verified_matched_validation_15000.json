@@ -1,0 +1,84 @@
+{
+  "utc": "2026-11-21T09:54:55.797981+00:00",
+  "slurm": [
+    "7213078_0|COMPLETED|0:0",
+    "7213078_1|COMPLETED|0:0"
+  ],
+  "equal_original_training_window_sequence": true,
+  "step": 15000,
+  "added_updates": 5000,
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/completed.json": "c4479b1394507f197a98be98e6956acfa94c91534b66e5dace45899269834bab",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/updates.jsonl": "526b984cf678a0dc5c71df629f6f602b133bd82fc201975696f1800b2205241c",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/validation_15000.json": "d36748df897baf9ba97c21c8c416eed5bf600dc7b770312be085296aab43e5e3",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7213078_bilateral_contact/completed.json": "2bac3cec4efbe311e3f18068cedbf7ce99a9d1bdea6a914fb833e4a09467f176",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7213078_bilateral_contact/updates.jsonl": "f2aafd4ffcb3ffefd96601f3160be0cef11bb08373021dd36bcd9f4f27e1e465",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7213078_bilateral_contact/validation_15000.json": "714f1fa84f51f2e50fe3959510c59a9a23161e1b438ecbf83d52b7c25943bf37"
+  },
+  "metrics": {
+    "full_action_mae": {
+      "native": 0.012061008645549248,
+      "bilateral": 0.012073117823681867,
+      "relative_change_percent": 0.10039938191312991,
+      "episodes": 71,
+      "episode_delta_95": [
+        -2.246510852051741e-05,
+        4.702243811361816e-05
+      ]
+    },
+    "first_four_mae": {
+      "native": 0.012053789378097663,
+      "bilateral": 0.012069886515157224,
+      "relative_change_percent": 0.13354420385685017,
+      "episodes": 71,
+      "episode_delta_95": [
+        -3.254944022729599e-05,
+        6.565217697580803e-05
+      ]
+    },
+    "contact_nll": {
+      "native": 2.4624638706445694,
+      "bilateral": 2.4626026079058647,
+      "relative_change_percent": 0.00563408312095337,
+      "episodes": 27,
+      "episode_delta_95": [
+        -6.599371080045347e-05,
+        0.0003188163042068481
+      ]
+    },
+    "contact_mean_px": {
+      "native": 10.966502219269639,
+      "bilateral": 10.97031082029786,
+      "relative_change_percent": 0.03472940553030934,
+      "episodes": 27,
+      "episode_delta_95": [
+        -0.0005549558196362992,
+        0.008204474800975541
+      ]
+    }
+  },
+  "checkpoints": {
+    "native": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v216_contact_direct/training/matched_native/checkpoint_15000.pt.gz",
+      "bytes": 91019328,
+      "sha256": "235cd63ff35a030d7435355271bf48a504afe188598f2db43e41b44943a1f3ec",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98525525,
+      "uncompressed_sha256": "1f2883cf4540a32461cf469436dfdf0c197fdbc1e16ff5aa9c8245c44609134f",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    },
+    "bilateral": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v216_contact_direct/training/bilateral_contact/checkpoint_15000.pt.gz",
+      "bytes": 91022238,
+      "sha256": "6a76f5c99752702ba346b9ecb1852044f4e15ff5084cf6e6ca2f8b383ba0480b",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98525525,
+      "uncompressed_sha256": "c61191183a8d92c418be5cfae8018112580ce22f754bab1177b64ad095acc1aa",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    }
+  },
+  "matched_seen_demos": 308,
+  "closedloop": false
+}

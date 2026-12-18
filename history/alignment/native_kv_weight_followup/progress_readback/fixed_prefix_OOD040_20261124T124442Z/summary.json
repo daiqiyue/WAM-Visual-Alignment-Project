@@ -1,0 +1,477 @@
+{
+  "utc": "2026-11-24T12:44:42.873586+00:00",
+  "through_shard": 2,
+  "completed_new_rollouts": 60,
+  "fixed_total_rollouts": 140,
+  "verified_OOD_rollouts": 40,
+  "remaining_OOD_rollouts": 80,
+  "counts": {
+    "Clean": {
+      "weight_01": {
+        "successes": 19,
+        "cases": 20
+      },
+      "weight_001": {
+        "successes": 20,
+        "cases": 20
+      },
+      "matched_native": {
+        "successes": 20,
+        "cases": 20
+      },
+      "common_10k": {
+        "successes": 20,
+        "cases": 20
+      }
+    },
+    "OOD": {
+      "weight_01": {
+        "successes": 24,
+        "cases": 40
+      },
+      "weight_001": {
+        "successes": 24,
+        "cases": 40
+      },
+      "matched_native": {
+        "successes": 24,
+        "cases": 40
+      },
+      "common_10k": {
+        "successes": 29,
+        "cases": 40
+      }
+    },
+    "Light Conditions": {
+      "weight_01": {
+        "successes": 14,
+        "cases": 16
+      },
+      "weight_001": {
+        "successes": 13,
+        "cases": 16
+      },
+      "matched_native": {
+        "successes": 13,
+        "cases": 16
+      },
+      "common_10k": {
+        "successes": 14,
+        "cases": 16
+      }
+    },
+    "Background Textures": {
+      "weight_01": {
+        "successes": 6,
+        "cases": 12
+      },
+      "weight_001": {
+        "successes": 7,
+        "cases": 12
+      },
+      "matched_native": {
+        "successes": 7,
+        "cases": 12
+      },
+      "common_10k": {
+        "successes": 8,
+        "cases": 12
+      }
+    },
+    "Sensor Noise": {
+      "weight_01": {
+        "successes": 4,
+        "cases": 12
+      },
+      "weight_001": {
+        "successes": 4,
+        "cases": 12
+      },
+      "matched_native": {
+        "successes": 4,
+        "cases": 12
+      },
+      "common_10k": {
+        "successes": 7,
+        "cases": 12
+      }
+    }
+  },
+  "paired": {
+    "Clean": {
+      "matched_native": {
+        "wins": [],
+        "losses": [
+          "clean_t05_i08"
+        ]
+      },
+      "weight_001": {
+        "wins": [],
+        "losses": [
+          "clean_t05_i08"
+        ]
+      },
+      "common_10k": {
+        "wins": [],
+        "losses": [
+          "clean_t05_i08"
+        ]
+      }
+    },
+    "OOD": {
+      "matched_native": {
+        "wins": [
+          "plus_t03_c0_v0_i07"
+        ],
+        "losses": [
+          "plus_t01_c1_v0_i07"
+        ]
+      },
+      "weight_001": {
+        "wins": [
+          "plus_t03_c0_v1_i08"
+        ],
+        "losses": [
+          "plus_t01_c1_v0_i07"
+        ]
+      },
+      "common_10k": {
+        "wins": [],
+        "losses": [
+          "plus_t01_c1_v0_i07",
+          "plus_t01_c1_v0_i08",
+          "plus_t02_c2_v0_i08",
+          "plus_t02_c2_v1_i07",
+          "plus_t02_c2_v1_i08"
+        ]
+      }
+    },
+    "Light Conditions": {
+      "matched_native": {
+        "wins": [
+          "plus_t03_c0_v0_i07"
+        ],
+        "losses": []
+      },
+      "weight_001": {
+        "wins": [
+          "plus_t03_c0_v1_i08"
+        ],
+        "losses": []
+      },
+      "common_10k": {
+        "wins": [],
+        "losses": []
+      }
+    },
+    "Background Textures": {
+      "matched_native": {
+        "wins": [],
+        "losses": [
+          "plus_t01_c1_v0_i07"
+        ]
+      },
+      "weight_001": {
+        "wins": [],
+        "losses": [
+          "plus_t01_c1_v0_i07"
+        ]
+      },
+      "common_10k": {
+        "wins": [],
+        "losses": [
+          "plus_t01_c1_v0_i07",
+          "plus_t01_c1_v0_i08"
+        ]
+      }
+    },
+    "Sensor Noise": {
+      "matched_native": {
+        "wins": [],
+        "losses": []
+      },
+      "weight_001": {
+        "wins": [],
+        "losses": []
+      },
+      "common_10k": {
+        "wins": [],
+        "losses": [
+          "plus_t02_c2_v0_i08",
+          "plus_t02_c2_v1_i07",
+          "plus_t02_c2_v1_i08"
+        ]
+      }
+    }
+  },
+  "fixed_case_prefix": [
+    "clean_t00_i07",
+    "clean_t00_i08",
+    "clean_t01_i07",
+    "clean_t01_i08",
+    "clean_t02_i07",
+    "clean_t02_i08",
+    "clean_t03_i07",
+    "clean_t03_i08",
+    "clean_t04_i07",
+    "clean_t04_i08",
+    "clean_t05_i07",
+    "clean_t05_i08",
+    "clean_t06_i07",
+    "clean_t06_i08",
+    "clean_t07_i07",
+    "clean_t07_i08",
+    "clean_t08_i07",
+    "clean_t08_i08",
+    "clean_t09_i07",
+    "clean_t09_i08",
+    "plus_t00_c0_v0_i07",
+    "plus_t00_c0_v0_i08",
+    "plus_t00_c0_v1_i07",
+    "plus_t00_c0_v1_i08",
+    "plus_t00_c1_v0_i07",
+    "plus_t00_c1_v0_i08",
+    "plus_t00_c1_v1_i07",
+    "plus_t00_c1_v1_i08",
+    "plus_t00_c2_v0_i07",
+    "plus_t00_c2_v0_i08",
+    "plus_t00_c2_v1_i07",
+    "plus_t00_c2_v1_i08",
+    "plus_t01_c0_v0_i07",
+    "plus_t01_c0_v0_i08",
+    "plus_t01_c0_v1_i07",
+    "plus_t01_c0_v1_i08",
+    "plus_t01_c1_v0_i07",
+    "plus_t01_c1_v0_i08",
+    "plus_t01_c1_v1_i07",
+    "plus_t01_c1_v1_i08",
+    "plus_t01_c2_v0_i07",
+    "plus_t01_c2_v0_i08",
+    "plus_t01_c2_v1_i07",
+    "plus_t01_c2_v1_i08",
+    "plus_t02_c0_v0_i07",
+    "plus_t02_c0_v0_i08",
+    "plus_t02_c0_v1_i07",
+    "plus_t02_c0_v1_i08",
+    "plus_t02_c1_v0_i07",
+    "plus_t02_c1_v0_i08",
+    "plus_t02_c1_v1_i07",
+    "plus_t02_c1_v1_i08",
+    "plus_t02_c2_v0_i07",
+    "plus_t02_c2_v0_i08",
+    "plus_t02_c2_v1_i07",
+    "plus_t02_c2_v1_i08",
+    "plus_t03_c0_v0_i07",
+    "plus_t03_c0_v0_i08",
+    "plus_t03_c0_v1_i07",
+    "plus_t03_c0_v1_i08"
+  ],
+  "checkpoints": {
+    "common_10k": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+    "matched_native": "235cd63ff35a030d7435355271bf48a504afe188598f2db43e41b44943a1f3ec",
+    "weight_001": "b85f8c7b588be1191e525095dca505302f9eedbd665ab9c48d00452beb020271",
+    "weight_01": "ce65a58eda7216223ea9ac2eb0504f7f89c7dc4112a3bca05311748d19ed85c5"
+  },
+  "protocol": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+  "evaluation_plan": "92e29a277cfd46f0d11ae9fa0aca98f55e211e214b9f7fcd08bf0469967c3884",
+  "completed_new_evaluation_allocations": {
+    "7281258": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "actual_GPU_seconds": 867,
+      "AllocTRES": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "role": "scored_prefix",
+      "scored_rollouts": 20
+    },
+    "7281640": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "actual_GPU_seconds": 1020,
+      "AllocTRES": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "role": "scored_prefix",
+      "scored_rollouts": 20
+    },
+    "7282034": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "actual_GPU_seconds": 371,
+      "AllocTRES": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "role": "failed_zero_policy_reset",
+      "scored_rollouts": 0
+    },
+    "7282390": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "actual_GPU_seconds": 1119,
+      "AllocTRES": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "role": "scored_prefix",
+      "scored_rollouts": 20
+    },
+    "7282829": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "actual_GPU_seconds": 471,
+      "AllocTRES": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "role": "failed_zero_policy_reset",
+      "scored_rollouts": 0
+    }
+  },
+  "pending_non_scoring_diagnostic_allocations": {
+    "7283401": {
+      "state": "PENDING",
+      "final_GPU_cost": "unavailable until terminal allocation"
+    }
+  },
+  "failed_zero_policy_reset_GPU_seconds": 842,
+  "completed_reset_diagnostic_GPU_seconds": 0,
+  "completed_evaluation_GPU_seconds_including_failed_reset": 3848,
+  "completed_training_related_GPU_seconds": 8889,
+  "combined_completed_study_GPU_hours": 3.5380555555555557,
+  "cost_scope": "Completed selected-prefix allocations plus all recorded zero-policy failures/completed renderer diagnostics and this weight0.01 training. Other valid shards outside the selected prefix, running allocations, reused controls and prior studies excluded; not whole-project cost.",
+  "OOD_task_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "input_sources": {
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/segmented_plan.json": "516ea21a329aebb075df8230152b47601df8f9552c3fcb4155149392b8b02dc8",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/plan.json": "f3ba948a5c8c4aef80fc175b39a00e2f541a263c2d40f0877ebd177ce576196d",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development_contract.json": "f95e3d62f0754fc4246a92aa9114580a3d9c9465a1aa44a13546aaf4525bfe31",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/training_verified.json": "cbb727f7b38f011a78b4fdac24e024bfb1857a3e372b16835d8fbfa8c2421735",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/summarize_fixed_prefix.py": "2efcac498e18df4a1d3c5e390e78bc2d4e9a075f6d576f9920ec935d6d37c305",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/verified_shard0.json": "fe7a69bc39ea6d3d21d132aa85f0fe36831e698266320a1e1ff2d19656a77b83",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/verified_shard1.json": "67fc392ab1776fb51568a5e7200b8be47056ba49b1c830a354131a3b8dc6a3a7",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/verified_shard2.json": "23002c482704bd4c4f9985298728bc8fc640f038dad7da692f22b23191b6fafb",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development/verified_shard0.json": "12d76d86f495616f4940d7acdd1c12f7ca9f9de5204f99448319b28a3618b112",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development/verified_shard1.json": "45ee4675ff4bfd380e52ff64d06069c7687df4ca90a50d193c11e351be399f1f",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development/verified_shard2.json": "8e3a142e0d9555ff0288e3425092b4131a8f060278cf738cf8721e18035a7e25",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/development/matched_native/verified_shard0.json": "f548f9ab10aa33d25ea490bcd7ca666ace84752ddd38f0f932bddfcc357efddb",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/development/matched_native/verified_shard1.json": "7cd56dd2347240a0fedef42fc36093e873fc9e101ab51ff07c65e241e5b8e7d6",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/development/matched_native/verified_shard2.json": "7d691aca2c5ba7fa12214238be9af8f502512b98293b6aafe9c5ba05c96dca70",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_paired_10k_clean20_plus120.json": "d9207cc13111f3da9db675a586c73242ec049546932df0e66371cebc3a0cc3b7",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/non_scoring_GPU_allocations.json": "dfed9605ea258f874229188b48631a5eaee12b344e0912b4c5603172cf8c2459",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_recovery_7282034/archive.json": "a9151d52b47669d2aed2f7fbd88611ef562771ba714c188dbef81ffb2ce6969d",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/shard2/GPU_7282034/status.json": "727abcba5c727548e9bf80fc1c096902eaadc16116f4a5f3146388f88f8fa1a6",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/archive.json": "387bca44e0a9c3d4bb542a099e23d31670e89b35f63b30a6ecbf7c4f198bd227",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/shard3/GPU_7282829/status.json": "7afd2ea515a857b8aeae1fc2ab2d9188983c4f450371968204270a3d7bf85d9e",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/probe_plan.json": "38cf37049391a748af51166f99658fae11e105667266cbf8fe7b5ac8023c4228",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/probe_submission.json": "c5fd5a166d00e5c2fed4decedae60bc3a81a9d975ff3a37382284ed224f37da4",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/probe.py": "021b9b27ddf22d4c09dff556b9f989a6e97d49bc29e8ebc0878cbf7f984e1603",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/PROBE_GPU.sbatch": "e8000d18947d28ad4f52c5730d693d7255b21ef869617b6d285df4e5798045d7",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/learning_review/LATEST.json": "516b4bfcef6cfed7660efede408b6a454c5ec1e6c57233e5df17580ccd241c3f",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/learning_review/CPU_7273788/summary.json": "3b678695177164823369ea11a2bf3bf1015af13867e84dad0c0b16823e088779"
+  },
+  "input_snapshots": {
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/segmented_plan.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/segmented_plan.json",
+      "sha256": "516ea21a329aebb075df8230152b47601df8f9552c3fcb4155149392b8b02dc8"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/plan.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/development/plan.json",
+      "sha256": "f3ba948a5c8c4aef80fc175b39a00e2f541a263c2d40f0877ebd177ce576196d"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development_contract.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/development_contract.json",
+      "sha256": "f95e3d62f0754fc4246a92aa9114580a3d9c9465a1aa44a13546aaf4525bfe31"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/training_verified.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_alignment_followup/training_verified.json",
+      "sha256": "cbb727f7b38f011a78b4fdac24e024bfb1857a3e372b16835d8fbfa8c2421735"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/summarize_fixed_prefix.py": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/progress_readback/summarize_fixed_prefix.py",
+      "sha256": "2efcac498e18df4a1d3c5e390e78bc2d4e9a075f6d576f9920ec935d6d37c305"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/verified_shard0.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/development/verified_shard0.json",
+      "sha256": "fe7a69bc39ea6d3d21d132aa85f0fe36831e698266320a1e1ff2d19656a77b83"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/verified_shard1.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/development/verified_shard1.json",
+      "sha256": "67fc392ab1776fb51568a5e7200b8be47056ba49b1c830a354131a3b8dc6a3a7"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/verified_shard2.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/development/verified_shard2.json",
+      "sha256": "23002c482704bd4c4f9985298728bc8fc640f038dad7da692f22b23191b6fafb"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development/verified_shard0.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_alignment_followup/development/verified_shard0.json",
+      "sha256": "12d76d86f495616f4940d7acdd1c12f7ca9f9de5204f99448319b28a3618b112"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development/verified_shard1.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_alignment_followup/development/verified_shard1.json",
+      "sha256": "45ee4675ff4bfd380e52ff64d06069c7687df4ca90a50d193c11e351be399f1f"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development/verified_shard2.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_alignment_followup/development/verified_shard2.json",
+      "sha256": "8e3a142e0d9555ff0288e3425092b4131a8f060278cf738cf8721e18035a7e25"
+    },
+    "/path/to/Conv_AI/alignment/v216_contact_direct/development/matched_native/verified_shard0.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/v216_contact_direct/development/matched_native/verified_shard0.json",
+      "sha256": "f548f9ab10aa33d25ea490bcd7ca666ace84752ddd38f0f932bddfcc357efddb"
+    },
+    "/path/to/Conv_AI/alignment/v216_contact_direct/development/matched_native/verified_shard1.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/v216_contact_direct/development/matched_native/verified_shard1.json",
+      "sha256": "7cd56dd2347240a0fedef42fc36093e873fc9e101ab51ff07c65e241e5b8e7d6"
+    },
+    "/path/to/Conv_AI/alignment/v216_contact_direct/development/matched_native/verified_shard2.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/v216_contact_direct/development/matched_native/verified_shard2.json",
+      "sha256": "7d691aca2c5ba7fa12214238be9af8f502512b98293b6aafe9c5ba05c96dca70"
+    },
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_paired_10k_clean20_plus120.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/v184_query_free_wrist_policy/development/verified_paired_10k_clean20_plus120.json",
+      "sha256": "d9207cc13111f3da9db675a586c73242ec049546932df0e66371cebc3a0cc3b7"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/non_scoring_GPU_allocations.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/progress_readback/non_scoring_GPU_allocations.json",
+      "sha256": "dfed9605ea258f874229188b48631a5eaee12b344e0912b4c5603172cf8c2459"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_recovery_7282034/archive.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/renderer_reset_recovery_7282034/archive.json",
+      "sha256": "a9151d52b47669d2aed2f7fbd88611ef562771ba714c188dbef81ffb2ce6969d"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/shard2/GPU_7282034/status.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/development/shard2/GPU_7282034/status.json",
+      "sha256": "727abcba5c727548e9bf80fc1c096902eaadc16116f4a5f3146388f88f8fa1a6"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/archive.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/archive.json",
+      "sha256": "387bca44e0a9c3d4bb542a099e23d31670e89b35f63b30a6ecbf7c4f198bd227"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/shard3/GPU_7282829/status.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/development/shard3/GPU_7282829/status.json",
+      "sha256": "7afd2ea515a857b8aeae1fc2ab2d9188983c4f450371968204270a3d7bf85d9e"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/probe_plan.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/probe_plan.json",
+      "sha256": "38cf37049391a748af51166f99658fae11e105667266cbf8fe7b5ac8023c4228"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/probe_submission.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/probe_submission.json",
+      "sha256": "c5fd5a166d00e5c2fed4decedae60bc3a81a9d975ff3a37382284ed224f37da4"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/probe.py": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/probe.py",
+      "sha256": "021b9b27ddf22d4c09dff556b9f989a6e97d49bc29e8ebc0878cbf7f984e1603"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/PROBE_GPU.sbatch": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/renderer_reset_diagnosis_7282829/PROBE_GPU.sbatch",
+      "sha256": "e8000d18947d28ad4f52c5730d693d7255b21ef869617b6d285df4e5798045d7"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/learning_review/LATEST.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/learning_review/LATEST.json",
+      "sha256": "516b4bfcef6cfed7660efede408b6a454c5ec1e6c57233e5df17580ccd241c3f"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/learning_review/CPU_7273788/summary.json": {
+      "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/progress_readback/fixed_prefix_OOD040_20261124T124442Z/input_snapshots/alignment/native_kv_weight_followup/learning_review/CPU_7273788/summary.json",
+      "sha256": "3b678695177164823369ea11a2bf3bf1015af13867e84dad0c0b16823e088779"
+    }
+  },
+  "source_science_hashes_verified": 83,
+  "additional_GPU_calls": 0,
+  "new_training_updates": 0,
+  "new_rollouts_by_analysis": 0,
+  "scope": "One training seed; contiguous prefix of locked exposed LIBERO10/Long Plus visual development cases, not unseen final/full benchmark.",
+  "decision": "Complete the fixed120 OOD cases; no case/checkpoint selection or extra training from prefix results."
+}

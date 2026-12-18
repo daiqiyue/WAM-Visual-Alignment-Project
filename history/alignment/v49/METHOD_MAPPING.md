@@ -1,0 +1,1 @@
+复用既有DINOv3-B16，FP32权重/BF16 autocast，去掉CLS和4register，保留196patch768；与旧RobustWAM的CLS/BF16权重不逐位等价。输入为旧暴露同状态开发图像，仅诊断，Theia350特征全部复用。两相机独立、五时刻；新缓存严格在独立Shared诊断目录，没有训练接口。更高cosine不视为控制收益，传感器腕部RGB未变不当稳健性。

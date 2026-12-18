@@ -1,0 +1,3 @@
+failed_CPU_ID_type_check_preserved
+
+10k训练与独立核验已经完成。旧7099236因编号类型校验失败0秒，新7099265完成0秒；只CPU重新汇总，没有训练/rollout重跑。参考review10000_v2/findings.md及main_endpoint_10000_verified.json。

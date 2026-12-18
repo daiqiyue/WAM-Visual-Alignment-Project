@@ -1,0 +1,528 @@
+{
+  "created_UTC": "2026-10-26T17:50:16.979431+00:00",
+  "C0": "b6c41cf09659536bc32d074f26524963c5b170da14f9be763be88ba3c42719d6",
+  "formal_protocol_identity": "025dea14b00364265d704b92bab5f16aa460255cef61ed2d0498012dd3590992",
+  "criterion": "lowest mean fixed seed900 action FM loss across training seeds; tie favors earlier candidate",
+  "inference_source_sha256": {
+    "alignment/scripts/evaluate_clean.py": "d4f20e6f4c953b7f2cf39c8adc8acc2c3ebc4faf2c5b2fa36fd70e943a303302",
+    "alignment/scripts/evaluate_plus.py": "d01f9e6437ac58549809f9ceaa1af450708bf525720888ac98cf21826d350086",
+    "alignment/scripts/train_svam.py": "a0fe6ad8cd2ceec5e77f67da94dbb6b360876aa5a5e77a80f8adfc10eae0b1e5",
+    "alignment/scripts/train_baseline.py": "22f6db8dccd270790b4690ba47fd4fc3c8c6bd13611b3c6538e6d88461b2bfb2",
+    "alignment/scripts/stage_robot.py": "54ea0fdfc88a128a48a445d42406dcc2145173bb7b7cdf875c5a1e177a637698",
+    "alignment/scripts/simulator_logging.py": "a96d368a46297ee13d75f562aab70e3ad48a5c862bf9778d7bf739cd630a080b",
+    "alignment/src/robustwam.py": "64bd14795c20cbc77f5dc0b5d1079a42460f77612f908df8bbc282be679f5853",
+    "alignment/src/runtime.py": "baaa74996c6c2c02f14557903f80e13f67fd3e2da5ade40dc245582456ad464c",
+    "alignment/src/teachers.py": "49e14432359e9a576e03551e772647925335dc597fde217d72da75f3059fc765",
+    "alignment/src/svam.py": "dbaa26a7af94771b1d5335df5612c17784ca45eb769723fb9e0759723e478a43",
+    "alignment/src/future_teacher.py": "f8c3685fdb351b6b4e7d73c2ed625966f8a133f511b4eccb37b7384f97d59620",
+    "alignment/src/data.py": "03ba1e819f8e1ef2561c0d25451da987734f3ba2438e3cec29ec01f22ddb2e86",
+    "alignment/src/agra.py": "8405fba0341c6617a9ffa8b21338d27d6c7635c31c709fec1b17e09d6213df72",
+    "phase1/scripts/run_diagnostic.py": "c24dad09bd14268a12974cbde14b789536a9fae97d6fceda1d5d6b01256a33eb",
+    "phase1/wrappers/models.py": "3fb5ea4c91d1148d14d3478f8a0f663c39c024386c8b4d59ac4e02e3831dd4a5",
+    "alignment/recording_policy.json": "5f1c9bee25a373c11cdddd6e7fb3320d12c2c8204713bcc3d27c96cddd501485"
+  },
+  "no_formal_ood_read": true,
+  "validation_sample_keys": [
+    "episode257:frame10",
+    "episode252:frame10",
+    "episode226:frame10",
+    "episode345:frame10",
+    "episode74:frame10",
+    "episode340:frame10",
+    "episode376:frame10",
+    "episode305:frame10",
+    "episode304:frame10",
+    "episode154:frame10"
+  ],
+  "candidates": [
+    {
+      "mode": "continued_baseline",
+      "seed": 0,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.00238377900532214,
+      "source": "alignment/outputs/continued_baseline/seed0/v2_optimization100",
+      "validation_source": "alignment/outputs/evaluation/continued_baseline/v2_optimization100/clean/post_training_validation.json"
+    },
+    {
+      "mode": "continued_baseline",
+      "seed": 1,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.002286016427387949,
+      "source": "alignment/outputs/continued_baseline/seed1/v2_optimization100",
+      "validation_source": "alignment/outputs/continued_baseline/seed1/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "continued_baseline",
+      "seed": 2,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0023058570790453815,
+      "source": "alignment/outputs/continued_baseline/seed2/v2_optimization100",
+      "validation_source": "alignment/outputs/continued_baseline/seed2/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "continued_baseline",
+      "seed": 0,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0022323169556329957,
+      "source": "alignment/outputs/continued_baseline/seed0/v2_pilot1000",
+      "validation_source": "alignment/outputs/continued_baseline/seed0/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "continued_baseline",
+      "seed": 1,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0021885117355850527,
+      "source": "alignment/outputs/continued_baseline/seed1/v2_pilot1000",
+      "validation_source": "alignment/outputs/continued_baseline/seed1/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "continued_baseline",
+      "seed": 2,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0022242910956265403,
+      "source": "alignment/outputs/continued_baseline/seed2/v2_pilot1000",
+      "validation_source": "alignment/outputs/continued_baseline/seed2/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "frozen_video_baseline",
+      "seed": 0,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0023550715675810354,
+      "source": "alignment/outputs/frozen_video_baseline/seed0/v2_optimization100",
+      "validation_source": "alignment/outputs/evaluation/frozen_video_baseline/v2_optimization100/clean/post_training_validation.json"
+    },
+    {
+      "mode": "frozen_video_baseline",
+      "seed": 1,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.002286330824426841,
+      "source": "alignment/outputs/frozen_video_baseline/seed1/v2_optimization100",
+      "validation_source": "alignment/outputs/frozen_video_baseline/seed1/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "frozen_video_baseline",
+      "seed": 2,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0022959827780141494,
+      "source": "alignment/outputs/frozen_video_baseline/seed2/v2_optimization100",
+      "validation_source": "alignment/outputs/frozen_video_baseline/seed2/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "frozen_video_baseline",
+      "seed": 0,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.00226204258215148,
+      "source": "alignment/outputs/frozen_video_baseline/seed0/v2_pilot1000",
+      "validation_source": "alignment/outputs/frozen_video_baseline/seed0/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "frozen_video_baseline",
+      "seed": 1,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0022405193274607884,
+      "source": "alignment/outputs/frozen_video_baseline/seed1/v2_pilot1000",
+      "validation_source": "alignment/outputs/frozen_video_baseline/seed1/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "frozen_video_baseline",
+      "seed": 2,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0022619327821303157,
+      "source": "alignment/outputs/frozen_video_baseline/seed2/v2_pilot1000",
+      "validation_source": "alignment/outputs/frozen_video_baseline/seed2/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "svam_cosmos",
+      "seed": 0,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0024778928127489053,
+      "source": "alignment/outputs/svam_cosmos/seed0/v2_optimization100",
+      "validation_source": "alignment/outputs/evaluation/svam_cosmos/v2_optimization100/clean/post_training_validation.json"
+    },
+    {
+      "mode": "svam_cosmos",
+      "seed": 1,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.002188426794600673,
+      "source": "alignment/outputs/svam_cosmos/seed1/v2_optimization100",
+      "validation_source": "alignment/outputs/svam_cosmos/seed1/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "svam_cosmos",
+      "seed": 2,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.002228898763132747,
+      "source": "alignment/outputs/svam_cosmos/seed2/v2_optimization100",
+      "validation_source": "alignment/outputs/svam_cosmos/seed2/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "svam_cosmos",
+      "seed": 0,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.002374765073182061,
+      "source": "alignment/outputs/svam_cosmos/seed0/v2_pilot1000",
+      "validation_source": "alignment/outputs/svam_cosmos/seed0/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "svam_cosmos",
+      "seed": 1,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0023316446677199565,
+      "source": "alignment/outputs/svam_cosmos/seed1/v2_pilot1000",
+      "validation_source": "alignment/outputs/svam_cosmos/seed1/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "svam_cosmos",
+      "seed": 2,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0022880476841237395,
+      "source": "alignment/outputs/svam_cosmos/seed2/v2_pilot1000",
+      "validation_source": "alignment/outputs/svam_cosmos/seed2/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "svam_structure_control",
+      "seed": 0,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.002474794066802133,
+      "source": "alignment/outputs/svam_structure_control/seed0/v2_optimization100",
+      "validation_source": "alignment/outputs/evaluation/svam_structure_control/v2_optimization100/clean/post_training_validation.json"
+    },
+    {
+      "mode": "svam_structure_control",
+      "seed": 1,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.002192840258067008,
+      "source": "alignment/outputs/svam_structure_control/seed1/v2_optimization100",
+      "validation_source": "alignment/outputs/svam_structure_control/seed1/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "svam_structure_control",
+      "seed": 2,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0022236648554098794,
+      "source": "alignment/outputs/svam_structure_control/seed2/v2_optimization100",
+      "validation_source": "alignment/outputs/svam_structure_control/seed2/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "svam_structure_control",
+      "seed": 0,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0023886346039944328,
+      "source": "alignment/outputs/svam_structure_control/seed0/v2_pilot1000",
+      "validation_source": "alignment/outputs/svam_structure_control/seed0/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "svam_structure_control",
+      "seed": 1,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0023373188319965265,
+      "source": "alignment/outputs/svam_structure_control/seed1/v2_pilot1000",
+      "validation_source": "alignment/outputs/svam_structure_control/seed1/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "svam_structure_control",
+      "seed": 2,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0023126341562601737,
+      "source": "alignment/outputs/svam_structure_control/seed2/v2_pilot1000",
+      "validation_source": "alignment/outputs/svam_structure_control/seed2/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "robustwam_cosmos",
+      "seed": 0,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.03259638242889196,
+      "source": "alignment/outputs/robustwam_cosmos/seed0/v2_optimization100",
+      "validation_source": "alignment/outputs/evaluation/robustwam_cosmos/v2_optimization100/clean/post_training_validation.json"
+    },
+    {
+      "mode": "robustwam_cosmos",
+      "seed": 1,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.03293565670028329,
+      "source": "alignment/outputs/robustwam_cosmos/seed1/v2_optimization100",
+      "validation_source": "alignment/outputs/robustwam_cosmos/seed1/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "robustwam_cosmos",
+      "seed": 2,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.032691863109357656,
+      "source": "alignment/outputs/robustwam_cosmos/seed2/v2_optimization100",
+      "validation_source": "alignment/outputs/robustwam_cosmos/seed2/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "robustwam_cosmos",
+      "seed": 0,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.017010810039937495,
+      "source": "alignment/outputs/robustwam_cosmos/seed0/v2_pilot1000",
+      "validation_source": "alignment/outputs/robustwam_cosmos/seed0/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "robustwam_cosmos",
+      "seed": 1,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.016388602973893284,
+      "source": "alignment/outputs/robustwam_cosmos/seed1/v2_pilot1000",
+      "validation_source": "alignment/outputs/robustwam_cosmos/seed1/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "robustwam_cosmos",
+      "seed": 2,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.01856980992015451,
+      "source": "alignment/outputs/robustwam_cosmos/seed2/v2_pilot1000",
+      "validation_source": "alignment/outputs/robustwam_cosmos/seed2/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "agra_cosmos",
+      "seed": 0,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0023429616616340355,
+      "source": "alignment/outputs/agra_cosmos/seed0/v2_optimization100",
+      "validation_source": "alignment/outputs/evaluation/agra_cosmos/v2_optimization100/clean/post_training_validation.json"
+    },
+    {
+      "mode": "agra_cosmos",
+      "seed": 1,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0022707601587171667,
+      "source": "alignment/outputs/agra_cosmos/seed1/v2_optimization100",
+      "validation_source": "alignment/outputs/agra_cosmos/seed1/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "agra_cosmos",
+      "seed": 2,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0022932677937205883,
+      "source": "alignment/outputs/agra_cosmos/seed2/v2_optimization100",
+      "validation_source": "alignment/outputs/agra_cosmos/seed2/v2_optimization100/validation.json"
+    },
+    {
+      "mode": "agra_cosmos",
+      "seed": 0,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.002464493567822501,
+      "source": "alignment/outputs/agra_cosmos/seed0/v2_pilot1000",
+      "validation_source": "alignment/outputs/agra_cosmos/seed0/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "agra_cosmos",
+      "seed": 1,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.002380730729782954,
+      "source": "alignment/outputs/agra_cosmos/seed1/v2_pilot1000",
+      "validation_source": "alignment/outputs/agra_cosmos/seed1/v2_pilot1000/validation.json"
+    },
+    {
+      "mode": "agra_cosmos",
+      "seed": 2,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.002346016129013151,
+      "source": "alignment/outputs/agra_cosmos/seed2/v2_pilot1000",
+      "validation_source": "alignment/outputs/agra_cosmos/seed2/v2_pilot1000/validation.json"
+    }
+  ],
+  "selected": [
+    {
+      "mode": "continued_baseline",
+      "seed": 0,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0022323169556329957,
+      "source": "alignment/outputs/continued_baseline/seed0/v2_pilot1000",
+      "validation_source": "alignment/outputs/continued_baseline/seed0/v2_pilot1000/validation.json",
+      "checkpoint_sha256": "b37002ba239b96856252f79c5d876f0884c6731034748ef8b2c47f0750d6fee4",
+      "checkpoint_bytes": 47345357,
+      "selection_mean_across_seeds": 0.002215039928948196
+    },
+    {
+      "mode": "continued_baseline",
+      "seed": 1,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0021885117355850527,
+      "source": "alignment/outputs/continued_baseline/seed1/v2_pilot1000",
+      "validation_source": "alignment/outputs/continued_baseline/seed1/v2_pilot1000/validation.json",
+      "checkpoint_sha256": "14d5563ee6b08c8f836f9f437215ce2731a1df4355293c09b7fc9bdfc999822f",
+      "checkpoint_bytes": 47345485,
+      "selection_mean_across_seeds": 0.002215039928948196
+    },
+    {
+      "mode": "continued_baseline",
+      "seed": 2,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0022242910956265403,
+      "source": "alignment/outputs/continued_baseline/seed2/v2_pilot1000",
+      "validation_source": "alignment/outputs/continued_baseline/seed2/v2_pilot1000/validation.json",
+      "checkpoint_sha256": "eb0900a5704915cc86a6317c21f32d06c0aebd3a1751fe84bf9619dca3dd6a9e",
+      "checkpoint_bytes": 47345421,
+      "selection_mean_across_seeds": 0.002215039928948196
+    },
+    {
+      "mode": "frozen_video_baseline",
+      "seed": 0,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.00226204258215148,
+      "source": "alignment/outputs/frozen_video_baseline/seed0/v2_pilot1000",
+      "validation_source": "alignment/outputs/frozen_video_baseline/seed0/v2_pilot1000/validation.json",
+      "checkpoint_sha256": "82871c6c0836e36b16be5fbb961a8b6c80f602658cd7b1a46baf7b2a8ee934ec",
+      "checkpoint_bytes": 5785907,
+      "selection_mean_across_seeds": 0.0022548315639141945
+    },
+    {
+      "mode": "frozen_video_baseline",
+      "seed": 1,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0022405193274607884,
+      "source": "alignment/outputs/frozen_video_baseline/seed1/v2_pilot1000",
+      "validation_source": "alignment/outputs/frozen_video_baseline/seed1/v2_pilot1000/validation.json",
+      "checkpoint_sha256": "c4c7e56e79ccdad78b38ecb53e262b10845304a5c59be0fcd915aa747a34512b",
+      "checkpoint_bytes": 5786035,
+      "selection_mean_across_seeds": 0.0022548315639141945
+    },
+    {
+      "mode": "frozen_video_baseline",
+      "seed": 2,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.0022619327821303157,
+      "source": "alignment/outputs/frozen_video_baseline/seed2/v2_pilot1000",
+      "validation_source": "alignment/outputs/frozen_video_baseline/seed2/v2_pilot1000/validation.json",
+      "checkpoint_sha256": "11ff14585d49b8c1703b577d408ac6d5733d82881c653002e3f72ff9895e2d15",
+      "checkpoint_bytes": 5786035,
+      "selection_mean_across_seeds": 0.0022548315639141945
+    },
+    {
+      "mode": "svam_cosmos",
+      "seed": 0,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0024778928127489053,
+      "source": "alignment/outputs/svam_cosmos/seed0/v2_optimization100",
+      "validation_source": "alignment/outputs/evaluation/svam_cosmos/v2_optimization100/clean/post_training_validation.json",
+      "checkpoint_sha256": "e2f0f5e95a4b90e40171534200f39f1e803cc5de63a9cdb39201dc571b36878e",
+      "checkpoint_bytes": 91491457,
+      "selection_mean_across_seeds": 0.0022984061234941084
+    },
+    {
+      "mode": "svam_cosmos",
+      "seed": 1,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.002188426794600673,
+      "source": "alignment/outputs/svam_cosmos/seed1/v2_optimization100",
+      "validation_source": "alignment/outputs/svam_cosmos/seed1/v2_optimization100/validation.json",
+      "checkpoint_sha256": "1961b5963817965a7b67a85479842ad49b92faca21381040612d8022fd0e7f6c",
+      "checkpoint_bytes": 91491585,
+      "selection_mean_across_seeds": 0.0022984061234941084
+    },
+    {
+      "mode": "svam_cosmos",
+      "seed": 2,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.002228898763132747,
+      "source": "alignment/outputs/svam_cosmos/seed2/v2_optimization100",
+      "validation_source": "alignment/outputs/svam_cosmos/seed2/v2_optimization100/validation.json",
+      "checkpoint_sha256": "2245cf85563555641bed60e3eb170ebe9edff2a62f623ca2695241343683bb23",
+      "checkpoint_bytes": 91491521,
+      "selection_mean_across_seeds": 0.0022984061234941084
+    },
+    {
+      "mode": "svam_structure_control",
+      "seed": 0,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.002474794066802133,
+      "source": "alignment/outputs/svam_structure_control/seed0/v2_optimization100",
+      "validation_source": "alignment/outputs/evaluation/svam_structure_control/v2_optimization100/clean/post_training_validation.json",
+      "checkpoint_sha256": "b33f72dd52797ff3a7fe91e38a4931bfb8e664a8d53308a312bab1ca8038798a",
+      "checkpoint_bytes": 91491457,
+      "selection_mean_across_seeds": 0.002297099726759673
+    },
+    {
+      "mode": "svam_structure_control",
+      "seed": 1,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.002192840258067008,
+      "source": "alignment/outputs/svam_structure_control/seed1/v2_optimization100",
+      "validation_source": "alignment/outputs/svam_structure_control/seed1/v2_optimization100/validation.json",
+      "checkpoint_sha256": "e817b0912671ffcc7f043d3af65f9a99ffd79c08ba491efb911cfd190e741813",
+      "checkpoint_bytes": 91491585,
+      "selection_mean_across_seeds": 0.002297099726759673
+    },
+    {
+      "mode": "svam_structure_control",
+      "seed": 2,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0022236648554098794,
+      "source": "alignment/outputs/svam_structure_control/seed2/v2_optimization100",
+      "validation_source": "alignment/outputs/svam_structure_control/seed2/v2_optimization100/validation.json",
+      "checkpoint_sha256": "c04f8b87304dffbe4684253cd4e5762297e2d5ec0639b5bcbf1208017c7d9966",
+      "checkpoint_bytes": 91491521,
+      "selection_mean_across_seeds": 0.002297099726759673
+    },
+    {
+      "mode": "robustwam_cosmos",
+      "seed": 0,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.017010810039937495,
+      "source": "alignment/outputs/robustwam_cosmos/seed0/v2_pilot1000",
+      "validation_source": "alignment/outputs/robustwam_cosmos/seed0/v2_pilot1000/validation.json",
+      "checkpoint_sha256": "dc93902ab255a07e5eb50616df26056fa39a673d81738db6cdc26ae3e2050e04",
+      "checkpoint_bytes": 71024757,
+      "selection_mean_across_seeds": 0.01732307431132843
+    },
+    {
+      "mode": "robustwam_cosmos",
+      "seed": 1,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.016388602973893284,
+      "source": "alignment/outputs/robustwam_cosmos/seed1/v2_pilot1000",
+      "validation_source": "alignment/outputs/robustwam_cosmos/seed1/v2_pilot1000/validation.json",
+      "checkpoint_sha256": "3158c4341cad4506af296df75477d23a733bc83cc13fca1959a775933a3ea349",
+      "checkpoint_bytes": 71024821,
+      "selection_mean_across_seeds": 0.01732307431132843
+    },
+    {
+      "mode": "robustwam_cosmos",
+      "seed": 2,
+      "label": "v2_pilot1000",
+      "validation_action_loss": 0.01856980992015451,
+      "source": "alignment/outputs/robustwam_cosmos/seed2/v2_pilot1000",
+      "validation_source": "alignment/outputs/robustwam_cosmos/seed2/v2_pilot1000/validation.json",
+      "checkpoint_sha256": "aeb03d8841591b816736ab1d7b903ccf6c41b21d04cc0da9dfde741df4174c50",
+      "checkpoint_bytes": 71024821,
+      "selection_mean_across_seeds": 0.01732307431132843
+    },
+    {
+      "mode": "agra_cosmos",
+      "seed": 0,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0023429616616340355,
+      "source": "alignment/outputs/agra_cosmos/seed0/v2_optimization100",
+      "validation_source": "alignment/outputs/evaluation/agra_cosmos/v2_optimization100/clean/post_training_validation.json",
+      "checkpoint_sha256": "1ca41f0ac5d9b576e413791e162047fb3b30d6182931b84d57d15da9522dd045",
+      "checkpoint_bytes": 66282669,
+      "selection_mean_across_seeds": 0.0023023298713572633
+    },
+    {
+      "mode": "agra_cosmos",
+      "seed": 1,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0022707601587171667,
+      "source": "alignment/outputs/agra_cosmos/seed1/v2_optimization100",
+      "validation_source": "alignment/outputs/agra_cosmos/seed1/v2_optimization100/validation.json",
+      "checkpoint_sha256": "712f2015a9644546056b670bc40f5c9a6f2de02d3a0fedc634293ac5f6ae0d62",
+      "checkpoint_bytes": 66282797,
+      "selection_mean_across_seeds": 0.0023023298713572633
+    },
+    {
+      "mode": "agra_cosmos",
+      "seed": 2,
+      "label": "v2_optimization100",
+      "validation_action_loss": 0.0022932677937205883,
+      "source": "alignment/outputs/agra_cosmos/seed2/v2_optimization100",
+      "validation_source": "alignment/outputs/agra_cosmos/seed2/v2_optimization100/validation.json",
+      "checkpoint_sha256": "4e713a4d35bec51d9e5048c9ed8fe4036936cd27a9c403863cdf0711338c1a8f",
+      "checkpoint_bytes": 66282733,
+      "selection_mean_across_seeds": 0.0023023298713572633
+    }
+  ],
+  "identity_sha256": "89de955160691fc5cb8d9555a56c088b71a772155a6aa09db003bb995425a2f3"
+}

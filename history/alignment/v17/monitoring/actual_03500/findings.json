@@ -1,0 +1,89 @@
+{
+  "through": 3500,
+  "CPU_job": "6898836",
+  "CPU_elapsed_seconds": 110,
+  "source_summary_sha256": "cb799a4a70c43aedd1d26664e98aaa107da8f7ad27d4d70022b256206cb24e4e",
+  "method_relative_to_control_percent": [
+    {
+      "training_seed": 0,
+      "mean_action_loss": 0.36507021156952923,
+      "mean_official_optical_action_loss": -1.11598977163484,
+      "mean_photometric_action_loss": -2.3150404096291544,
+      "mean_background_action_loss": -4.426380207690195,
+      "mean_alignment_loss": -21.309153205492482,
+      "mean_video_loss": -0.0027525873180000993
+    },
+    {
+      "training_seed": 1,
+      "mean_action_loss": -0.039355859041900754,
+      "mean_official_optical_action_loss": -0.8212773048547839,
+      "mean_photometric_action_loss": -2.9452057027448797,
+      "mean_background_action_loss": -3.612954372310684,
+      "mean_alignment_loss": -21.058683165980852,
+      "mean_video_loss": 0.0671643988494397
+    },
+    {
+      "training_seed": 2,
+      "mean_action_loss": -0.3348957917191808,
+      "mean_official_optical_action_loss": -1.2185934665175369,
+      "mean_photometric_action_loss": -1.3404960646588915,
+      "mean_background_action_loss": -5.7174774977001075,
+      "mean_alignment_loss": -22.664706228955602,
+      "mean_video_loss": 0.0263880186292198
+    }
+  ],
+  "coverage": [
+    {
+      "model": "native_official_aug",
+      "training_seed": 0,
+      "actual_action_updates": 3500,
+      "actual_video_FM_updates": 3403,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 0,
+      "actual_action_updates": 3500,
+      "actual_video_FM_updates": 3403,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_aug",
+      "training_seed": 1,
+      "actual_action_updates": 3500,
+      "actual_video_FM_updates": 3403,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 1,
+      "actual_action_updates": 3500,
+      "actual_video_FM_updates": 3403,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_aug",
+      "training_seed": 2,
+      "actual_action_updates": 3500,
+      "actual_video_FM_updates": 3403,
+      "unique_windows": 1987,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 2,
+      "actual_action_updates": 3500,
+      "actual_video_FM_updates": 3403,
+      "unique_windows": 1987,
+      "episodes": 308
+    }
+  ],
+  "all_six_input_sequence_and_augmentation_metadata_exact": true,
+  "extra_GPU_jobs": 0,
+  "extra_rollouts": 0,
+  "conclusion": "Auxiliary validation and all three optical/background/photometric action losses improve versus matched control at3500, while clean differences remain small and mixed. Absolute curves continue improving; no control, plateau or convergence conclusion. Keep fixed5000 and all original gates."
+}

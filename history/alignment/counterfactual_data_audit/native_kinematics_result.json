@@ -1,0 +1,69 @@
+{
+  "status": "completed_renderer_free_kinematics_checks",
+  "CPU_job": "6870006",
+  "renderer_initialized": false,
+  "physics_time_stepped": false,
+  "new_rollouts": 0,
+  "new_training_updates": 0,
+  "source_sha256": {
+    "alignment/counterfactual_data_audit/native_kinematics.py": "792e8fdbe24078f54fee9609dc129dc8a66a15a33bb240954ec9dc5825ba6e8b",
+    "alignment/counterfactual_data_audit/candidate_arrays_result.json": "2deb4b3ae27453db2d0ddf10735a4f53d130ddbbc476e76263e71ae2b4c61e56",
+    "phase1/envs/models/lib/python3.10/site-packages/robosuite/robots/single_arm.py": "d233b1b785e8f88ffb5df1357666b02a397ae930ce98181b079e0496ab35fc57"
+  },
+  "asset_files_rebased": 88,
+  "missing_asset_basenames": [],
+  "mujoco_version": "2.3.7",
+  "model_nq_nv": [
+    24,
+    22
+  ],
+  "grip_site_names": [
+    "gripper0_grip_site",
+    "gripper0_grip_site_cylinder"
+  ],
+  "native_orientation_frame": "robot0_right_hand body_xmat, per installed single_arm.eef_quat sensor",
+  "native_raw_observation_positive_control": {
+    "frames": 278,
+    "raw_world_state_offset_from_raw_observation": 1,
+    "position_max_m": 0.00038112097570863757,
+    "orientation_max_rad": 0.0015952261803333435,
+    "finger_max_abs_m": 0.0,
+    "passed": false
+  },
+  "timing_metrics": [
+    {
+      "raw_world_state_offset_from_raw_action": -1,
+      "frames": 278,
+      "position_RMS_m": 0.007822249066245056,
+      "position_max_m": 0.016274160364659333,
+      "orientation_RMS_rad": 0.022752921555906924,
+      "orientation_max_rad": 0.03246240270374104,
+      "finger_max_abs_m": 0.014273206474348394,
+      "all_compared_proprio_physically_matches": false
+    },
+    {
+      "raw_world_state_offset_from_raw_action": 0,
+      "frames": 279,
+      "position_RMS_m": 0.005156808163516169,
+      "position_max_m": 0.008245502515657322,
+      "orientation_RMS_rad": 0.026354006520625653,
+      "orientation_max_rad": 0.03651096027038103,
+      "finger_max_abs_m": 0.013625616910024969,
+      "all_compared_proprio_physically_matches": false
+    },
+    {
+      "raw_world_state_offset_from_raw_action": 1,
+      "frames": 278,
+      "position_RMS_m": 0.008810355149813596,
+      "position_max_m": 0.013379733618647043,
+      "orientation_RMS_rad": 0.03568640262668401,
+      "orientation_max_rad": 0.07349826456914203,
+      "finger_max_abs_m": 0.013247507395311681,
+      "all_compared_proprio_physically_matches": false
+    }
+  ],
+  "exact_proprio_candidate_offsets": [],
+  "clean_RGB_rerender_verified": false,
+  "note": "Matching robot kinematics alone does not prove object-state/RGB correspondence or admit a counterfactual training pair.",
+  "torch_imported": false
+}

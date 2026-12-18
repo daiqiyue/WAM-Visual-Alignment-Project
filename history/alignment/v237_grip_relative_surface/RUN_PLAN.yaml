@@ -1,0 +1,13 @@
+version: v237
+data: original_clean_libero10_verified_wrist_object_masks_and_metric_depth
+target: visible_object_surface_position_in_current_grip_frame_metres
+checkpoint: v184_native_10000
+frozen_readout_arms: [geometry, correct_wrist_visual, shifted_wrist_visual]
+stages:
+  label_intersection: {status: completed, job: 7219530, evidence: plan.json}
+  frozen_readout_and_gradient: {status: completed, job: 7219574}
+  independent_audit: {status: completed, job: 7219575, evidence: verified_readout.json}
+  first_production_admission: {status: failed, job: 7219715, evidence: production/capacity_rejected_7219715.json}
+  production_admission: {status: completed, job: 7219740, evidence: production/capacity_at_admission.json}
+  policy_updates: {status: running, job: 7219751, budget: 5000}
+  closed_loop: {status: pending, job: 7219752, dependency: 'afterok:7219751'}

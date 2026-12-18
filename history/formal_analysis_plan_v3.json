@@ -1,0 +1,45 @@
+{
+  "created_UTC": "2026-10-27T01:47:05.888341+00:00",
+  "stage": "before any new final outcomes; formal training still running",
+  "metrics": [
+    "newclean50",
+    "pairedclean10",
+    "Plus89 micro",
+    "Plus30 task/category-cell macro",
+    "each OOD category micro and task macro"
+  ],
+  "training_seed_statistics": "mean and sampleSD over3 actual training seeds; C0 reference once, not replicated as3 seeds",
+  "paired_comparisons": [
+    [
+      "svam_cosmos",
+      "svam_structure_control"
+    ],
+    [
+      "svam_cosmos",
+      "frozen_video_baseline"
+    ],
+    [
+      "robustwam_cosmos",
+      "robustwam_query_control"
+    ],
+    [
+      "robustwam_cosmos",
+      "continued_baseline"
+    ],
+    [
+      "agra_cosmos",
+      "continued_baseline"
+    ],
+    [
+      "agra_cosmos",
+      "frozen_video_baseline"
+    ]
+  ],
+  "interval": "10000 percentile bootstrap draws of10 matched task clusters, retaining all3 seeds/cases within task; conditional on these seeds/variants, no seed-case pseudoreplication",
+  "bootstrap_seed": 911,
+  "zero_task_differences": "suppress degenerate0-0 interval; no equivalence claim",
+  "gap": "only cleaninit0 versus corresponding Plusinit0 after actual initial-state equality check atol1e-12; no gap from arbitrary newclean mean",
+  "human_failure_labels": "pending; automatic timeout kept separate; no fabricated human labels",
+  "all_negative_methods_retained": true,
+  "identity_sha256": "649835827ca209f6181e391c8587132715bd5badc9abc4528cc029bb3eaef5b3"
+}

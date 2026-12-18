@@ -1,0 +1,44 @@
+{
+  "plan_sha256": "21f9bf2aed48a248975a30800f4826a2e0fdea1a4dca83b9d45cb7692498364b",
+  "models": {
+    "baseline": {
+      "checkpoint": "/path/to/Conv_AI/alignment/v7/outputs/full_data2000_attempt0/warm_baseline/seed0/step_02000_control_locked.pt",
+      "sha256": "ff803025af2539d621a6cbc445240d3a034430767c1db95d9de06d3647751cc5",
+      "step": 2000,
+      "training_source": "reused existing clean-only experiment"
+    },
+    "patch": {
+      "checkpoint": "/path/to/Conv_AI/alignment/v10/outputs/H17_full2000_attempt0/warm_theia/seed0/step_02000_locked.pt",
+      "sha256": "ab818463a92a7585f4726768990b87fba38f89cb7cd70fd88c00fd3a166bb980",
+      "step": 2000,
+      "training_source": "reused existing clean-only experiment"
+    },
+    "relation": {
+      "checkpoint": "/path/to/Conv_AI/alignment/v33/outputs/relation_full_attempt0/warm_theia/seed0/step_02000_locked.pt",
+      "sha256": "e024bacc975f37f205f3bd91e0ea9bd91481581dbd7dc4462471a2d1929efdb8",
+      "step": 2000,
+      "training_source": "v33 independent C0 clean-only training",
+      "source_revision": 0,
+      "registration_utc": "2026-11-12T03:15:41.558064+00:00",
+      "training_job": "6972018"
+    },
+    "temporal_stage": {
+      "checkpoint": "/path/to/Conv_AI/alignment/v33/outputs/temporal_stage_full_attempt0/warm_theia/seed0/step_02000_locked.pt",
+      "sha256": "5f42052f2e01d071dda4d7881ccfefb63c078a603030c41e3c44006f91a19c12",
+      "step": 2000,
+      "training_source": "v33 independent C0 clean-only training",
+      "source_revision": 0,
+      "registration_utc": "2026-11-12T03:15:41.814541+00:00",
+      "training_job": "6972020"
+    },
+    "cross_view": {
+      "checkpoint": "/path/to/Conv_AI/alignment/v33/outputs/cross_view_full_attempt1/warm_theia/seed0/step_02000_locked.pt",
+      "sha256": "8298da40b689284fe68883f3fc4874a0022db608c7b57908876a332bd734bac8",
+      "step": 2000,
+      "training_source": "v33 independent C0 clean-only training",
+      "source_revision": 1,
+      "registration_utc": "2026-11-12T03:30:02.367060+00:00",
+      "training_job": "6972172"
+    }
+  }
+}

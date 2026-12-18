@@ -1,0 +1,179 @@
+{
+  "status": "completed_CPU_descriptive_pairing",
+  "checked_UTC": "2026-11-08T10:47:05.861509+00:00",
+  "groups": [
+    {
+      "group": "Clean",
+      "trials": 10,
+      "tasks": 10,
+      "control_successes": 8,
+      "method_successes": 10,
+      "difference_percentage_points": 19.999999999999996,
+      "descriptive_task_cluster_percentile95_pp": [
+        0.0,
+        50.0
+      ],
+      "discordance_exact_two_sided_probability": 0.5,
+      "gains": [
+        "clean_case008",
+        "clean_case009"
+      ],
+      "losses": []
+    },
+    {
+      "group": "OOD",
+      "trials": 20,
+      "tasks": 10,
+      "control_successes": 10,
+      "method_successes": 11,
+      "difference_percentage_points": 5.000000000000004,
+      "descriptive_task_cluster_percentile95_pp": [
+        -10.0,
+        20.0
+      ],
+      "discordance_exact_two_sided_probability": 1.0,
+      "gains": [
+        "plus_case007",
+        "plus_case025"
+      ],
+      "losses": [
+        "plus_case013"
+      ]
+    },
+    {
+      "group": "Light",
+      "trials": 7,
+      "tasks": 7,
+      "control_successes": 5,
+      "method_successes": 5,
+      "difference_percentage_points": 0.0,
+      "descriptive_task_cluster_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "discordance_exact_two_sided_probability": 1.0,
+      "gains": [],
+      "losses": []
+    },
+    {
+      "group": "Background",
+      "trials": 6,
+      "tasks": 6,
+      "control_successes": 3,
+      "method_successes": 4,
+      "difference_percentage_points": 16.666666666666664,
+      "descriptive_task_cluster_percentile95_pp": [
+        -33.33333333333333,
+        66.66666666666666
+      ],
+      "discordance_exact_two_sided_probability": 1.0,
+      "gains": [
+        "plus_case007",
+        "plus_case025"
+      ],
+      "losses": [
+        "plus_case013"
+      ]
+    },
+    {
+      "group": "Sensor",
+      "trials": 7,
+      "tasks": 7,
+      "control_successes": 2,
+      "method_successes": 2,
+      "difference_percentage_points": 0.0,
+      "descriptive_task_cluster_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "discordance_exact_two_sided_probability": 1.0,
+      "gains": [],
+      "losses": []
+    }
+  ],
+  "examples": [
+    {
+      "comparison": "gain",
+      "case_id": "clean_case008",
+      "videos": [
+        {
+          "model": "Video_memory_consistency",
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case008/simulator_rollout.mp4",
+          "success": "False"
+        },
+        {
+          "model": "Action_readout_consistency",
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case008/simulator_rollout.mp4",
+          "success": "True"
+        }
+      ]
+    },
+    {
+      "comparison": "loss",
+      "case_id": "plus_case013",
+      "videos": [
+        {
+          "model": "Video_memory_consistency",
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case013/simulator_rollout.mp4",
+          "success": "True"
+        },
+        {
+          "model": "Action_readout_consistency",
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case013/simulator_rollout.mp4",
+          "success": "False"
+        }
+      ]
+    },
+    {
+      "comparison": "both_success",
+      "case_id": "clean_case000",
+      "videos": [
+        {
+          "model": "Video_memory_consistency",
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case000/simulator_rollout.mp4",
+          "success": "True"
+        },
+        {
+          "model": "Action_readout_consistency",
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case000/simulator_rollout.mp4",
+          "success": "True"
+        }
+      ]
+    },
+    {
+      "comparison": "both_failure",
+      "case_id": "plus_case002",
+      "videos": [
+        {
+          "model": "Video_memory_consistency",
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case002/simulator_rollout.mp4",
+          "success": "False"
+        },
+        {
+          "model": "Action_readout_consistency",
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case002/simulator_rollout.mp4",
+          "success": "False"
+        }
+      ]
+    }
+  ],
+  "GPU_used": false,
+  "human_reviews": 0,
+  "scheduler_evaluation_state": "TIMEOUT",
+  "limits": [
+    "one training seed",
+    "exposed development cases",
+    "category subsets have different task membership",
+    "no final/heldout access",
+    "no new GPU work",
+    "no new robustness claim from offline loss"
+  ],
+  "sample_selection": "Fixed protocol, not selected by outcomes; examples explicitly outcome-stratified",
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v12/budget1000/post_analysis_retry/compare.py": "eafa5bb95b6aaca66bf820fe6f0ea41b3d8c4430990868138f0eb665b19c96cc",
+    "/path/to/Conv_AI/alignment/v12/budget1000/post_analysis_retry/protocol.json": "eebeee4917b3b5bd64d5d1b1f4f43fb939648832105660c634d71e30ce0b8271",
+    "/path/to/Conv_AI/alignment/v12/budget1000/evidence/closedloop_summary.json": "5e8564f9bb5d1b7bf2e3a4f183d08af65ad8ea9961c1a6a41325fa09567196d4",
+    "/path/to/Conv_AI/alignment/v12/budget1000/closedloop_paired_cases.csv": "f236d19c037053eb774c0bbb6b1c6f45b76a045ea1493499f72c4bc3de5aadd0",
+    "/path/to/Conv_AI/alignment/v12/budget1000/closedloop_by_case.csv": "0d8100da3995340fa7b3804049c0408bfd4e8616a546a81395faf990bb73127e"
+  }
+}

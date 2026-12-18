@@ -1,0 +1,117 @@
+{
+  "utc": "2026-11-20T17:00:23.821803+00:00",
+  "job": "7197802",
+  "allocated_gpu_seconds": 376,
+  "cases": 40,
+  "scope": "privileged same-state exposed backgrounds used only for a first-action diagnostic; no new rollout or fitting",
+  "metrics": {
+    "ood": {
+      "near_clean_first4_xyz_median": 0.06877800899768186,
+      "full8_xyz_median": 0.11456409438965891,
+      "cases_improved_vs_ood": 0,
+      "tokens_from_clean": 0
+    },
+    "clean": {
+      "near_clean_first4_xyz_median": 0.0,
+      "full8_xyz_median": 0.0,
+      "cases_improved_vs_ood": 40,
+      "tokens_from_clean": 784
+    },
+    "external_both": {
+      "near_clean_first4_xyz_median": 0.040703880920442415,
+      "full8_xyz_median": 0.08191549663216043,
+      "cases_improved_vs_ood": 29,
+      "tokens_from_clean": 392
+    },
+    "wrist_both": {
+      "near_clean_first4_xyz_median": 0.01843109784741889,
+      "full8_xyz_median": 0.030364464048800846,
+      "cases_improved_vs_ood": 37,
+      "tokens_from_clean": 392
+    },
+    "wrist_current": {
+      "near_clean_first4_xyz_median": 0.021226822071439194,
+      "full8_xyz_median": 0.04585819953211645,
+      "cases_improved_vs_ood": 38,
+      "tokens_from_clean": 196
+    },
+    "wrist_future": {
+      "near_clean_first4_xyz_median": 0.052236304051354474,
+      "full8_xyz_median": 0.0927997089684155,
+      "cases_improved_vs_ood": 34,
+      "tokens_from_clean": 196
+    },
+    "wrist_current_near": {
+      "near_clean_first4_xyz_median": 0.057889158923848945,
+      "full8_xyz_median": 0.10833095462936568,
+      "cases_improved_vs_ood": 28,
+      "tokens_from_clean": 25
+    },
+    "wrist_current_far": {
+      "near_clean_first4_xyz_median": 0.05917464003779231,
+      "full8_xyz_median": 0.1046402909742473,
+      "cases_improved_vs_ood": 32,
+      "tokens_from_clean": 25
+    },
+    "wrist_current_except_near": {
+      "near_clean_first4_xyz_median": 0.027981889736875522,
+      "full8_xyz_median": 0.05511838024871879,
+      "cases_improved_vs_ood": 39,
+      "tokens_from_clean": 171
+    },
+    "wrist_future_near": {
+      "near_clean_first4_xyz_median": 0.0663892825060525,
+      "full8_xyz_median": 0.1114937610037216,
+      "cases_improved_vs_ood": 31,
+      "tokens_from_clean": 25
+    },
+    "wrist_future_far": {
+      "near_clean_first4_xyz_median": 0.06664754533160341,
+      "full8_xyz_median": 0.11000575250051292,
+      "cases_improved_vs_ood": 32,
+      "tokens_from_clean": 25
+    }
+  },
+  "contrasts": {
+    "wrist_current_near_vs_wrist_current_far": {
+      "difference": 0.0002376127493357718,
+      "wins": 21,
+      "interval_per_task": [
+        -0.005895574252800927,
+        0.00726689830005723
+      ]
+    },
+    "wrist_future_near_vs_wrist_future_far": {
+      "difference": -7.152782504771509e-05,
+      "wins": 22,
+      "interval_per_task": [
+        -0.001156647478909504,
+        0.0007442735644227487
+      ]
+    },
+    "wrist_current_vs_wrist_future": {
+      "difference": -0.03543602851458989,
+      "wins": 37,
+      "interval_per_task": [
+        -0.05055818387321902,
+        -0.022702945015987023
+      ]
+    },
+    "wrist_both_vs_external_both": {
+      "difference": -0.027996044814620348,
+      "wins": 29,
+      "interval_per_task": [
+        -0.03892502739918434,
+        -0.016724208060962968
+      ]
+    }
+  },
+  "primary": "first four simulation action commands, XYZ RMS to matched original clean",
+  "evidence": {
+    "/path/to/Conv_AI/alignment/v147_wrist_memory_regions/plan.json": "a8be088c6c154c30c5048f8454f2ec7b4a132f80cb91d4db3cd848f5f0fffe9d",
+    "/path/to/Conv_AI/alignment/v147_wrist_memory_regions/GPU_7197802/completed.json": "6f39079ec7e0f7710cf121f0909ba25fc4541a0211e037525d992b189079b8bb",
+    "/path/to/Conv_AI/alignment/v147_wrist_memory_regions/GPU_7197802/pairs.jsonl": "9b43633ab59ab4efbc24e25f8e3611cf80029d41324696fec4e91220dc5f29b0"
+  },
+  "policy_updates": 0,
+  "rollouts": 0
+}

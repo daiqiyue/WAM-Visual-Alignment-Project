@@ -1,0 +1,243 @@
+{
+  "status": "completed_both16_GPU_and_independentCPU",
+  "utc": "2026-11-16T03:45:55.060453+00:00",
+  "plan_sha256": "aeb2d3d600d8066dcd86242b5064a032ac3209316707272822144fe04d75b162",
+  "arms": {
+    "control": {
+      "GPU": "7101701",
+      "GPU_seconds": 643,
+      "CPU": "7101704",
+      "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v50/outputs/control_smoke16_attempt0/warm_theia/seed0/step_00016_locked.pt",
+      "checkpoint_sha256": "0295ad6971abc0944da736a9d0bf37aaba8111981401cbee9ef7a6e23d08a870",
+      "validation": {
+        "0": {
+          "mean_action_loss": 0.0018944912939332426,
+          "mean_alignment_loss": 0.9934829413890839,
+          "mean_wrong_task_alignment_loss": 0.9935837149620056,
+          "mean_correct_over_wrong_task_margin": 0.00010077357292175293
+        },
+        "8": {
+          "mean_action_loss": 0.001895232405513525,
+          "mean_alignment_loss": 0.989067143201828,
+          "mean_wrong_task_alignment_loss": 0.9894448488950729,
+          "mean_correct_over_wrong_task_margin": 0.0003777056932449341
+        },
+        "16": {
+          "mean_action_loss": 0.0018796439966536128,
+          "mean_alignment_loss": 0.9846850126981735,
+          "mean_wrong_task_alignment_loss": 0.9853379040956497,
+          "mean_correct_over_wrong_task_margin": 0.0006528913974761963
+        }
+      },
+      "first_update_gradient_diagnostics": {
+        "mapping": {
+          "seed": 100000,
+          "sigma": 0.99609375,
+          "latent_shape": [
+            1,
+            16,
+            2,
+            28,
+            56
+          ],
+          "layers_zero_based": [
+            0,
+            4,
+            8,
+            12,
+            15,
+            17,
+            19,
+            23,
+            27
+          ],
+          "camera_order": [
+            "external",
+            "wrist"
+          ],
+          "rgb_indices": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "latent_rgb_groups": [
+            [
+              0
+            ],
+            [
+              2,
+              4,
+              6,
+              8
+            ]
+          ],
+          "grid_hw": [
+            14,
+            28
+          ],
+          "views_split_token_column": 14,
+          "condition_input_fields": [
+            "current_rgb",
+            "instruction"
+          ],
+          "GT_future_in_condition": false
+        },
+        "routing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "action_H17_gradient_norm": 8.174937829608098e-05,
+        "alignment_H17_gradient_norm": 1.0789553925860673e-06,
+        "teacher_and_weights_loss_only": true,
+        "weighted_alignment_video_LoRA_gradient_norm": 0.00011294017167529091,
+        "teacher_future_loss_only": true,
+        "teacher_RNG_unchanged": true,
+        "feature_disk_writes": 0
+      },
+      "teacher_cost_through_checkpoint_only": {
+        "actual_encoded_images": 304,
+        "encoding_seconds": 28.209958105813712,
+        "RAM_cache_entries": 64,
+        "RAM_cache_max_entries": 64,
+        "hits": 0,
+        "misses": 304,
+        "feature_disk_writes": 0,
+        "reference_BF16_exact_images": 304,
+        "no_OOD_data_paths": true,
+        "teacher_used_only_for_loss": true
+      },
+      "teacher_cost_scope": "Counters saved at checkpoint before restore probes, not full qualification total; allocated GPU seconds include all work."
+    },
+    "dinov3": {
+      "GPU": "7101707",
+      "GPU_seconds": 516,
+      "CPU": "7101709",
+      "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v50/outputs/dinov3_smoke16_attempt0/warm_theia/seed0/step_00016_locked.pt",
+      "checkpoint_sha256": "ff1519ff02240de5827e87b1ae0b90aeb53f60cd4c0c932a7575e49e6590b770",
+      "validation": {
+        "0": {
+          "mean_action_loss": 0.0018944912939332426,
+          "mean_alignment_loss": 0.9970200389623642,
+          "mean_wrong_task_alignment_loss": 0.9969094455242157,
+          "mean_correct_over_wrong_task_margin": -0.00011059343814849854
+        },
+        "8": {
+          "mean_action_loss": 0.0018956843778141774,
+          "mean_alignment_loss": 0.9916694849729538,
+          "mean_wrong_task_alignment_loss": 0.9918540447950364,
+          "mean_correct_over_wrong_task_margin": 0.00018455982208251954
+        },
+        "16": {
+          "mean_action_loss": 0.001876737859856803,
+          "mean_alignment_loss": 0.9866237819194794,
+          "mean_wrong_task_alignment_loss": 0.987094733119011,
+          "mean_correct_over_wrong_task_margin": 0.0004709511995315552
+        }
+      },
+      "first_update_gradient_diagnostics": {
+        "mapping": {
+          "seed": 100000,
+          "sigma": 0.99609375,
+          "latent_shape": [
+            1,
+            16,
+            2,
+            28,
+            56
+          ],
+          "layers_zero_based": [
+            0,
+            4,
+            8,
+            12,
+            15,
+            17,
+            19,
+            23,
+            27
+          ],
+          "camera_order": [
+            "external",
+            "wrist"
+          ],
+          "rgb_indices": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "latent_rgb_groups": [
+            [
+              0
+            ],
+            [
+              2,
+              4,
+              6,
+              8
+            ]
+          ],
+          "grid_hw": [
+            14,
+            28
+          ],
+          "views_split_token_column": 14,
+          "condition_input_fields": [
+            "current_rgb",
+            "instruction"
+          ],
+          "GT_future_in_condition": false
+        },
+        "routing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "action_H17_gradient_norm": 8.174937829608098e-05,
+        "alignment_H17_gradient_norm": 1.0825729077623691e-06,
+        "teacher_and_weights_loss_only": true,
+        "weighted_alignment_video_LoRA_gradient_norm": 0.00013062387006357312,
+        "teacher_future_loss_only": true,
+        "teacher_RNG_unchanged": true,
+        "feature_disk_writes": 0
+      },
+      "teacher_cost_through_checkpoint_only": {
+        "actual_encoded_images": 304,
+        "encoding_seconds": 4.891346826218069,
+        "RAM_cache_entries": 64,
+        "RAM_cache_max_entries": 64,
+        "hits": 0,
+        "misses": 304,
+        "feature_disk_writes": 0,
+        "reference_BF16_exact_images": 0,
+        "no_OOD_data_paths": true,
+        "teacher_used_only_for_loss": true
+      },
+      "teacher_cost_scope": "Counters saved at checkpoint before restore probes, not full qualification total; allocated GPU seconds include all work."
+    }
+  },
+  "total_allocated_smoke_GPU_seconds": 1159,
+  "all340_optimizer_RNG_sampler_verified": true,
+  "original_Theia_prefix_exact": true,
+  "qualification_validation_windows": 20,
+  "qualification_validation_episodes": 10,
+  "new_rollouts": 0,
+  "main_training_not_admitted": true,
+  "smallfit512_GPU": 7102121,
+  "smallfit512_CPU": 7102127,
+  "smallfit512_state": "submitted_after_both_verified16;not_yet_completed"
+}

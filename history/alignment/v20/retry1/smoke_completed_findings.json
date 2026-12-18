@@ -1,0 +1,68 @@
+{
+  "state": "actual_oldMemory_parity_fixed_target_smoke_microfit_and_CPU_admission_completed_full_running",
+  "checked_UTC": "2026-11-10T00:44:26.587833+00:00",
+  "CPU_smoke_admission": "6911228_COMPLETED26sec_passed",
+  "GPU_smoke": "6911227_COMPLETED940sec",
+  "models": [
+    {
+      "phase": "parity",
+      "steps": 16,
+      "checkpoint": "/path/to/Conv_AI/alignment/v20/retry1/outputs/memory_parity16_attempt0/native_official_memory/seed0/step_00016_locked.pt",
+      "checkpoint_sha256": "cee9ada080e0848ebad487b809d41058530bb4da4ea2715060f19d139817e966",
+      "trainable_tensors": 336,
+      "finite_optimizer": true,
+      "locked_equals_actual_recovery_all_fields": true,
+      "exact_restore_all_parameters_and_losses": true,
+      "native_repeat_inference": true,
+      "coverage_counts": {
+        "unique_episodes": 16,
+        "unique_windows": 16
+      },
+      "old336_parameters_exact": true,
+      "old_optimizer_all_fields_exact": true,
+      "old_native_actions_exact": true
+    },
+    {
+      "phase": "smoke",
+      "steps": 16,
+      "checkpoint": "/path/to/Conv_AI/alignment/v20/retry1/outputs/fixed_C0_smoke16_attempt0/native_official_memory/seed0/step_00016_locked.pt",
+      "checkpoint_sha256": "647c58326582bf5d03c17af1d62586203b73e8548ee3e5ae5fad6ff724ac40e3",
+      "trainable_tensors": 336,
+      "finite_optimizer": true,
+      "locked_equals_actual_recovery_all_fields": true,
+      "exact_restore_all_parameters_and_losses": true,
+      "native_repeat_inference": true,
+      "coverage_counts": {
+        "unique_episodes": 16,
+        "unique_windows": 16
+      },
+      "fixed_target_gradient_actual_video_and_readers": true,
+      "no_added_online_teacher_or_projector": true,
+      "fixed_C0_reference_stable_at_all_milestones": true,
+      "initial_eval_reference_vs_student_train_max_abs": 0.0,
+      "four_window_32update_microfit_then_exact_restore": true
+    }
+  ],
+  "microfit_before_total": 0.1601354167389218,
+  "microfit_after_total": 0.15788725184684155,
+  "microfit_total_change_percent": -1.4039148477351215,
+  "microfit_before_fixed_C0_error": 0.13422554172575474,
+  "microfit_after_fixed_C0_error": 0.13419257290661335,
+  "microfit_error_change_percent": -0.024562254484139512,
+  "microfit_unique_windows": 4,
+  "discarded_diagnostic_updates": 32,
+  "canonical16_restored": true,
+  "full_GPU": "6911229_RUNNING_independent_C0_not_inherit_smoke_or_fit",
+  "CPU_full_admission": "6911230_pending",
+  "CPU_observer": "6911392_RUNNING",
+  "CPU_full_curves": "6911393_pending",
+  "CPU_eval_source": "6911254_COMPLETED19sec_passed",
+  "CPU_eval_dispatch": "6911255_pending_actual_full_admission",
+  "completed_retry_GPU_seconds": 940,
+  "prior_failed_GPU_seconds": 326,
+  "completed_whole_v20_GPU_seconds_so_far": 1266,
+  "full_GPU_cost": "running_not_finalized",
+  "new_valid_rollouts": 0,
+  "new_success_rate": null,
+  "goal_achieved": false
+}

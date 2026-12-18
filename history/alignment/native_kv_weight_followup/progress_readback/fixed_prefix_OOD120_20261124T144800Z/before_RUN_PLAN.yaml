@@ -1,0 +1,56 @@
+status: running_fixed_development_evaluation
+updated_utc: '2026-11-24T14:30:08.871110+00:00'
+cpu_preparation: {job: '7270289', status: completed}
+execution_admission: {job: '7273886', status: completed}
+original_launcher: {job: '7270413', status: failed_CPU_submit_cap_archived}
+qualification: {job: '7273783', status: completed, retained_updates_each_arm: 16, cold_restore_audit: completed}
+qualification_audit: {job: '7273784', status: completed}
+training: {job: '7273785', status: completed_and_independently_audited, retained_target: 5000, retained_updates: 5000, cold_update_12501: exact}
+training_audit: {job: '7273786', status: completed}
+state_audit: {job: '7273787', status: completed}
+curves: {job: '7273788', status: completed}
+quota_recovery: {job: '7284011', status: running, wrapper: renderer_reset_diagnosis_7282829/qualified_resume.py, new_GPU_training_jobs: 0}
+previous_full_evaluation: {clean: '20/20', OOD: '65/120', matched_OOD: '66/120', common_OOD: '72/120', status: completed}
+fixed_alignment_weight: 0.01
+previous_alignment_weight: 0.001
+same_initialization_and_full_AdamW: v184_10000
+native_tokens: 784
+train_episodes: 308
+unique_ordered_training_windows: 4880
+original_clean_only: true
+new_augmentation: false
+same_teacher_layers_head_lr_data_noise_and_scope: true
+fixed_endpoint_total_step: 15000
+evaluation: {"clean": 20, "clean_successes": 19, "exposed_plus": 120, "verified_OOD_cases": 100, "verified_OOD_successes": 61, "status": "running_final_OOD_shard", "current_GPU_job": "7285687", "qualified_node": "compute-node", "verified_shards": 6, "remaining_OOD": 20}
+maximum_whole_shared_bytes: 400000000000
+own_total_reserved_bytes: 700000000
+other_inflight_reserved_bytes: 512000000
+last_admission_allocated_bytes: 398653782528
+last_admission_projected_bytes: 399865782528
+initial_full_validation_exact_receipt: progress_readback/initial_clean_validation_exact.json
+last_readback_candidate_retained_updates: 45
+fixed1000_validation: {status: completed, action_fm: 0.003077681361542667, action_mae: 0.012110931249532166, auxiliary_KL: 2.382377600669861}
+fixed1000_coverage: {episodes: 308, unique_windows: 1000, updates_per_task: 100}
+fixed1000_report: progress_readback/validation_11000/findings.md
+first_segment_saved: {retained_updates: 2500, checkpoint_bytes: 90714997, inplace_restore: completed, cross_allocation_next_update: pending}
+second_allocation: {job: '7273785', status: PENDING, reason: Priority, restarts: 1}
+fixed2500_validation: {action_fm: 0.00312172691768173, action_mae: 0.012273390687569788, auxiliary_KL: 2.371138310432434}
+fixed2500_coverage: {episodes: 308, unique_windows: 2485, updates_per_task: 250}
+fixed2500_report: progress_readback/validation_12500/findings.md
+second_allocation_CPU_override: {allocated_CPU_request: 4, per_task_CPU: 4, min_node_CPU: 4, Torch_threads: 8, OMP_threads: 8, memory: 96G, time_min: "01:15:00", time_limit: "01:30:00"}
+resource_only_adjustment: second_allocation_cpu_fragment/README.md
+cuda_initialization_failure: {job: '7273785', allocation_attempt: 1, node: compute-node, GPU_seconds: 105, retained_updates: 0, status: failed_archived}
+actual_recovery: {same_job: '7273785', restarts: 2, status: PENDING, reason: Priority, source83_unchanged: true, checkpoint_step: 12500, cold_update12501: pending}
+current_scheduler_time_limit: '01:22:00'
+completed_additional_storage_preservation: {CPU_job: '7277756', saved_bytes: 731078656, old_paths_preserved: 4402, unique_contents_deleted: 0}
+latest_observed_team_bytes_after_preservation: 398194906624
+active_main_queue: {partition: ice-gpu, qos: coc-ice, account: ece, original_job: "7273785", restarts: 2}
+active_supervisor_provenance: ice_queue_preference_recovery/README.md
+development_dispatch: {job: '7284010', status: running, wrapper: renderer_reset_diagnosis_7282829/qualified_resume.py}
+renderer_diagnostic: {job: '7283401', status: completed, conditions: 4, canonical_resets_passed: 16, policy_actions: 0, actual_GPU_seconds: 449, mismatch_reproduced: false}
+
+latest_qualified_worker_observation: {utc: "2026-11-24T13:29:47.650039+00:00", job: "7284009", state: RUNNING, verified_cases: 60, remaining_OOD: 80, evidence: "progress_readback/qualified_worker_started_20261124T132947Z/observation.json"}
+latest_production_gate: {utc: "2026-11-24T13:35:34.679064+00:00", GPU: "7284009", phase: scoring, reset_exact: 4, IPC_actions_bitwise_equal: true, evidence: "progress_readback/qualified_scoring_20261124T133534Z/observation.json"}
+fixed_clean_validation_episode_analysis: {status: completed, episodes: 71, windows: 142, contrasts: 6, higher_vs_lower_MAE_percent: 2.7401027296176985, episodes_MAE_increased: 58, new_GPU_calls: 0, report: "validation_readback/CPU_20261124T134331Z/findings.md"}
+locked_endpoint_parameter_analysis: {status: completed, CPU_job: "7284885", actual_allocation_seconds: 46, checkpoints: 4, parameters: 8160256, tensors: 336, model_or_GPU_calls: 0, new_updates: 0, report: parameter_readback/interpretation.md}
+previous_method_review: {status: completed_CPU_readonly, historical_gradient_projection_and_future_noise_consistency: already_evaluated, v72_actual_max_training_step: 10000, no_held_job_released: true, new_GPU_calls: 0, report: prior_method_review/findings.md}

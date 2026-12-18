@@ -1,0 +1,91 @@
+{
+  "locked_utc": "2026-11-24T15:48:19.798513+00:00",
+  "status": "configuration_locked_real_training_not_started",
+  "hypothesis": "Constrain drift from the shared starting policy while retaining the same current V-JEPA2 K/V alignment; compare alignment against an equally reference-constrained control. No robustness claim before paired rollouts.",
+  "seed": 0,
+  "common_start": {
+    "step": 10000,
+    "receipt": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/training/checkpoint_10000.pt.gz",
+      "bytes": 90760512,
+      "sha256": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98544981,
+      "uncompressed_sha256": "881fb6b7d65d6afbc436079f49932b4329b1f9f2fef830b2abe18683337f7a44",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    },
+    "full_restore_exact": true,
+    "fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8",
+    "validation": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/GPU_7205171/validation_10000.json",
+    "validation_sha256": "3b7999d8ea7b806b8747de68b2cab896e70becfc0bd19eccc9b51147eec85b75"
+  },
+  "original_schedule_plan": "/path/to/Conv_AI/alignment/native_kv_weight_followup/segmented_plan.json",
+  "original_schedule_plan_sha256": "516ea21a329aebb075df8230152b47601df8f9552c3fcb4155149392b8b02dc8",
+  "conditions": {
+    "reference_control": {
+      "KV_alignment_weight": 0.0,
+      "C0_velocity_reference_weight": 1.0
+    },
+    "reference_and_KV": {
+      "KV_alignment_weight": 0.01,
+      "C0_velocity_reference_weight": 1.0
+    }
+  },
+  "reference_selection": "Fixed common initialization, not a retrospectively chosen best checkpoint",
+  "common_step": 10000,
+  "new_retained_updates_per_condition": 5000,
+  "fixed_endpoint": 15000,
+  "qualification_retained_updates_per_condition": 16,
+  "zero_reference_weight_native_regression_updates": 17,
+  "required_input_coupling": "Same original current VAE/future Gaussian latent draw, same noised actions and time, all4 original diffusion repeats; original8D padded input, valid7D/action-time mask for reference loss.",
+  "train_episodes": 308,
+  "unique_ordered_windows": 4880,
+  "validation_episodes": 71,
+  "validation_windows": 142,
+  "original_clean_LIBERO10_only": true,
+  "released_C0_saw_libero_all": true,
+  "visual_or_latent_augmentation": false,
+  "action_innovation_weighting": false,
+  "native_positions": 784,
+  "trainable_elements": 8160256,
+  "trainable_tensors": 336,
+  "scope": "Existing videoLoRA/bridge/action QV LoRA, not full action head from scratch",
+  "teacher_and_layers_and_head_and_lr_unchanged": true,
+  "teacher_in_inference": false,
+  "new_full_training_admitted": false,
+  "required_engineering_gates": [
+    "actual_masked_objective_CPU_fixture",
+    "C0-reference train-mode correctness and same-noise/time",
+    "nonzero anchor gradients at a predeclared drifted checkpoint using clean train windows; teacher detached",
+    "zero-reference-weight17-update original native parameters/AdamW/RNG equivalence",
+    "two independently initialized16-update candidates with full checkpoint cold restore/next update and physical actions",
+    "teacher/reference removal at inference",
+    "live locked whole Shared400GB capacity before any new model save"
+  ],
+  "actual_reference_GPU_verification": {
+    "path": "/path/to/Conv_AI/alignment/c0_reference_primitive/gpu_check/GPU_7286476/independently_verified.json",
+    "sha256": "9297031051421ed5e4f781a510b721597a26c8183a448d488e746108b6aeec47",
+    "scope": "NoGrad/eval reference only; train gradient/AdamW qualification still required"
+  },
+  "existing_unanchored_controls": "Reuse current completed matched_native15k and KV0.0115k only under exact case/protocol/model hashes; old0.001 remains descriptive reference",
+  "development_evaluation": {
+    "clean": 20,
+    "exposed_LIBERO10_Long_Plus": 120,
+    "conditions": 2,
+    "new_rollouts_if_both_qualify": 280,
+    "same_preexisting_manifest_and_RNG_rules": true,
+    "not_unseen_final": true
+  },
+  "asset_budget": {
+    "maximum_whole_team_bytes": 400000000000,
+    "proposed_new_own_total_reservation_bytes": 1000000000,
+    "other_reserved_bytes": 512000000,
+    "per_checkpoint_hard_ceiling_bytes": 100000000,
+    "six_qualification_midpoint_final_checkpoints": true,
+    "shared_two_condition_evaluation_budget_bytes": 256000000,
+    "atomic_checkpoint_headroom_bytes": 100000000,
+    "estimated_max_own_bytes": 956000000,
+    "not_actual_admission": true
+  }
+}

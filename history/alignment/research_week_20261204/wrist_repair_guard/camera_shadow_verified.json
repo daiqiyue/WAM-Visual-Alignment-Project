@@ -1,0 +1,1591 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/wrist_repair_guard/camera_shadow.py": "f0cdc000a2f511eb0eed7c971acbf5e187d24195ee1e340c56b4c730cf529ada",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/landmark_camera_confirmation_execution.json": "b372026d118ed360be3d93824d92ca7b54dca511ee888d04f93e351ab2969f48",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/landmark_camera_confirmation_verified.json": "50cc506b697f6e40c8ff2017a94e57d1723417186eb59744a277328762fe781b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/first_grasp_gate/fit.json": "a080dc976fce2bf62aa6dc1cc252b05f0eeade4bf2a0e368908333157f1eb907",
+    "/path/to/Conv_AI/alignment/research_week_20261204/acquisition_release/detector.json": "b9d8d1947f026f3c3660372f058c356a3f86a757b532c31188a1d3acff324077",
+    "/path/to/Conv_AI/alignment/research_week_20261204/first_grasp_gate/clean_verified.json": "aef9bec03901684ba932e94f52d67694f60407ddd77d679ff52a52db468803c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/later_grasp_gate/calibration.json": "815caa203f3120f92a65580bd234de8a5e11f0d5d51518de38295fa0b0b7fa3b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/later_grasp_gate/shadow_lock.json": "197a15ace0a2d1954a2092ee91a2f10de29bdb3521983e042d0fe1ccd84bf9b2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/first_grasp_gate/shadow.py": "162d844ddc8c5f0378f76a52070f1b67b77e084be9a8554e11874c2fee019b96",
+    "/path/to/Conv_AI/alignment/research_week_20261204/later_grasp_gate/direct.py": "8f881912ed5b34221260ddd29a5cc1b3912a348217ddf08073d906f2fcfe74da"
+  },
+  "counts": {
+    "Clean|router|native": 14,
+    "Clean|repair_router|native": 14,
+    "Clean|router|none": 5,
+    "Clean|repair_router|none": 5,
+    "Clean|router|early": 1,
+    "Clean|repair_router|early": 1,
+    "Camera Viewpoints|router|none": 31,
+    "Camera Viewpoints|repair_router|none": 34,
+    "Camera Viewpoints|router|early": 9,
+    "Camera Viewpoints|repair_router|early": 6
+  },
+  "rows": [
+    {
+      "case": "clean_t00_i30",
+      "task": 0,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "24afb61060271e4cd3a744f81341bf5b2ed92e82db292b8d61a26cca479d0fa3"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "a983198e24f7b88ca7ccb82b96e427243cbd926a14121a86a7778f077107ee1b"
+        }
+      }
+    },
+    {
+      "case": "clean_t00_i47",
+      "task": 0,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "5a5a52bbaa688bdd2b3a6710e702e750c5b1f09fc9311f85842424182143e7f3"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "76bfd78b12cf2292d2a06a4efa6abfc3af530359f1c2c27fface9dd5cd0f991c"
+        }
+      }
+    },
+    {
+      "case": "clean_t01_i16",
+      "task": 1,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "de2b28380220bb728b9d30cdddae0ed18cf2d8bf955f2fd9a1cbb3aca21eb860"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "e8a921f34f496b0599d320edbc557b72b0fbde5c38f62aae1a9a5c219d1c1222"
+        }
+      }
+    },
+    {
+      "case": "clean_t01_i04",
+      "task": 1,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "4f9ee1afdde66900992b6c509ec0b65d8b1f1ac187639c49016a523ac06ae1fc"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "b054f3f1466dd5cea8fdaa66ffdc9f23d8aedc7fe934600223dde17db846fa22"
+        }
+      }
+    },
+    {
+      "case": "clean_t02_i17",
+      "task": 2,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "88094ea357570040bbe767ed3e78e44bc8e00b6a77ff7c5c8945f9026b6fdfc1"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "239d3ecb616304dc0437a9e05c4f262511164ee6796d17c373179b5f70d8b92a"
+        }
+      }
+    },
+    {
+      "case": "clean_t02_i04",
+      "task": 2,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "c10212c8040ab7cf644471e59fd1221083ee55dd312005f838967c304c7ffb32"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "ea4a90dcaff98cd9f65c96c7d877616e8d8a32ffbe85aafe9dc9f6b9230d038b"
+        }
+      }
+    },
+    {
+      "case": "clean_t03_i48",
+      "task": 3,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "1f52c21d8d955884c4d26afbc9dce33b4776f7255c0bc752133d083f6d1ba708"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "63b81e9d646ebcd40f15dbc8e695381780409092ef646f28c06eadbffdb37a32"
+        }
+      }
+    },
+    {
+      "case": "clean_t03_i24",
+      "task": 3,
+      "category": "Clean",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "e19a5227078f4e8a376575e8a78d80b7cc0e6553fcc8219e7df5dff1b5d1f294"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "c11434d970b55f46cd9109ba26f91f1d8f812fc42a26bf8f494ac2f050c7a885"
+        }
+      }
+    },
+    {
+      "case": "clean_t04_i04",
+      "task": 4,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "db93afab6aefd598458072f6112d0ad95361e21716ef2abd62751a8eebaf9f77"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "24412b71a8568958d63f760ccdb527ba5b4a6ab153a3c2c3b4158f86c50ff24c"
+        }
+      }
+    },
+    {
+      "case": "clean_t04_i18",
+      "task": 4,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "1312925c7e8dd32d4612a2bbff5501e53b964cd8d689f955ea3574f489b5d56f"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "2d7e91d88bc1003e87c33cd329650b6f26ae7ecb52787fc60cab0820a01e6cb5"
+        }
+      }
+    },
+    {
+      "case": "clean_t05_i30",
+      "task": 5,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "867eba81b73b705212fdaaad5efc2aae8598dcac4693d8f97e12011cd7d5be69"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "a9a4304da160cb926cbe6084be66cda67ab7109c168e83e9ab5b0be2e8545c6f"
+        }
+      }
+    },
+    {
+      "case": "clean_t05_i16",
+      "task": 5,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "f8d62ba9bec081f66c15b7fe60173b5ebc1e35db235be211501c3142698d6387"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "46a6fc9c35eca5dbdc5dcc36235f96c84935b5ba6443b6857de9f71ec96e2501"
+        }
+      }
+    },
+    {
+      "case": "clean_t06_i34",
+      "task": 6,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "a1d7596ce96fa92080c4ad57f5212fc1afb4067cb6086b1ecef48d2c879fc43b"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "397677dc9f3734f53670f1ceebfb113213db58d098a9f9bca019107e14e5cc91"
+        }
+      }
+    },
+    {
+      "case": "clean_t06_i16",
+      "task": 6,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "e5b4db627efcf2bd7c06f1b31c9a597531d6f1b182725943ca232732b7c9321c"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "bd84e4a9da4c9b94f2fa0ac7194a5ea831989ce3e30ff093075bcca36a3f9aa6"
+        }
+      }
+    },
+    {
+      "case": "clean_t07_i28",
+      "task": 7,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "fdc52b6e6c36312fb12a9d06ef6b465764f4b43481d2763d5866bc1d49a8b197"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "2875fbfedf9c9bb6d8172d93090b95fa205ec3845ccb0a632e9fe945c0a83016"
+        }
+      }
+    },
+    {
+      "case": "clean_t07_i32",
+      "task": 7,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "1ea1ec892125e38e1932fd7aef1a95b77dd3d0190c4c3f1f3c3aed2f9b285bd3"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "00f74364304206d650f35ef0ee39892e51a673a23dcb43a8fd7a4e63cc480229"
+        }
+      }
+    },
+    {
+      "case": "clean_t08_i22",
+      "task": 8,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "early",
+          "tick": 120,
+          "early": {
+            "aperture_m": 0.002902804408222437,
+            "peak_acquisition": 0.0168767460758359,
+            "declared": false,
+            "close": 104,
+            "tick": 120,
+            "would_return": true
+          },
+          "existing_success": false,
+          "receipt": "fcfdf4a57251ed369d770ff4e8f46682afb2245ec4d3c8426c84d8c12d005718"
+        },
+        "repair_router": {
+          "check": "early",
+          "tick": 120,
+          "early": {
+            "aperture_m": 0.002902804408222437,
+            "peak_acquisition": 0.0168767460758359,
+            "declared": false,
+            "close": 104,
+            "tick": 120,
+            "would_return": true
+          },
+          "existing_success": false,
+          "receipt": "511d7664a90a1dfe9b17b4f3e5f3c4b038e56b384d79ca2032df3db60993624f"
+        }
+      }
+    },
+    {
+      "case": "clean_t08_i02",
+      "task": 8,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.022029396146535873,
+            "peak_acquisition": 0.9957999996850533,
+            "declared": true,
+            "close": 107,
+            "tick": 128,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "d2d8463b407bc6c540c3ab20681ee311278e1a1d80122164e36db3448faa61a4"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.022029396146535873,
+            "peak_acquisition": 0.9957999996850533,
+            "declared": true,
+            "close": 107,
+            "tick": 128,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "d499509a15f4afdfdc01a87bea331d05914d7d0a3b835a4c7289ed7de0e58080"
+        }
+      }
+    },
+    {
+      "case": "clean_t09_i39",
+      "task": 9,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "940106faf942a1c0253eae32927b5014acd0f1bfe5512c55f66a8c561d812e3a"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "cf685cc0e2e25766f5626343846c1aeb738b5461a96bbb89b9a26380594b8782"
+        }
+      }
+    },
+    {
+      "case": "clean_t09_i06",
+      "task": 9,
+      "category": "Clean",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "616724a72dbe018c7a7e96d4418a73fc1bab94a54335ef4cb16d040af3df7cba"
+        },
+        "repair_router": {
+          "check": "native",
+          "existing_success": true,
+          "receipt": "a1c4f46d4ceea57df735838637664425a87dc3b7b1a22cdc87535a9b71f81d08"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0695_i30",
+      "task": 0,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.04999126121401787,
+            "peak_acquisition": 0.997393126815189,
+            "declared": true,
+            "close": 73,
+            "tick": 96,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "d09b3763bfb5210e426e671ab7c6122e7e891a9f1ac707da014b0693d827a643"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.04999126121401787,
+            "peak_acquisition": 0.997393126815189,
+            "declared": true,
+            "close": 73,
+            "tick": 96,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "023508d0341b2da5cb8507de1e2d34da3e686f341bfd560f50a817ed28dea7f7"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0686_i47",
+      "task": 0,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.06314790993928909,
+            "peak_acquisition": 0.997393126815189,
+            "declared": true,
+            "close": 51,
+            "tick": 72,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "2f404cf9e5bb9d7e49c58cc674e4d346a0d0dad8b1d057369166b77034ba26c4"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.06079835072159767,
+            "peak_acquisition": 0.982123227037252,
+            "declared": true,
+            "close": 62,
+            "tick": 80,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "bc2366e7a20bc6b878431f613b6178eae98f27fb11d0f5efe633443b64ce0527"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0697_i30",
+      "task": 0,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.06241936981678009,
+            "peak_acquisition": 0.9973288531431053,
+            "declared": true,
+            "close": 47,
+            "tick": 64,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "325683ed2843fae37f520bff88949b2fa9c008bfc88f448b6587d208c82a5271"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.06241936981678009,
+            "peak_acquisition": 0.9973288531431053,
+            "declared": true,
+            "close": 47,
+            "tick": 64,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "9e9888e8b1e966576b244f2828797c48a8458db8c6616b8b2368fbb33ae02dfa"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0684_i47",
+      "task": 0,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.06368401646614075,
+            "peak_acquisition": 0.9973288531431053,
+            "declared": true,
+            "close": 53,
+            "tick": 72,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "00a2626a8146deee992b15a090c5930ee40f5780a1259986a35e4d4722acd820"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.06368401646614075,
+            "peak_acquisition": 0.9973288531431053,
+            "declared": true,
+            "close": 53,
+            "tick": 72,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "ece95e71c5e61484eb7481770d5fbea9642264707738135be0653e27dc1c5d2c"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0703_i16",
+      "task": 1,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": false,
+          "receipt": "5c436b92873051da7af182d0050966e7a817103826e6104b91bb38b1275d2abc"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "08b8d2b6dc9af772f53b5c004dddc006a12bffecae7d77f8798aac5df41adad2"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0725_i04",
+      "task": 1,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "64626da4af5ed37b1dccdb94e6eeaa97a89d5cc2248e4e1d153ceb1338315c96"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "dd545819ccefefc74a65ae0408991b4d12a8375de83d606bceee28d22a86f798"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0707_i16",
+      "task": 1,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "775663b76acf5412f4a069e8613f8c4aa6e92bce835f2818aca532cf59367ad0"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "e6c4c3e56c91922de870a2f61be1c9fae48fa1b7a7c0ae82d41d035a8160493c"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0726_i04",
+      "task": 1,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "f433984c1b715938119ccf8d2df00cffa883296b1d35128be4aabbac271c2558"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "dc5dd21a46b730c040a9fc659648540f85681578692c9393a666c8c0cf3f5ac9"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0750_i17",
+      "task": 2,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "37532edd799518a45509fbd9e52c77135109b0223cd3e946152258351dc7031f"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "ee9b644ddc4846dee88c3bbacc0bbe7b726b7e9a01d5f699c1f6896b5ae3c254"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0745_i04",
+      "task": 2,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "7df077b1b1d888f36d3a44666782a5b3219ec2752dad8add6021379c7fb71315"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "116c99f7694b4b9de5b3e8d2ddd8bc49e537f2714e482bcd20dde78a89f74703"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0737_i17",
+      "task": 2,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "6c7c66b9f12b8d155f0a6127aec882d8de1daa0f29f669e6997eb82f5d7b7dbd"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "793bcd7bed73830aa3a66fcf9cd7e4f7fa21ae9fa15272345f2dcf93b43a134f"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0772_i04",
+      "task": 2,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "20c2bc5d37d9c907bf3f5bfffd7bc1656c3430d54d4b23a83642c82d63fb9f39"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "2d7ca5d728c292ecf22609c9aa5572b471e02c5e4741c1fc75d84d0bfe014efc"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0807_i48",
+      "task": 3,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "21cb905793cf4711cfaa7fb69e6cb4932b724a048f1cb7230ce3f2019a5400d2"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "6948029fc40ca2c91aaed8a3a7e268929db0ee60abf266e8a09bed0356ae15d5"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0814_i24",
+      "task": 3,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": false,
+          "receipt": "23a1944212aa553b6d24604500b36e540420f19e76970103d4014ec8d3ad76f1"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": false,
+          "receipt": "f16c02db162ab38e10cb4b19c1a8a1222cf2224ccae03a838010fec0e9568570"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0797_i48",
+      "task": 3,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "76ed108039e50350b80e19605a4eb0087245aa72376d67d99c1b046c76141ff2"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "8e19e12f40dce7505c45a839df4ca51c7d7f5db6d95d25e16b8ab2d8cd4eab3b"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0813_i24",
+      "task": 3,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "51cd0dbdc1a095360df4caec6df50ff9263363efbcbfb613db8d44ff90ecfa44"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": false,
+          "receipt": "531513219af49687efd310687069b1ecaa774dd3a94706991f77c2e0695dd986"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0857_i04",
+      "task": 4,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.005742908455431461,
+            "peak_acquisition": 0.9918436430854164,
+            "declared": true,
+            "close": 43,
+            "tick": 64,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "798870b0ed16cf9870bb8f4b2795763a30965a4a0c7f655361881a3834c41edd"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.005742908455431461,
+            "peak_acquisition": 0.9918436430854164,
+            "declared": true,
+            "close": 43,
+            "tick": 64,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "8071c237320506d476ef81a6a33921a956d31f0b1b371474c4acc262244ae774"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0871_i18",
+      "task": 4,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "early",
+          "tick": 56,
+          "early": {
+            "aperture_m": 0.005721875000745058,
+            "peak_acquisition": 0.976251058049812,
+            "declared": false,
+            "close": 35,
+            "tick": 56,
+            "would_return": true
+          },
+          "existing_success": false,
+          "receipt": "9536ff93c1773138613b1895dab431103680b10aab228e02f545b8fa2c843318"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.020312894135713577,
+            "peak_acquisition": 0.9930025072664062,
+            "declared": true,
+            "close": 42,
+            "tick": 64,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "105a48c2b48d5e63b01ff70ab6570213d23e82ebe4179e4b5790bb03cdaa6764"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0849_i04",
+      "task": 4,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.005742903333157301,
+            "peak_acquisition": 0.9918436430854164,
+            "declared": true,
+            "close": 43,
+            "tick": 64,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "165626e5745b23ab1dd6efb19e86181abeb42272f1b789d84b50dc91e3352d01"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.005742903333157301,
+            "peak_acquisition": 0.9918436430854164,
+            "declared": true,
+            "close": 43,
+            "tick": 64,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "f65471652c0767375b38b9dc99591ed231d78519bdb6d3e13a1bd24345cc11c4"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0858_i18",
+      "task": 4,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.005720608867704868,
+            "peak_acquisition": 0.9956092708956352,
+            "declared": true,
+            "close": 44,
+            "tick": 64,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "3777340d8b05ed6055b69d05b6b75e95ca8e642c3a4254c401184961c785130f"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.005720608867704868,
+            "peak_acquisition": 0.9956092708956352,
+            "declared": true,
+            "close": 44,
+            "tick": 64,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "8cdcd0f35464d9b04a92f9053d4a327511f71b2e9465ac1caa8f73d5a45864ab"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0881_i30",
+      "task": 5,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.04027637839317322,
+            "peak_acquisition": 0.9973571342329768,
+            "declared": true,
+            "close": 58,
+            "tick": 80,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "b7a6cd06e433985e25fef99d5fad0198768563b82d1a0b0e186ecae6c19632df"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.03129325807094574,
+            "peak_acquisition": 0.9973240176309045,
+            "declared": true,
+            "close": 57,
+            "tick": 80,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "4c4836a71e2ef3a43c8472bd4af9dfb8dd6665542cf035561ee5e1eea2da928c"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0896_i16",
+      "task": 5,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "early",
+          "tick": 80,
+          "early": {
+            "aperture_m": 0.001932815765030682,
+            "peak_acquisition": 0.03559235860511677,
+            "declared": false,
+            "close": 61,
+            "tick": 80,
+            "would_return": true
+          },
+          "existing_success": false,
+          "receipt": "a3a3374c5359f617d4fd3f9aff0ce17892b84937d3449dafab70f1d592f567a5"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.03782874345779419,
+            "peak_acquisition": 0.9973235892244259,
+            "declared": true,
+            "close": 46,
+            "tick": 64,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "0446550b63d19d91729e1969a96321b1f3f461da3d28a892e71d83b7e013a418"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0908_i30",
+      "task": 5,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.03113604709506035,
+            "peak_acquisition": 0.9973240176309045,
+            "declared": true,
+            "close": 57,
+            "tick": 80,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "aa96648f876475a8adebfd1f879209e6a039afdac18e2626dfbad8f7446f1296"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.03113604709506035,
+            "peak_acquisition": 0.9973240176309045,
+            "declared": true,
+            "close": 57,
+            "tick": 80,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "79879ddde877d20d75ed4418d9621d6089e00253d9c0cc77b9983c5fe65eff97"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0879_i16",
+      "task": 5,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.029959943145513535,
+            "peak_acquisition": 0.9973240176309045,
+            "declared": true,
+            "close": 65,
+            "tick": 88,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "3d7310ce8fa21e8c66aebe74ae59ee59ab558ae5793e6f41a8badacec612c3e0"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.029959943145513535,
+            "peak_acquisition": 0.9973240176309045,
+            "declared": true,
+            "close": 65,
+            "tick": 88,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "fde1d8769206da93ae8bc333ed0e4b36675e8dd1f5f0974b9dbc7545ae43a51f"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0963_i34",
+      "task": 6,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "early",
+          "tick": 56,
+          "early": {
+            "aperture_m": 0.005720594432204962,
+            "peak_acquisition": 0.8836453772462834,
+            "declared": false,
+            "close": 37,
+            "tick": 56,
+            "would_return": true
+          },
+          "existing_success": true,
+          "receipt": "bb5bbac73885408e81970ef01edd2900493de0d78955358bca0fe7e1d0ed75ce"
+        },
+        "repair_router": {
+          "check": "early",
+          "tick": 56,
+          "early": {
+            "aperture_m": 0.005720592103898525,
+            "peak_acquisition": 0.8836453772462834,
+            "declared": false,
+            "close": 37,
+            "tick": 56,
+            "would_return": true
+          },
+          "existing_success": true,
+          "receipt": "9225ce74579e6384d3bc2429f0b8e02c017eb13441c597525796618090446975"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0965_i16",
+      "task": 6,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.02364368923008442,
+            "peak_acquisition": 0.9845868792914649,
+            "declared": true,
+            "close": 50,
+            "tick": 72,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "fb05fe386e01ef407fe93de1292e5870358706d2c66584688ee001983fae1b68"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.02364368923008442,
+            "peak_acquisition": 0.9845868792914649,
+            "declared": true,
+            "close": 50,
+            "tick": 72,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "27cb606f182e26dee5534f111da0a63694da15871f3fbacc96fff984b7c2b4bf"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0956_i34",
+      "task": 6,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.03341963514685631,
+            "peak_acquisition": 0.9480607751510461,
+            "declared": false,
+            "close": 37,
+            "tick": 56,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "9361e24463541bbba54f1fb8a7dde3b361a1a707a43b731bea9f3b9b7bc52a5c"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.0347994901239872,
+            "peak_acquisition": 0.9561054909895725,
+            "declared": false,
+            "close": 37,
+            "tick": 56,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "08e26c4694f849ed9a7664e2689a1853cd95afe3ba40c61003882f0f90ce11f0"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0949_i16",
+      "task": 6,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.02453264407813549,
+            "peak_acquisition": 0.9845868792914649,
+            "declared": true,
+            "close": 50,
+            "tick": 72,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "50256564c28803766a720f479a90965b721434a99a429898ff25933c83ca4966"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.02453264407813549,
+            "peak_acquisition": 0.9845868792914649,
+            "declared": true,
+            "close": 50,
+            "tick": 72,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "f98d34a1641d648612c375a6e8e020141fbe9c977a8f5473d67b958f46ee455f"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0987_i28",
+      "task": 7,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.0638590008020401,
+            "peak_acquisition": 0.997393126815189,
+            "declared": true,
+            "close": 59,
+            "tick": 80,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "800be27660684c7643c74906a5712610f3e7b8d6282191d65aea8a6a92736623"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.05796464532613754,
+            "peak_acquisition": 0.997393126815189,
+            "declared": true,
+            "close": 59,
+            "tick": 80,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "2dee405434c028746eb9dbf5a86cb8b199dfbc4972112d7b9b97de67abc4b3f4"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0981_i32",
+      "task": 7,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "early",
+          "tick": 96,
+          "early": {
+            "aperture_m": 0.0019013747805729508,
+            "peak_acquisition": 0.9644577310582367,
+            "declared": false,
+            "close": 76,
+            "tick": 96,
+            "would_return": true
+          },
+          "existing_success": false,
+          "receipt": "0f73ac0fcd905b9269870e220979ee856c9057301d85f3eb594f94e303d9fcb9"
+        },
+        "repair_router": {
+          "check": "early",
+          "tick": 96,
+          "early": {
+            "aperture_m": 0.0019013747805729508,
+            "peak_acquisition": 0.9644577310582367,
+            "declared": false,
+            "close": 76,
+            "tick": 96,
+            "would_return": true
+          },
+          "existing_success": false,
+          "receipt": "96370cd0c2b8b6f17b0817d7b3cbe644e30397ad66296fd85bff1d611a9b412d"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0979_i28",
+      "task": 7,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "early",
+          "tick": 80,
+          "early": {
+            "aperture_m": 0.0020070711616426706,
+            "peak_acquisition": 0.9710689483038835,
+            "declared": false,
+            "close": 59,
+            "tick": 80,
+            "would_return": true
+          },
+          "existing_success": false,
+          "receipt": "b126c52cafd17a690fada0fb0123e937e2c93f1de2ed13fd744efe6735197b9e"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.05811158940196037,
+            "peak_acquisition": 0.997393126815189,
+            "declared": true,
+            "close": 59,
+            "tick": 80,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "d7ba1a56f34c6bff10acaf2f3bff4af5318237d4b02a309fb79d2c9f69adb5d2"
+        }
+      }
+    },
+    {
+      "case": "plus_long_0989_i32",
+      "task": 7,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.0021118277218192816,
+            "peak_acquisition": 0.9828647934073876,
+            "declared": true,
+            "close": 55,
+            "tick": 72,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "33d7ac92548df84ee7fa4700b61a2d04f564480302ad42c927cf48b2b11cad92"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.0021118277218192816,
+            "peak_acquisition": 0.9828647934073876,
+            "declared": true,
+            "close": 55,
+            "tick": 72,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "08d3cf97b0a888f20e5fbc9352a276317ae3cccb54b1e4811b3eadbe2394a811"
+        }
+      }
+    },
+    {
+      "case": "plus_long_1029_i22",
+      "task": 8,
+      "category": "Camera Viewpoints",
+      "repaired": true,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.020560558885335922,
+            "peak_acquisition": 0.020624123489008744,
+            "declared": false,
+            "close": 104,
+            "tick": 120,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "f23b87deab51fe5fcfdd2835d9d3ee7f7d35cb1371fbdcc5d9c5752ceb574d41"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.021255487576127052,
+            "peak_acquisition": 0.021491109768689877,
+            "declared": false,
+            "close": 104,
+            "tick": 120,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "0a76e868811db6b49ec08528bf18e828e0cb7cf37c497857acbe29f5f425c36e"
+        }
+      }
+    },
+    {
+      "case": "plus_long_1051_i02",
+      "task": 8,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.056835878640413284,
+            "peak_acquisition": 0.9838269879158473,
+            "declared": true,
+            "close": 115,
+            "tick": 136,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "b90a4bb413c590a41bc7ec78dbf0a9e0fdb5dd0a22a1eb82f4579819967c5f2e"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.056835878640413284,
+            "peak_acquisition": 0.9838269879158473,
+            "declared": true,
+            "close": 115,
+            "tick": 136,
+            "would_return": false
+          },
+          "existing_success": false,
+          "receipt": "808c2bcba88edfc240efc8d88357de453d2742a27d451eee7e8d5425de9a4ea5"
+        }
+      }
+    },
+    {
+      "case": "plus_long_1038_i22",
+      "task": 8,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "early",
+          "tick": 120,
+          "early": {
+            "aperture_m": 0.002983969636261463,
+            "peak_acquisition": 0.0168767460758359,
+            "declared": false,
+            "close": 104,
+            "tick": 120,
+            "would_return": true
+          },
+          "existing_success": false,
+          "receipt": "8b4db0f72a970502db22656de0afef64d5eff154c467d270c3d44a524b079f50"
+        },
+        "repair_router": {
+          "check": "early",
+          "tick": 120,
+          "early": {
+            "aperture_m": 0.002983969636261463,
+            "peak_acquisition": 0.0168767460758359,
+            "declared": false,
+            "close": 104,
+            "tick": 120,
+            "would_return": true
+          },
+          "existing_success": false,
+          "receipt": "4d0fe84cd84312393463f97b1bed85103bfcdd7217a6d560d9c348a9a72bd42b"
+        }
+      }
+    },
+    {
+      "case": "plus_long_1037_i02",
+      "task": 8,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "early",
+          "tick": 120,
+          "early": {
+            "aperture_m": 0.002288226969540119,
+            "peak_acquisition": 0.01592460956871676,
+            "declared": false,
+            "close": 103,
+            "tick": 120,
+            "would_return": true
+          },
+          "existing_success": false,
+          "receipt": "a806d6ce8bb53e1f973b8eac51613c3d02b62d234a9a69427643c9890e420a03"
+        },
+        "repair_router": {
+          "check": "early",
+          "tick": 120,
+          "early": {
+            "aperture_m": 0.002288226969540119,
+            "peak_acquisition": 0.01592460956871676,
+            "declared": false,
+            "close": 103,
+            "tick": 120,
+            "would_return": true
+          },
+          "existing_success": false,
+          "receipt": "a1896b5047343e208779f8fd54975d8316125703260d7b4698b126064225ffca"
+        }
+      }
+    },
+    {
+      "case": "plus_long_1083_i39",
+      "task": 9,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "7a7dd9c485e853daffe4b4fdb7efac8b06380cecbc23c9daf667e53556916c95"
+        },
+        "repair_router": {
+          "check": "none",
+          "existing_success": true,
+          "receipt": "7bbb4445fabbce51baeaa09c6e61b90918d13a6758ec022affaf5766bb8014da"
+        }
+      }
+    },
+    {
+      "case": "plus_long_1094_i06",
+      "task": 9,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "early",
+          "tick": 128,
+          "early": {
+            "aperture_m": 0.019805800169706345,
+            "peak_acquisition": 0.6565201289315163,
+            "declared": false,
+            "close": 110,
+            "tick": 128,
+            "would_return": true
+          },
+          "existing_success": true,
+          "receipt": "677e58b982011f6a133b857c72269a8ecffd560620be6e0b5759ff042e44fb3d"
+        },
+        "repair_router": {
+          "check": "early",
+          "tick": 128,
+          "early": {
+            "aperture_m": 0.019805800169706345,
+            "peak_acquisition": 0.6565201289315163,
+            "declared": false,
+            "close": 110,
+            "tick": 128,
+            "would_return": true
+          },
+          "existing_success": true,
+          "receipt": "ba1d83e0614cb6537bc6dbbee7958d1a81967072644519919bead3d512a2ad79"
+        }
+      }
+    },
+    {
+      "case": "plus_long_1087_i39",
+      "task": 9,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "early",
+          "tick": 128,
+          "early": {
+            "aperture_m": 0.019542433321475983,
+            "peak_acquisition": 0.5719073449059291,
+            "declared": false,
+            "close": 110,
+            "tick": 128,
+            "would_return": true
+          },
+          "existing_success": true,
+          "receipt": "0521e670c5b95030b01f26893a1a6c663698ff478a15e2602ace8c52e6ecb913"
+        },
+        "repair_router": {
+          "check": "early",
+          "tick": 128,
+          "early": {
+            "aperture_m": 0.019542433321475983,
+            "peak_acquisition": 0.5719073449059291,
+            "declared": false,
+            "close": 110,
+            "tick": 128,
+            "would_return": true
+          },
+          "existing_success": true,
+          "receipt": "a24bfe6177d656a80c467eb77213b933364ab2df7602736f20caaa2628b9bc67"
+        }
+      }
+    },
+    {
+      "case": "plus_long_1066_i06",
+      "task": 9,
+      "category": "Camera Viewpoints",
+      "repaired": false,
+      "arms": {
+        "router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.01929740607738495,
+            "peak_acquisition": 0.9855910353903198,
+            "declared": true,
+            "close": 87,
+            "tick": 104,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "36b9fb5818a6fcaae6b98f51bd330174c7657bcfee9df4de6ee3d73cbb1c3034"
+        },
+        "repair_router": {
+          "check": "none",
+          "early": {
+            "aperture_m": 0.01929740607738495,
+            "peak_acquisition": 0.9855910353903198,
+            "declared": true,
+            "close": 87,
+            "tick": 104,
+            "would_return": false
+          },
+          "existing_success": true,
+          "receipt": "4edc4a9f35c827571afc84828d1133c84cd94897d54ad91930498201457e5ae8"
+        }
+      }
+    }
+  ],
+  "new_policy_rollouts": 0,
+  "plus_training_inputs": 0
+}

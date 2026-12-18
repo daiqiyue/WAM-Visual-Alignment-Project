@@ -1,0 +1,173 @@
+{
+  "status": "completed_CPU_existing500_validation_summary_full5000_running",
+  "checked_UTC": "2026-11-10T01:11:43.908729+00:00",
+  "training_plan_sha256": "536566325bd171a79acd33fc444a8fa86df00fd2c7e783d18e01ae2c4adf4b13",
+  "analysis_plan_sha256": "9bae6b8312de3a5f9404ebf5cd2db66781bec0347574d0aecedbe79c9000abd9",
+  "existing_GPU_job": "6911229",
+  "actual_GPU_state": "RUNNING",
+  "actual_validation_steps": [
+    0,
+    500
+  ],
+  "validation_windows": 20,
+  "validation_episodes": 10,
+  "all_initial_common_metrics_exact": true,
+  "all500_sample_augmentation_order_exact": true,
+  "common_comparisons": [
+    {
+      "metric": "mean_action_loss",
+      "moving_target": 0.03396118655800819,
+      "fixed_C0_target": 0.03418922065757215,
+      "relative_difference_percent": 0.671455042286162,
+      "paired_measured_windows": 20,
+      "new_lower_windows": 8,
+      "measured_task_episodes": 10,
+      "new_lower_task_episode_means": 4
+    },
+    {
+      "metric": "mean_photometric_action_loss",
+      "moving_target": 0.1044894115999341,
+      "fixed_C0_target": 0.10464368304237723,
+      "relative_difference_percent": 0.1476431344391127,
+      "paired_measured_windows": 20,
+      "new_lower_windows": 10,
+      "measured_task_episodes": 10,
+      "new_lower_task_episode_means": 4
+    },
+    {
+      "metric": "mean_official_optical_action_loss",
+      "moving_target": 0.09965666751377285,
+      "fixed_C0_target": 0.09845859636552631,
+      "relative_difference_percent": -1.2021986868876122,
+      "paired_measured_windows": 20,
+      "new_lower_windows": 13,
+      "measured_task_episodes": 10,
+      "new_lower_task_episode_means": 7
+    },
+    {
+      "metric": "mean_background_action_loss",
+      "moving_target": 0.5567203486338258,
+      "fixed_C0_target": 0.5525721486657857,
+      "relative_difference_percent": -0.7451137681997122,
+      "paired_measured_windows": 20,
+      "new_lower_windows": 11,
+      "measured_task_episodes": 10,
+      "new_lower_task_episode_means": 5
+    },
+    {
+      "metric": "mean_video_loss",
+      "moving_target": 0.21032541301101446,
+      "fixed_C0_target": 0.21041875295341014,
+      "relative_difference_percent": 0.04437882282479766,
+      "paired_measured_windows": 20,
+      "new_lower_windows": 8,
+      "measured_task_episodes": 10,
+      "new_lower_task_episode_means": 4
+    },
+    {
+      "metric": "mean_alignment_loss",
+      "moving_target": 0.09579825447872281,
+      "fixed_C0_target": 0.09578763768076896,
+      "relative_difference_percent": -0.011082454488986482,
+      "paired_measured_windows": 20,
+      "new_lower_windows": 9,
+      "measured_task_episodes": 10,
+      "new_lower_task_episode_means": 6
+    }
+  ],
+  "fixed_C0_progress": [
+    {
+      "metric": "mean_fixed_C0_clean_memory_error",
+      "new_initial": 0.0,
+      "new500": 7.75863529270282e-05,
+      "change_percent": null,
+      "moving_baseline500": null,
+      "baseline500_status": "unavailable; never measured, no interpolation"
+    },
+    {
+      "metric": "mean_fixed_C0_photometric_memory_error",
+      "new_initial": 0.12088849898427725,
+      "new500": 0.11806337349116802,
+      "change_percent": -2.336967963740433,
+      "moving_baseline500": null,
+      "baseline500_status": "unavailable; never measured, no interpolation"
+    },
+    {
+      "metric": "mean_fixed_C0_official_optical_memory_error",
+      "new_initial": 0.09706458309665322,
+      "new500": 0.09578737448900938,
+      "change_percent": -1.3158338158955951,
+      "moving_baseline500": null,
+      "baseline500_status": "unavailable; never measured, no interpolation"
+    },
+    {
+      "metric": "mean_fixed_C0_background_memory_error",
+      "new_initial": 0.36804141402244567,
+      "new500": 0.3591028541326523,
+      "change_percent": -2.4286831723910884,
+      "moving_baseline500": null,
+      "baseline500_status": "unavailable; never measured, no interpolation"
+    }
+  ],
+  "training_coverage": [
+    {
+      "setting": "moving_target",
+      "updates": 500,
+      "unique_episodes": 308,
+      "unique_windows": 500,
+      "per_task_updates": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 50,
+        "7": 50,
+        "8": 50,
+        "9": 50
+      },
+      "video_updates": 481,
+      "global_norm_gt1": 45
+    },
+    {
+      "setting": "fixed_C0_target",
+      "updates": 500,
+      "unique_episodes": 308,
+      "unique_windows": 500,
+      "per_task_updates": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 50,
+        "7": 50,
+        "8": 50,
+        "9": 50
+      },
+      "video_updates": 481,
+      "global_norm_gt1": 44
+    }
+  ],
+  "checkpoint500": "/path/to/Conv_AI/alignment/v20/retry1/outputs/fixed_C0_5000_attempt0/native_official_memory/seed0/step_00500_locked.pt",
+  "checkpoint500_sha256": "82f9526156ad11cf204fac4027a826f4903248ad47a8fed7329290f8b8dc2801",
+  "checkpoint500_recovery": "not separately tested; full5000 exact recovery remains required",
+  "RNG_and_module_modes_restored": true,
+  "fixed_C0_RAM_reference_stable": true,
+  "validation_sha256": {
+    "/path/to/Conv_AI/alignment/v16/outputs/native5000_attempt0/native_official_memory/seed0/validation_00000.json": "045c32f0b55e48c97c143f001ce88e72e3c323b9417e5dc153c2c1cecb58450b",
+    "/path/to/Conv_AI/alignment/v16/outputs/native5000_attempt0/native_official_memory/seed0/validation_00500.json": "7cb9997ad6695da245d44980d1a770c30a2b9d89f5dc0409b0da3dbb1c243264",
+    "/path/to/Conv_AI/alignment/v20/retry1/outputs/fixed_C0_5000_attempt0/native_official_memory/seed0/validation_00000.json": "b2608ae714406175eb15779397e17e21ff0de688fd79d700e7b81f27c92fdaf7",
+    "/path/to/Conv_AI/alignment/v20/retry1/outputs/fixed_C0_5000_attempt0/native_official_memory/seed0/validation_00500.json": "c2627674619f52c1447959fe5800e6e3f9f5702e56c1a94591c6616add66bcce"
+  },
+  "new_GPU_jobs": 0,
+  "new_validation_computation": 0,
+  "new_rollouts": 0,
+  "new_success_rate": null,
+  "full_training_completed": false,
+  "checkpoint_selection": "unchanged fixed5000",
+  "goal_achieved": false,
+  "limits": "Two early points and20 windows/10 episodes cannot establish plateau, convergence or OOD benefit. Common own-clean memory and fixed-C0 memory are distinct; old C0 metric at500 unavailable. Repeated windows/readers are not independent demonstrations."
+}

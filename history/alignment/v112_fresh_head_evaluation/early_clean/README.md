@@ -1,0 +1,13 @@
+# Earlier clean evaluation through resource accounting
+
+CPU7182584 completed0:0/7seconds and passed four resource contracts. The original v112 science plan and its eight completed CPU contracts remain unchanged. This amendment changes scheduling, storage leases and provenance only; it does not change the model, final20k selection, cases, physics/RGB guards, normalization, sampler, replanning, counter/cache/RNG or18/20OODqualification.
+
+The60oldclean rollouts have a maximum allocated case size of3,353,088bytes. The clean-only lease is16MB (greater than twice that maximum plus1MB), with one active trial. The own asset limit is85–90MB, chosen only from a fresh fullSharedcapacity scan;5MB additional safety remains reserved. This is independent of success outcomes. An insufficient capacity check blocks evaluation, never drops a case or deletes an old asset.
+
+Admission still calls the unchanged final-model verifier before doing anything else. After actual head20k and independentCPU7181031 pass, capacityCPU7182645 will hold the same storage lock as the main checkpoint writers. It preserves **the complete remaining original v107+v110 envelope**: max(0,3,503,000,000 minus actual main assets). It admits clean only if total current Shared use plus that remainder plus the clean cap plus safety stays within400GB. It therefore needs no unrelated training-completion wait and does not borrow the original experiment's reserve. The actual scan has not run yet.
+
+Actual live downstream chain: headCPU7181031 → capacityCPU7182645 → cleanGPU7182646 → existing summaryCPU7181588. Old capacity7181586/clean7181587 were both authoritatively PENDING and were cancelled with0elapsedseconds only after replacements existed; their job metadata and disposition remain in old_pending_jobs.json / old_pending_disposition.json. No running training, completed policy outcome, checkpoint or video was cancelled or deleted. The original scientific/source hashes remain readable and are verified before execution.
+
+The GPU adapter delegates the original evaluator and policy; it replaces only the lease factory and adds separately hashed provenance. It refuses nonzero shards, so OOD is not enabled by this change. Original OOD admission still requires actual clean20, the predeclared18/20guard, AI review and a fresh full-scope capacity check. This resource adjustment is not an alignment improvement or evidence of control success.
+
+Manifest: execution_plan.json, SHA identity a96c8dce7e62ec0a1878ee476e0a7b1787ab2f05813e668c79427fc77705a100. Original science plan identity:4c890d272d8bc2e4601199d3a66ee96b7364ba5467db7519584fd34c0a62fc5a. Actual resources/jobs: jobs.json, CPU_completed.json and submission_journal.jsonl.

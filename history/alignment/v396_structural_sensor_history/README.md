@@ -1,0 +1,27 @@
+# Temporal sensor median with a structural motion gate
+
+The previous brightness-based gate almost removed the benefits of the direct three-frame median. In the fixed sensor replay, the ungated median reduced median RGB RMSE from 63.12 to 57.94 for fog and from 23.75 to 20.70 for motion blur. The actual frozen-action study only evaluated the brightness-gated blend. The candidate's translation error increased by 0.28% overall. The exact three-frame control therefore remains unevaluated at the action level. [Previous control and receipts](../v395_causal_sensor_history/README.md)
+
+This diagnostic compares the exact current external RGB, causal median of the previous two observations and current observation, and a structural motion gate. The gate checks locally normalized spatial gradients, so a global intensity offset need not veto a patch. Patches that change structural gradients keep the actual current observation. The threshold is fixed before new actions are measured. Only the currently available external stream is affected. The raw reference, wrist RGB, current proprioception, task instruction, original action weights and actual generator seed are unchanged in each pair.
+
+The prior replay did not persist the two historical arrays. The new jobs therefore re-use only the first 32 original commands for all 40 fixed sensor cases. They must reproduce all previously preserved RGB and proprio arrays exactly, including the old gated condition. The original distorted input must reproduce each of the 160 archived eight-action plans before the raw reference and the new conditions are compared. No model fitting, optimization, new policy execution or scoring occurs in these jobs. No disturbance ID or future frame enters the operator.
+
+The CPU fixture passed for stationary brightness shifts, displaced edges and constant history. Slurm accepted the lock `7242355`, the two independent 20-case H100 diagnostics `7242356` and `7242357`, and the audit `7242358`. The audit precedes any decision to take either filter into real clean or OOD trials. [Actual submissions](submission.tsv) · [Implementation](study.py)
+
+The plan lock completed. CPU `7242393` decoded the exact previous two and current external images at 142 validation windows, from 71 original clean episodes. No frame after the current one was read for either filter. Direct median and structural gating changed the current clean image by median RMSE 9.856 and 1.652 on the 0–255 scale. The structural gate edited 174,585 pixels in areas flagged as changing by the independent low-pass difference, versus 877,126 for the ungated median. The pixel flag is a motion proxy. Frozen H100 `7242419` will measure both variants on the same 142 clean windows and must reproduce the recorded unfiltered action errors before comparing filtered inputs. This uses no Plus inputs or optimization. [Clean pixel receipts](clean_history_readback.json) · [Clean action lock](clean_action_plan.json) · [H100 submission](clean_action_submission.tsv)
+
+Both rendering allocations and the clean frozen-action GPU have started. The first structural shard moved while pending to a node that had just completed the same Plus evaluator. The two first measured cases reproduced the saved arrays and original commands on that node. The archival pixel-identical guard was retained. [Scheduler move](renderer_node_reassignment_20261122.json) · [First actual H100 results](GPU_7242356_0/progress.json)
+
+H100 `7242419` completed all 142 clean windows. The native action errors were identical to the archived reference in every window. The unfiltered, ungated median and structural gate first-four-step MAEs were 0.012054, 0.015847 and 0.012300. The relative differences were +31.46% and +2.04%, with episode-resampled intervals [+24.24%, +39.29%] and [−0.66%, +5.43%]. The ungated median increased error by about 64.4% on the highest motion quartile and 13.3% on the lowest. The quartiles use the separate pixel-change proxy and describe association. The structurally gated ideas are still being checked on the exact sensor replay. [Clean frozen actions](clean_action_independent_20261122.json) · [Motion quartiles](clean_action_motion_quartiles_20261122.json)
+
+## Complete frozen sensor comparison
+
+Both H100 jobs and the independent CPU `7242358` completed. All 40 cases, 160 observation arrays, original action blocks and the same-state original action errors matched the v395 archive. Case-equal first-four-step physical command errors were as follows.
+
+| Input | Translation RMS | Rotation RMS | Translation relative change |
+| --- | ---: | ---: | ---: |
+| Original perturbed camera | 0.075789 | 0.016547 | 0.00% |
+| Ungated three-frame median | 0.074279 | 0.016439 | −1.99% |
+| Structural motion gate | 0.077308 | 0.016779 | +2.01% |
+
+The task-resampled translation intervals were [−5.67%, +1.61%] for the ungated median and [−1.45%, +6.35%] for the structural motion gate, both relative to the perturbed input. No gripper commands changed relative to the raw reference. The structurally gated method worsened the fog slice from 0.06306 to 0.07078 translation RMS over 14 cases. The two conditions lack a favorable combined clean and sensor action result, so the filters were kept as mechanism diagnostics. There are zero new scores or optimizer updates for these filters. [Complete independently paired results](paired_sensor_actions_20261122.json)

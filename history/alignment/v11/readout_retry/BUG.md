@@ -1,0 +1,13 @@
+# Diagnostic-only indexing bug and repair
+
+Failed supplementary GPU job6868944 is preserved with its original107 source hashes, original protocol and output status. Actual SlurmFAILED/1:0,408allocatedGPU-seconds. No checkpoint-stage readout completed or metric/maps exported. The original training checkpoints and all40 valid policy rollouts are unchanged; this is not a policy bug or a new method contribution.
+
+The original trainer persisted validation_indices in its protocol. They are [0,1,14,15,28,29,40,41,56,57,72,73,84,85,94,95,112,113,126,127], selecting the first validation episode per task at25%/75%. The failed new diagnostic used ordinal0..19 as dataset indices. Cases0/1 matched; ordinal2 requested virtual2 instead of14 and the exact sample/task assertion stopped execution before output publication.
+
+The same mistaken ordinal would also have changed the video noise seed900+index and augmentation seed1900000+index. Repair uses the saved original virtual index for dataset access and both seeds, keeping ordinal only for corresponding expected JSON rows. Checkpoints0/1000/2000, all20 intended sample IDs/order, teacher/cache/source model, metric definitions and aggregate tolerance2e-6 remain unchanged. Original failed sources/results are read-only; repaired code has a separate readout_retry package/attempt1 output.
+
+Before retry, CPUpreflight runs the actual Windows interface, reconstructs/pins all20 saved indices/specs, decodes actual input frames and compares all60 existing augmentation metadata records across0/1000/2000. It also reproduces the ordinal2 mismatch. A queued CPU preflight is not a passed result; see evidence/preflight_job.json and cpu_data_contract.json when actually produced.
+
+Budget revision is based on a code error, not diagnostic/model success. Completedv10+v11smoke/train/eval=10980GPU-seconds; failedreadout408 is retained, giving11388spent. A single repaired attempt cap900 gives maximum12288seconds(3.4133h), below the user’s18000seconds round ceiling. This reassigns unused training allocation, not a cost reset. No new training/rollout or checkpoint choice. Isolated cold teacher encoding cost remains unavailable, and existing caches are reused.
+
+Actual CPU6869422 completed97s/0:0. All20 samples/specs and60 original augmentation metadata records match. Minimal first mismatch: ordinal2 incorrectly reads episode125:frame60; intended sample is episode19:frame62 at virtual14. Correct video seed914 and augmentation seed1900014 replace incorrect902/1900002. CUDA not initialized duringCPU test. Repaired GPU6869480 verified RUNNING onH100 compute-node with900second cap; no completed supplementary result yet.

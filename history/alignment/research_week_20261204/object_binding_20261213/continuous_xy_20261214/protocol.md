@@ -1,0 +1,25 @@
+# Continuous XY intervention on a fixed motion
+
+Prospective local protocol recorded before rendering or scoring these starts. This is a separate decision experiment. The earlier discrete switching rule did not pass its gate. Do not launch it or change that result. The estimand here is whether the new continuous estimate itself transfers to control. No outcome tuning. All previous validation and development findings are known.
+
+## Design
+
+Six tasks in order 0, 1, 4, 5, 6, 7. For each task use 128 new procedural starts with seed 1201521000 + 1000 × task + j for j from 0 to 127. Keep the first in each task for technical acceptance and in the denominator. Check image and physical uniqueness versus earlier panels. No use of reserved states or their templates. Use the existing known v1 light, texture and sensor settings plus clean, the same deterministic sensor rule, both complementary visual fits and the same initial observation convention. No inference from later images. These are project-generated resets under exposed LIBERO-Plus parameter settings. No claim about the full benchmark.
+
+The three arms operate on the very same two initial images and wrist observation. Original selects one demonstration using the frozen nearest-six and historical-success rule, separately for each fit and appearance. Hold that demonstration fixed across arms. Use the prior published local files from site_value_20261214. The frozen estimators were fitted with 186 clean training demonstrations only. No model update. No adaptive clipping, blending, extra selection or outlier removal.
+
+1. Equal supplies all positions.
+2. Continuous supplies the existing spatial residual estimate computed by sanity.location on the midpoint of the two old predictions. Change only moving XY coordinates, preserving both individual stove coordinates as one site, all other coordinates and estimated heights from Equal.
+3. Kernel supplies the raw third estimate used in the continuous model, without residual regression. Same substitution and preservation rule. This is a predesignated simpler comparator.
+
+All arms use the same library, distortion of the nominal wrist path, gripper schedule, cold reset, RNG and correction every eight commands. Use the original success logic including stove activation on T6. Cap at the earlier of 520 and the end of the motion. A valid step-limit failure is final. No retries based on outcomes. Validate saved pose and all six initial signatures. Verify each arm of fold 0 clean at j=0 in each task by exact reverse order replay, with identical actions, success and terminal state. Include only each first execution. Record trials in complete blocks. Keep technical failures separate and resume missing units only. Lock routes and compare reproduced inputs before scoring.
+
+## Primary comparison and uncertainty
+
+Estimate Continuous minus Equal in success proportion, averaged equally over edited views and both fits per physical start, starts per task, then tasks. The 768 starts, 6144 inputs, 18432 scored runs and 18 repeat checks are different counts. Use 20000 paired cluster bootstrap draws, PCG64 seed 15122673, resampling whole physical starts inside each task. Report the two-sided percentile 95% interval in points. A positive lower bound supports a benefit on this panel. Require also a positive lower limit for edited difference minus clean difference to describe an OOD-specific benefit. Report the clean tradeoff separately. No assertion of superiority to direct regression without a positive lower endpoint of Continuous minus Kernel on edits. Do not switch the primary method. Kernel minus Equal and all task, fold, family and failure breakdowns are secondary. Also give leave-one-task-out and sensitivity to resampling tasks. Conditional estimates do not cover new training seeds or templates.
+
+Treat lower XY error, ideal-registration path error, image-induced drift and changed executed commands as diagnostics. Distinguish failed goal predicates and termination from inferred contact failures. Record raw paired counts, both directions, and group by physical scene. Do not condition policy estimates on geometric improvement. For descriptive within-pair analysis record signed error versus success changes by method and view. Predictions use no truth. Truth may enter geometry checks after locking proposals. No images or outcome labels from this experiment are used in training.
+
+## Precision and resources
+
+At 128 starts per task each paired start contributes six edited contrasts. For a 15% discordance rate, a zero-effect normal approximation gives a half width around 1.12 points with independent contrasts or 2.74 points if all six contrasts per start agree. This is a planning range, not a promised sensitivity or stopping rule. Use the full preassigned set irrespective of results. Reuse old simulator, renderer, DINOv2 weights and folds. One software render pass, one frozen GPU extraction, CPU-only arm execution. Local personal scratch only, no shared storage writes. No extra simulations for model selection.

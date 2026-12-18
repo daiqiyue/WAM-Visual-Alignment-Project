@@ -1,0 +1,13 @@
+# Clean–OOD 起点与腕部画面补充核对
+
+只读取已有参考，没有新增策略训练、renderer或rollout。
+
+全部30个固定OOD案例与同任务clean案例的已保存MuJoCo状态向量、proprio和指令逐项一致。它减少了“是否用了不同起点”的疑问，但不能证明整个mjModel、wrapper或动力学常量完全相同，也不把benchmark成绩差当作严格的单因素视觉因果实验。
+
+10个Sensor案例中，6个腕部原始输入hash一致，4个不同；4个不同都属于Kitchen任务。已检查官方源码：step/reset的噪声分支只显式修改agentview_image，并没有显式给腕部图像加噪声。
+
+CPU6926558实际COMPLETED14秒，从全部10对旧录像提取第一帧。AI已实际查看全部10行对照，无人类审阅、无完整视频播放。画面中未见明显的腕部视角或物体位置变化。原始hash不同组解码后每通道MAE均值约0.612（0–255尺度）；原始hash完全相同的6个对照，解码后仍有约0.498。因此不能把MP4近似差异当成原始像素精确测量，也不能把raw hash不同直接当作强腕部扰动或故障。
+
+决定：保留当前相机增强、固定案例和case-specific初始输入guard。这里没有提供修改腕部增强或修复renderer的充分依据。Kitchen腕部原始hash细微差异的根因仍未确认；不继续为此重复GPU渲染。
+
+逐例起点记录在clean_OOD_start_vectors/by_case.csv；解码指标在cross_suite_wrist_outputs/by_case.csv，图表及实际AI审阅见该目录summary.json和AI_image_review.json。四个hash不一致案例未被排除；当前5,000步训练和40案例评测协议均未改变。新闭环收益仍待实际结果。

@@ -1,0 +1,132 @@
+{
+  "utc": "2026-11-21T02:42:03.498796+00:00",
+  "plan": "a341eeb5f12d9bbe56ddf451012f6f32aedcc3371457df07b2e91a36740f463a",
+  "jobs": {
+    "0": [
+      "7209005",
+      "compute-node"
+    ],
+    "1": [
+      "7209108",
+      "compute-node"
+    ]
+  },
+  "original_clean_only": true,
+  "frozen_readout_sha256": "04dbde841c94a69f9a74fcca8d86764d06db6d6022eb5ec91958d2ca75087609",
+  "verified_sources": {
+    "/path/to/Conv_AI/alignment/v204_local_foreground_alignment/GPU_7209005_train/completed.json": "eb5c3a1c2e5cd3cdd299aca949e6ef5073f70e9af259b4f52f22954185c49643",
+    "/path/to/Conv_AI/alignment/v204_local_foreground_alignment/GPU_7209005_train/pair_features.npz": "a2142cd85d440bf037d8de87c6f202917aab6f9929bd6df7bedaf02ee6e8710e",
+    "/path/to/Conv_AI/alignment/v204_local_foreground_alignment/GPU_7209108_validation/completed.json": "e89f0ef761ff8b95bb9c880a0a591000aadacf1c641d7589c8d160701b5999e2",
+    "/path/to/Conv_AI/alignment/v204_local_foreground_alignment/GPU_7209108_validation/pair_features.npz": "48f6def11ade21d0b7bfebd7f9b1c53c5d47b49d4a1573e0cd216303f8d115be"
+  },
+  "coverage": {
+    "train": {
+      "windows": 1602,
+      "episodes": 277,
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "pairs": 39197
+    },
+    "validation": {
+      "windows": 356,
+      "episodes": 62,
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "pairs": 8690
+    }
+  },
+  "overall": {
+    "wins": {
+      "geometry": 0.8202738699134507,
+      "geometry_and_visual": 0.9410053568943423,
+      "shifted": 0.5637803528142752
+    },
+    "paired_against_combined": {
+      "geometry": {
+        "difference": 0.12073148698089144,
+        "episode95": [
+          0.1032899267652303,
+          0.13942670511835778
+        ]
+      },
+      "shifted": {
+        "difference": 0.37722500408006715,
+        "episode95": [
+          0.35339275705155665,
+          0.40067474636863903
+        ]
+      }
+    }
+  },
+  "by_camera": {
+    "0": {
+      "wins": {
+        "geometry": 0.7125574462826413,
+        "geometry_and_visual": 0.9140794885754974,
+        "shifted": 0.4965467895657655
+      },
+      "paired_against_combined": {
+        "geometry": {
+          "difference": 0.20152204229285614,
+          "episode95": [
+            0.1625763715582353,
+            0.2396870095756458
+          ]
+        },
+        "shifted": {
+          "difference": 0.4175326990097319,
+          "episode95": [
+            0.37752674180342966,
+            0.45603296944340654
+          ]
+        }
+      }
+    },
+    "1": {
+      "wins": {
+        "geometry": 0.8564910347727535,
+        "geometry_and_visual": 0.9514604235457385,
+        "shifted": 0.5833714438423915
+      },
+      "paired_against_combined": {
+        "geometry": {
+          "difference": 0.09496938877298479,
+          "episode95": [
+            0.07113944782225087,
+            0.11818906039291961
+          ]
+        },
+        "shifted": {
+          "difference": 0.3680889797033469,
+          "episode95": [
+            0.33892612928252447,
+            0.3969563675033207
+          ]
+        }
+      }
+    }
+  },
+  "qualify_gradient": true,
+  "policy_updates": 0,
+  "new_rollouts": 0
+}

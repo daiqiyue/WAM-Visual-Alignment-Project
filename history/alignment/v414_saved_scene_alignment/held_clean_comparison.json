@@ -1,0 +1,82 @@
+{
+  "validation_episodes": 71,
+  "validation_windows": 142,
+  "same_initial_action_errors": true,
+  "statistics": {
+    "cross_scene_initial": {
+      "mae": 0.012050627030928492,
+      "first_four": 0.012054461746881313
+    },
+    "cross_scene_step_10750": {
+      "mae": 0.011988091746499837,
+      "first_four": 0.012000099066657204
+    },
+    "same_scene_initial": {
+      "mae": 0.012050627030928492,
+      "first_four": 0.012054461746881313
+    },
+    "same_scene_step_10750": {
+      "mae": 0.012009303776961052,
+      "first_four": 0.012033040721950225
+    }
+  },
+  "paired": {
+    "cross_minus_same": {
+      "mae": {
+        "episode_equal_mean_difference": -2.12120304612154e-05,
+        "episode_resample_95": [
+          -5.910173697974263e-05,
+          1.621223939896984e-05
+        ]
+      },
+      "first_four": {
+        "episode_equal_mean_difference": -3.294165529301956e-05,
+        "episode_resample_95": [
+          -8.57625949959502e-05,
+          1.9506279511941268e-05
+        ]
+      }
+    },
+    "cross_minus_initial": {
+      "mae": {
+        "episode_equal_mean_difference": -6.253528442865611e-05,
+        "episode_resample_95": [
+          -0.00012791982226019352,
+          -1.2373962852105855e-06
+        ]
+      },
+      "first_four": {
+        "episode_equal_mean_difference": -5.436268022410702e-05,
+        "episode_resample_95": [
+          -0.00013600744277595726,
+          2.21126530857258e-05
+        ]
+      }
+    },
+    "same_minus_initial": {
+      "mae": {
+        "episode_equal_mean_difference": -4.132325396744071e-05,
+        "episode_resample_95": [
+          -0.00010389273865569271,
+          1.8027977747520147e-05
+        ]
+      },
+      "first_four": {
+        "episode_equal_mean_difference": -2.1421024931087458e-05,
+        "episode_resample_95": [
+          -0.00010351369291611733,
+          5.9766900966691596e-05
+        ]
+      }
+    }
+  },
+  "source_sha256": {
+    "alignment/v362_native_scene_invariance/cross_scene/GPU_7235743_full/initial.json": "bda3352e0c420bcb842dfc97b5a11fc941277131911047e9d4e37df1bfbd21fa",
+    "alignment/v362_native_scene_invariance/cross_scene/GPU_7235743_full/validation_10750.json": "dd067316e1ee2de9238fd2850f6406a03f7fdf3410bfea9414945f2f2fdb6ed1",
+    "alignment/v362_native_scene_invariance/same_scene/GPU_7235748_full/initial.json": "bda3352e0c420bcb842dfc97b5a11fc941277131911047e9d4e37df1bfbd21fa",
+    "alignment/v362_native_scene_invariance/same_scene/GPU_7235748_full/validation_10750.json": "63854b36ffc8151373f6442489a97d7ad365d8932f204df94f4c79d6550a68bd"
+  },
+  "new_gpu_jobs_for_this_analysis": 0,
+  "new_optimizer_updates": 0,
+  "new_rollouts": 0
+}

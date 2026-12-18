@@ -1,0 +1,7 @@
+# One new read-only pooling statistic
+
+The completed DANN0.1 policy's classifier averages784 positions within each actor memory before LN/classification. This diagnostic measures the actual clean/augmentation shift retained by that global mean, four time/view means, and individual tokens. It uses the previous fixed20 validation windows and both previous augmentation probes, with the same future-noise seeds. No teacher, head, policy parameters, LR, training data, action protocol, optimizer state, rollout or official result is changed.
+
+Four equal groups: current external/current wrist/future-latent external/future-latent wrist. Future slots are the original Gaussian-conditioned latent positions. Full hidden states are transient, not cached. All8 actual memories/all40 pairs are retained as scalar measurements, with strict342 restore/nonmutation checks. A NumPy counterexample proves a possible blind spot, not its presence in the actual model.
+
+Small pre-LN mean-shift energy is not lost semantic information or poor classifier training. The actual classifier applies LN after pooling; its real post-LN shift is measured separately. A hypothetical four-group input to the same LN is a distribution change, not a trained alternative. Negative aggregate cross-group inner products are distinguished from ordinary averaging of one active view. No new training launches automatically from this probe; the running decay experiment keeps its fixed plan.

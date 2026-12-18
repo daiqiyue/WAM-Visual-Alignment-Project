@@ -1,0 +1,279 @@
+{
+  "status": "completed_actual3500_CPU_analysis_full5000_still_running",
+  "recorded_UTC": "2026-11-09T12:11:49.082494+00:00",
+  "training_plan_sha256": "1df3ce4522a35de21d9e11a3999a484122151cc3e9722bf58f83b45fbc346389",
+  "CPU_checkpoints_and_curves": {
+    "job": "6895014",
+    "elapsed_seconds": 87
+  },
+  "CPU_actual_coverage": {
+    "job": "6895015",
+    "elapsed_seconds": 11
+  },
+  "metrics": [
+    {
+      "metric": "mean_action_loss",
+      "label": "Clean\u52a8\u4f5cFM",
+      "control": 0.024894998915260657,
+      "memory": 0.024985883140470833,
+      "relative_change_percent": 0.36507021156952923,
+      "tasks_lower_out_of10": 5
+    },
+    {
+      "metric": "mean_official_optical_action_loss",
+      "label": "\u5b98\u65b9\u5149\u5b66\u52a8\u4f5cFM",
+      "control": 0.04760341662913561,
+      "memory": 0.047072167368605734,
+      "relative_change_percent": -1.11598977163484,
+      "tasks_lower_out_of10": 6
+    },
+    {
+      "metric": "mean_photometric_action_loss",
+      "label": "\u5149\u5ea6\u52a8\u4f5cFM",
+      "control": 0.05726933334954083,
+      "memory": 0.055943525140173735,
+      "relative_change_percent": -2.3150404096291544,
+      "tasks_lower_out_of10": 7
+    },
+    {
+      "metric": "mean_background_action_loss",
+      "label": "\u80cc\u666f\u52a8\u4f5cFM",
+      "control": 0.28241998380981387,
+      "memory": 0.2699190015438944,
+      "relative_change_percent": -4.426380207690195,
+      "tasks_lower_out_of10": 7
+    },
+    {
+      "metric": "mean_official_optical_memory_error",
+      "label": "\u5b98\u65b9\u5149\u5b66memory\u8bef\u5dee",
+      "control": 0.08083460777997971,
+      "memory": 0.06360943736508488,
+      "relative_change_percent": -21.309153205492482,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_photometric_memory_error",
+      "label": "\u5149\u5ea6memory\u8bef\u5dee",
+      "control": 0.08872446548193694,
+      "memory": 0.07018139697611332,
+      "relative_change_percent": -20.899611403800144,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_background_memory_error",
+      "label": "\u80cc\u666fmemory\u8bef\u5dee",
+      "control": 0.26882549077272416,
+      "memory": 0.21061355024576187,
+      "relative_change_percent": -21.654174371498502,
+      "tasks_lower_out_of10": 10
+    },
+    {
+      "metric": "mean_video_loss",
+      "label": "Clean\u89c6\u9891FM",
+      "control": 0.12491337843239307,
+      "memory": 0.12490994008257986,
+      "relative_change_percent": -0.0027525873180000993,
+      "tasks_lower_out_of10": 6
+    }
+  ],
+  "within_model2500_to3500_percent_change": {
+    "native_official_aug": {
+      "mean_action_loss": -6.000100570810396,
+      "mean_official_optical_action_loss": -9.761388141575155,
+      "mean_photometric_action_loss": -4.968755101189338,
+      "mean_background_action_loss": -10.669008491045096,
+      "mean_official_optical_memory_error": -7.005357104548038,
+      "mean_photometric_memory_error": -9.019323141372604,
+      "mean_background_memory_error": -8.695404775633275,
+      "mean_video_loss": -3.1183447016389976
+    },
+    "native_official_memory": {
+      "mean_action_loss": -5.8201225618703,
+      "mean_official_optical_action_loss": -10.350472163354995,
+      "mean_photometric_action_loss": -5.122301348681346,
+      "mean_background_action_loss": -9.280577699819903,
+      "mean_official_optical_memory_error": -11.946135552490556,
+      "mean_photometric_memory_error": -11.753538343545266,
+      "mean_background_memory_error": -11.191587568904882,
+      "mean_video_loss": -3.130112164099619
+    }
+  },
+  "retained500_1000_2000_2500_sha256_unchanged": {
+    "native_official_aug:500": "461c3989adc921aed5cb5e6419ed2de1c2fd8795890bd036809bcb077ef92768",
+    "native_official_memory:500": "fcab48852514d2a221feb3c83b085bc873d657157f58a80513d5d1124382a5c0",
+    "native_official_aug:1000": "06a92d57bd8eaeff472a7af9b341ac9255ffbe18489867dda9674a8121bee727",
+    "native_official_memory:1000": "4fa21355bc2223d73125c58bd915fca5b331fa2b66360dd711cec888eebb6460",
+    "native_official_aug:2000": "2919eb441ba8d61dc750947255add628567e142397d62270cf817ff5ff23263a",
+    "native_official_memory:2000": "05536bd762b264ed87ee1bf018566143a9bc28d5e9ea62e61afbd04803bcf510",
+    "native_official_aug:2500": "bb4a2dd10adb3c37668837e0042aec21377075073f6b9a61c1e2c8136a02d6ae",
+    "native_official_memory:2500": "f44a0614a34d12821619850145878297faf132c9955d59571b6d6b331a4aed3a"
+  },
+  "checkpoint3500_sha256": {
+    "native_official_aug": "65e641e3b2b515d7a585120d455d9b31ec604da06230666c30c854b2d1703f3e",
+    "native_official_memory": "af446e7639a33a8c083735e8c732b333c0e383e371488320662e4e56aab3c24c"
+  },
+  "coverage": [
+    {
+      "model": "native_official_aug",
+      "optimizer_updates": 3500,
+      "unique_real_windows": 1987,
+      "unique_train_episodes": 308,
+      "original_validation_episodes_excluded": 71,
+      "fixed_offline_validation_episodes": 10,
+      "episode_quarter_counts": {
+        "0": 869,
+        "1": 924,
+        "2": 877,
+        "3": 830
+      },
+      "augmentation_branches": {
+        "original_v8": 1750,
+        "official_external_optical": 1750
+      },
+      "actual_optical_joint_cells": 50,
+      "actual_optical_joint_cell_counts": {
+        "gaussian_blur:severity4": 30,
+        "glass_blur:severity9": 35,
+        "fog:severity3": 36,
+        "zoom_blur:severity4": 39,
+        "gaussian_blur:severity2": 23,
+        "zoom_blur:severity7": 34,
+        "motion_blur:severity3": 32,
+        "zoom_blur:severity6": 36,
+        "zoom_blur:severity5": 30,
+        "glass_blur:severity7": 43,
+        "fog:severity8": 41,
+        "motion_blur:severity2": 28,
+        "glass_blur:severity5": 36,
+        "motion_blur:severity8": 38,
+        "fog:severity5": 32,
+        "gaussian_blur:severity3": 31,
+        "motion_blur:severity6": 27,
+        "glass_blur:severity1": 37,
+        "motion_blur:severity10": 32,
+        "motion_blur:severity5": 38,
+        "motion_blur:severity1": 36,
+        "gaussian_blur:severity5": 32,
+        "fog:severity10": 43,
+        "gaussian_blur:severity8": 27,
+        "fog:severity6": 30,
+        "gaussian_blur:severity6": 35,
+        "gaussian_blur:severity10": 42,
+        "glass_blur:severity10": 40,
+        "gaussian_blur:severity9": 41,
+        "gaussian_blur:severity1": 41,
+        "gaussian_blur:severity7": 34,
+        "glass_blur:severity4": 34,
+        "glass_blur:severity8": 41,
+        "zoom_blur:severity10": 36,
+        "fog:severity1": 31,
+        "fog:severity7": 33,
+        "glass_blur:severity2": 37,
+        "zoom_blur:severity9": 38,
+        "zoom_blur:severity8": 41,
+        "fog:severity4": 43,
+        "glass_blur:severity6": 37,
+        "motion_blur:severity4": 32,
+        "zoom_blur:severity3": 29,
+        "motion_blur:severity7": 37,
+        "fog:severity9": 36,
+        "motion_blur:severity9": 30,
+        "zoom_blur:severity1": 42,
+        "fog:severity2": 30,
+        "zoom_blur:severity2": 39,
+        "glass_blur:severity3": 25
+      },
+      "original_clean_video_FM_updates": 3403,
+      "updates_prefix_sha256": "ec4bebc62da8dd33e8ca06b6c192f29af4b2ace33d8417b60d045336b118723f"
+    },
+    {
+      "model": "native_official_memory",
+      "optimizer_updates": 3500,
+      "unique_real_windows": 1987,
+      "unique_train_episodes": 308,
+      "original_validation_episodes_excluded": 71,
+      "fixed_offline_validation_episodes": 10,
+      "episode_quarter_counts": {
+        "0": 869,
+        "1": 924,
+        "2": 877,
+        "3": 830
+      },
+      "augmentation_branches": {
+        "original_v8": 1750,
+        "official_external_optical": 1750
+      },
+      "actual_optical_joint_cells": 50,
+      "actual_optical_joint_cell_counts": {
+        "gaussian_blur:severity4": 30,
+        "glass_blur:severity9": 35,
+        "fog:severity3": 36,
+        "zoom_blur:severity4": 39,
+        "gaussian_blur:severity2": 23,
+        "zoom_blur:severity7": 34,
+        "motion_blur:severity3": 32,
+        "zoom_blur:severity6": 36,
+        "zoom_blur:severity5": 30,
+        "glass_blur:severity7": 43,
+        "fog:severity8": 41,
+        "motion_blur:severity2": 28,
+        "glass_blur:severity5": 36,
+        "motion_blur:severity8": 38,
+        "fog:severity5": 32,
+        "gaussian_blur:severity3": 31,
+        "motion_blur:severity6": 27,
+        "glass_blur:severity1": 37,
+        "motion_blur:severity10": 32,
+        "motion_blur:severity5": 38,
+        "motion_blur:severity1": 36,
+        "gaussian_blur:severity5": 32,
+        "fog:severity10": 43,
+        "gaussian_blur:severity8": 27,
+        "fog:severity6": 30,
+        "gaussian_blur:severity6": 35,
+        "gaussian_blur:severity10": 42,
+        "glass_blur:severity10": 40,
+        "gaussian_blur:severity9": 41,
+        "gaussian_blur:severity1": 41,
+        "gaussian_blur:severity7": 34,
+        "glass_blur:severity4": 34,
+        "glass_blur:severity8": 41,
+        "zoom_blur:severity10": 36,
+        "fog:severity1": 31,
+        "fog:severity7": 33,
+        "glass_blur:severity2": 37,
+        "zoom_blur:severity9": 38,
+        "zoom_blur:severity8": 41,
+        "fog:severity4": 43,
+        "glass_blur:severity6": 37,
+        "motion_blur:severity4": 32,
+        "zoom_blur:severity3": 29,
+        "motion_blur:severity7": 37,
+        "fog:severity9": 36,
+        "motion_blur:severity9": 30,
+        "zoom_blur:severity1": 42,
+        "fog:severity2": 30,
+        "zoom_blur:severity2": 39,
+        "glass_blur:severity3": 25
+      },
+      "original_clean_video_FM_updates": 3403,
+      "updates_prefix_sha256": "ac10460ce1f2075c8cebad940c495a0415a77752da5902a286bf6b37fe369d9c"
+    }
+  ],
+  "current_training": {
+    "native_official_aug": {
+      "status": "running",
+      "actual_logged_updates": 3756,
+      "error": null
+    },
+    "native_official_memory": {
+      "status": "running",
+      "actual_logged_updates": 3754,
+      "error": null
+    }
+  },
+  "new_policy_rollouts": 0,
+  "new_success_rate": null,
+  "goal_achieved": false,
+  "next_decision": "Finish already locked5000 independent C0 pair and fixed80 exposed-development rollout. No automatic extension, weight sweep or intermediate checkpoint selection."
+}

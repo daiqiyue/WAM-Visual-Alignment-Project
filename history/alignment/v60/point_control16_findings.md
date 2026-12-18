@@ -1,0 +1,9 @@
+# 几何资格的原point控制：16更新完整通过
+
+GPU7111170实际COMPLETED367秒，独立CPU7111270实际COMPLETED14秒。16个更新的样本/actionFM/pointloss/videoFM/gradnorm全部精确复现旧v50基线，证明新cached+几何模块封装未改变该point分支。不是在此控制中训练几何目标。
+
+全部340参数、optimizer/RNG、下一更新精确恢复；checkpoint SHA `10f28b89582fcb90645c937c9188b0d661fd6b1fd4d747a1353616e9ccfa8084`。临时移除geometry calibration/teacher/projector后native4Euler8×7/replan8采样重复精确。新编码/feature磁盘写入0，304次旧缓存payload核对；历史目标生成费用不归零。
+
+独立CPU提交曾多次被真实QOSMaxSubmitJobPerUserLimit拒绝，所有receipt保留；后续槽位释放后原执行器正常提交成功，没有改变其他项目或取消/重跑GPU。下一uniform16 GPU7111288实际RUNNING；kinematic16与三组512尚未全部完成，不准入主20k或闭环。
+
+[实际独立CPU证明](point_control_smoke16_verified.json) · [作业与提交记录](jobs.json)。

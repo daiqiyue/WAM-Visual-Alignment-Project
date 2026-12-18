@@ -1,0 +1,142 @@
+{
+  "status": "completed",
+  "utc": "2026-11-15T21:39:32.309768+00:00",
+  "target": 20000,
+  "segment_logged_updates": 5000,
+  "cumulative_updates": 20000,
+  "plan_sha256": "3dfaf0839eb45082c9b87ed9a4db5beabe65274198d1e16bf205ec8616c3ab66",
+  "origin": {
+    "checkpoint": "/path/to/Conv_AI/alignment/v38/outputs/theia15000_attempt0/agra_theia/seed0/step_15000_locked.pt",
+    "sha256": "fc54deac072554785343cad12eb40a6cfb3528e95b97259f5b9e24168c2cff4c",
+    "step": 15000,
+    "optimizer_and_RNG_restored": true,
+    "initialization_unchanged": true,
+    "clean_train_only": true,
+    "v38_plan_sha256": "3dfaf0839eb45082c9b87ed9a4db5beabe65274198d1e16bf205ec8616c3ab66"
+  },
+  "checkpoint_sha256": "f92ee354d14ac2ed655e25a2775c08444f1aaaf7fb6aa37be805c837b7a93a3b",
+  "checkpoint": "/path/to/Conv_AI/alignment/v38/outputs/theia20000_attempt0/agra_theia/seed0/step_20000_locked.pt",
+  "checkpoint_bytes": 2068814021,
+  "locked_equals_restore_tested_latest": true,
+  "original_initialization_unchanged": true,
+  "optimizer_RNG_next_update_exact": true,
+  "physical_inference_repeat_exact": true,
+  "train_episodes": 308,
+  "train_windows": 17788,
+  "validation_episodes": 71,
+  "validation_windows": 142,
+  "validation": [
+    {
+      "step": 15000,
+      "action_FM_loss": 0.10231422458473645,
+      "alignment_cosine_loss": 0.3226041611231549,
+      "path": "/path/to/Conv_AI/alignment/v38/outputs/theia20000_attempt0/agra_theia/seed0/validation_15000.json"
+    },
+    {
+      "step": 16000,
+      "action_FM_loss": 0.09713142052043597,
+      "alignment_cosine_loss": 0.31855050715762123,
+      "path": "/path/to/Conv_AI/alignment/v38/outputs/theia20000_attempt0/agra_theia/seed0/validation_16000.json"
+    },
+    {
+      "step": 17000,
+      "action_FM_loss": 0.09611917945595694,
+      "alignment_cosine_loss": 0.3149488868427948,
+      "path": "/path/to/Conv_AI/alignment/v38/outputs/theia20000_attempt0/agra_theia/seed0/validation_17000.json"
+    },
+    {
+      "step": 18000,
+      "action_FM_loss": 0.09938401839708988,
+      "alignment_cosine_loss": 0.31196582925991273,
+      "path": "/path/to/Conv_AI/alignment/v38/outputs/theia20000_attempt0/agra_theia/seed0/validation_18000.json"
+    },
+    {
+      "step": 19000,
+      "action_FM_loss": 0.08833094574117535,
+      "alignment_cosine_loss": 0.3088914223120246,
+      "path": "/path/to/Conv_AI/alignment/v38/outputs/theia20000_attempt0/agra_theia/seed0/validation_19000.json"
+    },
+    {
+      "step": 20000,
+      "action_FM_loss": 0.09400846990166416,
+      "alignment_cosine_loss": 0.30641961160679937,
+      "path": "/path/to/Conv_AI/alignment/v38/outputs/theia20000_attempt0/agra_theia/seed0/validation_20000.json"
+    }
+  ],
+  "gradient_checks": {
+    "routing": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "mapping": {
+      "seed": 115000,
+      "sigma": 0.99609375,
+      "latent_shape": [
+        1,
+        16,
+        2,
+        28,
+        56
+      ],
+      "layers_zero_based": [
+        0,
+        4,
+        8,
+        12,
+        15,
+        17,
+        19,
+        23,
+        27
+      ],
+      "camera_order": [
+        "external",
+        "wrist"
+      ],
+      "rgb_indices": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "latent_rgb_groups": [
+        [
+          0
+        ],
+        [
+          2,
+          4,
+          6,
+          8
+        ]
+      ],
+      "grid_hw": [
+        14,
+        28
+      ],
+      "views_split_token_column": 14,
+      "condition_input_fields": [
+        "current_rgb",
+        "instruction"
+      ],
+      "GT_future_in_condition": false
+    },
+    "teacher_requires_grad": false,
+    "action_gradient_H8_norm": 0.0005436396459117532,
+    "weighted_alignment_gradient_H8_norm": 1.1360195458109956e-05,
+    "teacher_and_alignment_projector_are_not_action_inputs": true,
+    "head_gradient_norm": 0.9337671399116516,
+    "video_gradient_norm": 0.03215395659208298
+  },
+  "inference_never_calls_label_teacher": true,
+  "alignment_teacher": "frozen Theia CDiV, H8 patch cosine weight0.1",
+  "new_rollouts": 0,
+  "verifier_sha256": "9f1ace180ec3b2078457273cc8669895c1017f1322043d67f8bb430ce54c6740"
+}

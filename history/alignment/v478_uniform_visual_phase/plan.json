@@ -1,0 +1,749 @@
+{
+  "identity_version": 1,
+  "sources": {
+    "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/probe.py": "3d5e59c60e10c22676a781b92362aa0207cfaf97bf8436659791bd6ff2a7a888",
+    "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/GPU.sbatch": "4c4c11b0b1b76d222a5f38bcee497ebfcfd1e17fe8b02cc4b200034fce4ba29e",
+    "/path/to/Conv_AI/alignment/v478_uniform_visual_phase/CPU.sbatch": "8c253ba45e70bbf2b5d1ec2186e61e82c5f538f2418cc76a771e9826881007d5",
+    "/path/to/Conv_AI/alignment/v477_visual_demo_phase/plan.json": "2ed1665aeaaf2efd714a3597e054c7738eb8835f6bf8aeb644568d86cf69b141",
+    "/path/to/Conv_AI/alignment/v477_visual_demo_phase/verified.json": "68c46949e086d6749d489fe5360d6611dde32008c7ed50a61bb8e8c2e69d8780",
+    "/path/to/Conv_AI/alignment/v477_visual_demo_phase/probe.py": "eb1cd2a6029059329a87a03b9fd1c8e9390f16e8707c26447e93c2fa486913c8",
+    "/path/to/Conv_AI/alignment/v439_clean_grasp_phase_retrieval/probe.py": "a2c2428995ce3e8a8f479853edb92eece371605cf946dc6cb4a66eb4c88c1014",
+    "/path/to/Conv_AI/alignment/v332_spatial_teacher_transfer/probe.py": "1b1957928fb208fd115d75e5624b4994735c4afa45d5352f78305b45ca7b62fd",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/alignment/assets/facebook/dinov3-vitb16-pretrain-lvd1689m/model.safetensors": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+    "/path/to/Conv_AI/alignment/assets/facebook/dinov3-vitb16-pretrain-lvd1689m/config.json": "3c9cc418f4622fd6d5587fd142b6f3cba0ba6a69f67ced907d8b7f26118451ec"
+  },
+  "repo": "IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot",
+  "cohorts": [
+    [
+      {
+        "episode_index": 257,
+        "task_index": 0,
+        "length": 298,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000257.parquet": "264ffcfd686d80f77c87832a66f385749170255b107f8c1a326b7862230dfc6c",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000257.mp4": "b303dbaa7cab393903f01813cee89a9afb5bcdbefd64195ee835e737151f43f5",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000257.mp4": "f85a001be55d42735f3e4d8d35b1e8ffd0bb27c42fdce1d6929e784dcb154ead"
+        }
+      },
+      {
+        "episode_index": 362,
+        "task_index": 0,
+        "length": 260,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000362.parquet": "736b4e96843eb4e9adc1677b559226f7a989eb5f8cd3a65f0f4dad20b00cff88",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000362.mp4": "5ffc23dbe5290db2dda7ad32a7bc07d6745036e0cf300ddf3bdd9a36b2f10711",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000362.mp4": "94a5c3aa122cd850282f9dd98dad79c82ae01a9fb7d918697551cd5d646e3c1a"
+        }
+      },
+      {
+        "episode_index": 369,
+        "task_index": 1,
+        "length": 207,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000369.parquet": "047a3ce636932a5411aa4162d76c63102540d1bb7f88da69a3fe9f95a890ebdc",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000369.mp4": "02b3ca797b43e24bd4f92aa6bd5b254c26309eeb84783e5a33b32ff0060146b8",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000369.mp4": "755e9b0de2dbea33d7d9cdbfe1726c9c58748ffc413ddad095c69d09e45be55e"
+        }
+      },
+      {
+        "episode_index": 19,
+        "task_index": 1,
+        "length": 249,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000019.parquet": "d049fbccc6d6d11778eb57f7935e3445a63489d8fb9db78c2e0f7161b2f79b07",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000019.mp4": "fc88605e4511e3276384c0fed58e7fb8eeb65e5cb236d7e9628a9d10d52e752d",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000019.mp4": "d1c24662f54792692e1ce91e749d808818c312ab757f8e9e3ec4d72331aeccd8"
+        }
+      },
+      {
+        "episode_index": 140,
+        "task_index": 2,
+        "length": 312,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000140.parquet": "3984deb56c203d750d89dd4b452d9094de781ca1e6288b4e90aeb02e9820143d",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000140.mp4": "19fd9c27f1e1d5d5fbfee30177afb71273b2dbca17343b57691255312149bb02",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000140.mp4": "8cf2258bf21989a232f5cd475b84721bf3322f8dfd78cd44830f989cdc23f64a"
+        }
+      },
+      {
+        "episode_index": 345,
+        "task_index": 3,
+        "length": 295,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000345.parquet": "174e4daf2b2ab58dc2c554aa14844e7e457ccc1c426c13e5d59b022d00b56476",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000345.mp4": "e5b7b6c4c866f0c1fea535a05cf97597d1a1c70e0b430b4562c84a2b88fc2d91",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000345.mp4": "781c92d18246c490c16dc22c2f0ab9a7cb6cddf62d1e30f5ba718daa6d3fbd43"
+        }
+      },
+      {
+        "episode_index": 351,
+        "task_index": 3,
+        "length": 265,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000351.parquet": "62cdedced70d5d746febbf625bd6c7b2b2a186b818d58a6816421b96b37d4a62",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000351.mp4": "ddcf1c8ec13bdfe948ba82f1541da1238b43db43a11831d0ea59fa00a1d7dedc",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000351.mp4": "12ed0044de6418f84ac413134c4bcbe85765c2bde7f8fffac785b134eff1857c"
+        }
+      },
+      {
+        "episode_index": 74,
+        "task_index": 4,
+        "length": 264,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000074.parquet": "46e028e59719c02586d72b7efef306b1d50bbecb7b375a1676ff7c8d32da56d5",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000074.mp4": "9ad63b8be08a24cb439e00bfa8976d18d0aa0489b31370fb7d3886068af26e3b",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000074.mp4": "15d3ac14b9af399db3737c77cfc3e17c83c0d16c00f10a1f3a94225423cea34c"
+        }
+      },
+      {
+        "episode_index": 223,
+        "task_index": 4,
+        "length": 227,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000223.parquet": "24796645275ab2cbb3981de9cb9d84781dddc88c9ceb50464233a48a9060dcdf",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000223.mp4": "39b5e645e0def00b5b65bfb8132845d32f1e3269432afd06149184fb609069b5",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000223.mp4": "003ad10632b689318321c088d9e5561f38f7df4c181596acc91e6d87127f4d60"
+        }
+      },
+      {
+        "episode_index": 340,
+        "task_index": 5,
+        "length": 282,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000340.parquet": "62411c0ad4c73811dad4cbde697668916114dc7d61c4ea9d7d2f4d009d088737",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000340.mp4": "14e2f870dbf4ae2e30fdfcaf99d1214b62e0f6a009041eee3a19b8678e2d172a",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000340.mp4": "8409394561c552e22ee9d42c6b02e459ea5b43ab79df4994a4cf391f655ea265"
+        }
+      },
+      {
+        "episode_index": 234,
+        "task_index": 5,
+        "length": 255,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000234.parquet": "7811f08e94347bbff31f3f376ec0b67bb65f194df2e6a7527c68c3223698d941",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000234.mp4": "82269ea2e5e3d9356e5a796fd2aa706b6a6e644c05e94127af6da0551e78e6de",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000234.mp4": "b14db5e0fc9be7a509eeb49b62ee03877724ca4e0bf6b37570ce2a7b36c236d9"
+        }
+      },
+      {
+        "episode_index": 115,
+        "task_index": 6,
+        "length": 373,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000115.parquet": "f86f6fb170560010ef2bb19d6edefd4d088e30edaf0d404d9dedca5196b9b85e",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000115.mp4": "4d9ebd79ea8b246eacb9f128eecc87989d279cd37248036a8e2ba65962308ddd",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000115.mp4": "208ac58e37003b87080b3d468c604a9ec764a6ad82539068ea39a1f55323c091"
+        }
+      },
+      {
+        "episode_index": 17,
+        "task_index": 7,
+        "length": 249,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000017.parquet": "d2ff3e7261c177a322ca44766bf08a75e86cd78a207151f183584e39d7e71f1c",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000017.mp4": "d856d01c54c6b7f28a5bed02a6b77ea05e366f9a2f7300049941d991e36d5531",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000017.mp4": "74aa813a6231d0c7da0dae2284e8eaa866987906fc051376de8e8855485e4ea7"
+        }
+      },
+      {
+        "episode_index": 320,
+        "task_index": 7,
+        "length": 244,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000320.parquet": "9bbb66814d7188a996ef15c5943a9a5ebf94a4a972d8d95128a3f66900f1b863",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000320.mp4": "1642a4c0480f1d50cd55838cc67b6031355c8894e29d2a8c521b4228b3a8cf73",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000320.mp4": "24a49f0846c8b39200e201586c4048d90e3f5a93a3d659ce1ffefdcdcc01f92f"
+        }
+      },
+      {
+        "episode_index": 304,
+        "task_index": 8,
+        "length": 306,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000304.parquet": "f91bf242d2dd9c73a502d5d1e869c556deb062049a39564363e179b32e7cab36",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000304.mp4": "c793cd11bd7c63a9645d84432b11b95323e9e91b9e6362f29e71231778601588",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000304.mp4": "95ccceffba510a390561ae16e1c0860cfc456b04bbfe5bf4066ff52823ecaf71"
+        }
+      },
+      {
+        "episode_index": 274,
+        "task_index": 8,
+        "length": 230,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000274.parquet": "4e2644b937840a73ac0bba339c8451e6f8fcf799d5b6dfe704ee9689939afee6",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000274.mp4": "8d7fb49028cf6b8f528916c484a4c3d413f06b6e5b3bed862e7fc7abdb314951",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000274.mp4": "c06e591d7988eef809556ee36fb264a6e29f17b003beeb818d077c329c04aea0"
+        }
+      },
+      {
+        "episode_index": 141,
+        "task_index": 9,
+        "length": 173,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000141.parquet": "72609d020c38f82378343f7b9d3f696932aaf10108c910cffeb92ef30d896ad6",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000141.mp4": "4fe6c8ec0130b89871cd67618c3e45c8fe90dbcfd8c75f6601856a2ce3835879",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000141.mp4": "ed89608b5cc5bb6235b576f8393ef41c31efbc4b6b8e8692cd7e9cef19672298"
+        }
+      },
+      {
+        "episode_index": 55,
+        "task_index": 9,
+        "length": 178,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000055.parquet": "17e1f8dee4a5b8c29f300f6f09818ff5a274a38dc14d606839e6c27228e4b1f3",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000055.mp4": "e124ba1c1c692e7373189469412ebd12b4334b9d88bc12583565dcb481d86334",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000055.mp4": "027334f11eef3c5734750db60bc540763e0c0272d42794882ddd80302caf9e77"
+        }
+      }
+    ],
+    [
+      {
+        "episode_index": 264,
+        "task_index": 0,
+        "length": 286,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000264.parquet": "c9b3477eaf4f158d92d566aef0deedcd2203ec95aeca068da7392d8ac0a2c29a",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000264.mp4": "8dca39453317f7f87e3a141f4400e515bfef1a87284b0c6338d28fb222f46976",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000264.mp4": "2d61a9a161359f659daafe07eaf8858cbd844dd544dee740232c4cd69fc8872a"
+        }
+      },
+      {
+        "episode_index": 346,
+        "task_index": 0,
+        "length": 275,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000346.parquet": "649ca36d13cd9d784f7aa946837ae83f54315564fab0748040ea9c81059198b5",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000346.mp4": "5c83a9d664b72a9ff23d67444d166c52a8ef2d867905b645069457bc03d8b029",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000346.mp4": "781d432acbd043cd90911b32b691ab2ebc4f4772a1770367ceb078fdce5aa580"
+        }
+      },
+      {
+        "episode_index": 210,
+        "task_index": 1,
+        "length": 286,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000210.parquet": "39291907a6bc67e2db2fdaffd6feaa2d67735858a0f4e443dd40543d7dd14581",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000210.mp4": "d7f81396c3f7cc4a4444dee8ec265e91d1c04480495762bd37e05d5caf1b6a22",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000210.mp4": "224b40b5752f815780da1087046153d0190af36f06074fca0b6c2afcf1f97260"
+        }
+      },
+      {
+        "episode_index": 152,
+        "task_index": 1,
+        "length": 226,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000152.parquet": "7ccfa3b09cf349e32b95970efa75f0e562c370a2d48a2d942764755a2403c4b2",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000152.mp4": "c7043cc95e8513b51529e1b41e073c363efd353026e386ef7a9293ecea75c463",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000152.mp4": "53d3ed2a48ace3935f3e5485bc10074feca889cffc7dc4ef5a0dce633438e566"
+        }
+      },
+      {
+        "episode_index": 342,
+        "task_index": 2,
+        "length": 415,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000342.parquet": "96276228bb3344d31499681e3a7082e834b56e69299a74249fece7e178b08cf1",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000342.mp4": "f2b582c0b6405b1f0cbe9dfb340d15dbf43fa2ad7dd9c4f5f74700cd3f77dff9",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000342.mp4": "0d9d16f8ccbe8e718b8539ac31b931e5200e11e07415de50bc3190821e671643"
+        }
+      },
+      {
+        "episode_index": 87,
+        "task_index": 3,
+        "length": 263,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000087.parquet": "0f679dcee0fc2a0614ef5d75ba909f0b18f4d67ac47f88d56e734964d8188f57",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000087.mp4": "9998ba8ac528948af028379ae4e84b26e84794b0480a1089a11cd8d8fe0fc9fb",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000087.mp4": "c21504967e6bd19cf970a1166e7a377b35ae1fad723cbf0026997fa2cf6f4e93"
+        }
+      },
+      {
+        "episode_index": 184,
+        "task_index": 3,
+        "length": 239,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000184.parquet": "bd39d89511e6d91352e986502a471b9c0d5f20c0e3d6e399628ec533fb8d4c6c",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000184.mp4": "f1d036f5bc438f1a813b1427e34f7cb6f9f2fd706acec67c1730bf15fac7a89c",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000184.mp4": "964af865a950998f0e987f9191f10145c95915e0dc3605a05d2719a66bad2452"
+        }
+      },
+      {
+        "episode_index": 41,
+        "task_index": 4,
+        "length": 236,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000041.parquet": "773dad2a662465c52e9b358b6795469138281dc971920da1a2723530f7f321da",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000041.mp4": "b57843f8076de53a09f7285c8505c66394d371fd24221b8de14fa9e785a51cfa",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000041.mp4": "d1b99eb9b888f5479d41043aaf55d47a48339e005014e9a7fbde9a147517bf4a"
+        }
+      },
+      {
+        "episode_index": 98,
+        "task_index": 4,
+        "length": 285,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000098.parquet": "e52df955ecfac95106600a5d721e6caef5d25afb016e62dc73a68824c756b9a3",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000098.mp4": "281dee3095e35bd7be2ced845451a885033d970a555f77be06664827102c7ffc",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000098.mp4": "9bb2a2325b27e208fc5ee84e51ef0571373fc8687a0a900402d55bab66c99a16"
+        }
+      },
+      {
+        "episode_index": 363,
+        "task_index": 5,
+        "length": 275,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000363.parquet": "61cbf526d202b901f6b919ce30f82c715e595bf22b811e0d794d35a9bfa73417",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000363.mp4": "18bbe6fdad4fb58573a587d1ba44f90756e97204ee9e36b6bfe37a228e8aade8",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000363.mp4": "72f195f3c1e47dbf27069db19428b311f8e4692168fdbfdcbac015840c5bf4d1"
+        }
+      },
+      {
+        "episode_index": 92,
+        "task_index": 5,
+        "length": 280,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000092.parquet": "440da2320b1a4a8359e309126f04371b454fdd7a229eb06954e7483263c42018",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000092.mp4": "222927eaea0d8b0d5c23d4664c693aa51337599241c4da9caa91e84ba9ebe641",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000092.mp4": "b54ff3d13ba2352c4ca0fa12b560ce16b89a58c98c5e98ae6fd110df67afb5ff"
+        }
+      },
+      {
+        "episode_index": 10,
+        "task_index": 6,
+        "length": 383,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000010.parquet": "690e333e374dc9ff9b363dc433b5e8fd12c73f00131334d7f8c9cffcd583ea95",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000010.mp4": "e1f1d1f702f1887980df476082c7fe8b1e62e9fb751fb915b519bf04f1b512f1",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000010.mp4": "794928ec1fd9f2c31a36b5144a7cf373535d43ab4cd6cf58b06adc92276e33a1"
+        }
+      },
+      {
+        "episode_index": 328,
+        "task_index": 7,
+        "length": 271,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000328.parquet": "8e5cff7e1fa999f31013adc86313421a06cd58adfc828a92d63be8377b6723c8",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000328.mp4": "84096c55209a0335a7d48cde5395f7ce000787c7ebee62a72912e5acb4b21210",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000328.mp4": "9a8b1c81e0d82c821db1b11dfdb96bf23ec9780ecb1b42ccd6944d664d241e1d"
+        }
+      },
+      {
+        "episode_index": 42,
+        "task_index": 7,
+        "length": 244,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000042.parquet": "b2f73374bd25739a475c9fb22dc2646b3bb074396dc75470bca515f48879ad46",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000042.mp4": "7613f564aa0e12a35b7741d6c65f7b895b8ddc440828ae48bfdc8b5622621fa5",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000042.mp4": "948d04cb78b66e2d1ce5391375dcf9e86fc27f836c46d616ee74b0fd0813b83b"
+        }
+      },
+      {
+        "episode_index": 189,
+        "task_index": 8,
+        "length": 252,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000189.parquet": "48ea5310690ebb8432ac90dd3e33917e75a915c9fa9780332ac0a4f6ad6331ea",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000189.mp4": "0d96d1221b82d1589054ed751a90220e78d3131ecf0d160a024f0f79f6def3fb",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000189.mp4": "81aaf323ddaf8b24985d7e896708e3f90eae0415381534447212eb5d3b491d00"
+        }
+      },
+      {
+        "episode_index": 177,
+        "task_index": 8,
+        "length": 244,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000177.parquet": "11401d2c63dea61a2bc511ce93ae1c19a96301d8254e723695992f1f3e4df46d",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000177.mp4": "b4cf4f5ac1dbd70a3904e79a31a3090a907a3d0d0b2111e6ef1d4f713e758736",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000177.mp4": "edb0505e03dc86dda42295942e012cb091fb8ded4a41500aea97c637917664a3"
+        }
+      },
+      {
+        "episode_index": 64,
+        "task_index": 9,
+        "length": 189,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000064.parquet": "85c72305e0586d90de39c4d207efbcfc5c42e3b4c6163a92011e30abf38a58dd",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000064.mp4": "6c2505d03476fc1b34f6b7f8f883f9e6809dfb233b5b76cf23fb1743c44cfca1",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000064.mp4": "f9b668ae96708c185855115e1a37874de08876bea5109eab15a7979b63825be3"
+        }
+      },
+      {
+        "episode_index": 27,
+        "task_index": 9,
+        "length": 234,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000027.parquet": "792452673eb64202ac2f01acb339646d6b5f1f309ec2cb2e57aefd66d0357977",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000027.mp4": "1740bae53d2fb4b44cf90742f475d988918383a99b50f30e49b91d93e5b09268",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000027.mp4": "77ad17d684e49930fc906efef4044f8f06c9e8a4226012f44f5d455ad70345d6"
+        }
+      }
+    ],
+    [
+      {
+        "episode_index": 125,
+        "task_index": 0,
+        "length": 242,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000125.parquet": "e42eaf02a083923122652dbb68aa283be5d6444dbb81246d4c6e2e074e29118a",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000125.mp4": "ba744e1b73062cefc950ca2d313dee39d3616c75622db6d51ab43a1bd0e14956",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000125.mp4": "7f7ae3bed0d590a97271926f43547be2ddcd0e061c1fce039e84d7b13db45877"
+        }
+      },
+      {
+        "episode_index": 129,
+        "task_index": 0,
+        "length": 250,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000129.parquet": "56fa9abe6a45cb325ea891bc1a96743f5c0a50e2f1f10bd99aebfb9648956d0d",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000129.mp4": "471b4f5f88deb9d357743a66e3caa79bab634ba896ac367e0591c3d59141a541",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000129.mp4": "2a79e6b6d48ed62abdedf76a5cecc75a1a655280b7ae933b6b175884b9218550"
+        }
+      },
+      {
+        "episode_index": 62,
+        "task_index": 1,
+        "length": 251,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000062.parquet": "57020880b3807f04453137abf155334e1eec0968a7b7e4c15379bd21cc60e9b0",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000062.mp4": "8c68f68ee924c08dbc3c975d76faa296c4f57606906570e60cfd64b010dd4468",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000062.mp4": "12c82686c249b4ce6b00a9c30f28dfad8a68a105a3b47c73e7c4e43c1bc159d3"
+        }
+      },
+      {
+        "episode_index": 226,
+        "task_index": 2,
+        "length": 248,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000226.parquet": "7b9e03e48c0318b46c032a5c1b378eb1fa34d91d093cd2752cf215c142b5df90",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000226.mp4": "a7afddd284e271d8994b2bdd3de20e5342d5461a29a48bda7814c4d1a2a752e4",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000226.mp4": "91dfd66abda128bb4abf63875d7cb5b758c79c9025e80b18d2c5b07aac9d757a"
+        }
+      },
+      {
+        "episode_index": 142,
+        "task_index": 2,
+        "length": 300,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000142.parquet": "e61fa0ba2bebd4241bc37d07a431d8719055d86568a161d7c2560e47b18df164",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000142.mp4": "81c79ce5019206b0a480da542a3e90f43a635dde8e0d428ad9d859aaa10bc916",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000142.mp4": "d9c377e36dcbe759aa8a3571d4b23dbb7c535090c88c7375241887f18449eb41"
+        }
+      },
+      {
+        "episode_index": 72,
+        "task_index": 3,
+        "length": 271,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000072.parquet": "99c7f30d79778231604907fb17137b1b626c0c8a2f17e4ecf36b23e6153ace3f",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000072.mp4": "e425b69c295f8bf0fb18bf0ce58932158e45eca7bb77c9e1670085ef62a250f5",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000072.mp4": "dabee77aee23b584f140b216c416a49c719d8e60705826e73393c3d57aa878f7"
+        }
+      },
+      {
+        "episode_index": 93,
+        "task_index": 3,
+        "length": 235,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000093.parquet": "4bdbd3a051b7560d6f071b520568ffd28d7fbf6d77f97a01288cc0b4c89d85a8",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000093.mp4": "2cd50ac143dddf18a9b82420f83697ff0ec6112bbe9186d03676211bf4370676",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000093.mp4": "daa21bd5b7fb14bbc00cc4dfde331d938cb4fc6612b65f685ac587f106c888ea"
+        }
+      },
+      {
+        "episode_index": 222,
+        "task_index": 4,
+        "length": 243,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000222.parquet": "73c92cd0f7627382b98d02d4f683cf02294060baa7e0077c254873c57d69a5f4",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000222.mp4": "da32fdba80ba9355b405e4f7aabbb253587c330edf8ca3d70b26ea4716060779",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000222.mp4": "17627dfe83cdbe1a0e707011da9c22d67a2bbf41a5eaa2381f7255cff6bd4b91"
+        }
+      },
+      {
+        "episode_index": 196,
+        "task_index": 4,
+        "length": 269,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000196.parquet": "670717b99d7abffda7a7f59e3737cb0e902128c278097b1092d5f0c504b07069",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000196.mp4": "aa6f6b13f532d0cba778629639daf9b6198024fbe0280add964cfd745a05308c",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000196.mp4": "36430ae8b31acf5a461ae8a426f4b0534061685acea7da5ad779d4a2a7f2d6d3"
+        }
+      },
+      {
+        "episode_index": 350,
+        "task_index": 5,
+        "length": 278,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000350.parquet": "b918a91f08ebc348f533f36b48f5fb8dc743f2c5182e349ab9e8a4f40c2bb644",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000350.mp4": "a3194b40c8efc1d899cd336e42ee476355f250d11ecc6abd6e4a07a74686cc71",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000350.mp4": "e6b322bd34d3b424f6084e2725b864a20eae590acf5e0e4b6c8126e16825fb00"
+        }
+      },
+      {
+        "episode_index": 376,
+        "task_index": 6,
+        "length": 458,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000376.parquet": "f9ee833c17b5a560b48830c09cc2526d2c4881e9fcf6a7f59366d67f2ff8f872",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000376.mp4": "cf9d581033edb6197400b0afacfee4534a22b025eb5bc006df56668ea0108d78",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000376.mp4": "0f275200c4cae0d473e1f3ec6bedbbdc1750e5ad8f63ef805e262691e8e8d45f"
+        }
+      },
+      {
+        "episode_index": 314,
+        "task_index": 6,
+        "length": 383,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000314.parquet": "1822507c522890c036cea07053679ec2df2effd643ab07b365ce953b59d96a9a",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000314.mp4": "09c107a896bf20f2c9b75d06f6aeaaa7ad71b6d1465c142ed7162186aca189ac",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000314.mp4": "ff52c365392f5ae15455ff687b7a24301e7504e81a82b30f0607434dedcb7445"
+        }
+      },
+      {
+        "episode_index": 128,
+        "task_index": 7,
+        "length": 254,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000128.parquet": "ac919e53c4f02e1b1c4cab9d20a502983d3c5d4476bdc1cd7771c07d0ba0e555",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000128.mp4": "a861e23ff29ac10cf58ba2f7bce4bbb37dc3b15100842aac0ccdc452e1989f13",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000128.mp4": "2fa1a018f536985aedcfd50d0c5bad7aa9367c7b3d4c2bea20d3ecf6f636222c"
+        }
+      },
+      {
+        "episode_index": 347,
+        "task_index": 7,
+        "length": 282,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000347.parquet": "edc21c25f8819027e2a518b276df13c85ee45d0683e8b868376c23965d5fb7ae",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000347.mp4": "07b95049ac98de6253fed92fccf0356b9cef8b41c02a07303573ed2e54581a7b",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000347.mp4": "4a754f336410560c0aef75918d1b339ba1349fc3e277ccf45e7689d522968846"
+        }
+      },
+      {
+        "episode_index": 371,
+        "task_index": 8,
+        "length": 251,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000371.parquet": "44a3a39b1da4f34e073f3b459778bdde106f1a41580b7aa834f10fae513cafea",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000371.mp4": "6b7addae79245d6552bccaef82660e493ef97a2725b662348147ce972d85befd",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000371.mp4": "8f42800cd108344ef5edf5f23a55b091ef399d5d9df27fd5a60932cf3aa924af"
+        }
+      },
+      {
+        "episode_index": 14,
+        "task_index": 8,
+        "length": 257,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000014.parquet": "cb0e0b442b94e881c2c777fe72de67860a1d62a67f9ef5b62635eadc320b16e1",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000014.mp4": "4a1195f663588fd8a5c675373344ddd8de7e251678615cbd604047d75ce1bb03",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000014.mp4": "2daa8a4f1cde161119374f7ce35a5e85aee73f4042de5dad4d645564548b7786"
+        }
+      },
+      {
+        "episode_index": 374,
+        "task_index": 9,
+        "length": 173,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000374.parquet": "10b746985775f782baacb9f3970b38054c5e573193c7c8282a7603a4a4fb2196",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000374.mp4": "4a1a667e3a576984dc70c7cf80195ad44a35704c8f10350c8bb689e09b94f14c",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000374.mp4": "433b7a7775a09c48fc3446aa4ea70a58060256b043fe6828dcd844b70ae2c0e3"
+        }
+      },
+      {
+        "episode_index": 290,
+        "task_index": 9,
+        "length": 150,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000290.parquet": "6e10ae84a1cca240068226387d73a0dd3e05fc3eaacae8d0b77d78b5662f0bb6",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000290.mp4": "87d4fb8487444b40b125f55015fc04a126977f9c159aed0b4a1e589252bacded",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000290.mp4": "12c7555c6df0f468320fdc15a96898a3fd80de8772c3f47cf6ed34c6ba271d6f"
+        }
+      }
+    ],
+    [
+      {
+        "episode_index": 33,
+        "task_index": 0,
+        "length": 259,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000033.parquet": "850bd3cb84de6e10c9099757aa498b085d77b6fbfbb7cc745035b8af723f4d41",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000033.mp4": "7f09f61088a8440ce0e365c4f11d5a2220df572f5c5c81098346872343192565",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000033.mp4": "2670241038ff92c5643af57538cc99ce22f3f2b8d760a3425eb68541abf0e855"
+        }
+      },
+      {
+        "episode_index": 252,
+        "task_index": 1,
+        "length": 232,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000252.parquet": "4e0d57c99120999f54c749984f82ebfcdbe755976de3d96a23c4ca3e672408dc",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000252.mp4": "d711bf57cd23b0642e6e459b675bd74ded8ed9f026dc3c240c70e09811eb68d0",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000252.mp4": "f374de91f10e4d26650f687362330a632b94bc2dd42366af20145aaaecd94b1a"
+        }
+      },
+      {
+        "episode_index": 355,
+        "task_index": 1,
+        "length": 237,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000355.parquet": "09fd5f7d55b789b87c17a4519cd9cc7e308f0164e92eaebc8c9932978ce69a1d",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000355.mp4": "583b807a4e73751ba451117071ef2df0b58b00f68d61ebdde8b2e2c68267a8f2",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000355.mp4": "18a9532115742ed8a510569c873e718ea381bbb153b21833ef5385b1b1a648fa"
+        }
+      },
+      {
+        "episode_index": 84,
+        "task_index": 2,
+        "length": 247,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000084.parquet": "a09a57646c9c172a55b2750dc3f620cd02beeb7f0eab52d2e45573d4af7f8716",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000084.mp4": "f214eef62e4583955700794c39748ce2bbbed220fd121ca2f074fc35a5426fd6",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000084.mp4": "2da7d1932c63544ab53c55e2b51cef8a407249c17179f2bdc81823c498b81751"
+        }
+      },
+      {
+        "episode_index": 339,
+        "task_index": 2,
+        "length": 373,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000339.parquet": "f276e0167ecc0c86e27d999b1414ba3a8301d771b84b156b6ea753c02fc479a6",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000339.mp4": "e8f7d66720eda527739a8cf3d3dffd7163e65aba357020aedcc431d2773469ac",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000339.mp4": "98eb7cc69450706e7616bd3a972323aaeb2fe289b3f117a2209158779f6b56ad"
+        }
+      },
+      {
+        "episode_index": 48,
+        "task_index": 3,
+        "length": 278,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000048.parquet": "27919d4e7aee02700e99dcc57644aff5db1ca66ae5bbeb2c39a5d052c00d19bf",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000048.mp4": "2b47e1ae2abf5323752a185966ed277d584d791d40c6ba658518ce9f9decfa74",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000048.mp4": "d76871a1eac414088e7955adc5ce176b5a24448dcff17a54e79df5be6dda21b4"
+        }
+      },
+      {
+        "episode_index": 203,
+        "task_index": 3,
+        "length": 243,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000203.parquet": "bebe65109cb49a255b9c387e11a1e0da183bdb9f2be63f6d099b7931aaa51f70",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000203.mp4": "e23dba52273c76e4c61da0d577dabdd13d26a363bdd013f452a4beb22ae5b3dd",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000203.mp4": "f703d203d4fcf7cf1b53091c891f944fbb4249ce91617c509377d636e14dd71b"
+        }
+      },
+      {
+        "episode_index": 297,
+        "task_index": 4,
+        "length": 236,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000297.parquet": "bb1450200104a4db07d485e79fb4d2964639587e30b8f141fcbdc76ceaafb751",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000297.mp4": "67a91b3132d3317685bae08ceedb2ed5f344c949e2a16c841829c65ee33f2be6",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000297.mp4": "862508b29b17e6e60fec8fd848159770daeacddf4079ce77eeddac6cbb4e225f"
+        }
+      },
+      {
+        "episode_index": 266,
+        "task_index": 4,
+        "length": 240,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000266.parquet": "e4c0c1935db4818353cec7db1419e98e405c94ecc9223568fee2c4336032f565",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000266.mp4": "103bc4bb0384705cea405e3fb490b5d19f0e40080259dc55369712148be4d1ff",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000266.mp4": "cc1383d06870fe411d7f55c7af96837ddc0b8e191bef3fb211361f48a5db3a39"
+        }
+      },
+      {
+        "episode_index": 132,
+        "task_index": 5,
+        "length": 312,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000132.parquet": "29ff5d88784fbb4f48598fa0a917235bd28449adaf74189a0a1ae4877728e1fa",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000132.mp4": "14d4d60e44bee007b73ee236db839d921346a917c4723619db1aa83ba17b00d6",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000132.mp4": "8379b5d8f28479c4187202e5c92d277aac8b8d1a609c85f0f0d3efd9f4b52705"
+        }
+      },
+      {
+        "episode_index": 54,
+        "task_index": 6,
+        "length": 401,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000054.parquet": "b40bd5f4beeff3206f43baa0b6f4f34fb22ab4fe397da2be45fd5512dbe1e8c2",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000054.mp4": "aafd44c26a0f1ced853ffc98aba1ca384e456dc4727e9b735aba00f56518b0dc",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000054.mp4": "39258647becc67536c1b9a052c27453851b077d56de7cf389166b43363e37e66"
+        }
+      },
+      {
+        "episode_index": 305,
+        "task_index": 7,
+        "length": 243,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000305.parquet": "a3bebd871d5dfd12c72f5a74e7d29f568fce569e06a9219b63aede89cef28ad5",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000305.mp4": "e6f3a26fb185769fefb8506f668840cda230b40198f0402bdb950bf611a1333d",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000305.mp4": "c1e07e42eb6d77d5b391d00d2ed9522acc0f49e1f14ce2a92f4342534c77bb45"
+        }
+      },
+      {
+        "episode_index": 215,
+        "task_index": 7,
+        "length": 247,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000215.parquet": "f7a46ff40ac5ebfc4c27ccb84e49cc7d3716c75b14f8f8435646c1454ff7b677",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000215.mp4": "db0c28cdbba03c392986af7103dd1eb1c409c605ac7d602924b0187f1a5325a7",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000215.mp4": "c97b0e380c111d935ab85b175608ec78db5d8102e6f206e478236aaf68779b55"
+        }
+      },
+      {
+        "episode_index": 201,
+        "task_index": 7,
+        "length": 243,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000201.parquet": "5150e44093489ea8d8f288cd55749ee8ef69dbbec871543222123b962e13f383",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000201.mp4": "f0ae0e382721b28c8b96024ac71a9c310e3ebd28ed9b8bda5fffd8d196e52871",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000201.mp4": "d285d1faa223b3fc562984d2101dffd2803157b211cda254315e361d4a93858f"
+        }
+      },
+      {
+        "episode_index": 192,
+        "task_index": 8,
+        "length": 230,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000192.parquet": "5ddac28ae1e8d5d5bf5c74c6c01fe340683bc5d3fdea3bb5f708c3f86405f049",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000192.mp4": "3fbed46f73abbc7de7d1048ee8992333dca2682a63a2c6fec5aae6375531a2bb",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000192.mp4": "b94a1dda08971e9bfd4a74378e3f1e044ee0fbe56e1969e38dfe8aa3179384ef"
+        }
+      },
+      {
+        "episode_index": 154,
+        "task_index": 9,
+        "length": 244,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000154.parquet": "0134404655b566e25af8a90ad616c9f0b97f0cde2b15f3efa98fca24e5e7cc60",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000154.mp4": "d90f60a7875bdd544b6c31e68a47d9f0457b7c1f711639b3a7f0afd0afa47ec1",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000154.mp4": "95a4d230cd1e73e6395a2e138d5f363e9cbf1aaf40cd8f31b94d4ddcd9679ecb"
+        }
+      },
+      {
+        "episode_index": 348,
+        "task_index": 9,
+        "length": 208,
+        "data": {
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000348.parquet": "0e7045dcbac7a6a55da7300c57c7a6f0f8dee4cac03f08efee19144c20e12ed5",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.image/episode_000348.mp4": "8634ff52ed83ac5448518b1aa823f9c284bfd9b79807fae6c06fe2d2dc5d182a",
+          "/path/to/Conv_AI/phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/videos/chunk-000/observation.images.wrist_image/episode_000348.mp4": "72ac6fabdefd2899686882bd9f7a748227b8d6a6b3321e82bcaf3980df940463"
+        }
+      }
+    ]
+  ],
+  "stride": 4,
+  "first": 8,
+  "selection": "Use every fourth usable observation based solely on the manifest length. Keep all 71 held episodes.",
+  "phase_rule": "Exactly v477. Earlier RGB/proprio only. Reference labels from original clean training episodes.",
+  "scoring": "Read held action labels only after GPU features exist. Same open-start AUC and five-of-seven threshold.",
+  "eligibility": "Visual/proprio causal adds >=5 hits without extra false alerts or lower AUC versus matched static visual/proprio.",
+  "train_episodes": 308,
+  "validation_episodes": 71,
+  "optimizer_updates": 0,
+  "plus_fit_inputs": 0,
+  "new_rollouts": 0,
+  "identity_sha256": "ab5461c74afaa587d17b8b23a12a57d3050b304f5e29772eeb65458d591dd652"
+}

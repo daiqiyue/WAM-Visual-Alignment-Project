@@ -1,0 +1,97 @@
+{
+  "lock": "b051834e98effdc0ea845dc8e455d072ffb5b591719031ab6f5a7aa824d500ba",
+  "source": "92ba029634ba4a1dd91c8ddbba2cbd2fcdb38b2c842ab5888d885dbb7fa589b9",
+  "rows": [
+    {
+      "case": "plus_long_0663_i43",
+      "category": "Robot Initial States",
+      "arm": "current_aligned_head",
+      "switch": 64,
+      "first_action_change": 64,
+      "target": "white_yellow_mug_1",
+      "original": {
+        "outcome": 0,
+        "steps": 520,
+        "skipped_image_noise_code": 0,
+        "predicates": [
+          {
+            "goal": [
+              "in",
+              "white_yellow_mug_1",
+              "microwave_1_heating_region"
+            ],
+            "initially": false,
+            "first_true_step": null,
+            "at_end": false
+          },
+          {
+            "goal": [
+              "close",
+              "microwave_1"
+            ],
+            "initially": false,
+            "first_true_step": null,
+            "at_end": false
+          }
+        ],
+        "subjects": {
+          "white_yellow_mug_1": {
+            "movable": true,
+            "sustained_bilateral_closed_step": 95,
+            "moves_two_cm_step": 103
+          },
+          "microwave_1": {
+            "movable": false,
+            "sustained_bilateral_closed_step": null,
+            "moves_two_cm_step": null
+          }
+        },
+        "simultaneous_goal_step": null
+      },
+      "takeover": {
+        "outcome": 1,
+        "steps": 240,
+        "skipped_image_noise_code": 0,
+        "predicates": [
+          {
+            "goal": [
+              "in",
+              "white_yellow_mug_1",
+              "microwave_1_heating_region"
+            ],
+            "initially": false,
+            "first_true_step": 142,
+            "at_end": true
+          },
+          {
+            "goal": [
+              "close",
+              "microwave_1"
+            ],
+            "initially": false,
+            "first_true_step": 240,
+            "at_end": true
+          }
+        ],
+        "subjects": {
+          "white_yellow_mug_1": {
+            "movable": true,
+            "sustained_bilateral_closed_step": 98,
+            "moves_two_cm_step": 104
+          },
+          "microwave_1": {
+            "movable": false,
+            "sustained_bilateral_closed_step": null,
+            "moves_two_cm_step": null
+          }
+        },
+        "simultaneous_goal_step": 240
+      },
+      "reference_sha256": "eb0e78c8523850c8dc1e5c193021df6971cec259379b2af9eb6564d534511abb",
+      "intervention_sha256": "db305e11f3da2ec6cd652cf5022a815ff1b3b09c9510d845336bcee0b55dfaf3"
+    }
+  ],
+  "summary": null,
+  "plus_training_inputs": 0,
+  "new_policy_rollouts": 0
+}

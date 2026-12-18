@@ -1,0 +1,426 @@
+{
+  "status": "fixed_after_complete_outcome_table_before_video_inspection",
+  "created_UTC": "2026-11-09T06:51:11.371290+00:00",
+  "input_result_sha256": "7f6f83ba3e4ad1f6ae34374ac3e167a7c96c4a2129db55fcc8dab882f9d2f7ff",
+  "protocol_sha256": "bc72c05558b0ac7994adc047392efddcb315035f0bf444afe414f46a39b5f5c3",
+  "selection_rule": "All gains and losses, then lowest-ID common failure per category and lowest-ID common OOD success; no video-content selection",
+  "selected": [
+    {
+      "case": {
+        "case_id": "clean_case009",
+        "suite": "clean",
+        "task_index": 9,
+        "spec": {
+          "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "policy_seed": 7,
+          "init_state_id": 0
+        },
+        "category": "Clean"
+      },
+      "reasons": [
+        "lowest-ID common failure: Clean"
+      ],
+      "videos": [
+        {
+          "model": "native_background_aug",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case009/simulator_rollout.mp4",
+          "video_sha256": "71faba36d7b43cde5d359a9d3e912aa06bbeadda3c7dca3d5b1d202d5e33bbbd",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case009/metadata.json",
+          "metadata_sha256": "b08b45b85d0650a5d369f13416c38c817bc404c79f9044d64eaf5cc6a8c5724b"
+        },
+        {
+          "model": "native_background_readout",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case009/simulator_rollout.mp4",
+          "video_sha256": "6d3cfe427c8329f6af17afedde68e10f64dd5e280e004f698efe6cbc29fadac6",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case009/metadata.json",
+          "metadata_sha256": "ac22160acfb949c8206fa93ecb7a7d99d9179ceb33630ed22a4fa50ad9c36036"
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case000",
+        "suite": "plus",
+        "task_index": 0,
+        "spec": {
+          "id": 2413,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_50",
+          "category": "Light Conditions",
+          "difficulty_level": 4,
+          "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+          "suite_index": 2412,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Light Conditions"
+      },
+      "reasons": [
+        "lowest-ID common OOD success"
+      ],
+      "videos": [
+        {
+          "model": "native_background_aug",
+          "success": true,
+          "steps": 241,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case000/simulator_rollout.mp4",
+          "video_sha256": "6dfeca2fe5a35ebe200db7eb567410713f73126bf34df7ba5d17786aa2d4a9bc",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case000/metadata.json",
+          "metadata_sha256": "f56f6817a92943831da608b866eba8ea21492d3d4b1ab10debb0eebf8113737b"
+        },
+        {
+          "model": "native_background_readout",
+          "success": true,
+          "steps": 243,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case000/simulator_rollout.mp4",
+          "video_sha256": "193ff716acf08c342d485d494b940eda183e1626c95080b0d6635032ad6fcf5f",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case000/metadata.json",
+          "metadata_sha256": "adeec4fc1d16f50813c15aa673d84833cee178d675a884dd8d19555de34b2a2b"
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case001",
+        "suite": "plus",
+        "task_index": 0,
+        "spec": {
+          "id": 151,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_table_3",
+          "category": "Background Textures",
+          "difficulty_level": 2,
+          "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+          "suite_index": 150,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Background Textures"
+      },
+      "reasons": [
+        "all OOD gains"
+      ],
+      "videos": [
+        {
+          "model": "native_background_aug",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case001/simulator_rollout.mp4",
+          "video_sha256": "0acb1785122ac8514178cd5e1301bd5791b9b34a8ff01633b4d8a9dd5a06ce31",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case001/metadata.json",
+          "metadata_sha256": "62388b7acf5e40f9d57c69623c15c01cdba688fe6ba8bbce7b5ff2365495fef9"
+        },
+        {
+          "model": "native_background_readout",
+          "success": true,
+          "steps": 230,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case001/simulator_rollout.mp4",
+          "video_sha256": "f0e37fbbf1d08365e0e1f2d0140aebb5b711d9b3d786a9ec8ceaa42a0f82308f",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case001/metadata.json",
+          "metadata_sha256": "e05dab1820748b3422d77f3cac60b8b05eeab63478fe9101730d18e3d975f5de"
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case002",
+        "suite": "plus",
+        "task_index": 0,
+        "spec": {
+          "id": 1502,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_20",
+          "category": "Sensor Noise",
+          "difficulty_level": 5,
+          "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+          "suite_index": 1501,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Sensor Noise"
+      },
+      "reasons": [
+        "lowest-ID common failure: Sensor Noise"
+      ],
+      "videos": [
+        {
+          "model": "native_background_aug",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case002/simulator_rollout.mp4",
+          "video_sha256": "a43e19285a562faf90cc83c64abcbba1274e94ce00c872b81e8149b9a169bf0e",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case002/metadata.json",
+          "metadata_sha256": "75337680efa627f661dc2a3a6ce7e6235a4a464529f9418f4560cc938206342d"
+        },
+        {
+          "model": "native_background_readout",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case002/simulator_rollout.mp4",
+          "video_sha256": "0982ab1ea24c237847dd019f23be7773cc48d6d210826ead2345ab85cbf6003c",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case002/metadata.json",
+          "metadata_sha256": "1f10bbe1f6b8c5212a8a1b842090381ab3f800bfcea97359ca85867e334a8c86"
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case005",
+        "suite": "plus",
+        "task_index": 1,
+        "spec": {
+          "id": 1551,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_30",
+          "category": "Sensor Noise",
+          "difficulty_level": 4,
+          "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+          "suite_index": 1550,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Sensor Noise"
+      },
+      "reasons": [
+        "all OOD gains"
+      ],
+      "videos": [
+        {
+          "model": "native_background_aug",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case005/simulator_rollout.mp4",
+          "video_sha256": "a396c32329f236eef24ec4fcb52d032644d9c00a940366c83f9b20bc335c02f5",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case005/metadata.json",
+          "metadata_sha256": "2235b662b672f5d238074e11751c7e05dc513dd52d07b88d1d0af0bd60c62b0a"
+        },
+        {
+          "model": "native_background_readout",
+          "success": true,
+          "steps": 232,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case005/simulator_rollout.mp4",
+          "video_sha256": "c684d2222765ca8af4c79d07da54e96e828c193627092282a4c151d8786fa370",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case005/metadata.json",
+          "metadata_sha256": "ed27b7de625c6e6fc829afeb3290516638b03117f104aeca1e9534e653b2d560"
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case011",
+        "suite": "plus",
+        "task_index": 3,
+        "spec": {
+          "id": 1644,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_0_noise_32",
+          "category": "Sensor Noise",
+          "difficulty_level": 3,
+          "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "suite_index": 1643,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Sensor Noise"
+      },
+      "reasons": [
+        "all OOD losses"
+      ],
+      "videos": [
+        {
+          "model": "native_background_aug",
+          "success": true,
+          "steps": 308,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case011/simulator_rollout.mp4",
+          "video_sha256": "bd406b61b0f128baed07206d9dfb7a0ee542e9ad413faaf3bc2e853ed686ee41",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case011/metadata.json",
+          "metadata_sha256": "c7440ac624f2746f4aa92c22c719217a774050ba148b2a4920a37968b048fcfb"
+        },
+        {
+          "model": "native_background_readout",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case011/simulator_rollout.mp4",
+          "video_sha256": "da54da16c1a84b4a2331d48f8a3c76eb9b2f4256c988fa7f437f5b712b1779b1",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case011/metadata.json",
+          "metadata_sha256": "58b82119238b88502c91bc1f1a1e7c602af44b7413e309237244d6508ded26f9"
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case013",
+        "suite": "plus",
+        "task_index": 4,
+        "spec": {
+          "id": 210,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_27",
+          "category": "Background Textures",
+          "difficulty_level": 3,
+          "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+          "suite_index": 209,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Background Textures"
+      },
+      "reasons": [
+        "all OOD losses"
+      ],
+      "videos": [
+        {
+          "model": "native_background_aug",
+          "success": true,
+          "steps": 241,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case013/simulator_rollout.mp4",
+          "video_sha256": "e05c5597b5d29b6c4868e46d64108ebb42cbab36cfb2675aa06ce7ee34f6d627",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case013/metadata.json",
+          "metadata_sha256": "80304d11b307d270da6aae4c1a8fe79f8be6a3168e806e40db6a373311d00814"
+        },
+        {
+          "model": "native_background_readout",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case013/simulator_rollout.mp4",
+          "video_sha256": "efd571f57772652238a23bdf8d71a98599e32ea352f6c6a1e279da925057a8b5",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case013/metadata.json",
+          "metadata_sha256": "264bb688770428aae7b18b32aee0de9b65d967cc1819cb421c43764328b1ee9b"
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case019",
+        "suite": "plus",
+        "task_index": 6,
+        "spec": {
+          "id": 243,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_table_18",
+          "category": "Background Textures",
+          "difficulty_level": 3,
+          "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+          "suite_index": 242,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Background Textures"
+      },
+      "reasons": [
+        "lowest-ID common failure: Background Textures"
+      ],
+      "videos": [
+        {
+          "model": "native_background_aug",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case019/simulator_rollout.mp4",
+          "video_sha256": "bbf06e62de461cbca6a2fb6a72cf1167f2556b9e4686340df984c6f4c2b91475",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case019/metadata.json",
+          "metadata_sha256": "dc444fdc7a9033f35edba483840d495113832395106bafa1725c63a7a8279af3"
+        },
+        {
+          "model": "native_background_readout",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case019/simulator_rollout.mp4",
+          "video_sha256": "7f55d986878fc6500b6bc226ad693a0edd0db4049316dc439469d951bdf2f161",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case019/metadata.json",
+          "metadata_sha256": "85db5f3c8b3a19abccc35c065893ee9e725aebfc9d8190de6c38f4da69b095a9"
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case026",
+        "suite": "plus",
+        "task_index": 8,
+        "spec": {
+          "id": 1869,
+          "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_0_noise_34",
+          "category": "Sensor Noise",
+          "difficulty_level": 4,
+          "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+          "suite_index": 1868,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Sensor Noise"
+      },
+      "reasons": [
+        "all OOD losses"
+      ],
+      "videos": [
+        {
+          "model": "native_background_aug",
+          "success": true,
+          "steps": 421,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case026/simulator_rollout.mp4",
+          "video_sha256": "2742629d507b3be5dc26e0e6a41dd72acce9115fdcef29950aa72614b6367a71",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case026/metadata.json",
+          "metadata_sha256": "17a9844f68f5d2304856ebc45e604145b643c7a45fa4c6bc0355553855d1e3d3"
+        },
+        {
+          "model": "native_background_readout",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case026/simulator_rollout.mp4",
+          "video_sha256": "bc1df2f28e7672fa10a2e88d6e7701c3f97aee7daddf142c9100a2874d6fe658",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case026/metadata.json",
+          "metadata_sha256": "2c9d22134148b492f2229595ac40af4457fc442d8b2c8e9bd3d641f7fb8db334"
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "plus_case027",
+        "suite": "plus",
+        "task_index": 9,
+        "spec": {
+          "id": 2338,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_10",
+          "category": "Light Conditions",
+          "difficulty_level": 5,
+          "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "suite_index": 2337,
+          "policy_seed": 7,
+          "trials": 1
+        },
+        "category": "Light Conditions"
+      },
+      "reasons": [
+        "lowest-ID common failure: Light Conditions"
+      ],
+      "videos": [
+        {
+          "model": "native_background_aug",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case027/simulator_rollout.mp4",
+          "video_sha256": "2079c54ef8a9a0c52c574fbbef02d6837589001e34da62e28aaf634940583904",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case027/metadata.json",
+          "metadata_sha256": "7b83fb60acd8748f5dcc8b62bd89e9e27e0cc71d44a360228309c74dec73d5fd"
+        },
+        {
+          "model": "native_background_readout",
+          "success": false,
+          "steps": 520,
+          "video": "/path/to/shared/assets/cosmos_visual_alignment/generated_data/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case027/simulator_rollout.mp4",
+          "video_sha256": "660ef4239e1f9ff680a6110bc42c4fa3c4692567c6d46395add0c28682a9efbf",
+          "metadata": "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case027/metadata.json",
+          "metadata_sha256": "e38163b0bad7fd9583d832b8a0c4e61e76e3e9da807cf81df437064168618eca"
+        }
+      ]
+    }
+  ],
+  "frame_fractions": [
+    0,
+    0.3333333333333333,
+    0.6666666666666666,
+    1
+  ],
+  "source_sha256": "f126b55f50356d5b4c8f84ab5f2a40ff8defb32ba649493c70a5f0c67ffca5d8",
+  "batch_source_sha256": "294aeaf69848f2eb80508e46b8cd8b713d8290c3a4d8f855b40d79ac57b61993",
+  "new_policy_rollouts": 0,
+  "human_review_count": 0,
+  "frame_pairing": "Each row uses fractions of its own recorded rollout, not matching physical states or absolute times after the start",
+  "identity_sha256": "5c8932a67ae43488905c19a0a2f80360886c38f6bbbb0acd447017b24da4a58b"
+}

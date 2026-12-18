@@ -1,0 +1,42 @@
+{
+  "status": "locked_before_new500_validation_observation",
+  "created_UTC": "2026-11-10T01:09:15.215426+00:00",
+  "step": 500,
+  "training_plan_sha256": "536566325bd171a79acd33fc444a8fa86df00fd2c7e783d18e01ae2c4adf4b13",
+  "common_metrics": [
+    "mean_action_loss",
+    "mean_photometric_action_loss",
+    "mean_official_optical_action_loss",
+    "mean_background_action_loss",
+    "mean_video_loss",
+    "mean_alignment_loss"
+  ],
+  "fixed_C0_metrics": [
+    "mean_fixed_C0_clean_memory_error",
+    "mean_fixed_C0_photometric_memory_error",
+    "mean_fixed_C0_official_optical_memory_error",
+    "mean_fixed_C0_background_memory_error"
+  ],
+  "baseline_fixed_C0_500": "unavailable; existing v17 measurements only0/1000/5000; do not interpolate",
+  "input_checks": [
+    "same20 validation sample keys/10 episodes",
+    "exact common initial metrics",
+    "first500 training sample and augmentation sequence exact",
+    "actual500 RNG/mode instrumentation passed",
+    "actual500 fixed C0 reference stability passed",
+    "actual retained locked500 checkpoint hash; not a full recovery test"
+  ],
+  "training_summaries": [
+    "episode/window coverage",
+    "video update availability",
+    "all500 global gradient norms and norm>1 count"
+  ],
+  "comparison_scope": "common validation errors are comparable; training memory loss has different targets and must not be ranked across settings",
+  "new_GPU_jobs": 0,
+  "new_validation_computation": 0,
+  "new_rollouts": 0,
+  "checkpoint_selection": "fixed5000 remains unchanged; intermediate point never used to retune",
+  "convergence": "two points do not establish convergence or plateau",
+  "success_rate": null,
+  "identity_sha256": "9bae6b8312de3a5f9404ebf5cd2db66781bec0347574d0aecedbe79c9000abd9"
+}

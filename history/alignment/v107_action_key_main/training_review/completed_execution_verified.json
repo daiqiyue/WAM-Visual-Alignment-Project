@@ -1,0 +1,76 @@
+{
+  "utc": "2026-11-20T06:19:22.264522+00:00",
+  "status": "completed_main_and_actual_masked_diagnostic_execution_CPU_verified",
+  "CPU_job": "7178819",
+  "original_main_completed": "/path/to/Conv_AI/alignment/v107_action_key_main/completed.json",
+  "original_main_completed_sha256": "55f08e1e5163fac24234036dd472e16744a243774922206bd9139569d6916db1",
+  "science_plan_sha256": "43bd63556be7c8bfc6d7ab1edbe411f15098160fdb114ad1912255fc4472fe88",
+  "amendment_sha256": "1654649cc92ffd06da016bc17b3141aef8e0f374e857a3b7d7e3a4921466840e",
+  "verifier_source_sha256": "0a0b85d44684131ac8e61b69e1fd35676bf6f0917581ff58e887701e50e300a4",
+  "results": [
+    {
+      "arm": "none",
+      "actual_logged_main_updates": 19984,
+      "nonzero_diagnostic_steps": [
+        17,
+        101,
+        1000,
+        5000,
+        10000,
+        15000,
+        20000
+      ],
+      "masked15000_exemption_observed": false,
+      "inference_future_leak_flag_at_diagnostics": false,
+      "sources": [
+        {
+          "path": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/none/GPU_7177286/updates.jsonl",
+          "sha256": "3c925f0b10174bd822f17e02a1c7f63532ffc9a247ac164053e7fe637fd6a64d"
+        }
+      ]
+    },
+    {
+      "arm": "current",
+      "actual_logged_main_updates": 19984,
+      "nonzero_diagnostic_steps": [
+        17,
+        101,
+        1000,
+        5000,
+        10000,
+        20000
+      ],
+      "masked15000_exemption_observed": true,
+      "inference_future_leak_flag_at_diagnostics": false,
+      "sources": [
+        {
+          "path": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/current/GPU_7178525/updates.jsonl",
+          "sha256": "7571c1bae126857a4832270701e0d54242b726e329990027d79f8758d94628ff"
+        }
+      ]
+    },
+    {
+      "arm": "future",
+      "actual_logged_main_updates": 19984,
+      "nonzero_diagnostic_steps": [
+        17,
+        101,
+        1000,
+        5000,
+        10000,
+        20000
+      ],
+      "masked15000_exemption_observed": true,
+      "inference_future_leak_flag_at_diagnostics": false,
+      "sources": [
+        {
+          "path": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/future/GPU_7178610/updates.jsonl",
+          "sha256": "0e4626e54849d9c97b795c6e7a929a79e404885730ac228effe7a07322615f13"
+        }
+      ]
+    }
+  ],
+  "new_training_updates": 0,
+  "new_rollouts": 0,
+  "scope": "Actual completed traces, all prelocked diagnostic points and masked15000; not control success. Earlier aborted computation remains separate."
+}

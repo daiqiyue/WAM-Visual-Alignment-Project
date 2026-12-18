@@ -1,0 +1,1205 @@
+{
+  "plan": "e1c44be9d55bb208303c6651097b13a1164602f3e15814b8a67146a9d16ee565",
+  "receipt": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/completed.json",
+  "receipt_sha256": "47b60dcf996b281529b26734c6a8c96c159f89e1264fd76ba26b93df539e1898",
+  "new_scored_rollouts": 0,
+  "training_updates": 0,
+  "summary": {
+    "early_exterior": {
+      "gains": {
+        "pairs": 3,
+        "absent_only_in_failure_first_contact": 0,
+        "absent_only_in_failure_sustained_bilateral": 1,
+        "absent_only_in_failure_moved_2cm": 0,
+        "both_had_stable_contact_and_moved": 2
+      },
+      "losses": {
+        "pairs": 5,
+        "absent_only_in_failure_first_contact": 0,
+        "absent_only_in_failure_sustained_bilateral": 0,
+        "absent_only_in_failure_moved_2cm": 0,
+        "both_had_stable_contact_and_moved": 5
+      }
+    },
+    "early_wrist": {
+      "gains": {
+        "pairs": 2,
+        "absent_only_in_failure_first_contact": 0,
+        "absent_only_in_failure_sustained_bilateral": 0,
+        "absent_only_in_failure_moved_2cm": 0,
+        "both_had_stable_contact_and_moved": 2
+      },
+      "losses": {
+        "pairs": 4,
+        "absent_only_in_failure_first_contact": 0,
+        "absent_only_in_failure_sustained_bilateral": 3,
+        "absent_only_in_failure_moved_2cm": 2,
+        "both_had_stable_contact_and_moved": 1
+      }
+    }
+  },
+  "rows": {
+    "plus_t01_c2_v0_i08": {
+      "target": "cream_cheese_1",
+      "arms": {
+        "native": {
+          "event": {
+            "first_contact": 81,
+            "sustained_bilateral": null,
+            "sustained_closure": 378,
+            "moved_2cm": 91,
+            "goal_steps": [
+              null,
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t01_c2_v0_i08_native.json",
+            "sha256": "66702d7d376d3abba7b8077db5d6db6a997ca66650dd7e2f094fb82fc4f0aacd",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "cream_cheese_1",
+                  "basket_1_contain_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              },
+              {
+                "predicate": [
+                  "in",
+                  "butter_1",
+                  "basket_1_contain_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": false,
+            "all_goals_ever": false,
+            "max_simultaneous": 0,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        },
+        "early_exterior": {
+          "event": {
+            "first_contact": 94,
+            "sustained_bilateral": 94,
+            "sustained_closure": 89,
+            "moved_2cm": 99,
+            "goal_steps": [
+              176,
+              295
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 295,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t01_c2_v0_i08_early_exterior.json",
+            "sha256": "6e40ba41dc363b8779f7dea9730e89964c3f91c8f6f474b35b99676970a4d369",
+            "recorded_success": true
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "cream_cheese_1",
+                  "basket_1_contain_region"
+                ],
+                "first": 176,
+                "true_steps": 120,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "in",
+                  "butter_1",
+                  "basket_1_contain_region"
+                ],
+                "first": 295,
+                "true_steps": 1,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": true,
+            "max_simultaneous": 2,
+            "all_at_stop": true,
+            "target_goal_ever": true
+          }
+        },
+        "early_wrist": {
+          "event": {
+            "first_contact": 116,
+            "sustained_bilateral": 285,
+            "sustained_closure": 281,
+            "moved_2cm": 284,
+            "goal_steps": [
+              null,
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t01_c2_v0_i08_early_wrist.json",
+            "sha256": "911fa296f82c032e43a99805a538ed25e2ff8ed22da8a0d6b39aed33185f7828",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "cream_cheese_1",
+                  "basket_1_contain_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              },
+              {
+                "predicate": [
+                  "in",
+                  "butter_1",
+                  "basket_1_contain_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": false,
+            "all_goals_ever": false,
+            "max_simultaneous": 0,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        }
+      }
+    },
+    "plus_t02_c2_v0_i08": {
+      "target": "moka_pot_1",
+      "arms": {
+        "native": {
+          "event": {
+            "first_contact": 245,
+            "sustained_bilateral": 246,
+            "sustained_closure": 61,
+            "moved_2cm": 261,
+            "goal_steps": [
+              95,
+              344
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 344,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t02_c2_v0_i08_native.json",
+            "sha256": "7045b3c292675407b5b7316f4ff81cd79350edf365d53e84c4418bf538da7fa3",
+            "recorded_success": true
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 95,
+                "true_steps": 250,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": 344,
+                "true_steps": 1,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": true,
+            "max_simultaneous": 2,
+            "all_at_stop": true,
+            "target_goal_ever": true
+          }
+        },
+        "early_exterior": {
+          "event": {
+            "first_contact": 260,
+            "sustained_bilateral": 326,
+            "sustained_closure": 60,
+            "moved_2cm": 405,
+            "goal_steps": [
+              94,
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t02_c2_v0_i08_early_exterior.json",
+            "sha256": "3c92098f826dbcafd14b767f2e9d468c909f2df01ed2ba5d87a3a95bf4888656",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 94,
+                "true_steps": 427,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": false,
+            "max_simultaneous": 1,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        },
+        "early_wrist": {
+          "event": {
+            "first_contact": 231,
+            "sustained_bilateral": null,
+            "sustained_closure": 62,
+            "moved_2cm": null,
+            "goal_steps": [
+              95,
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t02_c2_v0_i08_early_wrist.json",
+            "sha256": "ad94e3194de98b9ee235a38fcce47847f0ec0ecafe9fed4347ada38c890ca07f",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 95,
+                "true_steps": 426,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": false,
+            "max_simultaneous": 1,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        }
+      }
+    },
+    "plus_t02_c2_v1_i07": {
+      "target": "moka_pot_1",
+      "arms": {
+        "native": {
+          "event": {
+            "first_contact": 244,
+            "sustained_bilateral": 246,
+            "sustained_closure": 60,
+            "moved_2cm": 255,
+            "goal_steps": [
+              101,
+              304
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 304,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t02_c2_v1_i07_native.json",
+            "sha256": "e200cfa510f94447be3a689d0628565d49e348b932ce8a55eaea5f5d5dc359c4",
+            "recorded_success": true
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 101,
+                "true_steps": 204,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": 304,
+                "true_steps": 1,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": true,
+            "max_simultaneous": 2,
+            "all_at_stop": true,
+            "target_goal_ever": true
+          }
+        },
+        "early_exterior": {
+          "event": {
+            "first_contact": 232,
+            "sustained_bilateral": 238,
+            "sustained_closure": 58,
+            "moved_2cm": 242,
+            "goal_steps": [
+              94,
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t02_c2_v1_i07_early_exterior.json",
+            "sha256": "63b634cb31d3e561c770c5c93df08b53ebdcf5931881011af4006f42741938df",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 94,
+                "true_steps": 427,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": false,
+            "max_simultaneous": 1,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        },
+        "early_wrist": {
+          "event": {
+            "first_contact": 363,
+            "sustained_bilateral": null,
+            "sustained_closure": 60,
+            "moved_2cm": 381,
+            "goal_steps": [
+              107,
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t02_c2_v1_i07_early_wrist.json",
+            "sha256": "1ceed81663d0c926298bf9372cfa304a5da8d3377506ce754be197e13fcf87c5",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 107,
+                "true_steps": 414,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": false,
+            "max_simultaneous": 1,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        }
+      }
+    },
+    "plus_t02_c2_v1_i08": {
+      "target": "moka_pot_1",
+      "arms": {
+        "native": {
+          "event": {
+            "first_contact": 236,
+            "sustained_bilateral": 240,
+            "sustained_closure": 60,
+            "moved_2cm": 246,
+            "goal_steps": [
+              99,
+              293
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 293,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t02_c2_v1_i08_native.json",
+            "sha256": "9d0a9afbc8f3679dddbda9460708704189c523bc30c6caeb4e2adeed76e4eaa0",
+            "recorded_success": true
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 99,
+                "true_steps": 195,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": 293,
+                "true_steps": 1,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": true,
+            "max_simultaneous": 2,
+            "all_at_stop": true,
+            "target_goal_ever": true
+          }
+        },
+        "early_exterior": {
+          "event": {
+            "first_contact": 219,
+            "sustained_bilateral": 221,
+            "sustained_closure": 61,
+            "moved_2cm": 234,
+            "goal_steps": [
+              93,
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t02_c2_v1_i08_early_exterior.json",
+            "sha256": "68a235f0bb37a4383ee82787fcbf6ea8e95d9969903177b1b286902c66026c64",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 93,
+                "true_steps": 428,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": false,
+            "max_simultaneous": 1,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        },
+        "early_wrist": {
+          "event": {
+            "first_contact": 390,
+            "sustained_bilateral": null,
+            "sustained_closure": 59,
+            "moved_2cm": null,
+            "goal_steps": [
+              109,
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t02_c2_v1_i08_early_wrist.json",
+            "sha256": "4cad202ced98a649f7c861e19ac4511499551cbafd32527d2811e79972b73ba8",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 109,
+                "true_steps": 412,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": false,
+            "max_simultaneous": 1,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        }
+      }
+    },
+    "plus_t05_c2_v0_i07": {
+      "target": "black_book_1",
+      "arms": {
+        "native": {
+          "event": {
+            "first_contact": 57,
+            "sustained_bilateral": 58,
+            "sustained_closure": 51,
+            "moved_2cm": 65,
+            "goal_steps": [
+              287
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 287,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t05_c2_v0_i07_native.json",
+            "sha256": "06c55d75da419ea9e8704578a9cb8731f88f052348452b251dac3fcfb9499fca",
+            "recorded_success": true
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "black_book_1",
+                  "desk_caddy_1_back_contain_region"
+                ],
+                "first": 287,
+                "true_steps": 1,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": true,
+            "max_simultaneous": 1,
+            "all_at_stop": true,
+            "target_goal_ever": true
+          }
+        },
+        "early_exterior": {
+          "event": {
+            "first_contact": 57,
+            "sustained_bilateral": 58,
+            "sustained_closure": 51,
+            "moved_2cm": 64,
+            "goal_steps": [
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t05_c2_v0_i07_early_exterior.json",
+            "sha256": "3ca68cc9509d23b27567f8f3fea2e22720a119bd455dc5ed907cb952a870fc0b",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "black_book_1",
+                  "desk_caddy_1_back_contain_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": false,
+            "all_goals_ever": false,
+            "max_simultaneous": 0,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        },
+        "early_wrist": {
+          "event": {
+            "first_contact": 57,
+            "sustained_bilateral": 59,
+            "sustained_closure": 52,
+            "moved_2cm": 67,
+            "goal_steps": [
+              216
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 216,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t05_c2_v0_i07_early_wrist.json",
+            "sha256": "4c21f6e9bcf09c65907f97dadd97a06758008f857cf3208fbc1736275f73b80b",
+            "recorded_success": true
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "black_book_1",
+                  "desk_caddy_1_back_contain_region"
+                ],
+                "first": 216,
+                "true_steps": 1,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": true,
+            "max_simultaneous": 1,
+            "all_at_stop": true,
+            "target_goal_ever": true
+          }
+        }
+      }
+    },
+    "plus_t05_c2_v0_i08": {
+      "target": "black_book_1",
+      "arms": {
+        "native": {
+          "event": {
+            "first_contact": 59,
+            "sustained_bilateral": 66,
+            "sustained_closure": 56,
+            "moved_2cm": 71,
+            "goal_steps": [
+              313
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 313,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t05_c2_v0_i08_native.json",
+            "sha256": "daa9925d63f1d6d608375ae7b7fe213b85d75acfbbc12f93f3ccc0320fd3611b",
+            "recorded_success": true
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "black_book_1",
+                  "desk_caddy_1_back_contain_region"
+                ],
+                "first": 313,
+                "true_steps": 1,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": true,
+            "max_simultaneous": 1,
+            "all_at_stop": true,
+            "target_goal_ever": true
+          }
+        },
+        "early_exterior": {
+          "event": {
+            "first_contact": 62,
+            "sustained_bilateral": 67,
+            "sustained_closure": 58,
+            "moved_2cm": 72,
+            "goal_steps": [
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t05_c2_v0_i08_early_exterior.json",
+            "sha256": "c14092ff6370fac10e22aa9477802017847ad2fae44044304e5d9013801feab6",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "black_book_1",
+                  "desk_caddy_1_back_contain_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": false,
+            "all_goals_ever": false,
+            "max_simultaneous": 0,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        },
+        "early_wrist": {
+          "event": {
+            "first_contact": 59,
+            "sustained_bilateral": 67,
+            "sustained_closure": 56,
+            "moved_2cm": 71,
+            "goal_steps": [
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t05_c2_v0_i08_early_wrist.json",
+            "sha256": "b31f3df3007f3937a5726d3e46d8ff24ad6ece2230f05d3517201a53362938ea",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "black_book_1",
+                  "desk_caddy_1_back_contain_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": false,
+            "all_goals_ever": false,
+            "max_simultaneous": 0,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        }
+      }
+    },
+    "plus_t05_c2_v1_i08": {
+      "target": "black_book_1",
+      "arms": {
+        "native": {
+          "event": {
+            "first_contact": 85,
+            "sustained_bilateral": 85,
+            "sustained_closure": 79,
+            "moved_2cm": 93,
+            "goal_steps": [
+              null
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t05_c2_v1_i08_native.json",
+            "sha256": "1d8e8cb2ba8e91bbebc4c55563f771055cbbddaa8d5285cdd324996d3b9a5cc8",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "black_book_1",
+                  "desk_caddy_1_back_contain_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": false,
+            "all_goals_ever": false,
+            "max_simultaneous": 0,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        },
+        "early_exterior": {
+          "event": {
+            "first_contact": 83,
+            "sustained_bilateral": 85,
+            "sustained_closure": 78,
+            "moved_2cm": 94,
+            "goal_steps": [
+              221
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 221,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t05_c2_v1_i08_early_exterior.json",
+            "sha256": "2e1f0f831edb63e26cf798686c28b08a7387fbbda88a358b172c96a27037c6c6",
+            "recorded_success": true
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "black_book_1",
+                  "desk_caddy_1_back_contain_region"
+                ],
+                "first": 221,
+                "true_steps": 1,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": true,
+            "max_simultaneous": 1,
+            "all_at_stop": true,
+            "target_goal_ever": true
+          }
+        },
+        "early_wrist": {
+          "event": {
+            "first_contact": 93,
+            "sustained_bilateral": 94,
+            "sustained_closure": 87,
+            "moved_2cm": 104,
+            "goal_steps": [
+              184
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 184,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t05_c2_v1_i08_early_wrist.json",
+            "sha256": "74c2b677f9168320e42601f25f390256b68df494fb8ca89fe363fb8f1813e22b",
+            "recorded_success": true
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "in",
+                  "black_book_1",
+                  "desk_caddy_1_back_contain_region"
+                ],
+                "first": 184,
+                "true_steps": 1,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              0
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": true,
+            "max_simultaneous": 1,
+            "all_at_stop": true,
+            "target_goal_ever": true
+          }
+        }
+      }
+    },
+    "plus_t08_c2_v1_i07": {
+      "target": "moka_pot_2",
+      "arms": {
+        "native": {
+          "event": {
+            "first_contact": 103,
+            "sustained_bilateral": 104,
+            "sustained_closure": 100,
+            "moved_2cm": 134,
+            "goal_steps": [
+              null,
+              null,
+              0
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 520,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t08_c2_v1_i07_native.json",
+            "sha256": "611ac64f0390a0352bd02db4c28b71ece1452fd42ec305f18ed0bbeda50eb71c",
+            "recorded_success": false
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_2",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": null,
+                "true_steps": 0,
+                "true_at_stop": false
+              },
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 0,
+                "true_steps": 521,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": false,
+            "max_simultaneous": 1,
+            "all_at_stop": false,
+            "target_goal_ever": false
+          }
+        },
+        "early_exterior": {
+          "event": {
+            "first_contact": 102,
+            "sustained_bilateral": 104,
+            "sustained_closure": 100,
+            "moved_2cm": 115,
+            "goal_steps": [
+              434,
+              177,
+              0
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 434,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t08_c2_v1_i07_early_exterior.json",
+            "sha256": "9ac1042f98458fb641af85c6b6e531faaeaf04f216be70121f2d3ff9fbef7c01",
+            "recorded_success": true
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": 434,
+                "true_steps": 1,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_2",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": 177,
+                "true_steps": 257,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 0,
+                "true_steps": 435,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": true,
+            "max_simultaneous": 3,
+            "all_at_stop": true,
+            "target_goal_ever": true
+          }
+        },
+        "early_wrist": {
+          "event": {
+            "first_contact": 104,
+            "sustained_bilateral": 105,
+            "sustained_closure": 101,
+            "moved_2cm": 120,
+            "goal_steps": [
+              364,
+              182,
+              0
+            ],
+            "initial_sim_max_delta": 0.0,
+            "steps": 364,
+            "same_recorded_outcome": true,
+            "trace": "/path/to/Conv_AI/alignment/v488_early_camera_physical_readback/CPU_7253560/plus_t08_c2_v1_i07_early_wrist.json",
+            "sha256": "f12bd74bf9b625118a9d28294d61ee77285436c8fdd31dc4e43563fe6f2db60a",
+            "recorded_success": true
+          },
+          "predicates": {
+            "goals": [
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_1",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": 364,
+                "true_steps": 1,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "on",
+                  "moka_pot_2",
+                  "flat_stove_1_cook_region"
+                ],
+                "first": 182,
+                "true_steps": 179,
+                "true_at_stop": true
+              },
+              {
+                "predicate": [
+                  "turnon",
+                  "flat_stove_1"
+                ],
+                "first": 0,
+                "true_steps": 365,
+                "true_at_stop": true
+              }
+            ],
+            "target_goal_ids": [
+              1
+            ],
+            "any_goal_ever": true,
+            "all_goals_ever": true,
+            "max_simultaneous": 3,
+            "all_at_stop": true,
+            "target_goal_ever": true
+          }
+        }
+      }
+    }
+  }
+}

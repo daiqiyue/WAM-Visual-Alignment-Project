@@ -1,0 +1,57 @@
+{
+  "status": "completed_matched1000_validation_only",
+  "utc": "2026-11-18T10:33:32.995291+00:00",
+  "rows": [
+    {
+      "arm": "none",
+      "action0": 0.0043386125830116905,
+      "action1000": 0.004354346982772384,
+      "own_aux0": 0.0,
+      "own_aux1000": 0.0,
+      "windows": 142,
+      "episodes": 71,
+      "own_aux_change_percent": null,
+      "action1000_vs_none_percent": 0.0
+    },
+    {
+      "arm": "current",
+      "action0": 0.0043386125830116905,
+      "action1000": 0.004351945965949276,
+      "own_aux0": 0.5914794282174446,
+      "own_aux1000": 0.5914401596700641,
+      "windows": 142,
+      "episodes": 71,
+      "own_aux_change_percent": -0.006639038571265576,
+      "action1000_vs_none_percent": -0.055140686596810706
+    },
+    {
+      "arm": "future",
+      "action0": 0.0043386125830116905,
+      "action1000": 0.004345070835306231,
+      "own_aux0": 0.4952813130868992,
+      "own_aux1000": 0.4952376680055135,
+      "windows": 142,
+      "episodes": 71,
+      "own_aux_change_percent": -0.008812180115114199,
+      "action1000_vs_none_percent": -0.21303188521386573
+    }
+  ],
+  "actual_updates_snapshot": {
+    "none": 2500,
+    "current": 2000,
+    "future": 1823
+  },
+  "action_video_chart": "/path/to/shared/assets/cosmos_visual_alignment/v73_native_evaluation/progress/20261118T102100674773Z/main_losses.png",
+  "own_alignment_chart": "/path/to/shared/assets/cosmos_visual_alignment/v73_native_evaluation/progress/20261118T102100674773Z/alignment_losses.png",
+  "new_scored_rollouts": 0,
+  "auxiliary_loss_definition": "unweighted SmoothL1+(1-cosine),mean8 readers. Targets differ between current/future; not MSE or a cross-objective ranking.",
+  "training_sufficiency": "unproven; only1000-step checkpoint measured; auxiliary validation changed less than0.01percent, no plateau/convergence claim",
+  "gradient_diagnostic": {
+    "GPU_job": 7156952,
+    "scheduler_state": "RUNNING",
+    "plan": "/path/to/Conv_AI/alignment/v74_gradient_balance/plan.json",
+    "new_training_updates": 0,
+    "new_scored_rollouts": 0,
+    "results": "unavailable until actual GPU/CPU verification"
+  }
+}

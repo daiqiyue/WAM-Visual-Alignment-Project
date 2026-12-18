@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "CPU_job": "6922414",
+  "recovery_plan_sha256": "79f89099cc782e95658072c4a74dd9e849257878d40f2e526e968c5011cd00d8",
+  "summary_sha256": "67afcb08c86c72fd5c9a66d8f64f559431c51fffad72e180ee1711697941597b",
+  "valid_new_trials": 80,
+  "strict_matched_starts": 80,
+  "original_completed_noncanonical_trials": 2,
+  "original_aborted_partial_trials": 2,
+  "total_new_trial_attempts": 84,
+  "original_records_untouched": true,
+  "corrected_cases": [
+    {
+      "mode": "native_official_aug",
+      "case_id": "clean_case003",
+      "out": "/path/to/Conv_AI/alignment/v21/evaluation/recovery2/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03",
+      "completed": true,
+      "first_input_exact": true,
+      "initial_physics_exact": true,
+      "checkpoint_restore": {
+        "passed": true,
+        "tensors": 336,
+        "checkpoint_step": 5000,
+        "all_parameters_exact": true,
+        "strict_original_initialization_and_sources": true,
+        "no_loss_only_head_present": true,
+        "no_added_online_teacher_or_projector": true
+      },
+      "latency": {
+        "median": 0.25095495593268424,
+        "count": 27,
+        "scope": "resident policy, excludes renderer/IPC/model loading; includes first prompt encode"
+      },
+      "success": true
+    },
+    {
+      "mode": "native_official_memory",
+      "case_id": "clean_case000",
+      "out": "/path/to/Conv_AI/alignment/v21/evaluation/recovery2/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00",
+      "completed": true,
+      "first_input_exact": true,
+      "initial_physics_exact": true,
+      "checkpoint_restore": {
+        "passed": true,
+        "tensors": 336,
+        "checkpoint_step": 5000,
+        "all_parameters_exact": true,
+        "strict_original_initialization_and_sources": true,
+        "no_loss_only_head_present": true,
+        "no_added_online_teacher_or_projector": true
+      },
+      "latency": {
+        "median": 0.2521258440101519,
+        "count": 35,
+        "scope": "resident policy, excludes renderer/IPC/model loading; includes first prompt encode"
+      },
+      "success": true
+    }
+  ],
+  "R1_native_completed_but_postcheck_FAILED_jobs": [
+    "6921360",
+    "6921361"
+  ],
+  "unchanged_statistics_priority_bootstrap_and_case_weights": true,
+  "no_success_based_repeats": true,
+  "no_new_training": true,
+  "latency": "R1 shards measure nine new cases each; two R2 cases separately stored in GPU_result. No pooled medians.",
+  "limits": "Raw RGB differs in original failed-node attempts; precise rendering cause unresolved. Canonical reruns are a protocol correction, not method improvement."
+}

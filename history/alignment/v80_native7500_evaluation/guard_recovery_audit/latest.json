@@ -1,0 +1,138 @@
+{
+  "snapshot": "alignment/v80_native7500_evaluation/guard_recovery_audit/20261118T180157124149Z",
+  "summary": {
+    "utc": "2026-11-18T18:01:57.124149+00:00",
+    "status": "partial_recovery_evidence_not_final_scores",
+    "scientific_evaluation_plan_sha256": "db5b3d4b2014944d07b84410ef7b91075cfa6a10d96e0437a7d0e9e3d749d9d0",
+    "unchanged_recovery_plan_sha256": "a324a3eab3114230ab7640573d4359c8b3ab9716e1b77767a8f72d567529550f",
+    "probes": {
+      "7160048": {
+        "status": "completed_exact_two_zero_action_reconstructions",
+        "source": "/path/to/shared/assets/cosmos_visual_alignment/v80_recovery_7159498/reset_probes/7160048/completed.json",
+        "source_sha256": "7139c231e1be431921802d9c3ecc4018eb5803532dfe7c132c9180833a041cc1",
+        "node": "compute-node",
+        "case_id": "plus_t05_c0_v0_i07",
+        "repeat_count": 2,
+        "independent_demonstrations": false
+      },
+      "7160049": {
+        "status": "completed_exact_two_zero_action_reconstructions",
+        "source": "/path/to/shared/assets/cosmos_visual_alignment/v80_recovery_7159498/reset_probes/7160049/completed.json",
+        "source_sha256": "e1156979fa933ed4684429196e2385778e618f80230123b76f16cf57e020c0f4",
+        "node": "compute-node",
+        "case_id": "plus_t05_c0_v0_i07",
+        "repeat_count": 2,
+        "independent_demonstrations": false
+      },
+      "7160050": {
+        "status": "completed_exact_two_zero_action_reconstructions",
+        "source": "/path/to/shared/assets/cosmos_visual_alignment/v80_recovery_7159498/reset_probes/7160050/completed.json",
+        "source_sha256": "2ef56eacd4ade4e300738d30be72bb6ad50aeb833363bb3288e7576836bab3a8",
+        "node": "compute-node",
+        "case_id": "plus_t06_c2_v0_i07",
+        "repeat_count": 2,
+        "independent_demonstrations": false
+      },
+      "7160051": {
+        "status": "completed_exact_two_zero_action_reconstructions",
+        "source": "/path/to/shared/assets/cosmos_visual_alignment/v80_recovery_7159498/reset_probes/7160051/completed.json",
+        "source_sha256": "cb90219e4083ea61942811283149543b569059536d96dfdb119b83f57ce459e3",
+        "node": "compute-node",
+        "case_id": "plus_t06_c2_v0_i07",
+        "repeat_count": 2,
+        "independent_demonstrations": false
+      }
+    },
+    "first_case_recoveries": {
+      "future-s4": {
+        "job": 7160049,
+        "arm": "future",
+        "shard": 4,
+        "case_id": "plus_t05_c0_v0_i07",
+        "GPU_action_passthrough": {
+          "status": "completed",
+          "path": "alignment/v80_native7500_evaluation/evaluation/future/shard4/recovery_wrapper/GPU_capture_passthrough.json",
+          "sha256": "8d04897be723961c8a170167402420421f8e3fded618600152d5c6177c728b15",
+          "comparison": "np.array_equal physical actions, two predictions; zero executed actions"
+        },
+        "strict_current_guard": {
+          "status": "passed_original_unchanged_guard",
+          "path": "/path/to/shared/assets/cosmos_visual_alignment/v80_native7500_evaluation/rollouts/future/plus/plus_t05_c0_v0_i07/first_current_before_guard.json",
+          "sha256": "3928663ee71949f01bcab821d163f30de3ac3f52b6894a29a9bd354f1bd89487"
+        },
+        "completed_rollout": {
+          "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v80_native7500_evaluation/rollouts/future/plus/plus_t05_c0_v0_i07/metadata.json",
+          "metadata_sha256": "0978ad168827d9ae070e364b17b1a871a78d52eacf2a8652d1cdf746b523227f",
+          "success": true,
+          "steps": 258,
+          "termination_reason": "simulator_success",
+          "valid_policy_failure_retained": false
+        },
+        "all_reset_and_chunk_trace_checks_verified": true,
+        "entire_shard_completed": false
+      },
+      "current-s5": {
+        "job": 7160050,
+        "arm": "current",
+        "shard": 5,
+        "case_id": "plus_t06_c2_v0_i07",
+        "GPU_action_passthrough": {
+          "status": "completed",
+          "path": "alignment/v80_native7500_evaluation/evaluation/current/shard5/recovery_wrapper/GPU_capture_passthrough.json",
+          "sha256": "7cf0640e6d22c39a7f5836399c6661b8c414d1ac5254ddf838cc2222fdbd5b35",
+          "comparison": "np.array_equal physical actions, two predictions; zero executed actions"
+        },
+        "strict_current_guard": {
+          "status": "passed_original_unchanged_guard",
+          "path": "/path/to/shared/assets/cosmos_visual_alignment/v80_native7500_evaluation/rollouts/current/plus/plus_t06_c2_v0_i07/first_current_before_guard.json",
+          "sha256": "a078c21360f1c0a141345e4e2e4ee56087a0b6b0af55a5a5e9eb03185783b6d4"
+        },
+        "completed_rollout": {
+          "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v80_native7500_evaluation/rollouts/current/plus/plus_t06_c2_v0_i07/metadata.json",
+          "metadata_sha256": "8584ebfd3a97d17e82e2f8287a143cf7ff5d46545b2f6c76ff1241723b6bc4ff",
+          "success": true,
+          "steps": 208,
+          "termination_reason": "simulator_success",
+          "valid_policy_failure_retained": false
+        },
+        "all_reset_and_chunk_trace_checks_verified": true,
+        "entire_shard_completed": false
+      },
+      "future-s5": {
+        "job": 7160051,
+        "arm": "future",
+        "shard": 5,
+        "case_id": "plus_t06_c2_v0_i07",
+        "GPU_action_passthrough": {
+          "status": "completed",
+          "path": "alignment/v80_native7500_evaluation/evaluation/future/shard5/recovery_wrapper/GPU_capture_passthrough.json",
+          "sha256": "8d04897be723961c8a170167402420421f8e3fded618600152d5c6177c728b15",
+          "comparison": "np.array_equal physical actions, two predictions; zero executed actions"
+        },
+        "strict_current_guard": {
+          "status": "passed_original_unchanged_guard",
+          "path": "/path/to/shared/assets/cosmos_visual_alignment/v80_native7500_evaluation/rollouts/future/plus/plus_t06_c2_v0_i07/first_current_before_guard.json",
+          "sha256": "35966cec678da931146fa7cb7aa0a3e3f580f565636ca10bd84d963ceddc549a"
+        },
+        "completed_rollout": {
+          "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v80_native7500_evaluation/rollouts/future/plus/plus_t06_c2_v0_i07/metadata.json",
+          "metadata_sha256": "b4b4272d46a32b29d1f77fff85b9993bd8dc720348af36c0eb9c8f8a86571164",
+          "success": true,
+          "steps": 208,
+          "termination_reason": "simulator_success",
+          "valid_policy_failure_retained": false
+        },
+        "all_reset_and_chunk_trace_checks_verified": true,
+        "entire_shard_completed": false
+      }
+    },
+    "validated_rollouts_snapshot": "/path/to/Conv_AI/alignment/v80_native7500_evaluation/progress_audit/snapshots/20261118T180007874824Z",
+    "original_initialization_fault_root_cause": "unavailable: original actual RGB/proprio/instruction not preserved before assertion; original simulator state exact; no nodewide failure claim",
+    "readonly_startup_diagnostic_note": "GPUless srun --gres=none returned no devices as expected from device isolation; this is not evidence of a node/GPU fault. Main reconstruction later used its allocated H100 successfully. Temporary startup wait did not trigger a restart.",
+    "new_training_updates": 0,
+    "new_rollouts_run_by_this_audit": 0,
+    "strict_original_guard_not_relaxed": true,
+    "genuine_policy_failures_never_rerun": true,
+    "all_three_failed_first_cases_now_validated": true
+  }
+}

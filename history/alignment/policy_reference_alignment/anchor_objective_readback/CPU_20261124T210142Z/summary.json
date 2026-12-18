@@ -1,0 +1,156 @@
+{
+  "status": "completed_CPU_readback",
+  "utc": "2026-11-24T21:01:42.511381+00:00",
+  "retained_updates_read": 10000,
+  "raw_JSON_and_CSV_exact": true,
+  "new_optimizer_updates": 0,
+  "GPU_calls": 0,
+  "new_rollouts": 0,
+  "Shared_writes": 0,
+  "sources": {
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training_report/CPU_7291472/raw_first5000_training.csv": "38df3b94144e0c21125e1b15b462e8346284c76efb179b3cba97e48397130271",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/CONFIG_LOCK.json": "4cea17fec64c3d6260f91395e035e81ad678f34e15d2ac75c483a125bb8c7965",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/core.py": "3d4a80503c51bd1c6513b1a5690d0a9b644207d0c70148944c1d21794ed3248e",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/objective.py": "501f3dd695d5f778d1aeda797da6f8ca3794ab5523a675736b793e36f2fef785",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/reference_control_training_verified.json": "f88fd72ee5c5041278c0569dc060f3c82b41ea2d003a75534dac3068f2e9485f",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/qualification/GPU_7287194/reference_control/updates.jsonl": "2a5712013825d15703357ea2c2c886f79dfef23e08ccd6f581ebadcea7979e68",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_1/all_main_updates.jsonl": "afad2017c1758f715be9be540c017cf046237e9c4d3ec0773e524461b0c2eb72",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/reference_and_KV_training_verified.json": "dafb530768ba2f080ffaad129cc35c90750c3fbe49c1a83070c770cd37380d81",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/qualification/GPU_7287194/reference_and_KV/updates.jsonl": "483d5ca6e7869d383b1c9ce7f59c72555fe9ff6403521a92f2cb9589827f2371",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_1/all_main_updates.jsonl": "fa68a74bf7364de1e6b4a6cbc5bf81d5557fbb5603e1ec36e9d7de0ff89b1e1e"
+  },
+  "fixed_bins": [
+    [
+      1,
+      16
+    ],
+    [
+      17,
+      1000
+    ],
+    [
+      1001,
+      2500
+    ],
+    [
+      2501,
+      5000
+    ]
+  ],
+  "results": [
+    {
+      "arm": "reference_control",
+      "first_update": 1,
+      "last_update": 16,
+      "updates": 16,
+      "action_FM_mean": 0.01883226494283008,
+      "video_FM_mean_including_skipped_zero": 0.15805566348717548,
+      "reference_MSE_mean": 1.790230510323454e-05,
+      "reference_velocity_RMS_mean": 0.003770418903966132,
+      "reference_scalar_loss_share_median": 0.0002421093558404758,
+      "weighted_KV_scalar_loss_mean": 0.0,
+      "preclip_gradient_norm_median": 0.029458955861628056,
+      "gradient_norm_exceeds_clip_count": 0
+    },
+    {
+      "arm": "reference_control",
+      "first_update": 17,
+      "last_update": 1000,
+      "updates": 984,
+      "action_FM_mean": 0.006207227497917649,
+      "video_FM_mean_including_skipped_zero": 0.06782424866815279,
+      "reference_MSE_mean": 2.1176835397587947e-05,
+      "reference_velocity_RMS_mean": 0.004255221211642403,
+      "reference_scalar_loss_share_median": 0.0009364674243914266,
+      "weighted_KV_scalar_loss_mean": 0.0,
+      "preclip_gradient_norm_median": 0.01600686088204384,
+      "gradient_norm_exceeds_clip_count": 0
+    },
+    {
+      "arm": "reference_control",
+      "first_update": 1001,
+      "last_update": 2500,
+      "updates": 1500,
+      "action_FM_mean": 0.008192250409949338,
+      "video_FM_mean_including_skipped_zero": 0.06006906325199331,
+      "reference_MSE_mean": 2.6360344567365246e-05,
+      "reference_velocity_RMS_mean": 0.004677812833706801,
+      "reference_scalar_loss_share_median": 0.0010839413611656982,
+      "weighted_KV_scalar_loss_mean": 0.0,
+      "preclip_gradient_norm_median": 0.015804744325578213,
+      "gradient_norm_exceeds_clip_count": 1
+    },
+    {
+      "arm": "reference_control",
+      "first_update": 2501,
+      "last_update": 5000,
+      "updates": 2500,
+      "action_FM_mean": 0.006962018250749679,
+      "video_FM_mean_including_skipped_zero": 0.06531724811038002,
+      "reference_MSE_mean": 3.1849838907328376e-05,
+      "reference_velocity_RMS_mean": 0.00505823946535353,
+      "reference_scalar_loss_share_median": 0.0012405846955925697,
+      "weighted_KV_scalar_loss_mean": 0.0,
+      "preclip_gradient_norm_median": 0.016281994991004467,
+      "gradient_norm_exceeds_clip_count": 3
+    },
+    {
+      "arm": "reference_and_KV",
+      "first_update": 1,
+      "last_update": 16,
+      "updates": 16,
+      "action_FM_mean": 0.01875438403658336,
+      "video_FM_mean_including_skipped_zero": 0.15802380422246642,
+      "reference_MSE_mean": 1.9643583499373563e-05,
+      "reference_velocity_RMS_mean": 0.003899647138032161,
+      "reference_scalar_loss_share_median": 0.0001264045294548389,
+      "weighted_KV_scalar_loss_mean": 0.023298797011375428,
+      "preclip_gradient_norm_median": 0.029788506217300892,
+      "gradient_norm_exceeds_clip_count": 0
+    },
+    {
+      "arm": "reference_and_KV",
+      "first_update": 17,
+      "last_update": 1000,
+      "updates": 984,
+      "action_FM_mean": 0.006211274264853451,
+      "video_FM_mean_including_skipped_zero": 0.06782164341865705,
+      "reference_MSE_mean": 3.4600359463535077e-05,
+      "reference_velocity_RMS_mean": 0.005289331110552484,
+      "reference_scalar_loss_share_median": 0.0004686983642361573,
+      "weighted_KV_scalar_loss_mean": 0.023331046274037866,
+      "preclip_gradient_norm_median": 0.016370870172977448,
+      "gradient_norm_exceeds_clip_count": 0
+    },
+    {
+      "arm": "reference_and_KV",
+      "first_update": 1001,
+      "last_update": 2500,
+      "updates": 1500,
+      "action_FM_mean": 0.008192048099134505,
+      "video_FM_mean_including_skipped_zero": 0.060069939373837165,
+      "reference_MSE_mean": 5.695011609653496e-05,
+      "reference_velocity_RMS_mean": 0.006600417940012013,
+      "reference_scalar_loss_share_median": 0.000667122001254604,
+      "weighted_KV_scalar_loss_mean": 0.023238634643554686,
+      "preclip_gradient_norm_median": 0.016744381748139858,
+      "gradient_norm_exceeds_clip_count": 1
+    },
+    {
+      "arm": "reference_and_KV",
+      "first_update": 2501,
+      "last_update": 5000,
+      "updates": 2500,
+      "action_FM_mean": 0.006930936519632815,
+      "video_FM_mean_including_skipped_zero": 0.0652971421238035,
+      "reference_MSE_mean": 8.49831411960622e-05,
+      "reference_velocity_RMS_mean": 0.007890014049066772,
+      "reference_scalar_loss_share_median": 0.0008843577828274487,
+      "weighted_KV_scalar_loss_mean": 0.023045147196769717,
+      "preclip_gradient_norm_median": 0.017152621410787106,
+      "gradient_norm_exceeds_clip_count": 3
+    }
+  ],
+  "scalar_loss_scope": "Actual action + valid-future video backward + beta1 reference + alpha0/.01 auxiliary. Invalid-future video contributes zero to this arithmetic sum.",
+  "limitations": "Scalar energy shares are not gradient or AdamW update shares. Velocity errors use noised demonstration actions and valid training coordinates; they are not measured executed-action drift or OOD success. Validation reference MSE was not logged and is unavailable."
+}

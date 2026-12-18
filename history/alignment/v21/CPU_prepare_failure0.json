@@ -1,0 +1,9 @@
+{
+  "checked_UTC": "2026-11-10T04:11:17.868761+00:00",
+  "error": "AssertionError in checked(PARENT): new helper initially assumed spaced JSON whereas native v16 identity uses compact separators",
+  "scope": "CPU prepare before qualification plan creation, Slurm submission or any model/GPU work",
+  "fix": "Use compact digest for native/execution plans; explicitly verify pre-existing selection record with its original spaced serialization",
+  "new_GPU_jobs": 0,
+  "new_optimizer_updates": 0,
+  "next_command": "CUDA_VISIBLE_DEVICES= PYTHONPATH=alignment python3 -m v21.prepare_qualification"
+}

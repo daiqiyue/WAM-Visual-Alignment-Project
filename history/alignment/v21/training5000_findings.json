@@ -1,0 +1,163 @@
+{
+  "state": "completed_two_independent_C0_seed0_fixed5000_models_CPU_admitted_control_in_progress",
+  "checked_UTC": "2026-11-10T07:00:00.806697+00:00",
+  "training_plan_sha256": "5810b394a6831ac24f8a63febe1bda6891bf065b2c9239e5be529b7cd1bd5def",
+  "training_sources": 280,
+  "models": [
+    {
+      "mode": "native_official_aug",
+      "display_name": "Optical + background",
+      "seed": 0,
+      "optimizer_updates": 5000,
+      "train_episodes": 308,
+      "unique_windows": 1987,
+      "video_FM_updates": 4878,
+      "augmentation_visits": {
+        "native_support_surface_background": 2509,
+        "official_external_optical": 2491
+      },
+      "checkpoint": "/path/to/Conv_AI/alignment/v21/outputs/optical_background5000_attempt0/native_official_aug/seed0/step_05000_locked.pt",
+      "shared_checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v21/outputs/optical_background5000_attempt0/native_official_aug/seed0/step_05000_locked.pt",
+      "checkpoint_bytes": 98390605,
+      "checkpoint_sha256": "6bfbde8ce31c46c21fe8f6dc2c7c77a063e33beb07709f2069a1fd92bc696b50",
+      "GPU": {
+        "job": "6916208",
+        "state": "COMPLETED",
+        "seconds": 7721,
+        "exit_code": "0:0"
+      },
+      "CPU_admission": {
+        "job": "6916209",
+        "state": "COMPLETED",
+        "seconds": 137,
+        "exit_code": "0:0"
+      },
+      "336_parameters_optimizer_RNG_and_losses_restore_exact": true,
+      "native_repeat_inference": true,
+      "first_background_gradient_test": true,
+      "global_clip_count": 992,
+      "max_Torch_update_peak_allocated_bytes": 7122548736,
+      "objective_update_median_seconds": 1.425943523470778,
+      "update_timing_scope": "resident objective update incl augmented getter and diagnostics; excludes base Window loading, validation, model staging; not control latency"
+    },
+    {
+      "mode": "native_official_memory",
+      "display_name": "Optical + background + Memory",
+      "seed": 0,
+      "optimizer_updates": 5000,
+      "train_episodes": 308,
+      "unique_windows": 1987,
+      "video_FM_updates": 4878,
+      "augmentation_visits": {
+        "native_support_surface_background": 2509,
+        "official_external_optical": 2491
+      },
+      "checkpoint": "/path/to/Conv_AI/alignment/v21/outputs/optical_background5000_attempt0/native_official_memory/seed0/step_05000_locked.pt",
+      "shared_checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v21/outputs/optical_background5000_attempt0/native_official_memory/seed0/step_05000_locked.pt",
+      "checkpoint_bytes": 98390605,
+      "checkpoint_sha256": "78de2c4197845fee79bed8a70e6965015445fe9aff8b2e97d185e701be55e23d",
+      "GPU": {
+        "job": "6916210",
+        "state": "COMPLETED",
+        "seconds": 7825,
+        "exit_code": "0:0"
+      },
+      "CPU_admission": {
+        "job": "6916211",
+        "state": "COMPLETED",
+        "seconds": 89,
+        "exit_code": "0:0"
+      },
+      "336_parameters_optimizer_RNG_and_losses_restore_exact": true,
+      "native_repeat_inference": true,
+      "first_background_gradient_test": true,
+      "global_clip_count": 1078,
+      "max_Torch_update_peak_allocated_bytes": 7122548736,
+      "objective_update_median_seconds": 1.432270115998108,
+      "update_timing_scope": "resident objective update incl augmented getter and diagnostics; excludes base Window loading, validation, model staging; not control latency"
+    }
+  ],
+  "full_training_GPU_seconds": 15546,
+  "smoke_GPU_seconds_counted_once": 776,
+  "training_plus_smoke_GPU_seconds": 16322,
+  "separate_old_Aug142_GPU_seconds": 664,
+  "completed_v21_GPU_seconds_before_new_control_and142": 16986,
+  "historical_costs": "Original v16/v17 references, v20 diagnostic data and oldMemory142 reused; not recharged. In-flight native80/new142 costs not final.",
+  "validation_curve": "/path/to/Conv_AI/alignment/v21/monitoring/actual5000_CPU_6920449/report.md",
+  "matched_new_memory_vs_aug": [
+    {
+      "control": "new_aug",
+      "method": "new_memory",
+      "metric": "mean_action_loss",
+      "control_value": 0.02441362226381898,
+      "method_value": 0.024594040191732346,
+      "relative_percent": 0.7390051585288271,
+      "lower_dataset_tasks": 3,
+      "higher_dataset_tasks": 7
+    },
+    {
+      "control": "new_aug",
+      "method": "new_memory",
+      "metric": "mean_photometric_action_loss",
+      "control_value": 0.056076431879773736,
+      "method_value": 0.054910811176523563,
+      "relative_percent": -2.0786285150047212,
+      "lower_dataset_tasks": 6,
+      "higher_dataset_tasks": 4
+    },
+    {
+      "control": "new_aug",
+      "method": "new_memory",
+      "metric": "mean_official_optical_action_loss",
+      "control_value": 0.041648032143712044,
+      "method_value": 0.04003175888210535,
+      "relative_percent": -3.8807914285830636,
+      "lower_dataset_tasks": 6,
+      "higher_dataset_tasks": 4
+    },
+    {
+      "control": "new_aug",
+      "method": "new_memory",
+      "metric": "mean_background_action_loss",
+      "control_value": 0.14192686518654227,
+      "method_value": 0.13525070091709496,
+      "relative_percent": -4.703946825481175,
+      "lower_dataset_tasks": 8,
+      "higher_dataset_tasks": 2
+    },
+    {
+      "control": "new_aug",
+      "method": "new_memory",
+      "metric": "mean_video_loss",
+      "control_value": 0.12278346363455057,
+      "method_value": 0.12279468583874405,
+      "relative_percent": 0.009139833542137765,
+      "lower_dataset_tasks": 2,
+      "higher_dataset_tasks": 8
+    },
+    {
+      "control": "new_aug",
+      "method": "new_memory",
+      "metric": "mean_alignment_loss",
+      "control_value": 0.0686196366790682,
+      "method_value": 0.04467403162270785,
+      "relative_percent": -34.89614083553542,
+      "lower_dataset_tasks": 10,
+      "higher_dataset_tasks": 0
+    }
+  ],
+  "new_Memory3500_to5000_relative_percent": {
+    "mean_action_loss": -0.38335724295257556,
+    "mean_photometric_action_loss": -1.8253712421208212,
+    "mean_official_optical_action_loss": -5.127734962523956,
+    "mean_background_action_loss": -13.11445346797483,
+    "mean_video_loss": -2.4181762152329367,
+    "mean_alignment_loss": -9.987837513430808
+  },
+  "new_control_success_rate": null,
+  "online_extra_teacher_or_projector": false,
+  "released_C0_prior": "libero_all",
+  "post_training": "LIBERO-10 only",
+  "final_or_reserved_run": false,
+  "goal_achieved": false
+}

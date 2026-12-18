@@ -1,0 +1,215 @@
+{
+  "checked_UTC": "2026-11-08T04:19:15.163459+00:00",
+  "report": "/path/to/Conv_AI/alignment/training_status_review_latest.md",
+  "activity": "CPU evidence review only; no GPU job submitted",
+  "live_scheduler_query": "squeue failed: Unable to contact slurm controller (connect failure); current queue unknown",
+  "historical_training": {
+    "job_id": "6843048",
+    "state": "COMPLETED",
+    "GPU_seconds": 6778,
+    "exit_code": "0:0",
+    "raw": "6843048|COMPLETED|6778|0:0"
+  },
+  "historical_control": {
+    "job_id": "6845044",
+    "state": "COMPLETED",
+    "GPU_seconds": 617,
+    "exit_code": "0:0",
+    "raw": "6845044|COMPLETED|617|0:0"
+  },
+  "contiguous_committed_updates": 5000,
+  "clean_metadata_verified": [
+    {
+      "case_id": "task00_clean",
+      "metadata": "/path/to/Conv_AI/alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task00_clean/metadata.json",
+      "success": false,
+      "steps": 520,
+      "termination_reason": "520_step_limit"
+    },
+    {
+      "case_id": "task01_clean",
+      "metadata": "/path/to/Conv_AI/alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task01_clean/metadata.json",
+      "success": false,
+      "steps": 520,
+      "termination_reason": "520_step_limit"
+    },
+    {
+      "case_id": "task02_clean",
+      "metadata": "/path/to/Conv_AI/alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task02_clean/metadata.json",
+      "success": false,
+      "steps": 520,
+      "termination_reason": "520_step_limit"
+    },
+    {
+      "case_id": "task03_clean",
+      "metadata": "/path/to/Conv_AI/alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task03_clean/metadata.json",
+      "success": false,
+      "steps": 520,
+      "termination_reason": "520_step_limit"
+    }
+  ],
+  "last100_training_means": {
+    "action_loss": 0.15467177217826247,
+    "video_loss": 0.07555634314050302
+  },
+  "warm_success": {
+    "('warm_baseline', 'clean')": {
+      "successes": 10,
+      "trials": 10
+    },
+    "('warm_baseline', 'plus')": {
+      "successes": 15,
+      "trials": 30
+    },
+    "('warm_dinov2', 'clean')": {
+      "successes": 9,
+      "trials": 10
+    },
+    "('warm_dinov2', 'plus')": {
+      "successes": 16,
+      "trials": 30
+    },
+    "('warm_theia', 'clean')": {
+      "successes": 9,
+      "trials": 10
+    },
+    "('warm_theia', 'plus')": {
+      "successes": 16,
+      "trials": 30
+    }
+  },
+  "svam_seed0_late_validation": [
+    {
+      "seed": "0",
+      "step": "6000",
+      "split": "validation",
+      "fixed_cases": "30",
+      "raw_video_feature_RMS": "130.7371612548828",
+      "semantic_mse": "0.2504554033279419",
+      "semantic_future_mse": "0.26215527951717377",
+      "semantic_future_cosine": "0.8094199935595194",
+      "semantic_repeat_current_mse": "0.34575615425904593",
+      "semantic_reference_RMS": "0.8946587681770325",
+      "semantic_prediction_RMS": "0.7278356691201527",
+      "geometry_mse": "0.4460188647111257",
+      "geometry_future_mse": "0.46414192815621697",
+      "geometry_future_cosine": "0.8965741237004597",
+      "geometry_repeat_current_mse": "0.7010259687900543",
+      "geometry_reference_RMS": "1.410543143749237",
+      "geometry_prediction_RMS": "1.1682941516240437"
+    },
+    {
+      "seed": "0",
+      "step": "8000",
+      "split": "validation",
+      "fixed_cases": "30",
+      "raw_video_feature_RMS": "130.7371612548828",
+      "semantic_mse": "0.23132537206013998",
+      "semantic_future_mse": "0.24148252755403518",
+      "semantic_future_cosine": "0.8262292246023814",
+      "semantic_repeat_current_mse": "0.34575615425904593",
+      "semantic_reference_RMS": "0.8946587681770325",
+      "semantic_prediction_RMS": "0.7693661411603292",
+      "geometry_mse": "0.415171413620313",
+      "geometry_future_mse": "0.4397943586111069",
+      "geometry_future_cosine": "0.90216037829717",
+      "geometry_repeat_current_mse": "0.7010259687900543",
+      "geometry_reference_RMS": "1.410543143749237",
+      "geometry_prediction_RMS": "1.203254187107086"
+    }
+  ],
+  "svam_success": {
+    "('svam_cosmos', 'native', 'clean')": {
+      "successes": 10,
+      "trials": 10
+    },
+    "('svam_cosmos', 'repeat_predicted_current', 'clean')": {
+      "successes": 10,
+      "trials": 10
+    },
+    "('svam_cosmos', 'reverse_future_time', 'clean')": {
+      "successes": 10,
+      "trials": 10
+    },
+    "('svam_cosmos', 'native', 'plus')": {
+      "successes": 5,
+      "trials": 10
+    },
+    "('svam_cosmos', 'repeat_predicted_current', 'plus')": {
+      "successes": 6,
+      "trials": 10
+    },
+    "('svam_cosmos', 'reverse_future_time', 'plus')": {
+      "successes": 7,
+      "trials": 10
+    },
+    "('svam_structure_control', 'native', 'clean')": {
+      "successes": 10,
+      "trials": 10
+    },
+    "('svam_structure_control', 'repeat_predicted_current', 'clean')": {
+      "successes": 10,
+      "trials": 10
+    },
+    "('svam_structure_control', 'reverse_future_time', 'clean')": {
+      "successes": 10,
+      "trials": 10
+    },
+    "('svam_structure_control', 'native', 'plus')": {
+      "successes": 6,
+      "trials": 10
+    },
+    "('svam_structure_control', 'repeat_predicted_current', 'plus')": {
+      "successes": 5,
+      "trials": 10
+    },
+    "('svam_structure_control', 'reverse_future_time', 'plus')": {
+      "successes": 6,
+      "trials": 10
+    }
+  },
+  "v9_completed_valid_trials": 80,
+  "Theia_decision": "do not extend unchanged recipe; H17 single-factor smoke remains not run",
+  "SVAM_decision": "hold expansion; not plateaued but no demonstrated net future-branch control benefit",
+  "source_sha256": {
+    "alignment/v10/STATUS.md": "4d9af5ce48e1dea4da312a54870c939ac2da62f3a7a5cb991119a9424f267c5c",
+    "alignment/v5/figures/svam_learning_raw.png": "3298e61e345ea53517a0f70e4fbaf2bbdde1b4d212fb5b59cf6062725df96138",
+    "alignment/v5/learning/svam_measured_points.csv": "ddbd8492cd706e58bc3ed8ebbbc2f78963840d49768205fe857301210b47b9aa",
+    "alignment/v5/learning_progress.md": "4463e50ed64b195e187bafdaebb78233319d29f6d4f5c7a116358e4a81a8493f",
+    "alignment/v5/svam_closedloop_ablation.csv": "009ae6482763beb307b1eb5ef18d352ac4ea49ffd030e272ef00b760a43bb94a",
+    "alignment/v6/evidence/adequacy_progress.json": "e8ebab7a326ab7991ca38fa8a1deb101aca05776e06b3d37fa2fd265c2506924",
+    "alignment/v6/figures/adequacy_training_loss.png": "07c54b11f9c870f1b24e58d2ea76c191c42aee0df301f8dd4061e6c1bc958e89",
+    "alignment/v6/figures/adequacy_validation_loss.png": "919a2938758bfc371efb45ee9f37a196a6b0602957a3f05dcc8cdc705907f98d",
+    "alignment/v6/figures/adequacy_validation_points.csv": "024e2d72c80bf7e3993bb84edaa3d74c623ce184fde5c994b99720766c8ab342",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/status.json": "5423ee9c57c80759b378d14af2040e85494e977c0e317788820e1ab2778df422",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/updates.jsonl": "ba98a97727fb01f75a1f95e0aef18d9f4cffc0965c1a272860ade6bcf9b9b266",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_01000.json": "084ee041a32aa431c9545ebb64003ef93dde225ea5b28742e9d146142ce2e2bb",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_02000.json": "2e48f0bf4512b586662df4af261d6ec29c43f759c5d69348ecfbb365219fda95",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_02500.json": "9c9c9d998ee4c20a2c6a244eaaa4bd5c3c672a6ba4393ae0f1eb6c9594dfcc8a",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_03500.json": "17db8f25400b69ec8c639df83880387e68693e2a97cdadf7358f3336e02413f6",
+    "alignment/v6/outputs/adequacy5000_attempt0/multilayer_baseline/seed0/validation_05000.json": "f2ee563b1db7a62c0bed650922a5403c97e4e90c663ed6668a15a95c719f3e5c",
+    "alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task00_clean/metadata.json": "7996764ba74d77a8e5b56a5474202c28ff88573a8f877101c54557cc8afe627d",
+    "alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task01_clean/metadata.json": "7b41499d1df3a1a4a0c2856188e503aa92729f26cab11be5d569ad3ebf4792ad",
+    "alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task02_clean/metadata.json": "7f667ef32541050478214c97198fe3c3d356af53a3e225c857d58668ee0bb53a",
+    "alignment/v6/outputs/adequacy5000_control_attempt0/multilayer_baseline/seed0/clean/task03_clean/metadata.json": "5287d2c7fb944584018c5002e06870c8502900c04a96fa79c13650b82f767d75",
+    "alignment/v6/outputs/full_data500_attempt0/multilayer_baseline/seed0/updates.jsonl": "5e8a1b7aecbc013dd1b88077ee7051f87193c4c53577c3c386428204cbbcefeb",
+    "alignment/v6/outputs/full_data500_attempt0/multilayer_baseline/seed0/validation_00000.json": "f8ffabe7699c570f1dcf9d3150a636f2a5b1030c4f04c7931b46c28a76193ecf",
+    "alignment/v6/outputs/full_data500_attempt0/multilayer_baseline/seed0/validation_00250.json": "f3e10a52829075c7581b4285b1eed4ae3470c0f0937666f82339ff0cfd2dd0a2",
+    "alignment/v6/outputs/full_data500_attempt0/multilayer_baseline/seed0/validation_00500.json": "ac8377815f5b24d662b1c2d8e88b25df9c5a624414a371a38365385592281eba",
+    "alignment/v7/closedloop_by_case.csv": "60bad18be7a1da77463bb72f49a51af2c60d2f58c71d3625d717c697ca012a0c",
+    "alignment/v7/figures/warm_training_loss.png": "131d84be845fc771e55acf229d162e7d8163d7aff9559dff595049a3f374bfca",
+    "alignment/v7/figures/warm_validation_loss.png": "304f99889ad39ed033c816667cdef531fc6df1b7121f9a935ac4d32bce1a83ac",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_baseline/seed0/validation_00000.json": "d11d226dda31e1b1223daeda263e6687e336bf1c5cb3f370a921a4ce83a9236c",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_baseline/seed0/validation_01000.json": "ec9e7208e4aaf0e9b0a9b0d969aa88e509f14e73b75e7cf707b41adae57ed513",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_baseline/seed0/validation_02000.json": "a1fd12b3bcb34d9a87dd941c024fd6627c4c5608b15a485822b441f07f34d293",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_dinov2/seed0/validation_00000.json": "29d4dc113dff7e45a90e0f2da309d19290dec39a11efd94f34cee3024789654d",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_dinov2/seed0/validation_01000.json": "5cbd3eb1793e11aa88e96f54671ba1b17561608093aae4fd1ec116a1b4707e9a",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_dinov2/seed0/validation_02000.json": "c963f8a9a5306213077423099764cc2dec099c123d580316d8e30ce7576a773e",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_theia/seed0/validation_00000.json": "dc6d4e32e5f2ad943716be4320b99f1f09aeb18c4f3c60ed688460993e905f95",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_theia/seed0/validation_01000.json": "41983117ea53ab74401c69d11ffbe463f97d51172fdb2f940728e21de627507c",
+    "alignment/v7/outputs/full_data2000_attempt0/warm_theia/seed0/validation_02000.json": "f01e6f87472df8835b076406e6cd498249206ee16c415d6d2704ef6ccee3e3a2",
+    "alignment/v7/training_validation_points.csv": "21ade5b62d4e2ca2cf857b3c9af53a8c4382d6c8c0732b33543808b374f5aa33",
+    "alignment/v9/completed_findings.md": "f20b3398a79d09403c8c116d46dbec08c6a0e2d80e19b7778efff6d0472d4b63",
+    "alignment/v9/evaluation/evidence/completion_review.json": "c1d585c0f7b5ac23b2b5766953515601736501646bc93a05dc88b30b642db41e"
+  }
+}

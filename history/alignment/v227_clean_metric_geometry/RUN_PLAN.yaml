@@ -1,0 +1,34 @@
+version: v227
+data: original_clean_libero10_replays
+shared_bytes_written: 0
+selected_view_upper_bound: 2862
+range_metres: 1.5
+ray_agreement_p95_metres_limit: 0.003
+stages:
+  original_full_frame_pilot:
+    job: 7217389
+    status: failed
+  original_full_frame_array:
+    job: 7217390
+    status: cancelled
+  original_full_frame_audit:
+    job: 7217391
+    status: cancelled
+  boundary_interior_pilot:
+    job: 7217628
+    status: failed
+  workspace_ray_pilot:
+    job: 7217758
+    status: failed
+    reason: external_view_p95_exceeded_3mm
+  workspace_individual_admission_pilot:
+    job: 7217806
+    status: completed
+    accepted: 21
+    scheduled: 26
+    max_accepted_view_p95_metres: 0.002169839631943782
+  workspace_labels: {job: 7217825, status: completed}
+  independent_depth_audit: {job: 7217826, status: completed, accepted: 2182, scheduled: 2862}
+  frozen_representation_readout: {job: 7217827, status: completed, train_pairs: 10246, validation_pairs: 1908}
+  policy_updates: {status: not_run}
+  scored_rollouts: {status: not_run}

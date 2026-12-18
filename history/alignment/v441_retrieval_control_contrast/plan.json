@@ -1,0 +1,67 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v441_retrieval_control_contrast/analyze.py": "404d194b495da81f04ac32535d761fea250ff3998b3725610c3a31c7c850c975",
+    "/path/to/Conv_AI/alignment/v440_clean_patch_memory_retrieval/verified.json": "8ab0a17071421af41695ce9df8231252d5cd9342198a6ec339c81841e8584ae3",
+    "/path/to/Conv_AI/alignment/v251_pregrasp_action_causality/GPU_7222482/completed.json": "e3406248f61b1cec14b54ab8087a02f34d2fe1610bea17bb0a7a317357ea94ec"
+  },
+  "measures": [
+    "native",
+    "matched_pose",
+    "common_pose",
+    "difference_pose",
+    "difference_rotation",
+    "native_close_difference",
+    "unfamiliar_difference"
+  ],
+  "clean_episode_partition": {
+    "0": {
+      "calibration": 257,
+      "independent": 362
+    },
+    "1": {
+      "calibration": 19,
+      "independent": 152
+    },
+    "2": {
+      "calibration": 226,
+      "independent": 84
+    },
+    "3": {
+      "calibration": 48,
+      "independent": 87
+    },
+    "4": {
+      "calibration": 98,
+      "independent": 222
+    },
+    "5": {
+      "calibration": 363,
+      "independent": 92
+    },
+    "6": {
+      "calibration": 115,
+      "independent": 54
+    },
+    "7": {
+      "calibration": 328,
+      "independent": 128
+    },
+    "8": {
+      "calibration": 192,
+      "independent": 304
+    },
+    "9": {
+      "calibration": 154,
+      "independent": 55
+    }
+  },
+  "eligibility": "Use clean calibration 10 episodes to set lower 10th percentile of median DINOv3 similarity, method=lower, strict less. Other 10 episodes are independent of the cutoff.",
+  "confirmatory_clean_for_fixed_arms": 20,
+  "signal": "Identify a 3-command closure within native plan from an initially open command. No robot state or labels from the future.",
+  "target": "Published archived native clean action at same state for the two exposed Plus cohorts, original demonstration action for clean.",
+  "primary": "First-four step translation and rotation RMS. Preserve the native gripper commands in all arms.",
+  "compare": "Per group, report paired mean RMS and win/loss counts. Both background times are repeated observations of the same 40 cases.",
+  "parameter_updates": 0,
+  "plus_fit_inputs": 0,
+  "scored_rollouts": 0
+}

@@ -1,0 +1,86 @@
+{
+  "question": "Does coarse spatial information in causal V-JEPA2 add clean action predictability beyond the spatial information entering the native action head?",
+  "sources": {
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/plan.json": "5d05aa88a1ddb55278ccc0dda900d450cdb815f3e8ad171eaf2aada465b2ab06",
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/GPU_7294037/plan_at_execution.json": "5d05aa88a1ddb55278ccc0dda900d450cdb815f3e8ad171eaf2aada465b2ab06",
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/GPU_7294037/completed.json": "74dfe3afc8738912c9152ccf7afac0f6598dce917fab453f93359b45e39cecba",
+    "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/READOUT_AUDITED.json": "f765b69b73b48c64f33430f3807c4e633929074e99333c4ef291f3a0b756a83d",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/phase1/assets/mondo-robotics/dit4dit-model/dit4dit_libero/dataset_statistics.json": "553c1603b46983126318d467d2d6f1c93876cd531ba8ab3485005fb4b1fe75fe",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/probe.py": "0da112171d0967c96973e47eef39d9098885214c7fadf79740d9d9048995a21e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/CPU.sbatch": "5faae27b6833ba7bdc770faa6b66d0a36d0aabf3faa098ff219005e9f8bc7099",
+    "/path/to/shared/assets/cosmos_visual_alignment/absolute_kv_teacher_feasibility/GPU_7294037_means.npz": "1720053565de66f5886caa1745d65ce33af645e78f6670bf4d87dd107752d08c",
+    "/path/to/shared/assets/cosmos_visual_alignment/absolute_kv_teacher_feasibility/CPU_7293658_fitted_readout.npz": "757248e350e8e9873bef5ce0cfe614b99d275a60243b0b952e787bcc3f974619",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/plan.json": "3aaad5553b91b9e9afa6937a16cc18e6003e93cf6ab321c716318caf2b4d0434",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/CPU_7541608/receipt.json": "f4bff6d8b8738dbe7f047c529b63bbd50f3c1d7057bb9506ec666a9d09201ae6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/spatial_action_information/check.py": "8090c80b32bfb84bbee44d5f452f063ff86d8de7c8b93434813f0f5bf5b66baf",
+    "/path/to/Conv_AI/alignment/research_week_20261204/spatial_action_information/GPU.sbatch": "558ea895c40b9b83206c4a5c4098bf431e20d906dc6a6032870426e884a218f0",
+    "/path/to/Conv_AI/alignment/v97_temporal_correspondence/objective.py": "93a6cece31a9497a71635836aba049b587a4def1d8e467fec4387dcc6401edfe"
+  },
+  "extraction_record": "/path/to/Conv_AI/alignment/absolute_kv_teacher_feasibility/GPU_7294037/completed.json",
+  "shuffle_seed": 4991,
+  "ridge": 1.0,
+  "probes": {
+    "context": [
+      "context"
+    ],
+    "context_native": [
+      "context",
+      "native_mean"
+    ],
+    "context_raw_teacher": [
+      "context",
+      "teacher_mean"
+    ],
+    "native_teacher_means": [
+      "context",
+      "native_mean",
+      "teacher_mean"
+    ],
+    "teacher_spatial": [
+      "context",
+      "native_mean",
+      "teacher_mean",
+      "teacher_space"
+    ],
+    "native_spatial": [
+      "context",
+      "native_mean",
+      "teacher_mean",
+      "native_space"
+    ],
+    "both_spatial": [
+      "context",
+      "native_mean",
+      "teacher_mean",
+      "native_space",
+      "teacher_space"
+    ],
+    "shuffled_teacher_spatial": [
+      "context",
+      "native_mean",
+      "teacher_mean",
+      "native_space",
+      "teacher_space_shuffled"
+    ]
+  },
+  "contrasts": [
+    [
+      "teacher_spatial",
+      "native_teacher_means"
+    ],
+    [
+      "native_spatial",
+      "native_teacher_means"
+    ],
+    [
+      "both_spatial",
+      "native_spatial"
+    ],
+    [
+      "both_spatial",
+      "shuffled_teacher_spatial"
+    ]
+  ],
+  "scope": "Clean-only frozen feature diagnostic. Four quadrants of the current matched 8x8 grids. Three zero-mean Haar contrasts; each modality contributes one train-normalized kernel. Existing train-only channel scaling. Auxiliary target and label association only. Prior 71-episode validation previously used; no new rollout or formal result. No new policy or teacher installed."
+}

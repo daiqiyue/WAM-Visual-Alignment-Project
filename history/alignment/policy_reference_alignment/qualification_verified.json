@@ -1,0 +1,742 @@
+{
+  "audit_job": "7287295",
+  "GPU_job": "7287194",
+  "status": "completed",
+  "both_arms_passed": true,
+  "results": {
+    "reference_control": {
+      "job": "7287194",
+      "arm": "reference_control",
+      "plan": "7912e05eb5d216e6448dcd68dc014d613db99fe4f43781ed7ba158e5aceafa2d",
+      "initial_fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8",
+      "retained_new_updates": 16,
+      "actual_update_calls": 19,
+      "step": 10016,
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/policy_reference_alignment/qualification/reference_control/checkpoint_10016.pt.gz",
+        "bytes": 90749115,
+        "sha256": "8a19ad7b1c1a1a36594be4a24a7af9442594f9bbe244a0dc47b3432e1ec87285",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98390933,
+        "uncompressed_sha256": "ef19dfa14d15cf618b59d0db363790945dd187b22ca3c511d440c1e6d19cbcab",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "checkpoint_fingerprint": "6c9bdc17f831d68c1ed921c49bfe5a78b3f800bba9bbf950b922b53eaae2266e",
+      "coverage": {
+        "split": "train",
+        "unique_episodes": 16,
+        "unique_windows": 16,
+        "episodes": [
+          24,
+          25,
+          34,
+          73,
+          90,
+          108,
+          146,
+          229,
+          240,
+          247,
+          253,
+          275,
+          308,
+          323,
+          336,
+          365
+        ],
+        "windows": [
+          "episode108:frame69",
+          "episode146:frame172",
+          "episode229:frame152",
+          "episode240:frame216",
+          "episode247:frame207",
+          "episode24:frame206",
+          "episode253:frame7",
+          "episode25:frame50",
+          "episode275:frame129",
+          "episode308:frame280",
+          "episode323:frame14",
+          "episode336:frame18",
+          "episode34:frame377",
+          "episode365:frame47",
+          "episode73:frame172",
+          "episode90:frame214"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      },
+      "full_state_sha256": "24bc38f194bafe80f95cf74f56af6f6f37b5d9b0c0a5ec42ded5b73472d57b63",
+      "optimizer_rng_parameters_next_update_exact": true,
+      "cold_restore_and_next_update_exact": true,
+      "physical_action_cold_restore_exact": true,
+      "reference_removed_inference_exact": true,
+      "fixed_reference_fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8",
+      "reference_not_registered_in_model": true,
+      "original_8_readers_4_sampling_steps": true,
+      "teacher_not_in_policy": true,
+      "first_update": {
+        "step": 10001,
+        "key": "episode247:frame207",
+        "action": 0.005356141831725836,
+        "video": 0.0042127808555960655,
+        "auxiliary": null,
+        "gradient_norm": 0.02649219147861004,
+        "weight": 0.0,
+        "gradient": {
+          "same_native_action_and_time_inputs": true,
+          "captured_native_modules": [
+            "action_encoder"
+          ],
+          "reference_detached": true,
+          "velocity_shape": [
+            4,
+            8,
+            8
+          ],
+          "valid_coordinates": 224
+        },
+        "reference_loss": 0.0,
+        "reference_weight": 1.0
+      },
+      "last_update": {
+        "step": 10016,
+        "key": "episode336:frame18",
+        "action": 0.0030634428840130568,
+        "video": 0.01621636375784874,
+        "auxiliary": null,
+        "gradient_norm": 0.015066349878907204,
+        "weight": 0.0,
+        "gradient": null,
+        "reference_loss": 1.2803250683646183e-05,
+        "reference_weight": 1.0
+      },
+      "retained_update_seconds": [
+        1.4359265259699896,
+        4.67472461797297,
+        4.813022122019902,
+        4.808703261078335,
+        4.732497632037848,
+        4.775851103942841,
+        4.809151537017897,
+        4.741604689043015,
+        4.881812770036049,
+        4.681609167018905,
+        1.3169716590782627,
+        1.3535680120112374,
+        1.3278229730203748,
+        1.332356536993757,
+        1.3082325840368867,
+        1.4848208699841052
+      ],
+      "teacher_cost": null,
+      "validation": {
+        "windows": [
+          {
+            "index": 0,
+            "key": "episode33:frame64",
+            "episode": 33,
+            "action_fm": 0.0010167076252400875,
+            "auxiliary": null,
+            "mae": 0.009941846985990802,
+            "first_four": 0.008250284474343061
+          },
+          {
+            "index": 1,
+            "key": "episode33:frame193",
+            "episode": 33,
+            "action_fm": 0.002184974029660225,
+            "auxiliary": null,
+            "mae": 0.014560003008227795,
+            "first_four": 0.011702965052487949
+          },
+          {
+            "index": 14,
+            "key": "episode19:frame62",
+            "episode": 19,
+            "action_fm": 0.0006410007481463253,
+            "auxiliary": null,
+            "mae": 0.01176838893055295,
+            "first_four": 0.01334118090259532
+          },
+          {
+            "index": 15,
+            "key": "episode19:frame186",
+            "episode": 19,
+            "action_fm": 0.0005447784205898643,
+            "auxiliary": null,
+            "mae": 0.008215277378136912,
+            "first_four": 0.00944374113654097
+          },
+          {
+            "index": 28,
+            "key": "episode84:frame61",
+            "episode": 84,
+            "action_fm": 0.0007049792329780757,
+            "auxiliary": null,
+            "mae": 0.012454498035367578,
+            "first_four": 0.011735328007489443
+          },
+          {
+            "index": 29,
+            "key": "episode84:frame184",
+            "episode": 84,
+            "action_fm": 0.0011600927682593465,
+            "auxiliary": null,
+            "mae": 0.023846575839949462,
+            "first_four": 0.026178791071288288
+          },
+          {
+            "index": 40,
+            "key": "episode48:frame69",
+            "episode": 48,
+            "action_fm": 0.0029805400408804417,
+            "auxiliary": null,
+            "mae": 0.0121191909420304,
+            "first_four": 0.014521706577700874
+          },
+          {
+            "index": 41,
+            "key": "episode48:frame207",
+            "episode": 48,
+            "action_fm": 0.0022043187636882067,
+            "auxiliary": null,
+            "mae": 0.014823512290604413,
+            "first_four": 0.013736595399677753
+          },
+          {
+            "index": 56,
+            "key": "episode41:frame58",
+            "episode": 41,
+            "action_fm": 0.0007020088960416615,
+            "auxiliary": null,
+            "mae": 0.011358963936800137,
+            "first_four": 0.011763161358733972
+          },
+          {
+            "index": 57,
+            "key": "episode41:frame176",
+            "episode": 41,
+            "action_fm": 0.003800740232691169,
+            "auxiliary": null,
+            "mae": 0.012857395980972797,
+            "first_four": 0.01667471567634493
+          },
+          {
+            "index": 72,
+            "key": "episode92:frame69",
+            "episode": 92,
+            "action_fm": 0.000366692227544263,
+            "auxiliary": null,
+            "mae": 0.010393649388182288,
+            "first_four": 0.0097701291864117
+          },
+          {
+            "index": 73,
+            "key": "episode92:frame209",
+            "episode": 92,
+            "action_fm": 0.0012273110914975405,
+            "auxiliary": null,
+            "mae": 0.011455487770338854,
+            "first_four": 0.012306873686611652
+          },
+          {
+            "index": 84,
+            "key": "episode10:frame95",
+            "episode": 10,
+            "action_fm": 0.0008216194109991193,
+            "auxiliary": null,
+            "mae": 0.009071198253271481,
+            "first_four": 0.008877214839837203
+          },
+          {
+            "index": 85,
+            "key": "episode10:frame286",
+            "episode": 10,
+            "action_fm": 0.0003849357308354229,
+            "auxiliary": null,
+            "mae": 0.009709988914740583,
+            "first_four": 0.009932124055922031
+          },
+          {
+            "index": 94,
+            "key": "episode17:frame62",
+            "episode": 17,
+            "action_fm": 0.0012171169510111213,
+            "auxiliary": null,
+            "mae": 0.018874965491704643,
+            "first_four": 0.01587392366491258
+          },
+          {
+            "index": 95,
+            "key": "episode17:frame186",
+            "episode": 17,
+            "action_fm": 0.0032228652853518724,
+            "auxiliary": null,
+            "mae": 0.014924965119765451,
+            "first_four": 0.01598776737228036
+          },
+          {
+            "index": 112,
+            "key": "episode14:frame64",
+            "episode": 14,
+            "action_fm": 0.00229657837189734,
+            "auxiliary": null,
+            "mae": 0.012582173376965025,
+            "first_four": 0.01205014746907788
+          },
+          {
+            "index": 113,
+            "key": "episode14:frame192",
+            "episode": 14,
+            "action_fm": 0.0016652332851663232,
+            "auxiliary": null,
+            "mae": 0.016817662394411553,
+            "first_four": 0.020051175728440285
+          },
+          {
+            "index": 126,
+            "key": "episode27:frame58",
+            "episode": 27,
+            "action_fm": 0.0017243397887796164,
+            "auxiliary": null,
+            "mae": 0.00836729099197934,
+            "first_four": 0.008628922902668515
+          },
+          {
+            "index": 127,
+            "key": "episode27:frame174",
+            "episode": 27,
+            "action_fm": 0.0007394696585834026,
+            "auxiliary": null,
+            "mae": 0.0104418876580894,
+            "first_four": 0.010609234916046262
+          }
+        ],
+        "action_fm": 0.0014803151279920712,
+        "action_mae": 0.012729246134404093,
+        "first_four": 0.013071799173970552,
+        "auxiliary": null,
+        "episodes": 10,
+        "auxiliary_windows": 0
+      },
+      "updates_path": "/path/to/Conv_AI/alignment/policy_reference_alignment/qualification/GPU_7287194/reference_control/updates.jsonl",
+      "updates_sha256": "2a5712013825d15703357ea2c2c886f79dfef23e08ccd6f581ebadcea7979e68"
+    },
+    "reference_and_KV": {
+      "job": "7287194",
+      "arm": "reference_and_KV",
+      "plan": "f70626ab4de947a7748af8541528d90d8628300702c955e504cd7e2f80143fef",
+      "initial_fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8",
+      "retained_new_updates": 16,
+      "actual_update_calls": 19,
+      "step": 10016,
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/policy_reference_alignment/qualification/reference_and_KV/checkpoint_10016.pt.gz",
+        "bytes": 90745743,
+        "sha256": "da352b9c7b99266986e6c8cc3f1f333ca764e046485a42f657de52c7917e6a64",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98390933,
+        "uncompressed_sha256": "0351ebdbe88fbb7b06359050b68d9779d1bde52f0c197931a5426dbae934f492",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "checkpoint_fingerprint": "f561f39b6bd7fbaf547b56721ae39cb2acab0f2b02fb59e0afdeea21613cf01b",
+      "coverage": {
+        "split": "train",
+        "unique_episodes": 16,
+        "unique_windows": 16,
+        "episodes": [
+          24,
+          25,
+          34,
+          73,
+          90,
+          108,
+          146,
+          229,
+          240,
+          247,
+          253,
+          275,
+          308,
+          323,
+          336,
+          365
+        ],
+        "windows": [
+          "episode108:frame69",
+          "episode146:frame172",
+          "episode229:frame152",
+          "episode240:frame216",
+          "episode247:frame207",
+          "episode24:frame206",
+          "episode253:frame7",
+          "episode25:frame50",
+          "episode275:frame129",
+          "episode308:frame280",
+          "episode323:frame14",
+          "episode336:frame18",
+          "episode34:frame377",
+          "episode365:frame47",
+          "episode73:frame172",
+          "episode90:frame214"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      },
+      "full_state_sha256": "13600eead9dab7eb3ae2932221400065c1cf97a4234ee37a5867f9fb5e321886",
+      "optimizer_rng_parameters_next_update_exact": true,
+      "cold_restore_and_next_update_exact": true,
+      "physical_action_cold_restore_exact": true,
+      "reference_removed_inference_exact": true,
+      "fixed_reference_fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8",
+      "reference_not_registered_in_model": true,
+      "original_8_readers_4_sampling_steps": true,
+      "teacher_not_in_policy": true,
+      "first_update": {
+        "step": 10001,
+        "key": "episode247:frame207",
+        "action": 0.005356141831725836,
+        "video": 0.0042127808555960655,
+        "auxiliary": 2.1608004570007324,
+        "gradient_norm": 0.02655080147087574,
+        "weight": 0.01,
+        "gradient": {
+          "same_native_action_and_time_inputs": true,
+          "captured_native_modules": [
+            "action_encoder"
+          ],
+          "reference_detached": true,
+          "velocity_shape": [
+            4,
+            8,
+            8
+          ],
+          "valid_coordinates": 224
+        },
+        "reference_loss": 0.0,
+        "reference_weight": 1.0
+      },
+      "last_update": {
+        "step": 10016,
+        "key": "episode336:frame18",
+        "action": 0.003144217422232032,
+        "video": 0.016191678121685982,
+        "auxiliary": 2.9008448123931885,
+        "gradient_norm": 0.01576334424316883,
+        "weight": 0.01,
+        "gradient": null,
+        "reference_loss": 1.3686259990208782e-05,
+        "reference_weight": 1.0
+      },
+      "retained_update_seconds": [
+        3.648242808994837,
+        4.780435995897278,
+        4.89816081605386,
+        4.801873481017537,
+        4.798044543014839,
+        4.849703776999377,
+        4.891328577999957,
+        4.9011660270625725,
+        4.962501281988807,
+        5.177933284896426,
+        3.4345098099438474,
+        1.3682468469487503,
+        1.3731301910011098,
+        1.3984328859951347,
+        1.3745124490233138,
+        1.7288862839341164
+      ],
+      "teacher_cost": {
+        "actual_encoded_clips": 74,
+        "encoding_seconds": 3.063906155177392,
+        "cache_hits": 2,
+        "maximum_cpu_cache_entries": 64,
+        "target_frame_scope": "original clean current/past only",
+        "no_online_teacher": true,
+        "feature_disk_writes": 0
+      },
+      "validation": {
+        "windows": [
+          {
+            "index": 0,
+            "key": "episode33:frame64",
+            "episode": 33,
+            "action_fm": 0.0010177394142374396,
+            "auxiliary": 2.285949230194092,
+            "mae": 0.009823361178860068,
+            "first_four": 0.007844274087498585
+          },
+          {
+            "index": 1,
+            "key": "episode33:frame193",
+            "episode": 33,
+            "action_fm": 0.002145639155060053,
+            "auxiliary": 2.351628303527832,
+            "mae": 0.01456508927124863,
+            "first_four": 0.011835207891029617
+          },
+          {
+            "index": 14,
+            "key": "episode19:frame62",
+            "episode": 19,
+            "action_fm": 0.0006383283762261271,
+            "auxiliary": 2.4695465564727783,
+            "mae": 0.011993203370366246,
+            "first_four": 0.013351353428636989
+          },
+          {
+            "index": 15,
+            "key": "episode19:frame186",
+            "episode": 19,
+            "action_fm": 0.0005419136141426861,
+            "auxiliary": 2.480295181274414,
+            "mae": 0.008403469109907746,
+            "first_four": 0.00968788176154097
+          },
+          {
+            "index": 28,
+            "key": "episode84:frame61",
+            "episode": 84,
+            "action_fm": 0.00072912109317258,
+            "auxiliary": 2.308309555053711,
+            "mae": 0.012411264799690494,
+            "first_four": 0.012020158736656109
+          },
+          {
+            "index": 29,
+            "key": "episode84:frame184",
+            "episode": 84,
+            "action_fm": 0.0011501546250656247,
+            "auxiliary": 2.2096428871154785,
+            "mae": 0.023831317050886962,
+            "first_four": 0.02604654823274662
+          },
+          {
+            "index": 40,
+            "key": "episode48:frame69",
+            "episode": 48,
+            "action_fm": 0.0028486044611781836,
+            "auxiliary": 2.579118251800537,
+            "mae": 0.01223963376833126,
+            "first_four": 0.014599831813635925
+          },
+          {
+            "index": 41,
+            "key": "episode48:frame207",
+            "episode": 48,
+            "action_fm": 0.0021707655396312475,
+            "auxiliary": 2.117551565170288,
+            "mae": 0.014650579347896079,
+            "first_four": 0.013177106467386087
+          },
+          {
+            "index": 56,
+            "key": "episode41:frame58",
+            "episode": 41,
+            "action_fm": 0.0007081324583850801,
+            "auxiliary": 2.2608494758605957,
+            "mae": 0.011506465564404303,
+            "first_four": 0.012017474509775639
+          },
+          {
+            "index": 57,
+            "key": "episode41:frame176",
+            "episode": 41,
+            "action_fm": 0.003734687576070428,
+            "auxiliary": 2.1235716342926025,
+            "mae": 0.012767810199875385,
+            "first_four": 0.01663795947873344
+          },
+          {
+            "index": 72,
+            "key": "episode92:frame69",
+            "episode": 92,
+            "action_fm": 0.00035918463254347444,
+            "auxiliary": 2.915200710296631,
+            "mae": 0.010703375262285894,
+            "first_four": 0.01016069909868141
+          },
+          {
+            "index": 73,
+            "key": "episode92:frame209",
+            "episode": 92,
+            "action_fm": 0.0012660251231864095,
+            "auxiliary": 2.3243353366851807,
+            "mae": 0.01137410756200552,
+            "first_four": 0.012591704415778318
+          },
+          {
+            "index": 84,
+            "key": "episode10:frame95",
+            "episode": 10,
+            "action_fm": 0.0008104989537969232,
+            "auxiliary": 2.024160385131836,
+            "mae": 0.009143677501318356,
+            "first_four": 0.00894842252212887
+          },
+          {
+            "index": 85,
+            "key": "episode10:frame286",
+            "episode": 10,
+            "action_fm": 0.000372719339793548,
+            "auxiliary": 2.5842649936676025,
+            "mae": 0.009495094302110374,
+            "first_four": 0.009586258170505365
+          },
+          {
+            "index": 94,
+            "key": "episode17:frame62",
+            "episode": 17,
+            "action_fm": 0.0012039834400638938,
+            "auxiliary": 2.3420326709747314,
+            "mae": 0.018590134762537975,
+            "first_four": 0.015548402831579248
+          },
+          {
+            "index": 95,
+            "key": "episode17:frame186",
+            "episode": 17,
+            "action_fm": 0.0033837442751973867,
+            "auxiliary": 2.8263168334960938,
+            "mae": 0.014762204703098783,
+            "first_four": 0.015906387163947027
+          },
+          {
+            "index": 112,
+            "key": "episode14:frame64",
+            "episode": 14,
+            "action_fm": 0.002238536486402154,
+            "auxiliary": 2.334251880645752,
+            "mae": 0.012682380688299114,
+            "first_four": 0.01214883683132939
+          },
+          {
+            "index": 113,
+            "key": "episode14:frame192",
+            "episode": 14,
+            "action_fm": 0.0016405766364187002,
+            "auxiliary": 2.4517979621887207,
+            "mae": 0.017255081014203217,
+            "first_four": 0.020498766874273617
+          },
+          {
+            "index": 126,
+            "key": "episode27:frame58",
+            "episode": 27,
+            "action_fm": 0.0017348469700664282,
+            "auxiliary": 2.542245864868164,
+            "mae": 0.008557769819162786,
+            "first_four": 0.008694550876195231
+          },
+          {
+            "index": 127,
+            "key": "episode27:frame174",
+            "episode": 27,
+            "action_fm": 0.0007286063628271222,
+            "auxiliary": 2.3324484825134277,
+            "mae": 0.010390392349412044,
+            "first_four": 0.010248110241567096
+          }
+        ],
+        "action_fm": 0.0014711904266732744,
+        "action_mae": 0.012757320581295062,
+        "first_four": 0.013077496771681277,
+        "auxiliary": 2.3931758880615233,
+        "episodes": 10,
+        "auxiliary_windows": 20
+      },
+      "updates_path": "/path/to/Conv_AI/alignment/policy_reference_alignment/qualification/GPU_7287194/reference_and_KV/updates.jsonl",
+      "updates_sha256": "483d5ca6e7869d383b1c9ce7f59c72555fe9ff6403521a92f2cb9589827f2371"
+    }
+  },
+  "training_plans": {
+    "reference_control": "63531c320734cec9c2ffbff1bbd18512b95674fce302da0b88c44ee342f509aa",
+    "reference_and_KV": "25245488fa0ca5241f36519d996fde118cd4d0d170774ef224dbaf27a8ed559a"
+  },
+  "zero_regression_sha256": "9b3abb4540b8dce043348e2c59ef3c1f16eb517a29d695a190de52d25f5cc73f",
+  "gradient_proof_sha256": "80975949af5688a7fa548937d29ebbf932eeffcb6f861e5f8c7305e44121a7bd",
+  "newly_retained_updates_per_arm": 16,
+  "new_rollouts": 0
+}

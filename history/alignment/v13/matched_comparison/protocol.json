@@ -1,0 +1,36 @@
+{
+  "fixed_UTC": "2026-11-09T02:48:24.441497+00:00",
+  "models": [
+    "augmentation_only",
+    "memory_consistency",
+    "action_readout_consistency",
+    "calibrated_readout"
+  ],
+  "case_list_sha256": "a5c608e8bafd448d50534d2e3dbac61cd756b1f46fdf4ce07622cdaf31ef35f9",
+  "training_step_all": 1000,
+  "seed_all": 0,
+  "planned_new_candidate_rollouts": 30,
+  "planned_new_null_reference_rollouts": 30,
+  "reused_old_reference_rollouts": 60,
+  "unique_model_case_trials_if_complete": 120,
+  "unique_candidate_starts": 30,
+  "pairwise_comparisons_to_three_controls": 90,
+  "questions": [
+    "alignment contribution beyond unchanged RGB augmentation",
+    "calibrated versus original readout auxiliary weight",
+    "comparison with video-memory consistency"
+  ],
+  "bootstrap_seed": 20261108,
+  "bootstrap_resamples": 20000,
+  "old_development_outcomes_known": true,
+  "new_calibrated_outcomes_used_to_select_analysis": false,
+  "not_blinded_formal_preregistration": true,
+  "fixed_checkpoint_selection": "1000 before new control outcomes",
+  "scope": "single trained seed on exposed development30; not full LIBERO-Plus or formal new benchmark result",
+  "source_sha256": {
+    "alignment/v13/monitoring/compare_all.py": "aba916d4a73126660d53aff8182e1182f648e034a35c4e713fe803bd09c89301",
+    "alignment/v13/monitoring/dispatch_combined.py": "0253b335ee5c6a53ec5bee2765dadee8fdb8c048927f32a1164128935d81c9d6",
+    "alignment/v13/monitoring/combined_report.sbatch": "3ef98ef96c68411c99f1c753521752a58054e68301c0f4ef515d89d916904085",
+    "alignment/v13/monitoring/dispatch_combined.sbatch": "2de49be06427b98dde20446c16d30ef785039f24cdcc5e6582d1d01b60989e72"
+  }
+}

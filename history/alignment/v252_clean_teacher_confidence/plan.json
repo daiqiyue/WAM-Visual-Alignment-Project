@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-21T15:21:30.556299+00:00",
+  "source_plan": "804ae5d1c72ea2ae63a9f8d9ba88e7d606dabf737ce17f5d4d3bb223bb976686",
+  "original": "371f8ea34bff2b982968e5b578412c86b3e4cc80d7c8ce15e0dada24c1ea9959",
+  "clean_only": true,
+  "fitting": "predict improvement of DINOv2 correction in pixels, using features from episode-out-of-fold fits",
+  "confidence_features": "score map headroom, peak displacement, correction amplitude, task, current proprio, elapsed frame",
+  "fixed_gate": "use DINOv2 correction iff predicted pixel improvement > 0",
+  "labels_only": "actual target coordinates and event bands",
+  "frozen_validation_split": true,
+  "metrics": "episode-weighted center error, gate rate, and comparison vs always applying correction and prior",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v252_clean_teacher_confidence/probe.py": "5cdca44d5c6915560ec8528473498171e6e47457e2841e94028005c345436bde",
+    "/path/to/Conv_AI/alignment/v252_clean_teacher_confidence/SCREEN_CPU.sbatch": "2bae40e26e1c9d19933ef5e8fccf4de9875b3d7f29b35eb8e4f8276c0320792b",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/recovery_plan.json": "5cba154068f3ef533c3a6a8d932d91679cdc7173491e7ea8d03f740b4c0cc711",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/plan.json": "7d7fdfec96f80941d6ed498f3269069beea005906f8c737596c5b18291aeb4a9",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/verified_comparison.json": "ac7f98d883589511917bc59699f559bf3c4c6a561f98b5f5a896ec73518c0c87"
+  },
+  "identity_sha256": "78980cc7842556f0fb5762c97341ffb1b25b2c61deb34e178e8bdc760b2d291e"
+}

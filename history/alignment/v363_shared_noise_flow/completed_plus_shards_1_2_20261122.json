@@ -1,0 +1,1057 @@
+{
+  "utc": "2026-11-22T06:40:34.281453+00:00",
+  "official_independently_verified_shards": [
+    1,
+    2
+  ],
+  "only_exposed_development": true,
+  "one_seed": true,
+  "not_full_120": true,
+  "command_timing_scope": "Observed first close command. Different trajectories after step 0; no contact inference.",
+  "sources": {
+    "alignment/v363_shared_noise_flow/development/registry.json": "8d3ba0c484107afdb6e64e04009e967712ab45a71509bfb973d95f5a8c5ad10a",
+    "alignment/v363_shared_noise_flow/development/dispatch.json": "1174d86e5af6a0b62d9f9c1cf8bf2d15bdd35f12f695728acc2325892e486075",
+    "alignment/v363_shared_noise_flow/development/shared_noise_flow/plan.json": "e7f4bc9cff3ca92b84653923eee27547cc7a92549e8d00e42913816d34e68c8e",
+    "alignment/v363_shared_noise_flow/development/shared_noise_flow/verified_shard1.json": "33c5d22821d2445a90f108687265fbdc93c216387c5b454741dbe12dc29c8de0",
+    "alignment/v363_shared_noise_flow/development/shared_noise_flow/verified_shard2.json": "dac22adb0216d8e7de38360ecf5d62a46e22cd3e13c5f1f4b7c1c473e44ce137",
+    "alignment/v363_shared_noise_flow/development/final_action_average/plan.json": "20c83779d08775b5e0f47921adf1f124ec7cea7f3dc17988bfe7276400b3cb1d",
+    "alignment/v363_shared_noise_flow/development/final_action_average/verified_shard1.json": "cc2fd51d2255fa2a0703b0ff8fa3937928c509c4e2b3501020c534de48e20a5c",
+    "alignment/v363_shared_noise_flow/development/final_action_average/verified_shard2.json": "bedadc927d475150aae63d6ec617858d8088f4d6e6fb32eaf10cd9808eabfdbf",
+    "alignment/v184_query_free_wrist_policy/development/summary.json": "142700f04d2fc53efd82ff930c962453dc2a81b6511f3183cb0ed50ae3d49483",
+    "alignment/v119_wrist_change/paired_eval/20000/summary.json": "733d0b32b1bcd9794cc0ec9323e3518984f1cf80b1a07ef703a7579325865d7e"
+  },
+  "summary": {
+    "OOD": {
+      "cases": 40,
+      "successes": {
+        "shared_noise_flow": 23,
+        "final_action_average": 25,
+        "v184": 29,
+        "v119": 27
+      },
+      "flow_only": 1,
+      "average_only": 3,
+      "both_sources_fail": 8,
+      "succeeds_despite_both_sources_fail": {
+        "shared_noise_flow": 0,
+        "final_action_average": 1
+      }
+    },
+    "Light Conditions": {
+      "cases": 16,
+      "successes": {
+        "shared_noise_flow": 13,
+        "final_action_average": 14,
+        "v184": 14,
+        "v119": 11
+      },
+      "flow_only": 0,
+      "average_only": 1,
+      "both_sources_fail": 2,
+      "succeeds_despite_both_sources_fail": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0
+      }
+    },
+    "Background Textures": {
+      "cases": 12,
+      "successes": {
+        "shared_noise_flow": 6,
+        "final_action_average": 6,
+        "v184": 8,
+        "v119": 11
+      },
+      "flow_only": 1,
+      "average_only": 1,
+      "both_sources_fail": 1,
+      "succeeds_despite_both_sources_fail": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0
+      }
+    },
+    "Sensor Noise": {
+      "cases": 12,
+      "successes": {
+        "shared_noise_flow": 4,
+        "final_action_average": 5,
+        "v184": 7,
+        "v119": 5
+      },
+      "flow_only": 0,
+      "average_only": 1,
+      "both_sources_fail": 5,
+      "succeeds_despite_both_sources_fail": {
+        "shared_noise_flow": 0,
+        "final_action_average": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "case": "plus_t00_c0_v0_i07",
+      "task": 0,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 248,
+        "final_action_average": 247,
+        "v184": 248,
+        "v119": 251
+      }
+    },
+    {
+      "case": "plus_t00_c0_v0_i08",
+      "task": 0,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 251,
+        "final_action_average": 247,
+        "v184": 248,
+        "v119": 250
+      }
+    },
+    {
+      "case": "plus_t00_c0_v1_i07",
+      "task": 0,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 252,
+        "final_action_average": 250,
+        "v184": 259,
+        "v119": 244
+      }
+    },
+    {
+      "case": "plus_t00_c0_v1_i08",
+      "task": 0,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 255,
+        "final_action_average": 255,
+        "v184": 254,
+        "v119": 253
+      }
+    },
+    {
+      "case": "plus_t00_c1_v0_i07",
+      "task": 0,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 260,
+        "final_action_average": 249,
+        "v184": 250,
+        "v119": 243
+      }
+    },
+    {
+      "case": "plus_t00_c1_v0_i08",
+      "task": 0,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 311,
+        "v184": 266,
+        "v119": 247
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 53,
+          "plans_steps": 520,
+          "sha256": "736a73a37c793e24457bd7ef598e3fa8e36278c4158d543a7b546fa3c40b3270"
+        },
+        "final_action_average": {
+          "first_sustained_close": 52,
+          "plans_steps": 311,
+          "sha256": "983ed151d7b1fea6f58954060b42da60aedff50fa75afa605d769c2cd4cf2478"
+        },
+        "v184": {
+          "first_sustained_close": 53,
+          "plans_steps": 266,
+          "sha256": "b1b71e28b4cb7aa79241ef82da69102cd171037b1a18b5897ed65998bbce4afc"
+        },
+        "v119": {
+          "first_sustained_close": 52,
+          "plans_steps": 247,
+          "sha256": "de4de1102d53a6a054e6ef2ffe9838aa6ef2c22d840bd6356300089a0a40e22c"
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c1_v1_i07",
+      "task": 0,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 253,
+        "final_action_average": 249,
+        "v184": 254,
+        "v119": 237
+      }
+    },
+    {
+      "case": "plus_t00_c1_v1_i08",
+      "task": 0,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 248,
+        "final_action_average": 248,
+        "v184": 249,
+        "v119": 245
+      }
+    },
+    {
+      "case": "plus_t00_c2_v0_i07",
+      "task": 0,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 0,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 520,
+        "v119": 520
+      }
+    },
+    {
+      "case": "plus_t00_c2_v0_i08",
+      "task": 0,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 0,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 520,
+        "v119": 520
+      }
+    },
+    {
+      "case": "plus_t00_c2_v1_i07",
+      "task": 0,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 238,
+        "final_action_average": 238,
+        "v184": 242,
+        "v119": 234
+      }
+    },
+    {
+      "case": "plus_t00_c2_v1_i08",
+      "task": 0,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 246,
+        "final_action_average": 250,
+        "v184": 247,
+        "v119": 251
+      }
+    },
+    {
+      "case": "plus_t01_c0_v0_i07",
+      "task": 1,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 239,
+        "final_action_average": 240,
+        "v184": 238,
+        "v119": 238
+      }
+    },
+    {
+      "case": "plus_t01_c0_v0_i08",
+      "task": 1,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 242,
+        "final_action_average": 247,
+        "v184": 239,
+        "v119": 242
+      }
+    },
+    {
+      "case": "plus_t01_c0_v1_i07",
+      "task": 1,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 237,
+        "final_action_average": 232,
+        "v184": 236,
+        "v119": 233
+      }
+    },
+    {
+      "case": "plus_t01_c0_v1_i08",
+      "task": 1,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 247,
+        "final_action_average": 248,
+        "v184": 241,
+        "v119": 241
+      }
+    },
+    {
+      "case": "plus_t01_c1_v0_i07",
+      "task": 1,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 376,
+        "v119": 290
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 282,
+          "plans_steps": 520,
+          "sha256": "3aa8741b24d8be35e59eef5d1b4d60592a2bcb471d295e55b098f78e82801db7"
+        },
+        "final_action_average": {
+          "first_sustained_close": null,
+          "plans_steps": 520,
+          "sha256": "4dea928b56f961ac42b7a81235d01aeac43d29534818b193bbb8cf582084ab61"
+        },
+        "v184": {
+          "first_sustained_close": 173,
+          "plans_steps": 376,
+          "sha256": "7189a179988b918e9ec7845684ede13b1da98940247a7c12a532f40c1a5de01b"
+        },
+        "v119": {
+          "first_sustained_close": 84,
+          "plans_steps": 290,
+          "sha256": "a109928df6b457d26c4bb22fbca0df7ca32876cf8261f87a97e70b5082e28135"
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c1_v0_i08",
+      "task": 1,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 319,
+        "v119": 366
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 53,
+          "plans_steps": 520,
+          "sha256": "11fc509d1517f3c2510b6347977fc468b1f2a18914f678d1c9dfffaf9dcb3710"
+        },
+        "final_action_average": {
+          "first_sustained_close": 54,
+          "plans_steps": 520,
+          "sha256": "f7adcfe435f55d66c4df6429ea700caf3a55f3ac91441136c449135aafe2e7ac"
+        },
+        "v184": {
+          "first_sustained_close": 55,
+          "plans_steps": 319,
+          "sha256": "e17a919d511f65bda23945329c40e0eda32ad697a6b52580a986623ac07c6d05"
+        },
+        "v119": {
+          "first_sustained_close": 61,
+          "plans_steps": 366,
+          "sha256": "d8b2056e0d4b8c8d0b023ce189bda8145ad69341e0421ef38276dc915effd1a0"
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c1_v1_i07",
+      "task": 1,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 232,
+        "final_action_average": 235,
+        "v184": 238,
+        "v119": 231
+      }
+    },
+    {
+      "case": "plus_t01_c1_v1_i08",
+      "task": 1,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 296,
+        "final_action_average": 285,
+        "v184": 298,
+        "v119": 280
+      }
+    },
+    {
+      "case": "plus_t01_c2_v0_i07",
+      "task": 1,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 0,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 520,
+        "v119": 520
+      }
+    },
+    {
+      "case": "plus_t01_c2_v0_i08",
+      "task": 1,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 0,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 520,
+        "v119": 520
+      }
+    },
+    {
+      "case": "plus_t01_c2_v1_i07",
+      "task": 1,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 239,
+        "final_action_average": 238,
+        "v184": 239,
+        "v119": 221
+      }
+    },
+    {
+      "case": "plus_t01_c2_v1_i08",
+      "task": 1,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 247,
+        "final_action_average": 255,
+        "v184": 261,
+        "v119": 255
+      }
+    },
+    {
+      "case": "plus_t02_c0_v0_i07",
+      "task": 2,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 0,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 520,
+        "v119": 520
+      }
+    },
+    {
+      "case": "plus_t02_c0_v0_i08",
+      "task": 2,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 0,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 520,
+        "v119": 520
+      }
+    },
+    {
+      "case": "plus_t02_c0_v1_i07",
+      "task": 2,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 243,
+        "final_action_average": 238,
+        "v184": 240,
+        "v119": 233
+      }
+    },
+    {
+      "case": "plus_t02_c0_v1_i08",
+      "task": 2,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 244,
+        "final_action_average": 245,
+        "v184": 241,
+        "v119": 244
+      }
+    },
+    {
+      "case": "plus_t02_c1_v0_i07",
+      "task": 2,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 0,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 520,
+        "v119": 520
+      }
+    },
+    {
+      "case": "plus_t02_c1_v0_i08",
+      "task": 2,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 0,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 520,
+        "v119": 339
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 72,
+          "plans_steps": 520,
+          "sha256": "7ed85992a5042b33fff34059c958e5f06e4283e29504b67da791a00361886fef"
+        },
+        "final_action_average": {
+          "first_sustained_close": 78,
+          "plans_steps": 520,
+          "sha256": "601a98174b2c16ae3a7f46f74465579ee708b34be298d0c799168a73aaee0787"
+        },
+        "v184": {
+          "first_sustained_close": 62,
+          "plans_steps": 520,
+          "sha256": "b0da68b1bb6181f64fef741bae535d822f755cbfd8de2651b41bc19ccf88b94f"
+        },
+        "v119": {
+          "first_sustained_close": 89,
+          "plans_steps": 339,
+          "sha256": "06a8a67e02a4d864d4b54b0c2b615275a13f31e29cc0fcb33119c7bff10c4ebd"
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c1_v1_i07",
+      "task": 2,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 0,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 520,
+        "v119": 310
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 69,
+          "plans_steps": 520,
+          "sha256": "da7a9e57111e33ade78584e0b23028a503b796cb67d32807714e92ac88e1af5c"
+        },
+        "final_action_average": {
+          "first_sustained_close": 71,
+          "plans_steps": 520,
+          "sha256": "57713473beff5446956bc019f2871c6c4d34e3f2fb70d6649c168a4f7659b3eb"
+        },
+        "v184": {
+          "first_sustained_close": 68,
+          "plans_steps": 520,
+          "sha256": "a8ed43316b6e7a0db3d7a9b408c39be18af58c0f67770672c00e9f777d90538f"
+        },
+        "v119": {
+          "first_sustained_close": 71,
+          "plans_steps": 310,
+          "sha256": "c537ee0570a60edec7d583901f01c3a86e7e112837fc14f0a04a6de04c6e41c7"
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c1_v1_i08",
+      "task": 2,
+      "category": "Background Textures",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 0,
+        "v184": 0,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 274,
+        "final_action_average": 520,
+        "v184": 520,
+        "v119": 310
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 68,
+          "plans_steps": 274,
+          "sha256": "9d478d26db49c91a8bcb5ccc7ecf53ca986b2e73022d88c192b0eded3cfd991e"
+        },
+        "final_action_average": {
+          "first_sustained_close": 69,
+          "plans_steps": 520,
+          "sha256": "40f9b703567bc0e4d48fb5c0001c349db87ad30a96407cc68121e95bbaae172d"
+        },
+        "v184": {
+          "first_sustained_close": 64,
+          "plans_steps": 520,
+          "sha256": "a96bd53185f33dc3c8ea687b9c836e05fbf9f67353997bdf66b6a0ae7e1198ea"
+        },
+        "v119": {
+          "first_sustained_close": 75,
+          "plans_steps": 310,
+          "sha256": "dfc88e96b19abc8db52b63a8c471860b86bd0bf0b29bedd50a489c3e6c054a97"
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c2_v0_i07",
+      "task": 2,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 1,
+        "v184": 0,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 433,
+        "v184": 520,
+        "v119": 520
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 61,
+          "plans_steps": 520,
+          "sha256": "173436ad9b93727e4c62e80b5e9964f4038768859d76570ab662425d2bac9726"
+        },
+        "final_action_average": {
+          "first_sustained_close": 61,
+          "plans_steps": 433,
+          "sha256": "e787a671022574c54172b45b49e410b0596e4f137dbde092cab98d73362d52ec"
+        },
+        "v184": {
+          "first_sustained_close": 61,
+          "plans_steps": 520,
+          "sha256": "dfcdbb29b45b8705c69580eff42fbc6f2109f9026b34a0608c987a040602f6a7"
+        },
+        "v119": {
+          "first_sustained_close": 60,
+          "plans_steps": 520,
+          "sha256": "fe8fb576e236ef07d10801d746f144f4d7d28297ac7fc67957d88ae410158307"
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c2_v0_i08",
+      "task": 2,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 1,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 344,
+        "v119": 520
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 60,
+          "plans_steps": 520,
+          "sha256": "b7169514594cbdcb05d830c483cd10f255cc0e848dd05a0cdb654e52f551f6ad"
+        },
+        "final_action_average": {
+          "first_sustained_close": 60,
+          "plans_steps": 520,
+          "sha256": "d7a9d3e14359729b7c6d5c28933d48233f436b2f3cc5253b811be708724e9fe6"
+        },
+        "v184": {
+          "first_sustained_close": 61,
+          "plans_steps": 344,
+          "sha256": "1c830dbb70d26ebbb0144d92c831613a198ce27924b151a7ef918ad991b5f7ad"
+        },
+        "v119": {
+          "first_sustained_close": 57,
+          "plans_steps": 520,
+          "sha256": "d802fd7b32d914676a40a389df54088a877eb83df71fb34817ac26915932c70e"
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c2_v1_i07",
+      "task": 2,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 1,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 304,
+        "v119": 520
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 56,
+          "plans_steps": 520,
+          "sha256": "1dff112b7b9f9d540832a4016ea2589e0734e048652051c0b9db00415cfc775e"
+        },
+        "final_action_average": {
+          "first_sustained_close": 60,
+          "plans_steps": 520,
+          "sha256": "d244e53fbac7f0b4bb5a5336428a8cd5d0fb82f0387b4a27008c58f7f7ed5e6e"
+        },
+        "v184": {
+          "first_sustained_close": 60,
+          "plans_steps": 304,
+          "sha256": "09973e8a1e2f7431a9ac12339dba90f0329279a503d9a98fa55b2328cae14b4b"
+        },
+        "v119": {
+          "first_sustained_close": 58,
+          "plans_steps": 520,
+          "sha256": "ea419d215c06ed642050c9b48586eebd4daa3d57b655d04dc367c9f88555c6a6"
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c2_v1_i08",
+      "task": 2,
+      "category": "Sensor Noise",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 0,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 520,
+        "v184": 293,
+        "v119": 288
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 60,
+          "plans_steps": 520,
+          "sha256": "5b0cb58a018fe4dfcdbfa68046a2a7e050e853b750c79d209551bf240323c3d2"
+        },
+        "final_action_average": {
+          "first_sustained_close": 59,
+          "plans_steps": 520,
+          "sha256": "89c4bbe6771f90fe7ba5800f36454f15542c352d00f126bca9ec5ebe90385ae6"
+        },
+        "v184": {
+          "first_sustained_close": 60,
+          "plans_steps": 293,
+          "sha256": "ded8b363c97ae1c448498d8daf05fc85001d807957c5b7c5814b324eaf5606f6"
+        },
+        "v119": {
+          "first_sustained_close": 58,
+          "plans_steps": 288,
+          "sha256": "9fde8a9d1b58b61e20fe28c34d7d69771fec5126d4f5c17415b86265bf8450d2"
+        }
+      }
+    },
+    {
+      "case": "plus_t03_c0_v0_i07",
+      "task": 3,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 0,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 520,
+        "final_action_average": 224,
+        "v184": 347,
+        "v119": 520
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 68,
+          "plans_steps": 520,
+          "sha256": "a429edbf9929d2933a5f0e730d7ae1427c972eb11d4d5523667138f0a8ac3776"
+        },
+        "final_action_average": {
+          "first_sustained_close": 69,
+          "plans_steps": 224,
+          "sha256": "b199e656e5c7b2a7459f768d312739e5439bd2a51ce38943f2926fb17d8ed492"
+        },
+        "v184": {
+          "first_sustained_close": 69,
+          "plans_steps": 347,
+          "sha256": "389dbc6348c8d63d25fee975f1cbad7aa38f664f9595ca4adea32218880ad866"
+        },
+        "v119": {
+          "first_sustained_close": 67,
+          "plans_steps": 520,
+          "sha256": "278485d33c2cfcf0793726a7bc0f9fc50748497e602c526758e37e5b431eab20"
+        }
+      }
+    },
+    {
+      "case": "plus_t03_c0_v0_i08",
+      "task": 3,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 217,
+        "final_action_average": 243,
+        "v184": 241,
+        "v119": 520
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 71,
+          "plans_steps": 217,
+          "sha256": "31f41d55043b2f2d827ee5f61305a20a3ecc930253eabe1795b49392327a1b7b"
+        },
+        "final_action_average": {
+          "first_sustained_close": 71,
+          "plans_steps": 243,
+          "sha256": "38a2d8ba3ca5c9c381ce1093cd3536ba67b100ab30b4ea34c8e3d3c6e688ee7b"
+        },
+        "v184": {
+          "first_sustained_close": 72,
+          "plans_steps": 241,
+          "sha256": "43973641909ac2024f74d3d5d73f4559b24401e71a1abf89d851c6063de39878"
+        },
+        "v119": {
+          "first_sustained_close": 68,
+          "plans_steps": 520,
+          "sha256": "95b22886012edb1bc82129c2709e4b5c4f5ffca969e84808176786420b423c68"
+        }
+      }
+    },
+    {
+      "case": "plus_t03_c0_v1_i07",
+      "task": 3,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 1
+      },
+      "steps": {
+        "shared_noise_flow": 218,
+        "final_action_average": 385,
+        "v184": 200,
+        "v119": 199
+      }
+    },
+    {
+      "case": "plus_t03_c0_v1_i08",
+      "task": 3,
+      "category": "Light Conditions",
+      "outcomes": {
+        "shared_noise_flow": 1,
+        "final_action_average": 1,
+        "v184": 1,
+        "v119": 0
+      },
+      "steps": {
+        "shared_noise_flow": 211,
+        "final_action_average": 212,
+        "v184": 212,
+        "v119": 520
+      },
+      "command_timing_whole_trajectory": {
+        "shared_noise_flow": {
+          "first_sustained_close": 70,
+          "plans_steps": 211,
+          "sha256": "321a81178849bcdac8f13c97d73f8676f14d1544991ba2f6db857661151dc098"
+        },
+        "final_action_average": {
+          "first_sustained_close": 70,
+          "plans_steps": 212,
+          "sha256": "b1e221139e04136732d235770d83f2110190afc4b2c1ed10b62ba729ca9f60e3"
+        },
+        "v184": {
+          "first_sustained_close": 71,
+          "plans_steps": 212,
+          "sha256": "98ad37088230f7aace5c7af4d2e24e3b14cd0c0dec19d56254b4517a6660cc67"
+        },
+        "v119": {
+          "first_sustained_close": 68,
+          "plans_steps": 520,
+          "sha256": "0879f85b4ce387882966370b6859b8ccc9f36fb550ac63f0a272736b4d130c46"
+        }
+      }
+    }
+  ]
+}

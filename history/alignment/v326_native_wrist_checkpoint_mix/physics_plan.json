@@ -1,0 +1,365 @@
+{
+  "utc": "2026-11-21T23:58:01.407987+00:00",
+  "scope": "all 4 donor-only background successes; original commands and postwarm state only",
+  "scores": {
+    "Light Conditions": {
+      "anchor": 36,
+      "donor": 30,
+      "donor_only": 0,
+      "anchor_only": 6,
+      "prior_archive_union": 38,
+      "expanded_archive_union": 38,
+      "added_archive_coverage": []
+    },
+    "Background Textures": {
+      "anchor": 13,
+      "donor": 17,
+      "donor_only": 4,
+      "anchor_only": 0,
+      "prior_archive_union": 16,
+      "expanded_archive_union": 17,
+      "added_archive_coverage": [
+        "plus_t02_c1_v0_i08"
+      ]
+    },
+    "Sensor Noise": {
+      "anchor": 23,
+      "donor": 17,
+      "donor_only": 0,
+      "anchor_only": 6,
+      "prior_archive_union": 28,
+      "expanded_archive_union": 28,
+      "added_archive_coverage": []
+    }
+  },
+  "cases": [
+    {
+      "case": {
+        "case_id": "plus_t02_c1_v0_i08",
+        "suite": "plus",
+        "task_index": 2,
+        "category": "Background Textures",
+        "spec": {
+          "id": 23,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_tb_12",
+          "category": "Background Textures",
+          "difficulty_level": 3,
+          "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+          "suite_index": 22,
+          "policy_seed": 7,
+          "trials": 1,
+          "init_state_id": 8
+        },
+        "variant_previously_exposed": true,
+        "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+        "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t02_c1_v0_i08.json",
+        "canonical_reference_sha256": "38a094b18343b79906585b39f082bbb143075b37c3f413c9cd40eaeb387d2325"
+      },
+      "target": "moka_pot_1",
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl",
+      "initial": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/init_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.pruned_init",
+      "reference": {
+        "case": {
+          "case_id": "plus_t02_c1_v0_i08",
+          "suite": "plus",
+          "task_index": 2,
+          "category": "Background Textures",
+          "spec": {
+            "id": 23,
+            "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_tb_12",
+            "category": "Background Textures",
+            "difficulty_level": 3,
+            "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+            "suite_index": 22,
+            "policy_seed": 7,
+            "trials": 1,
+            "init_state_id": 8
+          },
+          "variant_previously_exposed": true,
+          "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+          "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t02_c1_v0_i08.json",
+          "canonical_reference_sha256": "38a094b18343b79906585b39f082bbb143075b37c3f413c9cd40eaeb387d2325"
+        },
+        "actions": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v0_i08/actions.npy",
+        "actions_sha256": "b0da68b1bb6181f64fef741bae535d822f755cbfd8de2651b41bc19ccf88b94f",
+        "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v0_i08/metadata.json",
+        "metadata_sha256": "b5cf46b2b5b9b3d262407e10b02fc9a09697f756ca1b4a547cc3696a13ce9f99",
+        "steps": 520,
+        "success": false,
+        "termination": "520_step_limit",
+        "target": "moka_pot_1",
+        "trace": "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part0/GPU_7209653/query_free/plus_t02_c1_v0_i08/contact_trace.json",
+        "initial": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v0_i08/initial_sim_state.npy",
+        "raw": "3addeab455f4d1a2763345a27b34d5d71e22b3cae2fff48e7efe5c9ef20fb9f6",
+        "init": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/init_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.pruned_init",
+        "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl",
+        "persistent_background_failure": true
+      },
+      "donor": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v0_i08",
+        "score": true,
+        "steps": 339,
+        "action_sha256": "06a8a67e02a4d864d4b54b0c2b615275a13f31e29cc0fcb33119c7bff10c4ebd",
+        "termination": "simulator_success"
+      }
+    },
+    {
+      "case": {
+        "case_id": "plus_t02_c1_v1_i07",
+        "suite": "plus",
+        "task_index": 2,
+        "category": "Background Textures",
+        "spec": {
+          "id": 4,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_table_13",
+          "category": "Background Textures",
+          "difficulty_level": 4,
+          "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+          "suite_index": 3,
+          "policy_seed": 7,
+          "trials": 1,
+          "init_state_id": 7
+        },
+        "variant_previously_exposed": true,
+        "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+        "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t02_c1_v1_i07.json",
+        "canonical_reference_sha256": "6b818adb3e29afd2cf1d70701f01eb5d07d7a791983a5099deea0d27a7a643ba"
+      },
+      "target": "moka_pot_1",
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl",
+      "initial": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/init_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.pruned_init",
+      "reference": {
+        "case": {
+          "case_id": "plus_t02_c1_v1_i07",
+          "suite": "plus",
+          "task_index": 2,
+          "category": "Background Textures",
+          "spec": {
+            "id": 4,
+            "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_table_13",
+            "category": "Background Textures",
+            "difficulty_level": 4,
+            "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+            "suite_index": 3,
+            "policy_seed": 7,
+            "trials": 1,
+            "init_state_id": 7
+          },
+          "variant_previously_exposed": true,
+          "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+          "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t02_c1_v1_i07.json",
+          "canonical_reference_sha256": "6b818adb3e29afd2cf1d70701f01eb5d07d7a791983a5099deea0d27a7a643ba"
+        },
+        "actions": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i07/actions.npy",
+        "actions_sha256": "a8ed43316b6e7a0db3d7a9b408c39be18af58c0f67770672c00e9f777d90538f",
+        "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i07/metadata.json",
+        "metadata_sha256": "3746dfd04f6b20ec58dc1985fef5536624310fde0a28cc3a47e549584fb96ab5",
+        "steps": 520,
+        "success": false,
+        "termination": "520_step_limit",
+        "target": "moka_pot_1",
+        "trace": "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part0/GPU_7209653/query_free/plus_t02_c1_v1_i07/contact_trace.json",
+        "initial": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i07/initial_sim_state.npy",
+        "raw": "081d6d4afe3c3b25a42f3e111c17902f1719489f2b3e1323e16f83c594db8684",
+        "init": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/init_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.pruned_init",
+        "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl",
+        "persistent_background_failure": false
+      },
+      "donor": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i07",
+        "score": true,
+        "steps": 310,
+        "action_sha256": "c537ee0570a60edec7d583901f01c3a86e7e112837fc14f0a04a6de04c6e41c7",
+        "termination": "simulator_success"
+      }
+    },
+    {
+      "case": {
+        "case_id": "plus_t02_c1_v1_i08",
+        "suite": "plus",
+        "task_index": 2,
+        "category": "Background Textures",
+        "spec": {
+          "id": 4,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_table_13",
+          "category": "Background Textures",
+          "difficulty_level": 4,
+          "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+          "suite_index": 3,
+          "policy_seed": 7,
+          "trials": 1,
+          "init_state_id": 8
+        },
+        "variant_previously_exposed": true,
+        "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+        "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t02_c1_v1_i08.json",
+        "canonical_reference_sha256": "1fe1278d72fa51a995abe3097f08eaef849b116eb109cea1ca82c0dcc9898071"
+      },
+      "target": "moka_pot_1",
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl",
+      "initial": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/init_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.pruned_init",
+      "reference": {
+        "case": {
+          "case_id": "plus_t02_c1_v1_i08",
+          "suite": "plus",
+          "task_index": 2,
+          "category": "Background Textures",
+          "spec": {
+            "id": 4,
+            "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_table_13",
+            "category": "Background Textures",
+            "difficulty_level": 4,
+            "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+            "suite_index": 3,
+            "policy_seed": 7,
+            "trials": 1,
+            "init_state_id": 8
+          },
+          "variant_previously_exposed": true,
+          "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+          "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t02_c1_v1_i08.json",
+          "canonical_reference_sha256": "1fe1278d72fa51a995abe3097f08eaef849b116eb109cea1ca82c0dcc9898071"
+        },
+        "actions": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i08/actions.npy",
+        "actions_sha256": "a96bd53185f33dc3c8ea687b9c836e05fbf9f67353997bdf66b6a0ae7e1198ea",
+        "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i08/metadata.json",
+        "metadata_sha256": "36937cb3030831e9e1340c2a4046c3fdecc704b4c3643ab19648a4d5608228d8",
+        "steps": 520,
+        "success": false,
+        "termination": "520_step_limit",
+        "target": "moka_pot_1",
+        "trace": "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part0/GPU_7209653/query_free/plus_t02_c1_v1_i08/contact_trace.json",
+        "initial": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i08/initial_sim_state.npy",
+        "raw": "3addeab455f4d1a2763345a27b34d5d71e22b3cae2fff48e7efe5c9ef20fb9f6",
+        "init": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/init_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.pruned_init",
+        "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl",
+        "persistent_background_failure": false
+      },
+      "donor": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i08",
+        "score": true,
+        "steps": 310,
+        "action_sha256": "dfc88e96b19abc8db52b63a8c471860b86bd0bf0b29bedd50a489c3e6c054a97",
+        "termination": "simulator_success"
+      }
+    },
+    {
+      "case": {
+        "case_id": "plus_t05_c1_v0_i07",
+        "suite": "plus",
+        "task_index": 5,
+        "category": "Background Textures",
+        "spec": {
+          "id": 287,
+          "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_tb_12",
+          "category": "Background Textures",
+          "difficulty_level": 1,
+          "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "suite_index": 286,
+          "policy_seed": 7,
+          "trials": 1,
+          "init_state_id": 7
+        },
+        "variant_previously_exposed": true,
+        "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+        "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t05_c1_v0_i07.json",
+        "canonical_reference_sha256": "5003bb84b2af6c9cce96fe68c342fa4f0f2b6f5596ce383762d3dc79f622f239"
+      },
+      "target": "black_book_1",
+      "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl",
+      "initial": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/init_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.pruned_init",
+      "reference": {
+        "case": {
+          "case_id": "plus_t05_c1_v0_i07",
+          "suite": "plus",
+          "task_index": 5,
+          "category": "Background Textures",
+          "spec": {
+            "id": 287,
+            "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_tb_12",
+            "category": "Background Textures",
+            "difficulty_level": 1,
+            "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+            "suite_index": 286,
+            "policy_seed": 7,
+            "trials": 1,
+            "init_state_id": 7
+          },
+          "variant_previously_exposed": true,
+          "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+          "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t05_c1_v0_i07.json",
+          "canonical_reference_sha256": "5003bb84b2af6c9cce96fe68c342fa4f0f2b6f5596ce383762d3dc79f622f239"
+        },
+        "actions": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v0_i07/actions.npy",
+        "actions_sha256": "6fb8ab4088620e3ba95487f8e81869d2f46c5d857f966227b539df60aa0d4110",
+        "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v0_i07/metadata.json",
+        "metadata_sha256": "9fc4f571ef4240667c1c4a8dc41dec90bf06c28f14f5e79ee26c960922bf0005",
+        "steps": 520,
+        "success": false,
+        "termination": "520_step_limit",
+        "target": "black_book_1",
+        "trace": "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part1/GPU_7209655/query_free/plus_t05_c1_v0_i07/contact_trace.json",
+        "initial": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v0_i07/initial_sim_state.npy",
+        "raw": "2f359eaf0499d91a9e34f60059daf9c65b871bdc754a2860f66f07dfd1597fa8",
+        "init": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/init_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.pruned_init",
+        "bddl": "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl",
+        "persistent_background_failure": false
+      },
+      "donor": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t05_c1_v0_i07",
+        "score": true,
+        "steps": 177,
+        "action_sha256": "6848fdafebb09d82537ecbb1b2c6eaf8ac0a91ba51564fcc18fbe403b6d9593e",
+        "termination": "simulator_success"
+      }
+    }
+  ],
+  "sources": {
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v0_i08/initial_sim_state.npy": "9321f43dd23ff12feb6e29e7bae710184d79fd0184428db55efc2ada012c1680",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i07/raw_initial_state_guard.json": "a3c1f53e57ac6d38abd306874221c1f3421a15e1c932cf2f5358b4cd00b12241",
+    "/path/to/Conv_AI/alignment/v243_target_approach/plan.json": "d8230e79b9da9239652e7f80d1606e049dfba8156833cff7aca558aec34a6348",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/init_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.pruned_init": "02a8401f8d59f5447fc8c5a16f4c158dd8c426c3eaed6779927a2a53e9abf3c5",
+    "/path/to/Conv_AI/alignment/v326_native_wrist_checkpoint_mix/replay_wins.py": "e9c02739babecaeeeab2b0cd37e8fa11d56447b53596d4c40aaac2bc1db1c329",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i07/actions.npy": "a8ed43316b6e7a0db3d7a9b408c39be18af58c0f67770672c00e9f777d90538f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i08/initial_sim_state.npy": "9321f43dd23ff12feb6e29e7bae710184d79fd0184428db55efc2ada012c1680",
+    "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part0/GPU_7209653/query_free/plus_t02_c1_v0_i08/contact_trace.json": "1fd1ec0abfaf17896bfedd71fb1c2e0e3b9a09486f27ccf653de04f780165722",
+    "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t02_c1_v0_i08.json": "38a094b18343b79906585b39f082bbb143075b37c3f413c9cd40eaeb387d2325",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i07/actions.npy": "c537ee0570a60edec7d583901f01c3a86e7e112837fc14f0a04a6de04c6e41c7",
+    "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part0/GPU_7209653/query_free/plus_t02_c1_v1_i08/contact_trace.json": "79fcd8652c71f44956703f41e3a6ef9139bbba413a69f0d1ec9445d673fdc0ff",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v0_i07/actions.npy": "6fb8ab4088620e3ba95487f8e81869d2f46c5d857f966227b539df60aa0d4110",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t05_c1_v0_i07/raw_initial_state_guard.json": "82e0def366e409ee47da155e707ec6c9fcbde11696f166712cc77ef2f44845b4",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v0_i08/canonical_start_guard.json": "a20c55ed94fa123040d5b20aa8dada0319f87527c98978cc8e60f357b6dab7f2",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl": "07ca32c940d70c065e870452ef9c63e6dfa1d8506e6a86cf9b3763f652ba2d9f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v0_i08/metadata.json": "15c16723e4f2fd2718ee2bf77e7aea7c126e2c4c08a9a7a2f8ba7ef3b9eaadca",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/init_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.pruned_init": "6cd3937ba18d64e72223222af36888d26ea201840415adbc4dae590454d0a5a8",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i08/canonical_start_guard.json": "e1780f2f40d4d374cad0abe4ccad2201faeadfdb1967eedcb52b155b9595374f",
+    "/path/to/Conv_AI/alignment/reports/native784_control_ceiling_20261121.json": "15ce4eb8a94c94a18a49bd20157082c2c02959fa00685ee5c681d2460c6ed175",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i08/metadata.json": "381b92c65a1354668f5a90c43f97162f24f8e5f25050d6c504a7773eb2c94524",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t05_c1_v0_i07/actions.npy": "6848fdafebb09d82537ecbb1b2c6eaf8ac0a91ba51564fcc18fbe403b6d9593e",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i07/initial_sim_state.npy": "43de10842369d37b8fd31eb562786036200f58a4755524b56f25932b7f9cf9c4",
+    "/path/to/Conv_AI/alignment/v326_native_wrist_checkpoint_mix/REPLAY_CPU.sbatch": "059444fed2b2e096db71733278ce4d47ebad8d0e26b41bbaa8724879e3233b74",
+    "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t02_c1_v1_i07.json": "6b818adb3e29afd2cf1d70701f01eb5d07d7a791983a5099deea0d27a7a643ba",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v0_i08/actions.npy": "b0da68b1bb6181f64fef741bae535d822f755cbfd8de2651b41bc19ccf88b94f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v0_i08/raw_initial_state_guard.json": "fe6e1eb3d12b448d9a44ef8b7a4e2cce5dbe0ea33877d7b1c6eb99f198694589",
+    "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part1/GPU_7209655/query_free/plus_t05_c1_v0_i07/contact_trace.json": "b69b1bebb15f82f24a9bd5ebfcc9b6b80a889248aac0148ec31090277c5632e7",
+    "/path/to/Conv_AI/alignment/v208_query_free_background_mechanics/part0/GPU_7209653/query_free/plus_t02_c1_v1_i07/contact_trace.json": "5e809fb7ee7d25273623a1ee362f1124fe64b401b0682b965be1d187b98c2ab0",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i08/actions.npy": "a96bd53185f33dc3c8ea687b9c836e05fbf9f67353997bdf66b6a0ae7e1198ea",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl": "491835cc2eb6956f7ce3d1ee4e266377116168fe453e6529fe105e3b0333635d",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_paired_10k_clean20_plus120.json": "d9207cc13111f3da9db675a586c73242ec049546932df0e66371cebc3a0cc3b7",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i07/canonical_start_guard.json": "6965a94b743264400b53a3d3b9631a3743a886a01f1d2a337b6814d553380779",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i08/raw_initial_state_guard.json": "fe6e1eb3d12b448d9a44ef8b7a4e2cce5dbe0ea33877d7b1c6eb99f198694589",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t05_c1_v0_i07/initial_sim_state.npy": "9fef60d39a320933fe35a68d5b41b08def3e054085c5d0a2f99833e9e02098b1",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v0_i08/actions.npy": "06a8a67e02a4d864d4b54b0c2b615275a13f31e29cc0fcb33119c7bff10c4ebd",
+    "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t02_c1_v1_i08.json": "1fe1278d72fa51a995abe3097f08eaef849b116eb109cea1ca82c0dcc9898071",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i07/metadata.json": "872d0e396adfb456334d3468d9018f212fbb18c78e9e7c3644e4fff697120351",
+    "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/replay.py": "94b93d5b4b4c3c4eb517745bb30376b7c34e94986af2940b5a96910c093dca6e",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t02_c1_v1_i08/actions.npy": "dfc88e96b19abc8db52b63a8c471860b86bd0bf0b29bedd50a489c3e6c054a97",
+    "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t05_c1_v0_i07.json": "5003bb84b2af6c9cce96fe68c342fa4f0f2b6f5596ce383762d3dc79f622f239",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t05_c1_v0_i07/canonical_start_guard.json": "d0f828455db5f928635b5560217aadb8b8c07c73abdf33e4f79aa79d341c7c72",
+    "/path/to/shared/assets/cosmos_visual_alignment/v119_paired_wrist_eval/20000/change_weighted_wrist/rollouts/plus/plus_t05_c1_v0_i07/metadata.json": "3b51fd2e7214a6f49f10ce18f3ead9245909abc7a926444f3a8d339c823a5d6f",
+    "/path/to/Conv_AI/alignment/v119_wrist_change/paired_eval/20000/summary.json": "733d0b32b1bcd9794cc0ec9323e3518984f1cf80b1a07ef703a7579325865d7e"
+  },
+  "no_new_rollouts": true,
+  "no_fit": true,
+  "identity_sha256": "0e321bca827eb48c540107d1ed06bc1d5fc0e0cf01bb538efede3cfa02fddd8b"
+}

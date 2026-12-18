@@ -1,0 +1,7 @@
+# Frozen text equivalence check
+
+The six-category visual study leaves language outside its scope. A previous lexical resolver identified 11 of 20 already exposed official paraphrases. This isolated input check asks whether the text encoder already used by Cosmos can map more equivalent instructions to the existing clean LIBERO-10 instruction library. It loads the four previously verified local weight shards and makes no optimizer updates.
+
+The rule retains exact clean instructions. For other text, the frozen model scores the ten canonical instructions and an abstention option. The model must choose the same task under opposite option orders and meet a 1.5-logit margin in each order. The code, weight hashes, threshold, canonical instructions, and eight authored compatibility queries are recorded before applying the resolver to official paraphrases. The authored queries serve as a dry run and do not enter the model's context for other queries.
+
+The official input check runs only if all authored expectations pass. The fixed development sample contains 20 ordinary clean and 20 previously exposed official language cases. Simulator task IDs are used after prediction for scoring through the canonical-text crosswalk. The outcome measures instruction indexing and abstention. It produces no closed-loop rollouts and is outside the independent visual study. [Frozen rule](checkpoint_and_rule.json)

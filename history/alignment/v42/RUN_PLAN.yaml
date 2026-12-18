@@ -1,0 +1,175 @@
+{
+  "updated_utc": "2026-11-16T13:01:14.607244+00:00",
+  "status": "both50000_and_all80_development_rollouts_completed_reviewed",
+  "training_plan": "training_plan.json",
+  "pipeline_plan": "pipeline_plan.json",
+  "execution_plan": "execution_v2_plan.json",
+  "baseline20k": {
+    "status": "completed_independently_verified",
+    "action_FM": 0.0876572683099395,
+    "relative15k_to20k_percent": -14.794324604009601,
+    "lower_episodes": 62,
+    "total_episodes": 71
+  },
+  "baseline50k": {
+    "status": "completed_GPU_CPU_and40_rollouts",
+    "qualification_original_GPU": 7085565,
+    "original_GPU_state": "FAILED1:0 finalbookkeeping",
+    "valid_qual_updates": 16,
+    "restore_probes": 2,
+    "recovery_CPU": 7086079,
+    "path_regression_CPU": 7085902,
+    "path_regression_status": "COMPLETED0:0",
+    "targets": [
+      30000,
+      40000,
+      50000
+    ],
+    "original20k_main_origin": true,
+    "failed_first_recovery_CPU": 7085903,
+    "new_GPU_qualification_updates": 0,
+    "first_main_GPU": 7085904,
+    "qualification_action_FM": 0.09979739559578224,
+    "checkpoint_sha256": "079d4be9449fb024c0a4189636fd184a4808a04cb4064bdcb3923806fd6e8253",
+    "actual_train_episodes": 308,
+    "actual_train_windows": 37440,
+    "validation_action_FM": 0.07119504646988402
+  },
+  "Theia50k": {
+    "status": "completed_GPU_CPU_and40_rollouts",
+    "source20k_review_CPU": 7085666,
+    "admission": "full_head_theia_admission.json",
+    "qualification_GPU": 7093578,
+    "train_targets": [
+      30000,
+      40000,
+      50000
+    ],
+    "targets_completed": true,
+    "teacher_head_LR_loss_unchanged": true,
+    "qualification_checkpoint_sha256": "af79c176ea5d65a3f6f5105c533a11e7dd362f7d7c2dae13f21d56ed4be64bc7",
+    "first_main_GPU": 7093580,
+    "main_origin": "ownoriginal20k"
+  },
+  "closedloop": {
+    "status": "completed_80_verified_reviewed",
+    "models": 2,
+    "cases_per_model": 40,
+    "maximum_new_rollouts": 80,
+    "scope": "exposedLIBERO10/Long_visual_dev_subset",
+    "recorded_case_results": 80
+  },
+  "shared_storage_cap_bytes": 400000000000,
+  "GPU_hour_cap": null,
+  "no_new_teacher_head_loss_LR_change": true,
+  "jobs": "jobs.json",
+  "latest_baseline_verified_step": 40000,
+  "latest_baseline_review": "duration40000_findings.md",
+  "latest_baseline_control_success": null,
+  "latest_30000_new_rollouts": 0,
+  "full_head_theia_admission": "full_head_theia_admission.json",
+  "full_head_theia_state": "20kverified;50kadmitted;resumequalificationrunning",
+  "full_head_theia_jobs": {
+    "full_head_theia_review20k": 7085666,
+    "full_head_theia_preflight": 7093577,
+    "full_head_theia_qualification20016": 7093578,
+    "full_head_theia_verify20016": 7093579,
+    "full_head_theia_train30000": 7093580,
+    "full_head_theia_verify30000": 7093581,
+    "full_head_theia_train40000": 7093582,
+    "full_head_theia_verify40000": 7093583,
+    "full_head_theia_train50000": 7093584,
+    "full_head_theia_verify50000": 7093585
+  },
+  "CPU_controller_successor": 7093615,
+  "Theia_main_50000_completed": false,
+  "new_long_closedloop_rollouts": 0,
+  "shared_last_measured_bytes": 341274159104,
+  "shared_last_measured_utc": "2026-11-16T00:27:15.337894+00:00",
+  "latest_baseline_step": 50000,
+  "baseline50000_review": "baseline50000_findings.md",
+  "baseline50000_curves": "learning_baseline50000_v1/results/curves.png",
+  "Theia40000": "completed_GPU_CPU",
+  "Theia50000": "running7093584",
+  "matched40000_review": "matched40000_review.json",
+  "new50k_rollouts": 0,
+  "recorded_valid_case_results": 80,
+  "planned_new_rollouts": 80,
+  "current_shards": [
+    {
+      "arm": "full_head_theia",
+      "shard": 0,
+      "status": "completed",
+      "completed": 10,
+      "job": "7110215"
+    },
+    {
+      "arm": "full_head_theia",
+      "shard": 1,
+      "status": "completed",
+      "completed": 10,
+      "job": "7111509"
+    },
+    {
+      "arm": "full_head_theia",
+      "shard": 2,
+      "status": "completed",
+      "completed": 10,
+      "job": "7110914"
+    },
+    {
+      "arm": "full_head_theia",
+      "shard": 3,
+      "status": "completed",
+      "completed": 10,
+      "job": "7110915"
+    },
+    {
+      "arm": "scratch_baseline",
+      "shard": 0,
+      "status": "completed",
+      "completed": 10,
+      "job": "7110214"
+    },
+    {
+      "arm": "scratch_baseline",
+      "shard": 1,
+      "status": "completed",
+      "completed": 10,
+      "job": "7110910"
+    },
+    {
+      "arm": "scratch_baseline",
+      "shard": 2,
+      "status": "completed",
+      "completed": 10,
+      "job": "7111508"
+    },
+    {
+      "arm": "scratch_baseline",
+      "shard": 3,
+      "status": "completed",
+      "completed": 10,
+      "job": "7110912"
+    }
+  ],
+  "evaluation_jobs": {
+    "scratch_baseline_shard0": 7110214,
+    "full_head_theia_shard0": 7110215,
+    "scratch_baseline_shard1": 7110910,
+    "scratch_baseline_shard2": 7111508,
+    "scratch_baseline_shard3": 7110912,
+    "full_head_theia_shard1": 7111509,
+    "full_head_theia_shard2": 7110914,
+    "full_head_theia_shard3": 7110915
+  },
+  "recovery": "recovery_startguard_20261116_v1/README.md",
+  "old_failures_retained": true,
+  "no_policy_failure_retry": true,
+  "root_cause_of_old_startguard_stop": "unresolved",
+  "shared_latest_actual_bytes": 370999458304,
+  "shared_actual_utc": "2026-11-16T12:51:44.664729+00:00",
+  "completed_new_rollouts": 80,
+  "completed_evaluation_report": "completed_evaluation_findings.md",
+  "no_training_beyond50000_admitted": true
+}

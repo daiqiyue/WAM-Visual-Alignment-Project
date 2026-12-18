@@ -1,0 +1,7 @@
+# 结果汇总JSON布尔值类型：执行前已修正
+
+原evaluation/source_plan.json（565源）与其全部代码保持不改。report.py的优先门槛表达式在前三个条件为真时可能返回numpy.bool_；json.dumps会报Object of type bool_ is not JSON serializable。最小复现保存在serialization_reproduction.json，未使用任何新闭环成绩。
+
+仅在独立分析revision1中把该返回值转为内置bool。72个预先构造的组合经CPU6917397实际COMPLETED8秒核验，全部数值判断相同且JSON可写。分析协议3703a76f2b9948865cb668398b726f2f7044ff4907ee6af65cebf6edea9384d6单独冻结。原report/submit来源与训练280、评测565、验证743源不覆盖。
+
+只取消原本项目尚pending的CPU6917189，替代为CPU6917398，仍等待真实full5000 CPU6916209/6916211；八个GPU评测作业、固定40案例/模型、checkpoint、RNG、动作/视觉目标与优先门槛完全不改。训练GPU持续运行。此次没有模型或policy结果受影响，不是方法改进，不用它解释任何OOD差异。

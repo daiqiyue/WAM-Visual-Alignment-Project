@@ -1,0 +1,63 @@
+{
+  "utc": "2026-11-20T06:22:22.707699+00:00",
+  "CPU_job": "7186165",
+  "family": "v113_matched_grouped_H17_final5000",
+  "scope": "clean",
+  "scientific_scope": "matched exposed development evaluation",
+  "valid_rollouts": 40,
+  "rates": [
+    {
+      "arm": "control",
+      "category": "Clean",
+      "successes": 14,
+      "trials": 20,
+      "rate": 0.7
+    },
+    {
+      "arm": "grouped_patch",
+      "category": "Clean",
+      "successes": 11,
+      "trials": 20,
+      "rate": 0.55
+    }
+  ],
+  "contrasts": [
+    {
+      "arm": "grouped_patch",
+      "reference_arm": "control",
+      "cases": 20,
+      "wins": [
+        "clean_t02_i07",
+        "clean_t07_i08"
+      ],
+      "losses": [
+        "clean_t00_i08",
+        "clean_t03_i07",
+        "clean_t04_i07",
+        "clean_t06_i08",
+        "clean_t08_i07"
+      ],
+      "net_percentage_points": -15.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        -40.0,
+        10.0
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "arm": "control",
+      "shard": 0,
+      "GPU_job": "7187127",
+      "sha256": "3aa661c8425de33c6c9c9d7752283e73499e15de787c6274d96066d07df44cc1"
+    },
+    {
+      "arm": "grouped_patch",
+      "shard": 0,
+      "GPU_job": "7186159",
+      "sha256": "41f555df9dc2b2bb5e4b5b74b5776166c084a4bb0f051c14649cabe5187f92fd"
+    }
+  ],
+  "manifest_sha256": "76a785f003e2f6f2373b890711ff9341aef711e898d938acb8b8efb75c5f7f7b"
+}

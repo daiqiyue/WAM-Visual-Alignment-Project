@@ -1,0 +1,55 @@
+{
+  "status": "completed_measured_training_plot",
+  "optimizer_updates": 1000,
+  "validation_steps": [
+    0,
+    500,
+    1000
+  ],
+  "plot": "/path/to/shared/assets/cosmos_visual_alignment/figures/v13_calibrated_training1000/loss_curves.png",
+  "PDF": "/path/to/shared/assets/cosmos_visual_alignment/figures/v13_calibrated_training1000/loss_curves.pdf",
+  "training_allocated_GPU_seconds": 2116,
+  "smoke_allocated_GPU_seconds": 527,
+  "training_process_elapsed_seconds": 1872.2444952079095,
+  "validation": [
+    {
+      "step": 0,
+      "mean_action_loss": 0.0018944912939332426,
+      "mean_augmented_action_loss": 0.07706743855960667,
+      "mean_alignment_loss": 1.1591031104326248,
+      "windows": 20,
+      "episodes": 10
+    },
+    {
+      "step": 500,
+      "mean_action_loss": 0.002825367427431047,
+      "mean_augmented_action_loss": 0.051556897233240306,
+      "mean_alignment_loss": 1.107659512758255,
+      "windows": 20,
+      "episodes": 10
+    },
+    {
+      "step": 1000,
+      "mean_action_loss": 0.0034829178330255672,
+      "mean_augmented_action_loss": 0.03803950271103531,
+      "mean_alignment_loss": 1.0315453708171844,
+      "windows": 20,
+      "episodes": 10
+    }
+  ],
+  "video_loss_measured_updates": 964,
+  "video_loss_unmeasured_updates": 36,
+  "inference_repeat_exact": true,
+  "resume": {
+    "passed": true,
+    "parameter_max_abs_difference": 0.0,
+    "loss_abs_difference": 0
+  },
+  "interpretation": "Augmented-action validation improved while clean-action validation worsened. Auxiliary validation improved modestly; three points do not establish a plateau or control benefit.",
+  "source_sha256": {
+    "alignment/v13/monitoring/plot_training.py": "3728f761621d656a30c1a30df717bb28c0ecd4d59f7ca11d580282dde290a87f",
+    "alignment/v13/outputs/full1000_attempt0/action_readout_consistency/seed0/updates.jsonl": "d5e05475bcf9d33dd68f6b3027fabc1970fcb9f27c34a19dd05ff423bfa87472",
+    "alignment/v13/outputs/full1000_attempt0/action_readout_consistency/seed0/validation_curve.jsonl": "fc3201d51706667c8b20700bb27cb1a1b53540b9a666760c59877aa219126a4b",
+    "alignment/v13/outputs/full1000_attempt0/action_readout_consistency/seed0/status.json": "a90090e2c5e897d867f10ab43c17e125561c16b7def3bc76b90f78c2232c8813"
+  }
+}

@@ -1,0 +1,5 @@
+# Exact controller warm-up restoration for rejected shard 2
+
+The frozen episode 35 probe reproduced a GPU-only actuator-control difference of 2.22e-16 and a qacc-warmstart difference of 2.88e-16 on both resets. The rejected task 9 episode 28 only differs in qacc warm-start by 1.78e-15. Every other archived digest was exactly equal and a headless twin reproduced all seven. Allow only these two internal vectors to be restored. Precompute their values in separate headless processes and require exact archived digests from each. The GPU copies those two values only when both differences are below 1e-10 and verifies all seven digests after copying. No extra environment is created in the graphics process and the copies consume no RNG. Do not score or drop an episode if any other field differs.
+
+Preserve all partial pairs from the failed task 2/7 attempts as diagnostics and never count them twice. Requalify the two tasks uniformly. The completely verified task 0 is retained after separate proof. Collect only missing task 9 from its rejected shard. Use the previously qualified same-start first-frame rule. Official clean and Plus deployment stay unchanged.

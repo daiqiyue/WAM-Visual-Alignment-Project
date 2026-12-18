@@ -1,0 +1,46 @@
+{
+  "status": "locked_before_new_policy_rollout_results",
+  "utc": "2026-11-18T09:07:16.035038+00:00",
+  "analysis_source_sha256": "a71949b540ad094919a478391b3d4395f231eec6c81b52a5ec4b56638b523ecf",
+  "case_manifest_identity_sha256": "bf75b299f8c42710177e75a84f5c88b4874fe08321967e4ee21a1cc50fd0eed7",
+  "case_manifest_file_sha256": "22c992037e1826d89da381891312eb49ed7da703c9de932987cbbf1b24e338cb",
+  "contrasts": [
+    [
+      "current",
+      "none"
+    ],
+    [
+      "future",
+      "none"
+    ],
+    [
+      "future",
+      "current"
+    ]
+  ],
+  "categories": [
+    "Clean",
+    "Light Conditions",
+    "Background Textures",
+    "Sensor Noise",
+    "OOD"
+  ],
+  "endpoint": "All three independently trained native-interface policies at exactly20000 updates; no OOD-based checkpoint selection",
+  "admission": "Require primary analyzer completed with all420 valid rollouts and exact case/checkpoint bindings. Never score partial output as complete.",
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261118,
+  "resampling": "Ten task clusters with replacement, keep paired model outcomes and all case rows within sampled task; same bootstrap task draws for all contrasts",
+  "interval": "Descriptive percentile2.5/97.5 of task-mean paired success differences; not inference across seeds or unseen variants",
+  "outputs": [
+    "Raw success numerators and denominators",
+    "Paired gains and losses for all15 contrasts/categories",
+    "All positive/negative/unchanged case pairs with both videos",
+    "clean minus OOD gap for each arm",
+    "Per-task differences and descriptive task-bootstrap intervals"
+  ],
+  "scope": "One seed; exposed development subset, never full LIBERO-Plus or unseen final. Existing v3/v4 results remain unchanged.",
+  "interpretation": "Require future-vs-none and future-vs-current examination; no future-specific benefit from outperforming only a degraded current control. Readout loss similarity does not establish control benefit. No post-result threshold/metric selection.",
+  "new_training_updates": 0,
+  "new_scored_rollouts": 0,
+  "identity_sha256": "9eb42398d86f35b1a7da02987ec820a85d478cade384178d8e3fcf5de9e0ca80"
+}

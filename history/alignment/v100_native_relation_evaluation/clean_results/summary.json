@@ -1,0 +1,106 @@
+{
+  "status": "completed_clean_native_relation5000_development_CPU_verified",
+  "utc": "2026-11-19T11:38:00.253595+00:00",
+  "CPU_job": "7169991",
+  "execution_plan_sha256": "6001b911119d4583cffc524f58c08d7fd7c8f29c527b9245238149f0ee88d3ce",
+  "protocol_sha256": "9c2b36f3385ca65bd50461449d747eac7916068133e751e32c42a1fc2d6bc80c",
+  "valid_rollouts": 60,
+  "rates": [
+    {
+      "arm": "none",
+      "category": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "rate": 1.0
+    },
+    {
+      "arm": "current",
+      "category": "Clean",
+      "successes": 19,
+      "trials": 20,
+      "rate": 0.95
+    },
+    {
+      "arm": "future",
+      "category": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "rate": 1.0
+    }
+  ],
+  "contrasts": [
+    {
+      "arm": "current",
+      "reference_arm": "none",
+      "cases": 20,
+      "wins": [],
+      "losses": [
+        "clean_t02_i08"
+      ],
+      "net_percentage_points": -5.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        -15.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "none",
+      "cases": 20,
+      "wins": [],
+      "losses": [],
+      "net_percentage_points": 0.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "future",
+      "reference_arm": "current",
+      "cases": 20,
+      "wins": [
+        "clean_t02_i08"
+      ],
+      "losses": [],
+      "net_percentage_points": 5.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        0.0,
+        15.0
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "arm": "none",
+      "shard": 0,
+      "GPU_job": "7169990",
+      "status_sha256": "c28cf02a2e728ad57485282ee165669aae8bbc2d2885703061d03879e017e48b",
+      "inference_sha256": "2e18c1a0daf932e47635031f43edcb266f34ca754d8eae0a4d8d1ce5c586c1db",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "current",
+      "shard": 0,
+      "GPU_job": "7169935",
+      "status_sha256": "5b47c1e80af3740f6789ae7ca8d1163853262503ad45d381f35e65ec0d916617",
+      "inference_sha256": "c7184311a18138a437f8c75f081942b696068cb6840a46b8f7cb9c56bb902514",
+      "peak_allocated_bytes": 22000140800
+    },
+    {
+      "arm": "future",
+      "shard": 0,
+      "GPU_job": "7169112",
+      "status_sha256": "dfc028133fe6ceee88535fb0629fe945f0bb79aafabe24d9ed4875cbb495cdaa",
+      "inference_sha256": "3692e7dfc302ef20d5376a39e5854a8624b0da432b27fac9000b82965c643d61",
+      "peak_allocated_bytes": 22000140800
+    }
+  ],
+  "new_training_updates": 0,
+  "online_teacher": false,
+  "automatic_OOD_admission": false,
+  "scope": "Single training seed0, exposedLIBERO10/Long devsubset, not fullPlus/unseenfinal; descriptive10taskbootstrap, not universal significance."
+}

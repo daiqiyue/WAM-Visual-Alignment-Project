@@ -1,0 +1,103 @@
+{
+  "status": "completed_full_fresh_head_development_CPU_verified",
+  "utc": "2026-11-20T06:50:56.768392+00:00",
+  "CPU_job": "7184130",
+  "execution_plan_sha256": "4c890d272d8bc2e4601199d3a66ee96b7364ba5467db7519584fd34c0a62fc5a",
+  "protocol_sha256": "459bb6cc1fea2615803eae73c1fb4be595de42a313f4aff6297e7968003a853c",
+  "valid_rollouts": 140,
+  "rates": [
+    {
+      "arm": "fresh_head",
+      "category": "Clean",
+      "successes": 18,
+      "trials": 20,
+      "rate": 0.9
+    },
+    {
+      "arm": "fresh_head",
+      "category": "Light Conditions",
+      "successes": 15,
+      "trials": 40,
+      "rate": 0.375
+    },
+    {
+      "arm": "fresh_head",
+      "category": "Background Textures",
+      "successes": 1,
+      "trials": 40,
+      "rate": 0.025
+    },
+    {
+      "arm": "fresh_head",
+      "category": "Sensor Noise",
+      "successes": 4,
+      "trials": 40,
+      "rate": 0.1
+    },
+    {
+      "arm": "fresh_head",
+      "category": "OOD",
+      "successes": 20,
+      "trials": 120,
+      "rate": 0.16666666666666666
+    }
+  ],
+  "provenance": [
+    {
+      "shard": 0,
+      "GPU_job": "7183545",
+      "status_sha256": "8f6375cdae660f8d8c11335717d9746bfd905b1698070207a16e5e9e35225f00",
+      "inference_sha256": "f8658de09fdca62e38dcf20de25d1beac820b77b2c5056646f0fbee588f84584",
+      "peak_allocated_bytes": 22026595840
+    },
+    {
+      "shard": 1,
+      "GPU_job": "7185672",
+      "status_sha256": "e6abd87545597341ca13e9627212daf4e44feb867d5ba4c4a42369b538561756",
+      "inference_sha256": "a028985013d72b17a83fc2f7ddecba39eb176d9a2866826ab8152d028f0fa4da",
+      "peak_allocated_bytes": 22026595840
+    },
+    {
+      "shard": 2,
+      "GPU_job": "7186215",
+      "status_sha256": "aad5f5c0ddc34797f1fc799af25dc458d8c03499c2d95224eda00872967066a6",
+      "inference_sha256": "a028985013d72b17a83fc2f7ddecba39eb176d9a2866826ab8152d028f0fa4da",
+      "peak_allocated_bytes": 22026595840
+    },
+    {
+      "shard": 3,
+      "GPU_job": "7186140",
+      "status_sha256": "75e7cb0d53cb44e0c9a45f6a9b49dc1a64d4b7db29ac52f1711e4d125cef1784",
+      "inference_sha256": "a028985013d72b17a83fc2f7ddecba39eb176d9a2866826ab8152d028f0fa4da",
+      "peak_allocated_bytes": 22026595840
+    },
+    {
+      "shard": 4,
+      "GPU_job": "7186513",
+      "status_sha256": "1d588822e05b9e0155e7cae9e2ddaace90d461d2f47db4de82befad3d8e936cc",
+      "inference_sha256": "a028985013d72b17a83fc2f7ddecba39eb176d9a2866826ab8152d028f0fa4da",
+      "peak_allocated_bytes": 22026595840
+    },
+    {
+      "shard": 5,
+      "GPU_job": "7186525",
+      "status_sha256": "89476e9a32d4076bb94e2d7e8ed6775b9db6c9a6476df8eda6e15f7f416593f6",
+      "inference_sha256": "a028985013d72b17a83fc2f7ddecba39eb176d9a2866826ab8152d028f0fa4da",
+      "peak_allocated_bytes": 22026595840
+    },
+    {
+      "shard": 6,
+      "GPU_job": "7186576",
+      "status_sha256": "00afa7eb6c494ac3d6adbad6bea142728493df6d3d859f1064ed8d83c285f5eb",
+      "inference_sha256": "a028985013d72b17a83fc2f7ddecba39eb176d9a2866826ab8152d028f0fa4da",
+      "peak_allocated_bytes": 22026595840
+    }
+  ],
+  "checkpoint_step": 20000,
+  "checkpoint_sha256": "457a02586ebf2944118d0ec0bcf5ee23bbe1af3e8cbcc46d4910c2456aa07182",
+  "new_training_updates": 0,
+  "online_teacher": false,
+  "automatic_OOD_admission": false,
+  "minimum_clean_successes_for_OOD": 18,
+  "scope": "One fresh-head seed; exposedLIBERO10/Long devsubset, not fullPlus/unseenfinal. Different head/freeze/training from native baseline, no single-loss causal claim."
+}

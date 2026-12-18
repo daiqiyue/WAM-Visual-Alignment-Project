@@ -1,0 +1,60 @@
+{
+  "utc": "2026-11-13T04:19:22.350842+00:00",
+  "jobs": [
+    {
+      "job": 7002147,
+      "entry": "alignment/v35/advance.sbatch",
+      "account": "ece",
+      "partition": "ice-cpu",
+      "qos": "coe-ice",
+      "cpus": 2,
+      "memory_gb": 8,
+      "gpus": 0,
+      "time_limit": "18:00:00",
+      "replacement_reason": "IPC evaluator adapter deployment after completed training",
+      "terminal_state": "CANCELLED by user-authorized recovery"
+    },
+    {
+      "job": 7019572,
+      "entry": "alignment/v35/advance.sbatch",
+      "account": "ece",
+      "partition": "ice-cpu",
+      "qos": "coe-ice",
+      "cpus": 2,
+      "memory_gb": 8,
+      "gpus": 0,
+      "time_limit": "18:00:00",
+      "purpose": "load repaired evaluator adapter",
+      "terminal_state": "COMPLETED 0:0; stopped at infrastructure failure"
+    },
+    {
+      "job": 7020791,
+      "entry": "alignment/v35/advance.sbatch",
+      "account": "ece",
+      "partition": "ice-cpu",
+      "qos": "coe-ice",
+      "cpus": 2,
+      "memory_gb": 8,
+      "gpus": 0,
+      "time_limit": "18:00:00",
+      "purpose": "continue fixed evaluation after preserved zero-action pairing failures; retain exact guards",
+      "terminal_state": "FAILED1:0 after Slurm submission socket timeout; actual process absence verified"
+    },
+    {
+      "job": 7021524,
+      "entry": "alignment/v35/advance.sbatch",
+      "account": "ece",
+      "partition": "ice-cpu",
+      "qos": "coe-ice",
+      "gpus": 0,
+      "cpus": 2,
+      "memory_gb": 8,
+      "time_limit": "18:00:00",
+      "purpose": "continue after exact orphan receipt adoption and healthy scheduler reconciliation",
+      "replaces": 7020791
+    }
+  ],
+  "cpu_checks": "alignment/v35/controller_setup/cpu_checks.json",
+  "first_actual_cycle": "alignment/v35/controller_setup/first_once/advance_status.json",
+  "updated_utc": "2026-11-13T20:23:27.107620+00:00"
+}

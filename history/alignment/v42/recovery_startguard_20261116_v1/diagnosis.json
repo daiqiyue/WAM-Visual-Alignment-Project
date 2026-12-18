@@ -1,0 +1,52 @@
+{
+  "utc": "2026-11-16T11:55:20.409841+00:00",
+  "records": [
+    {
+      "arm": "scratch_baseline",
+      "shard": 2,
+      "failed_job": 7110911,
+      "failed_node": "compute-node",
+      "failed_elapsed_GPU_seconds": 289,
+      "failed_first_case": "clean_t05_i07",
+      "valid_outcomes_before_error": 0,
+      "policy_actions_executed": 0,
+      "raw_and_postwarmup_state_equal_to_passing_counterpart": true,
+      "state_max_abs_difference": 0.0,
+      "counterpart_arm": "full_head_theia",
+      "counterpart_job": 7110914,
+      "passing_start_guard": "/path/to/shared/assets/cosmos_visual_alignment/v42_fullhead_duration/rollouts/full_head_theia/clean/clean_t05_i07/canonical_start_guard.json",
+      "passing_guard_sha256": "642d20f509544e7d8ced09778bef5650c84fce5c7504188281d1c5a628a80c1a",
+      "canonical_path": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/clean_t05_i07.json",
+      "canonical_sha256": "3b99142ced75b027cd3f2d48c5e51cbe3ff237edb28cb2d84ef15a76ff7cff99",
+      "recovery_node": "compute-node",
+      "reason": "Use the node where this exactcase already passed canonical input guard; keep identical source/checkpoint/case/RNG and --resume. Do not infer unique hardware root cause from state equality alone.",
+      "original_status": "/path/to/Conv_AI/alignment/v42/evaluation/scratch_baseline/shard2/status.json",
+      "original_status_sha256": "206fb2c5c41a42456781cea13971ffff1054dc8784bb63fb1e52390d30c0666e"
+    },
+    {
+      "arm": "full_head_theia",
+      "shard": 1,
+      "failed_job": 7110913,
+      "failed_node": "compute-node",
+      "failed_elapsed_GPU_seconds": 292,
+      "failed_first_case": "clean_t03_i07",
+      "valid_outcomes_before_error": 0,
+      "policy_actions_executed": 0,
+      "raw_and_postwarmup_state_equal_to_passing_counterpart": true,
+      "state_max_abs_difference": 0.0,
+      "counterpart_arm": "scratch_baseline",
+      "counterpart_job": 7110910,
+      "passing_start_guard": "/path/to/shared/assets/cosmos_visual_alignment/v42_fullhead_duration/rollouts/scratch_baseline/clean/clean_t03_i07/canonical_start_guard.json",
+      "passing_guard_sha256": "39b663aee0042bf3ccd07dd413ece2c471f8e29d40b608a3c7e290387298a5cb",
+      "canonical_path": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/clean_t03_i07.json",
+      "canonical_sha256": "f5d7ecb5d46a57f22e4aed82416222e72bcca1b4438f084b94497aeb5cee6de6",
+      "recovery_node": "compute-node",
+      "reason": "Use the node where this exactcase already passed canonical input guard; keep identical source/checkpoint/case/RNG and --resume. Do not infer unique hardware root cause from state equality alone.",
+      "original_status": "/path/to/Conv_AI/alignment/v42/evaluation/full_head_theia/shard1/status.json",
+      "original_status_sha256": "c5a8bafb949c35516623739b1ce92e57cac172917a130b05c86d5018189611c7"
+    }
+  ],
+  "failed_total_GPU_seconds": 581,
+  "science_unchanged": true,
+  "no_true_policy_failures_rerun": true
+}

@@ -1,0 +1,44 @@
+{
+  "utc": "2026-11-18T15:47:52.777172+00:00",
+  "status": "completed_read_only_throughput_audit",
+  "scientific_evaluation_plan_sha256": "db5b3d4b2014944d07b84410ef7b91075cfa6a10d96e0437a7d0e9e3d749d9d0",
+  "arms": {
+    "none": {
+      "completed_cases": 13,
+      "inner_rollout_mean_seconds": 21.674377480217327,
+      "resident_chunk_mean_seconds": 0.32507171999765305,
+      "resident_chunk_median_seconds": 0.25153580983169377,
+      "between_case_gap_median_seconds": 132.10906791687012,
+      "between_case_gap_max_seconds": 139.20387840270996,
+      "observed_20case_cycle_projection_seconds": 3101.968827431019,
+      "projection_scope": "Same3-worker clean workload only; excludes one-offstartup; not OOD16-worker guarantee"
+    },
+    "current": {
+      "completed_cases": 13,
+      "inner_rollout_mean_seconds": 21.092547691409262,
+      "resident_chunk_mean_seconds": 0.32907077764332493,
+      "resident_chunk_median_seconds": 0.25118710089009255,
+      "between_case_gap_median_seconds": 132.81225335597992,
+      "between_case_gap_max_seconds": 139.2356927394867,
+      "observed_20case_cycle_projection_seconds": 3102.962136971645,
+      "projection_scope": "Same3-worker clean workload only; excludes one-offstartup; not OOD16-worker guarantee"
+    },
+    "future": {
+      "completed_cases": 13,
+      "inner_rollout_mean_seconds": 21.664373010576057,
+      "resident_chunk_mean_seconds": 0.33041457039357897,
+      "resident_chunk_median_seconds": 0.2525856374995783,
+      "between_case_gap_median_seconds": 132.25516974925995,
+      "between_case_gap_max_seconds": 138.81100821495056,
+      "observed_20case_cycle_projection_seconds": 3102.3135407765703,
+      "projection_scope": "Same3-worker clean workload only; excludes one-offstartup; not OOD16-worker guarantee"
+    }
+  },
+  "source_guard_sha256": "a6af02cd4e6e70c29c8e693decc1d4c1811191c9f1c06d6b31d64f5baa56a0aa",
+  "source_evaluator_sha256": "cdff9fceeb0fe71585090c6226ba32b80cb711d8321d1a78576636681c7a15e8",
+  "allocated_node_PS_snapshot": "alignment/v80_native7500_evaluation/throughput_audit/allocated_node_process_snapshot.txt",
+  "inference": "Long gaps coincide with synchronous full-Shared du scans blocked on filesystem RPC; case-level elapsed and resident-policy latency do not include these inter-trial waits. Do not call allocated GPU walltime pure neural inference time. No frozen guard/source changed. Current3-worker cadence fits2h;16-worker future contention unmeasured.",
+  "new_training_updates": 0,
+  "new_rollouts": 0,
+  "quota_guard_unchanged": true
+}

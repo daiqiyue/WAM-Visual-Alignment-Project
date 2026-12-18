@@ -1,0 +1,38 @@
+{
+  "utc": "2026-11-21T09:56:34.874143+00:00",
+  "slurm": "7215347|COMPLETED|0:0",
+  "step": 15000,
+  "new_updates": 5000,
+  "shared_writes": 0,
+  "checkpoint": {
+    "path": "/path/to/Conv_AI/alignment/v221_surface_consistency/production/GPU_7215347/checkpoint_15000.pt.gz",
+    "bytes": 91021203,
+    "sha256": "e27c64f20999c10bfa6e7fc865856b19cc2bdaeaf73730e80c0247a2c3e983b1",
+    "format": "gzip_of_original_torch_serialization",
+    "uncompressed_bytes": 98528533,
+    "uncompressed_sha256": "1e5911532444b9c26f92bc99fcac685c8070b87bd7dc5c7d180feafd2096db19",
+    "exact_training_resume_available": true,
+    "tensor_or_optimizer_precision_changed": false
+  },
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v221_surface_consistency/production/GPU_7215347/completed.json": "b0022da28c36e70dcf00b710a6bae058ac6c5b3ca56e3dd8a703d2a50853397d",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/validation_15000.json": "d36748df897baf9ba97c21c8c416eed5bf600dc7b770312be085296aab43e5e3",
+    "/path/to/Conv_AI/alignment/v221_surface_consistency/production/GPU_7215347/validation_15000.json": "5d579d2062283ebf302fa180f445936e1a0bc3ca8b17ef0441985fb8d756b51c"
+  },
+  "matched_validation_windows": 142,
+  "metrics": {
+    "action_mae": {
+      "native": 0.012061008645549248,
+      "surface": 0.012066814360041292,
+      "relative_change_percent": 0.04813622693311537
+    },
+    "first_four": {
+      "native": 0.012053789378097663,
+      "surface": 0.0120577801185583,
+      "relative_change_percent": 0.03310776665708115
+    }
+  },
+  "surface_mse": 4.772604800962199e-05,
+  "held_control_mse": 0.00019023504606252573,
+  "closedloop": false
+}

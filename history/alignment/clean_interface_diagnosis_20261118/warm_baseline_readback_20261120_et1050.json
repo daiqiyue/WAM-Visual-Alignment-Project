@@ -1,0 +1,108 @@
+{
+  "completed": true,
+  "paired_cases_per_setting": 20,
+  "reference": "restored784_same_checkpoint",
+  "first_block_planner_hashes_matched": 180,
+  "settings": {
+    "warm784_20k": {
+      "clean_successes": 20,
+      "median_first_block_translation_rms": 0.01320674038328947,
+      "median_first_block_rotation_rms": 0.0022037317462531535,
+      "cases_with_first_block_gripper_disagreement": 0
+    },
+    "learned32_none": {
+      "clean_successes": 5,
+      "median_first_block_translation_rms": 0.08601356924252973,
+      "median_first_block_rotation_rms": 0.007359988393751492,
+      "cases_with_first_block_gripper_disagreement": 0
+    },
+    "learned32_current": {
+      "clean_successes": 12,
+      "median_first_block_translation_rms": 0.08956702054355825,
+      "median_first_block_rotation_rms": 0.010598510970009387,
+      "cases_with_first_block_gripper_disagreement": 0
+    },
+    "learned32_future": {
+      "clean_successes": 10,
+      "median_first_block_translation_rms": 0.10258708074339887,
+      "median_first_block_rotation_rms": 0.00846626475178884,
+      "cases_with_first_block_gripper_disagreement": 0
+    },
+    "restored784_same_checkpoint": {
+      "clean_successes": 20,
+      "median_first_block_translation_rms": 0.0,
+      "median_first_block_rotation_rms": 0.0,
+      "cases_with_first_block_gripper_disagreement": 0
+    },
+    "native784_5k_none": {
+      "clean_successes": 20,
+      "median_first_block_translation_rms": 0.01272125862771064,
+      "median_first_block_rotation_rms": 0.0021601133171602494,
+      "cases_with_first_block_gripper_disagreement": 0
+    },
+    "native784_5k_current": {
+      "clean_successes": 19,
+      "median_first_block_translation_rms": 0.011512723648288693,
+      "median_first_block_rotation_rms": 0.002427282620517747,
+      "cases_with_first_block_gripper_disagreement": 0
+    },
+    "native784_5k_future": {
+      "clean_successes": 20,
+      "median_first_block_translation_rms": 0.010773175799327614,
+      "median_first_block_rotation_rms": 0.0022084079280921516,
+      "cases_with_first_block_gripper_disagreement": 0
+    },
+    "scratch_multilayer_20k": {
+      "clean_successes": 18,
+      "median_first_block_translation_rms": 0.08599690046687555,
+      "median_first_block_rotation_rms": 0.013960012165747172,
+      "cases_with_first_block_gripper_disagreement": 0
+    }
+  },
+  "matched_training_and_validation": {
+    "warm_baseline": {
+      "validation_windows": 142,
+      "mean_validation_FM": 0.0042934320466576515,
+      "worse_than_old_windows": 0,
+      "last1000_train_mean_FM": 0.008694121510125115,
+      "last1000_train_median_FM": 0.0019065076485276222,
+      "last1000_mean_grad_norm": 0.03630926877062302,
+      "last1000_clipped_fraction": 0.002
+    },
+    "none": {
+      "validation_windows": 142,
+      "mean_validation_FM": 0.06350792614533238,
+      "worse_than_old_windows": 142,
+      "last1000_train_mean_FM": 0.07356226006732322,
+      "last1000_train_median_FM": 0.04480828158557415,
+      "last1000_mean_grad_norm": 0.9960670051351189,
+      "last1000_clipped_fraction": 0.33
+    },
+    "current": {
+      "validation_windows": 142,
+      "mean_validation_FM": 0.06054050068397232,
+      "worse_than_old_windows": 142,
+      "last1000_train_mean_FM": 0.07347275366727263,
+      "last1000_train_median_FM": 0.04588189348578453,
+      "last1000_mean_grad_norm": 0.9159121394604445,
+      "last1000_clipped_fraction": 0.285
+    },
+    "future": {
+      "validation_windows": 142,
+      "mean_validation_FM": 0.061813704236607314,
+      "worse_than_old_windows": 142,
+      "last1000_train_mean_FM": 0.07636336156632752,
+      "last1000_train_median_FM": 0.04778444580733776,
+      "last1000_mean_grad_norm": 1.1586088193804025,
+      "last1000_clipped_fraction": 0.384
+    }
+  },
+  "source_sha256": {
+    "v100_native_relation_evaluation/full_results/rollouts.csv": "83aee0edb136e4b8d0b80092dd95fb201ede6d7e49e8a1a9b9a213af9217b0a1",
+    "v112_fresh_head_evaluation/clean_results/rollouts.csv": "09a40c4174d33875e763a3a41e90f73874d5246d209e4de2cece6819e6313771",
+    "v34/baseline_20000_rollouts.csv": "a462a23befb604c724c731c9eb6e4510904c6ccd890ca41e6bf6650f6a90d41f",
+    "v67_arps/results/rollouts.csv": "340c6f151c3c85e5262fc426c6d3d476ee47b0cb21f73d8f577e396bd76c225e",
+    "v68_interface_audit/validation_and_training_comparison.json": "e9daa28c514883bc78a4eac1a20bfa1909a9a33019c506fcda50d440b7061adb",
+    "v69_native_regression/paired_clean_results.csv": "97673cccce34698a026e9f4a9b77631637d579ecca21ba497bd6d21f4b40219d"
+  }
+}

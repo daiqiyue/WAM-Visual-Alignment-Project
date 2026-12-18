@@ -1,0 +1,812 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/failure_mechanics.py": "d166f378c05fdddb66090755eef1b563957f91237120883ab6c52cae7c4ba4ca",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/FAILURE_REPLAY.sbatch": "6e9ed219cb506a11c3c7065dd3eb5f01ebb508f51ac902cdd5e3873ad77f14e1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_lock.json": "b414bb5e02218c8bc70e2e17f092e041aacfac6fcce7c0c87e4fc916e698efb2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/independent_control.json": "88a4efd11e3c0182614b3ce0fd80bbab16204aa5dd3becb70af93f8c906a9ee3",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/followup_reset_GPU_7587415/completed.json": "fc82fec6ce67855d47446eb6b59d1ab027289e2052115f78cd2d4eb44d634f67",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/followup_reset_GPU_7587415/resets.jsonl": "ef60b542226d5112772bf998ceb68a2602f0327f26cafcd786565a230d6bb152",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_appearance_router/official_failure_replay.py": "7a55357225242d4ddd2868cd08cd47bb391e479c2c941fecb31c05ce629b59a9",
+    "/path/to/Conv_AI/alignment/expanded_plus/environment.py": "25d9bc90af9948b69220105199aa1b2194356b631c0b52985ad5bc3dc91afc75",
+    "/path/to/Conv_AI/alignment/v149_background_contact_replay/replay.py": "3cda5082c2c00c7b4838094d6c15f2d0c9eb3ec5777472e308379acd1e6f6a7e",
+    "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/envs/env_wrapper.py": "e91d7b7b35cc3ad2b073606c99860def6b3ac43b66eba00ef0ddb6bfd8f39c3c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/native/native/verified.json": "a98ec781e14047f2a4c4a6009761b4da04a817b462029fa8dd6f640c3657f0e5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/native/native/actions.npy": "d0959f08072997157d0c0e49f238b9e4045fefcbb209b57f19fc9637575c21fe",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/native/native/initial_sim_state.npy": "7747d256921c654b367c0dc248fe7c1bf643cc89d6611f29fca92e5b404db520",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/retrieval/retrieval/verified.json": "3ec7c255b28902fcc6605bcd4f6aad5211ceb0de4521de01494b73430b226a9b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/retrieval/retrieval/actions.npy": "095c21588a207961570e6fbc83ae06ada176fe983f086329ccf0ac2d46681496",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/retrieval/retrieval/initial_sim_state.npy": "7747d256921c654b367c0dc248fe7c1bf643cc89d6611f29fca92e5b404db520",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/canonical/retrieval/verified.json": "2de3b67e8f27b966d276b3629c8b42cd7505bbbec301569a2815a775d5c15e59",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/canonical/retrieval/actions.npy": "095c21588a207961570e6fbc83ae06ada176fe983f086329ccf0ac2d46681496",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/canonical/retrieval/initial_sim_state.npy": "7747d256921c654b367c0dc248fe7c1bf643cc89d6611f29fca92e5b404db520",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/native/native/verified.json": "ad7ef427518cc23b05d2c994ee1bf92e8f0d24317dcb7f058cb256ef830a01fe",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/native/native/actions.npy": "652c8972880fa56ad096b1bd44c77552f71a1306728535b30c70df80e3a3202f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/native/native/initial_sim_state.npy": "630b60526a09b7d83fcb6b9e4c3a7af7d65ec6121a59df26e3d06a38500cbdf9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/retrieval/retrieval/verified.json": "a67df668d076ce55f604ab5456ed8bc27c93057e5ab4ae959e66d44510bda96c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/retrieval/retrieval/actions.npy": "15d7c24576204704e4de4a167b07b67b0cf50d58646d0977a74e4f8c8f1c44f2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/retrieval/retrieval/initial_sim_state.npy": "630b60526a09b7d83fcb6b9e4c3a7af7d65ec6121a59df26e3d06a38500cbdf9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/canonical/retrieval/verified.json": "d29b748692d522d54a04ab8dd4631c6c4fcafa1f1403194c632fae8de41be9bf",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/canonical/retrieval/actions.npy": "15d7c24576204704e4de4a167b07b67b0cf50d58646d0977a74e4f8c8f1c44f2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/canonical/retrieval/initial_sim_state.npy": "630b60526a09b7d83fcb6b9e4c3a7af7d65ec6121a59df26e3d06a38500cbdf9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/native/native/verified.json": "c1f8d234afda433a3d013497ebbf8c9dea7044e149216266e7b7203ca4c87c07",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/native/native/actions.npy": "a543562d3a119e8676fbfd5304d7b9ca2ec9ee5a8c61fb2dac08630e0b5c736d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/native/native/initial_sim_state.npy": "b83d4c50cb93cb717e403b58c0b8beb0c7103530d072222cf0707e100fed59bc",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/retrieval/retrieval/verified.json": "1242d0d1af2f780a26fa553f5fd2339d94ac63c4176841a58e0d54989916749c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/retrieval/retrieval/actions.npy": "3ae186a80be050e68eaa79a1d5fdb58e3e2484de259417438a0aff181aeda72c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/retrieval/retrieval/initial_sim_state.npy": "b83d4c50cb93cb717e403b58c0b8beb0c7103530d072222cf0707e100fed59bc",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/canonical/retrieval/verified.json": "5ccc5fa342f7cbae081759e3eb3d4ebec9777682bebdcc293a9807ff304b41b1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/canonical/retrieval/actions.npy": "3ae186a80be050e68eaa79a1d5fdb58e3e2484de259417438a0aff181aeda72c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/canonical/retrieval/initial_sim_state.npy": "b83d4c50cb93cb717e403b58c0b8beb0c7103530d072222cf0707e100fed59bc",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/native/native/verified.json": "b38f6a7dbe3ae1ccc57cf908df62b3d7619118bce580fc86a9b99abcb018852d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/native/native/actions.npy": "1ebc7f8d1db21b3e6ab4d30f30fc5900f19e2f48fddaa999c6e91b7f1285b623",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/native/native/initial_sim_state.npy": "092f20607021f7cb20ac02ba42fc73d984c18c3627b030e403e39f70c3decbe2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/retrieval/retrieval/verified.json": "7e9540b8bcd1b04a8dd6ebd5c03e6c1fd54bf43a9b63dec22e73ddcc7f890100",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/retrieval/retrieval/actions.npy": "b96db236233af339af3ad73fe2bc940dce0b6d1e44d3f5f713ccbc699d1b137e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/retrieval/retrieval/initial_sim_state.npy": "092f20607021f7cb20ac02ba42fc73d984c18c3627b030e403e39f70c3decbe2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/canonical/retrieval/verified.json": "1b18b30c4be841ce4931604e8cfe44e51df8351fa9cc47a3b5ba6d0401895593",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/canonical/retrieval/actions.npy": "b96db236233af339af3ad73fe2bc940dce0b6d1e44d3f5f713ccbc699d1b137e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/canonical/retrieval/initial_sim_state.npy": "092f20607021f7cb20ac02ba42fc73d984c18c3627b030e403e39f70c3decbe2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/native/native/verified.json": "80a17970c7ed343f5134f960ae881f063cf8a83ed1bb87369d9e23765edd5a20",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/native/native/actions.npy": "1cc0624b51b7bf680a2926d5fa373e530ad049661f570ea77a2d448986d0dfd2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/native/native/initial_sim_state.npy": "88908d83e4c6674fe800ec3db7470b694bfd6b8b842b0c41e11af468c1dc7f7b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/retrieval/retrieval/verified.json": "931b06fe4b4366b81c1c3c85ddfe64c7326a844a6afe7b576311b775d56feca1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/retrieval/retrieval/actions.npy": "c4227544202795935a8055da140b290f6417d0439f2f773d6c8aa60950fd46bf",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/retrieval/retrieval/initial_sim_state.npy": "88908d83e4c6674fe800ec3db7470b694bfd6b8b842b0c41e11af468c1dc7f7b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/canonical/retrieval/verified.json": "70ae2d0c422628b01510034dade13a452c28a680d7c28eafc8a3a1f3b9e21e19",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/canonical/retrieval/actions.npy": "c4227544202795935a8055da140b290f6417d0439f2f773d6c8aa60950fd46bf",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/canonical/retrieval/initial_sim_state.npy": "88908d83e4c6674fe800ec3db7470b694bfd6b8b842b0c41e11af468c1dc7f7b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/native/native/verified.json": "951e777fc038d9321cf3ca73ce2dc365c3debbf3952d4e60d0f6b0f988d874f7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/native/native/actions.npy": "48a9a6afe3fa37232db166d4cdaf4bc2c4dbaa3b06f9d91369ba44078aadba13",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/native/native/initial_sim_state.npy": "1a380e2c7cc2d7ce3049fe73291c712716ce24ab37e8616b1e8879b476df9d20",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/retrieval/retrieval/verified.json": "d1c995b7f3efb3343f09faf3347b3be14b989bb19f5352492ebc003df18fe134",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/retrieval/retrieval/actions.npy": "3e6e8dc27f9aaf83315a97104328acc0a74454d603cb63c06e028aed1e9919ae",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/retrieval/retrieval/initial_sim_state.npy": "1a380e2c7cc2d7ce3049fe73291c712716ce24ab37e8616b1e8879b476df9d20",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/canonical/retrieval/verified.json": "e1bf3480e14773231d9ef81d29be434b60f007ce7c0d0232830061aa1b991e08",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/canonical/retrieval/actions.npy": "3e6e8dc27f9aaf83315a97104328acc0a74454d603cb63c06e028aed1e9919ae",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/canonical/retrieval/initial_sim_state.npy": "1a380e2c7cc2d7ce3049fe73291c712716ce24ab37e8616b1e8879b476df9d20",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/native/native/verified.json": "7849eaa75d50d584f21a85157c7333b660f777282a95872f963fefc1bfbea5c6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/native/native/actions.npy": "b8978ba35da22a4d2491f4ac0742b331790c5623c36186dc5fa95ad518f468c8",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/native/native/initial_sim_state.npy": "5659b44d7133fd0b812a8ccf5ecef6b426663ef6b6ab3152b3d81f81f8646aaa",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/retrieval/retrieval/verified.json": "6b6cc92471c76b045aacbbf02bec6bbf8f50628c943ddc4f28ba0af80a7b7fb0",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/retrieval/retrieval/actions.npy": "444507ab6b353dfb8f11929adb9aba6f77d0a6f766316371edb8eadc5e78323d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/retrieval/retrieval/initial_sim_state.npy": "5659b44d7133fd0b812a8ccf5ecef6b426663ef6b6ab3152b3d81f81f8646aaa",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/canonical/retrieval/verified.json": "db9b6e40d38ead928bb432877a1e2a09feee992eac66093b2b24fcfb1236e37a",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/canonical/retrieval/actions.npy": "444507ab6b353dfb8f11929adb9aba6f77d0a6f766316371edb8eadc5e78323d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/canonical/retrieval/initial_sim_state.npy": "5659b44d7133fd0b812a8ccf5ecef6b426663ef6b6ab3152b3d81f81f8646aaa",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/native/native/verified.json": "0f5c1586540f788ef61cdaba67c2bb99a4548344fd00a8e3c842ca4bba69da8d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/native/native/actions.npy": "7609d21cd9064582be46db4d96c1a3c7c5261f95d6a0339bc44d16fd7571a1e6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/native/native/initial_sim_state.npy": "7747d256921c654b367c0dc248fe7c1bf643cc89d6611f29fca92e5b404db520",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/retrieval/retrieval/verified.json": "95d0ba661e1488df1cf93d6a0a87c5cf08ba756be808ee1349f82b75973e29a7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/retrieval/retrieval/actions.npy": "38e2aec85c235f58064cdaf13e66a6cfa32c6bfb533fd21112190affe1576c6c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/retrieval/retrieval/initial_sim_state.npy": "7747d256921c654b367c0dc248fe7c1bf643cc89d6611f29fca92e5b404db520",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/canonical/retrieval/verified.json": "d4af52b2c61830b31c18f790f1111b3f5b366a2c45423cd30b8b4c1ec45c116a",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/canonical/retrieval/actions.npy": "38e2aec85c235f58064cdaf13e66a6cfa32c6bfb533fd21112190affe1576c6c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/canonical/retrieval/initial_sim_state.npy": "7747d256921c654b367c0dc248fe7c1bf643cc89d6611f29fca92e5b404db520",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/native/native/verified.json": "f9a62c2cbde3202b30762a70d89915765402c0998754fc9d34cdc84f83214888",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/native/native/actions.npy": "f19760859263961d8fd4720f7bd6508ba4999a118ee66f2fe0da7828e32a59f6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/native/native/initial_sim_state.npy": "630b60526a09b7d83fcb6b9e4c3a7af7d65ec6121a59df26e3d06a38500cbdf9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/retrieval/retrieval/verified.json": "e2d62b97aa80a0f694d8252d3e7322347eb15ed7170baf2d651fb72b33fe0cea",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/retrieval/retrieval/actions.npy": "f6899531944c349aa8142f39167770351b3fd9aff3f85b75de177f35b4503e59",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/retrieval/retrieval/initial_sim_state.npy": "630b60526a09b7d83fcb6b9e4c3a7af7d65ec6121a59df26e3d06a38500cbdf9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/canonical/retrieval/verified.json": "636019bc35416f0635451cf4888de1b02ac0a966c38fe0d0a05a756e049ba217",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/canonical/retrieval/actions.npy": "f6899531944c349aa8142f39167770351b3fd9aff3f85b75de177f35b4503e59",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/canonical/retrieval/initial_sim_state.npy": "630b60526a09b7d83fcb6b9e4c3a7af7d65ec6121a59df26e3d06a38500cbdf9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/native/native/verified.json": "4742a6e5ab8882558c0e1c1588cb605a5f71dcda42985ddd547118000167ef71",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/native/native/actions.npy": "398480ca3305757029390ea227ddfe46e0546b78516d7daaf03b706627a1d878",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/native/native/initial_sim_state.npy": "092f20607021f7cb20ac02ba42fc73d984c18c3627b030e403e39f70c3decbe2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/retrieval/retrieval/verified.json": "32911daee2874514e19dcbf945e24baf7812ae241243c134bb60a97dae30fa88",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/retrieval/retrieval/actions.npy": "3612a338799b1d3e7b7ace31e9b899bc9de2768d66c0f6fe4246f347a5767d83",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/retrieval/retrieval/initial_sim_state.npy": "092f20607021f7cb20ac02ba42fc73d984c18c3627b030e403e39f70c3decbe2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/canonical/retrieval/verified.json": "5db16ce711cc813cdb5c3d3f52a1a1e4ba0d85c40e1e90487a548ba35104407d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/canonical/retrieval/actions.npy": "3612a338799b1d3e7b7ace31e9b899bc9de2768d66c0f6fe4246f347a5767d83",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/canonical/retrieval/initial_sim_state.npy": "092f20607021f7cb20ac02ba42fc73d984c18c3627b030e403e39f70c3decbe2",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/native/native/verified.json": "b4d12865a0578b0b92134d2a106ee9b6086c68abc292c46d4973861eb1b8e575",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/native/native/actions.npy": "dea5fa4bc41729dba8bbfa88e7d1f884737f205fca8d588129e73753b9023fab",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/native/native/initial_sim_state.npy": "b83d4c50cb93cb717e403b58c0b8beb0c7103530d072222cf0707e100fed59bc",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/retrieval/retrieval/verified.json": "ad5a1b3a76370e73011c190dd205a4de987948319f85932ef89cf836ee4d4c2b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/retrieval/retrieval/actions.npy": "912a36ea19614e8ae7a2e94a739a087be78c86d334b31b56f36647322d3ccec9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/retrieval/retrieval/initial_sim_state.npy": "b83d4c50cb93cb717e403b58c0b8beb0c7103530d072222cf0707e100fed59bc",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/canonical/retrieval/verified.json": "af30197ef7f6624557bfc79367458b508d24388a3985a062026bc71af011ac33",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/canonical/retrieval/actions.npy": "912a36ea19614e8ae7a2e94a739a087be78c86d334b31b56f36647322d3ccec9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/canonical/retrieval/initial_sim_state.npy": "b83d4c50cb93cb717e403b58c0b8beb0c7103530d072222cf0707e100fed59bc",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/native/native/verified.json": "2f66ab7510713f4e420faf42484e79d21a7dce8e3489fe1ad9800f3d6c2b19bd",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/native/native/actions.npy": "54ce1470937b0ba22033cf2cb572d3cd11025d5aa4d37a4f064435a8f4363210",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/native/native/initial_sim_state.npy": "88908d83e4c6674fe800ec3db7470b694bfd6b8b842b0c41e11af468c1dc7f7b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/retrieval/retrieval/verified.json": "1b21641f2fbd23279795fd37fc9a20383b5e0812c4f0c50bd475acb43b75fc91",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/retrieval/retrieval/actions.npy": "f5ce8b10b89c32716e9b2dc2b3e1ef3176d6b3e97a5f7ce6c65b3455667bb673",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/retrieval/retrieval/initial_sim_state.npy": "88908d83e4c6674fe800ec3db7470b694bfd6b8b842b0c41e11af468c1dc7f7b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/canonical/retrieval/verified.json": "87a6819288d32f4a0f8eb83b1acf7fb8f910918359132eea80885a62b71bed25",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/canonical/retrieval/actions.npy": "f5ce8b10b89c32716e9b2dc2b3e1ef3176d6b3e97a5f7ce6c65b3455667bb673",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/canonical/retrieval/initial_sim_state.npy": "88908d83e4c6674fe800ec3db7470b694bfd6b8b842b0c41e11af468c1dc7f7b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/native/native/verified.json": "5c915f08a32ab7b8f84bf9dd221bd5a84cc5d5d87065b33b53fbef10e479dbf3",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/native/native/actions.npy": "8c65d0707348e875f598835619be69a0ab0ab1e8b45c8346a5afad43cd90b114",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/native/native/initial_sim_state.npy": "5659b44d7133fd0b812a8ccf5ecef6b426663ef6b6ab3152b3d81f81f8646aaa",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/retrieval/retrieval/verified.json": "6b34981fe0c8bc184b1511a7c1bf944e868e2cabcfeaf879c9118b97ff57d2be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/retrieval/retrieval/actions.npy": "f834119060c62a3f7b3fcaf876975728944e34d5910c4e4da29abf6d93c828af",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/retrieval/retrieval/initial_sim_state.npy": "5659b44d7133fd0b812a8ccf5ecef6b426663ef6b6ab3152b3d81f81f8646aaa",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/canonical/retrieval/verified.json": "7db14567f17b7f871f646499af5cd5de2b3cab16b8c59405ff989eb0dce7ea3b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/canonical/retrieval/actions.npy": "f834119060c62a3f7b3fcaf876975728944e34d5910c4e4da29abf6d93c828af",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/canonical/retrieval/initial_sim_state.npy": "5659b44d7133fd0b812a8ccf5ecef6b426663ef6b6ab3152b3d81f81f8646aaa",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/native/native/verified.json": "262c5fd5d41d8502cfdff20cc44aa81607a222db947a6b7b6d92f1f269268238",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/native/native/actions.npy": "33b053558b3c2e6d91d2bd78a545183d88782cf867f1393c64b54d2e5b1890ee",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/native/native/initial_sim_state.npy": "1a380e2c7cc2d7ce3049fe73291c712716ce24ab37e8616b1e8879b476df9d20",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/retrieval/retrieval/verified.json": "7c5380e0e8f03888d8b3d5487952b0d70b17fba06a959021772d5c93465870d1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/retrieval/retrieval/actions.npy": "cfcd2dfa54ec255b5650ab3f11c42e663da30cb486a53d05e4ab908df6778d14",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/retrieval/retrieval/initial_sim_state.npy": "1a380e2c7cc2d7ce3049fe73291c712716ce24ab37e8616b1e8879b476df9d20",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/canonical/retrieval/verified.json": "3f16d8b6cc17145a55ed6239d06d1767fdcbcacf947674e31dfde72252db5a77",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/canonical/retrieval/actions.npy": "cfcd2dfa54ec255b5650ab3f11c42e663da30cb486a53d05e4ab908df6778d14",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/canonical/retrieval/initial_sim_state.npy": "1a380e2c7cc2d7ce3049fe73291c712716ce24ab37e8616b1e8879b476df9d20",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/native/native/verified.json": "ef8e50e6fd0f5b73c62da6f3dc5a0220a72a3caaa582ceb79298f6b08f94f3d6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/native/native/actions.npy": "31ff91736d81707dac2dcdfb2f285db548235ec742d6bbc86307e07e03a7c696",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/native/native/initial_sim_state.npy": "1a380e2c7cc2d7ce3049fe73291c712716ce24ab37e8616b1e8879b476df9d20",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/retrieval/retrieval/verified.json": "7ce4ef53721a792105d322d74129ee80f31d9b3f7add8dcc6e7f6f1be2c92b27",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/retrieval/retrieval/actions.npy": "9423247dd9a68b5d60bc3aefbb28bd6f41c9c5ad6930e1eddf4b6576d2de8c12",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/retrieval/retrieval/initial_sim_state.npy": "1a380e2c7cc2d7ce3049fe73291c712716ce24ab37e8616b1e8879b476df9d20",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/canonical/retrieval/verified.json": "aa4bfe388b07d5d28740d82a8b673b6396584c5088e0276af4829d476f38a4ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/canonical/retrieval/actions.npy": "9423247dd9a68b5d60bc3aefbb28bd6f41c9c5ad6930e1eddf4b6576d2de8c12",
+    "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/canonical/retrieval/initial_sim_state.npy": "1a380e2c7cc2d7ce3049fe73291c712716ce24ab37e8616b1e8879b476df9d20"
+  },
+  "matched_clean": {
+    "camera_followup_plus_0847_i14": "camera_followup_clean_t04_i14",
+    "camera_followup_plus_0884_i14": "camera_followup_clean_t05_i14",
+    "camera_followup_plus_0950_i13": "camera_followup_clean_t06_i13",
+    "camera_followup_plus_0924_i14": "camera_followup_clean_t06_i14",
+    "camera_followup_plus_1007_i14": "camera_followup_clean_t07_i14",
+    "camera_followup_plus_1041_i13": "camera_followup_clean_t08_i13",
+    "camera_followup_plus_1039_i14": "camera_followup_clean_t08_i14",
+    "camera_followup_plus_1043_i13": "camera_followup_clean_t08_i13"
+  },
+  "replays": {
+    "camera_followup_clean_t04_i14": {
+      "case": {
+        "case_id": "camera_followup_clean_t04_i14",
+        "task_index": 4,
+        "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "category": "Clean",
+        "init_state_id": 14,
+        "seed": 7,
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.pruned_init",
+        "state_file_sha256": "b6f20784b381c75d715f4fdaadda1fb460cbe24adcbad76f381a009419b8474e",
+        "state_row_sha256": "af449b671a48eff4b16f53c0d1dba11271cbe87a4ba4536721f5b330350b5109",
+        "state_width": 84,
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+        "bddl_sha256": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+        "raw_float64_sha256": "188e919dae3e22390e0cf5cc177d0ad36687c7e606c4d81fa3a763313e98fe73",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/native/native/initial_sim_state.npy",
+          "action_hash": "d0959f08072997157d0c0e49f238b9e4045fefcbb209b57f19fc9637575c21fe"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "095c21588a207961570e6fbc83ae06ada176fe983f086329ccf0ac2d46681496"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t04_i14/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "095c21588a207961570e6fbc83ae06ada176fe983f086329ccf0ac2d46681496"
+        }
+      }
+    },
+    "camera_followup_clean_t05_i14": {
+      "case": {
+        "case_id": "camera_followup_clean_t05_i14",
+        "task_index": 5,
+        "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "category": "Clean",
+        "init_state_id": 14,
+        "seed": 7,
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.pruned_init",
+        "state_file_sha256": "6cd3937ba18d64e72223222af36888d26ea201840415adbc4dae590454d0a5a8",
+        "state_row_sha256": "07cb319e6121bc6868fef2997eea553078f5e063fbd5e27bf7aaa542168f231c",
+        "state_width": 45,
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl",
+        "bddl_sha256": "07ca32c940d70c065e870452ef9c63e6dfa1d8506e6a86cf9b3763f652ba2d9f",
+        "raw_float64_sha256": "9cf453b16ec5820c8d73cc7995ad6ac52db3d13ebfcdd3a9ab0bb7380869aa66",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/native/native/initial_sim_state.npy",
+          "action_hash": "652c8972880fa56ad096b1bd44c77552f71a1306728535b30c70df80e3a3202f"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "15d7c24576204704e4de4a167b07b67b0cf50d58646d0977a74e4f8c8f1c44f2"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_clean_t05_i14/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "15d7c24576204704e4de4a167b07b67b0cf50d58646d0977a74e4f8c8f1c44f2"
+        }
+      }
+    },
+    "camera_followup_clean_t06_i13": {
+      "case": {
+        "case_id": "camera_followup_clean_t06_i13",
+        "task_index": 6,
+        "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "category": "Clean",
+        "init_state_id": 13,
+        "seed": 7,
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.pruned_init",
+        "state_file_sha256": "6e811394c4ff9a43ae23515d8512e9b657c04344b94dd5baed121b595490514f",
+        "state_row_sha256": "bc5ed9e24b56e1241c29bc2b7f5917e06b3fc183d451eed47d06a08d4d99f383",
+        "state_width": 71,
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl",
+        "bddl_sha256": "dbc9464b424cdc9b771b92d0b8a8c185b1b539f6a4133b323dc858bcf8f6a9c2",
+        "raw_float64_sha256": "32f4aa89f01886c82df87c7616d7f1e090e476986f96f21e97a316325b82f3ab",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/native/native/initial_sim_state.npy",
+          "action_hash": "a543562d3a119e8676fbfd5304d7b9ca2ec9ee5a8c61fb2dac08630e0b5c736d"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "3ae186a80be050e68eaa79a1d5fdb58e3e2484de259417438a0aff181aeda72c"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i13/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "3ae186a80be050e68eaa79a1d5fdb58e3e2484de259417438a0aff181aeda72c"
+        }
+      }
+    },
+    "camera_followup_clean_t06_i14": {
+      "case": {
+        "case_id": "camera_followup_clean_t06_i14",
+        "task_index": 6,
+        "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "category": "Clean",
+        "init_state_id": 14,
+        "seed": 7,
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.pruned_init",
+        "state_file_sha256": "6e811394c4ff9a43ae23515d8512e9b657c04344b94dd5baed121b595490514f",
+        "state_row_sha256": "84c6f78650c435e63f93f48f02da43a8145b8ff04f789f256a155ae2703be3d0",
+        "state_width": 71,
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl",
+        "bddl_sha256": "dbc9464b424cdc9b771b92d0b8a8c185b1b539f6a4133b323dc858bcf8f6a9c2",
+        "raw_float64_sha256": "47a0a589a343a89446f23421036719e5afd5bfd6fb1fc975c9a3546d867c3c82",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/native/native/initial_sim_state.npy",
+          "action_hash": "1ebc7f8d1db21b3e6ab4d30f30fc5900f19e2f48fddaa999c6e91b7f1285b623"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "b96db236233af339af3ad73fe2bc940dce0b6d1e44d3f5f713ccbc699d1b137e"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t06_i14/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "b96db236233af339af3ad73fe2bc940dce0b6d1e44d3f5f713ccbc699d1b137e"
+        }
+      }
+    },
+    "camera_followup_clean_t07_i14": {
+      "case": {
+        "case_id": "camera_followup_clean_t07_i14",
+        "task_index": 7,
+        "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "category": "Clean",
+        "init_state_id": 14,
+        "seed": 7,
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.pruned_init",
+        "state_file_sha256": "2113ea5923fcbbe1b57b428383934496072f062729d0b72d3021573d55d25abc",
+        "state_row_sha256": "331f8ece70340b61bffc5f641fb7741172a6b3b2e607cb2ad06633902ee885fa",
+        "state_width": 84,
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+        "bddl_sha256": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+        "raw_float64_sha256": "7aed266205f1e1127662b1e780284666e9578246167b063fc3ae0b4618fc1a41",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/native/native/initial_sim_state.npy",
+          "action_hash": "1cc0624b51b7bf680a2926d5fa373e530ad049661f570ea77a2d448986d0dfd2"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "c4227544202795935a8055da140b290f6417d0439f2f773d6c8aa60950fd46bf"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_clean_t07_i14/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "c4227544202795935a8055da140b290f6417d0439f2f773d6c8aa60950fd46bf"
+        }
+      }
+    },
+    "camera_followup_clean_t08_i13": {
+      "case": {
+        "case_id": "camera_followup_clean_t08_i13",
+        "task_index": 8,
+        "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "category": "Clean",
+        "init_state_id": 13,
+        "seed": 7,
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.pruned_init",
+        "state_file_sha256": "44f992e911c84a1340589510ecdaf947a4872966f7678c8364d8bb5d13dc4dac",
+        "state_row_sha256": "2cfda1053145df28be3addbb72302582aed7a5ca9edce0092e8b594b1fdbc35c",
+        "state_width": 47,
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+        "bddl_sha256": "ae1299a707d3e810096ad648948c517de40474bcdacca93a15e17d191e34454a",
+        "raw_float64_sha256": "b014292aff379f3a31351d630b9a03d4bb5477cdbf8ff90c24c7240296bc7d9d",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/native/native/initial_sim_state.npy",
+          "action_hash": "48a9a6afe3fa37232db166d4cdaf4bc2c4dbaa3b06f9d91369ba44078aadba13"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "3e6e8dc27f9aaf83315a97104328acc0a74454d603cb63c06e028aed1e9919ae"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i13/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "3e6e8dc27f9aaf83315a97104328acc0a74454d603cb63c06e028aed1e9919ae"
+        }
+      }
+    },
+    "camera_followup_clean_t08_i14": {
+      "case": {
+        "case_id": "camera_followup_clean_t08_i14",
+        "task_index": 8,
+        "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "category": "Clean",
+        "init_state_id": 14,
+        "seed": 7,
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.pruned_init",
+        "state_file_sha256": "44f992e911c84a1340589510ecdaf947a4872966f7678c8364d8bb5d13dc4dac",
+        "state_row_sha256": "e1bd28d2d0933f35e2fc0e031cdfff3a38459a942f748b7493f3aa6d6d6821d5",
+        "state_width": 47,
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+        "bddl_sha256": "ae1299a707d3e810096ad648948c517de40474bcdacca93a15e17d191e34454a",
+        "raw_float64_sha256": "b7805a0b589913928301e7e62b6a18bd4cad027d01e652d641923c6ae4042748",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/native/native/initial_sim_state.npy",
+          "action_hash": "b8978ba35da22a4d2491f4ac0742b331790c5623c36186dc5fa95ad518f468c8"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "444507ab6b353dfb8f11929adb9aba6f77d0a6f766316371edb8eadc5e78323d"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_clean_t08_i14/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "444507ab6b353dfb8f11929adb9aba6f77d0a6f766316371edb8eadc5e78323d"
+        }
+      }
+    },
+    "camera_followup_plus_0847_i14": {
+      "case": {
+        "category": "Camera Viewpoints",
+        "task_index": 4,
+        "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "official_id": 847,
+        "suite_index": 846,
+        "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_10_356_initstate_0",
+        "difficulty": 4,
+        "init_state_id": 14,
+        "seed": 7,
+        "state_resolution": "official_base",
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+        "bddl_sha256": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.pruned_init",
+        "state_file_sha256": "b6f20784b381c75d715f4fdaadda1fb460cbe24adcbad76f381a009419b8474e",
+        "state_width": 84,
+        "state_row_sha256": "af449b671a48eff4b16f53c0d1dba11271cbe87a4ba4536721f5b330350b5109",
+        "official_name_in_recorded_sources": false,
+        "case_id": "camera_followup_plus_0847_i14",
+        "raw_float64_sha256": "188e919dae3e22390e0cf5cc177d0ad36687c7e606c4d81fa3a763313e98fe73",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_10_356_initstate_0.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/native/native/initial_sim_state.npy",
+          "action_hash": "7609d21cd9064582be46db4d96c1a3c7c5261f95d6a0339bc44d16fd7571a1e6"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "38e2aec85c235f58064cdaf13e66a6cfa32c6bfb533fd21112190affe1576c6c"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0847_i14/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "38e2aec85c235f58064cdaf13e66a6cfa32c6bfb533fd21112190affe1576c6c"
+        }
+      }
+    },
+    "camera_followup_plus_0884_i14": {
+      "case": {
+        "category": "Camera Viewpoints",
+        "task_index": 5,
+        "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "official_id": 884,
+        "suite_index": 883,
+        "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_158_0_0_initstate_0",
+        "difficulty": 5,
+        "init_state_id": 14,
+        "seed": 7,
+        "state_resolution": "official_base",
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl",
+        "bddl_sha256": "07ca32c940d70c065e870452ef9c63e6dfa1d8506e6a86cf9b3763f652ba2d9f",
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.pruned_init",
+        "state_file_sha256": "6cd3937ba18d64e72223222af36888d26ea201840415adbc4dae590454d0a5a8",
+        "state_width": 45,
+        "state_row_sha256": "07cb319e6121bc6868fef2997eea553078f5e063fbd5e27bf7aaa542168f231c",
+        "official_name_in_recorded_sources": false,
+        "case_id": "camera_followup_plus_0884_i14",
+        "raw_float64_sha256": "9cf453b16ec5820c8d73cc7995ad6ac52db3d13ebfcdd3a9ab0bb7380869aa66",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_158_0_0_initstate_0.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/native/native/initial_sim_state.npy",
+          "action_hash": "f19760859263961d8fd4720f7bd6508ba4999a118ee66f2fe0da7828e32a59f6"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "f6899531944c349aa8142f39167770351b3fd9aff3f85b75de177f35b4503e59"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588163/fresh/camera_followup_plus_0884_i14/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "f6899531944c349aa8142f39167770351b3fd9aff3f85b75de177f35b4503e59"
+        }
+      }
+    },
+    "camera_followup_plus_0924_i14": {
+      "case": {
+        "category": "Camera Viewpoints",
+        "task_index": 6,
+        "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "official_id": 924,
+        "suite_index": 923,
+        "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_162_0_0_initstate_0",
+        "difficulty": 4,
+        "init_state_id": 14,
+        "seed": 7,
+        "state_resolution": "official_base",
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl",
+        "bddl_sha256": "dbc9464b424cdc9b771b92d0b8a8c185b1b539f6a4133b323dc858bcf8f6a9c2",
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.pruned_init",
+        "state_file_sha256": "6e811394c4ff9a43ae23515d8512e9b657c04344b94dd5baed121b595490514f",
+        "state_width": 71,
+        "state_row_sha256": "84c6f78650c435e63f93f48f02da43a8145b8ff04f789f256a155ae2703be3d0",
+        "official_name_in_recorded_sources": false,
+        "case_id": "camera_followup_plus_0924_i14",
+        "raw_float64_sha256": "47a0a589a343a89446f23421036719e5afd5bfd6fb1fc975c9a3546d867c3c82",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_162_0_0_initstate_0.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/native/native/initial_sim_state.npy",
+          "action_hash": "398480ca3305757029390ea227ddfe46e0546b78516d7daaf03b706627a1d878"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "3612a338799b1d3e7b7ace31e9b899bc9de2768d66c0f6fe4246f347a5767d83"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0924_i14/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "3612a338799b1d3e7b7ace31e9b899bc9de2768d66c0f6fe4246f347a5767d83"
+        }
+      }
+    },
+    "camera_followup_plus_0950_i13": {
+      "case": {
+        "category": "Camera Viewpoints",
+        "task_index": 6,
+        "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "official_id": 950,
+        "suite_index": 949,
+        "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_305_15_100_0_0_initstate_0",
+        "difficulty": 5,
+        "init_state_id": 13,
+        "seed": 7,
+        "state_resolution": "official_base",
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl",
+        "bddl_sha256": "dbc9464b424cdc9b771b92d0b8a8c185b1b539f6a4133b323dc858bcf8f6a9c2",
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.pruned_init",
+        "state_file_sha256": "6e811394c4ff9a43ae23515d8512e9b657c04344b94dd5baed121b595490514f",
+        "state_width": 71,
+        "state_row_sha256": "bc5ed9e24b56e1241c29bc2b7f5917e06b3fc183d451eed47d06a08d4d99f383",
+        "official_name_in_recorded_sources": false,
+        "case_id": "camera_followup_plus_0950_i13",
+        "raw_float64_sha256": "32f4aa89f01886c82df87c7616d7f1e090e476986f96f21e97a316325b82f3ab",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_305_15_100_0_0_initstate_0.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/native/native/initial_sim_state.npy",
+          "action_hash": "dea5fa4bc41729dba8bbfa88e7d1f884737f205fca8d588129e73753b9023fab"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "912a36ea19614e8ae7a2e94a739a087be78c86d334b31b56f36647322d3ccec9"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_0950_i13/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "912a36ea19614e8ae7a2e94a739a087be78c86d334b31b56f36647322d3ccec9"
+        }
+      }
+    },
+    "camera_followup_plus_1007_i14": {
+      "case": {
+        "category": "Camera Viewpoints",
+        "task_index": 7,
+        "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "official_id": 1007,
+        "suite_index": 1006,
+        "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_324_0_100_0_0_initstate_0",
+        "difficulty": 4,
+        "init_state_id": 14,
+        "seed": 7,
+        "state_resolution": "official_base",
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+        "bddl_sha256": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.pruned_init",
+        "state_file_sha256": "2113ea5923fcbbe1b57b428383934496072f062729d0b72d3021573d55d25abc",
+        "state_width": 84,
+        "state_row_sha256": "331f8ece70340b61bffc5f641fb7741172a6b3b2e607cb2ad06633902ee885fa",
+        "official_name_in_recorded_sources": false,
+        "case_id": "camera_followup_plus_1007_i14",
+        "raw_float64_sha256": "7aed266205f1e1127662b1e780284666e9578246167b063fc3ae0b4618fc1a41",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_324_0_100_0_0_initstate_0.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/native/native/initial_sim_state.npy",
+          "action_hash": "54ce1470937b0ba22033cf2cb572d3cd11025d5aa4d37a4f064435a8f4363210"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "f5ce8b10b89c32716e9b2dc2b3e1ef3176d6b3e97a5f7ce6c65b3455667bb673"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588164/fresh/camera_followup_plus_1007_i14/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "f5ce8b10b89c32716e9b2dc2b3e1ef3176d6b3e97a5f7ce6c65b3455667bb673"
+        }
+      }
+    },
+    "camera_followup_plus_1039_i14": {
+      "case": {
+        "category": "Camera Viewpoints",
+        "task_index": 8,
+        "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "official_id": 1039,
+        "suite_index": 1038,
+        "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_332_0_100_0_0_initstate_0",
+        "difficulty": 5,
+        "init_state_id": 14,
+        "seed": 7,
+        "state_resolution": "official_base",
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+        "bddl_sha256": "ae1299a707d3e810096ad648948c517de40474bcdacca93a15e17d191e34454a",
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.pruned_init",
+        "state_file_sha256": "44f992e911c84a1340589510ecdaf947a4872966f7678c8364d8bb5d13dc4dac",
+        "state_width": 47,
+        "state_row_sha256": "e1bd28d2d0933f35e2fc0e031cdfff3a38459a942f748b7493f3aa6d6d6821d5",
+        "official_name_in_recorded_sources": false,
+        "case_id": "camera_followup_plus_1039_i14",
+        "raw_float64_sha256": "b7805a0b589913928301e7e62b6a18bd4cad027d01e652d641923c6ae4042748",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_332_0_100_0_0_initstate_0.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/native/native/initial_sim_state.npy",
+          "action_hash": "8c65d0707348e875f598835619be69a0ab0ab1e8b45c8346a5afad43cd90b114"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "f834119060c62a3f7b3fcaf876975728944e34d5910c4e4da29abf6d93c828af"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1039_i14/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "f834119060c62a3f7b3fcaf876975728944e34d5910c4e4da29abf6d93c828af"
+        }
+      }
+    },
+    "camera_followup_plus_1041_i13": {
+      "case": {
+        "category": "Camera Viewpoints",
+        "task_index": 8,
+        "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "official_id": 1041,
+        "suite_index": 1040,
+        "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_333_0_100_0_0_initstate_0",
+        "difficulty": 5,
+        "init_state_id": 13,
+        "seed": 7,
+        "state_resolution": "official_base",
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+        "bddl_sha256": "ae1299a707d3e810096ad648948c517de40474bcdacca93a15e17d191e34454a",
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.pruned_init",
+        "state_file_sha256": "44f992e911c84a1340589510ecdaf947a4872966f7678c8364d8bb5d13dc4dac",
+        "state_width": 47,
+        "state_row_sha256": "2cfda1053145df28be3addbb72302582aed7a5ca9edce0092e8b594b1fdbc35c",
+        "official_name_in_recorded_sources": false,
+        "case_id": "camera_followup_plus_1041_i13",
+        "raw_float64_sha256": "b014292aff379f3a31351d630b9a03d4bb5477cdbf8ff90c24c7240296bc7d9d",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_333_0_100_0_0_initstate_0.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/native/native/initial_sim_state.npy",
+          "action_hash": "33b053558b3c2e6d91d2bd78a545183d88782cf867f1393c64b54d2e5b1890ee"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "cfcd2dfa54ec255b5650ab3f11c42e663da30cb486a53d05e4ab908df6778d14"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1041_i13/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "cfcd2dfa54ec255b5650ab3f11c42e663da30cb486a53d05e4ab908df6778d14"
+        }
+      }
+    },
+    "camera_followup_plus_1043_i13": {
+      "case": {
+        "category": "Camera Viewpoints",
+        "task_index": 8,
+        "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "official_id": 1043,
+        "suite_index": 1042,
+        "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_334_0_100_0_0_initstate_0",
+        "difficulty": 5,
+        "init_state_id": 13,
+        "seed": 7,
+        "state_resolution": "official_base",
+        "bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+        "bddl_sha256": "ae1299a707d3e810096ad648948c517de40474bcdacca93a15e17d191e34454a",
+        "state_path": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/init_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.pruned_init",
+        "state_file_sha256": "44f992e911c84a1340589510ecdaf947a4872966f7678c8364d8bb5d13dc4dac",
+        "state_width": 47,
+        "state_row_sha256": "2cfda1053145df28be3addbb72302582aed7a5ca9edce0092e8b594b1fdbc35c",
+        "official_name_in_recorded_sources": false,
+        "case_id": "camera_followup_plus_1043_i13",
+        "raw_float64_sha256": "b014292aff379f3a31351d630b9a03d4bb5477cdbf8ff90c24c7240296bc7d9d",
+        "virtual_bddl": "/path/to/Conv_AI/alignment/vendor/LIBERO-plus/libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_334_0_100_0_0_initstate_0.bddl",
+        "expected_robot_variant": 0,
+        "expected_noise_code": 0
+      },
+      "actors": {
+        "native": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/native/native/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/native/native/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/native/native/initial_sim_state.npy",
+          "action_hash": "31ff91736d81707dac2dcdfb2f285db548235ec742d6bbc86307e07e03a7c696"
+        },
+        "retrieval": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/retrieval/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/retrieval/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/retrieval/retrieval/initial_sim_state.npy",
+          "action_hash": "9423247dd9a68b5d60bc3aefbb28bd6f41c9c5ad6930e1eddf4b6576d2de8c12"
+        },
+        "canonical": {
+          "receipt": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/canonical/retrieval/verified.json",
+          "actions": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/canonical/retrieval/actions.npy",
+          "initial": "/path/to/Conv_AI/alignment/research_week_20261204/camera_geometry_gate/canonical_view/control_runs/GPU_7588165/fresh/camera_followup_plus_1043_i13/canonical/retrieval/initial_sim_state.npy",
+          "action_hash": "9423247dd9a68b5d60bc3aefbb28bd6f41c9c5ad6930e1eddf4b6576d2de8c12"
+        }
+      }
+    }
+  },
+  "diagnostic_only": true,
+  "new_scored_rollouts": 0,
+  "new_optimizer_updates": 0
+}

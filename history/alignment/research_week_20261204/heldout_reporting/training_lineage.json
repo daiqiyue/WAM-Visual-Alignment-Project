@@ -1,0 +1,65 @@
+{
+  "dataset": "IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot",
+  "revision": "e1a223d30b896c1613f270a2bfc63d382b3de7e1",
+  "clean_train": 308,
+  "clean_validation": 71,
+  "shared_first_stage": {
+    "updates": 5000,
+    "episodes": 308,
+    "unique_windows": 4877,
+    "auxiliary_updates": 0,
+    "checkpoint_sha256": "2d2526a7fba22642db0dbb5451a05e095a9d537950ecd84b3254bff1c977da55",
+    "update_log_sha256": "c8650725c1f0a5163216398445b31ceaae8efadb6acd01560f666efb9ac6ada2"
+  },
+  "replicated_second_stage": {
+    "0": {
+      "updates": 5000,
+      "labeled": 1250,
+      "clean_train_episodes": 308,
+      "checkpoint_sha256": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79"
+    },
+    "1": {
+      "updates": 5000,
+      "labeled": 1250,
+      "clean_train_episodes": 308,
+      "checkpoint_sha256": "1846d13821569b435e9585ca7146ae8d0da0453b46245272a95bf7b4d80acfec"
+    },
+    "2": {
+      "updates": 5000,
+      "labeled": 1250,
+      "clean_train_episodes": 308,
+      "checkpoint_sha256": "b69af088db74494d46708bebbbfe804f9eee35f0b77c0a444c3c0fbf5dac312b"
+    }
+  },
+  "frozen_route_references": {
+    "router_train": 308,
+    "router_calibration_holdout": 70,
+    "retrieval_library_train": 308,
+    "registration_references": 80
+  },
+  "development_selection_cases": 140,
+  "formal_no_overlap_cases": 160,
+  "disjoint_case_ids": true,
+  "plus_training_inputs": 0,
+  "released_C0_data_scope": "existing released libero_all checkpoint; audit covers local clean updates",
+  "source_hashes": {
+    "/path/to/Conv_AI/alignment/v99_native_relation_main/plan.json": "3bdd446c86e24391b29fcd84b488d1cd63a85180a93ff82ee4f86d3255934140",
+    "/path/to/Conv_AI/alignment/v99_native_relation_main/train.py": "10a991edcdf1f3548688a432fd5641314d37e537e6f192231b13c433eb7db142",
+    "/path/to/Conv_AI/alignment/v98_native_relation_qualification/runtime.py": "28a97947affd6c2905629798c2268a71466d858df6aed63ed8cdc49d0f1d5248",
+    "/path/to/Conv_AI/alignment/v99_native_relation_main/none_completed.json": "af37593b7b19095908dfc4e72f196172b6e0c7bdb57985abef7695013c9cbf26",
+    "/path/to/Conv_AI/alignment/v99_native_relation_main/completed.json": "f6502e00630aafe70e70e7a46313abc3c380b6c8c8761ce99149d47caba19910",
+    "/path/to/shared/assets/cosmos_visual_alignment/v99_native_relation_main/none/GPU_7168745/completed.json": "7595b160faaaf80fa45ff93d3041edbabf2723ca43ae9c02057dcb3f10d7b5a9",
+    "/path/to/shared/assets/cosmos_visual_alignment/v99_native_relation_main/none/GPU_7168745/updates.jsonl": "c8650725c1f0a5163216398445b31ceaae8efadb6acd01560f666efb9ac6ada2",
+    "/path/to/shared/assets/cosmos_visual_alignment/v99_native_relation_main/none/GPU_7168745/checkpoint_05000.pt.gz": "2d2526a7fba22642db0dbb5451a05e095a9d537950ecd84b3254bff1c977da55",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_appearance_router/fit_7581249/weights.json": "752228df0a8e6765c8feb0fb74d7090179387415a6bce71576f231955d717f1c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/GPU_7557977/models.json": "8a0701273c67e5ab0ed921343ab2dc5b38bc61beab1376c36eb5a958fbd4094f",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/plan.json": "524419c0692d82cd15e8e1bb9608085b4c19f16e895af8293670d5a294b58259",
+    "/path/to/Conv_AI/alignment/research_week_20261204/independent_registration/training_provenance.json": "fdbbbdff19b2f94ad97752f9b386803dfd2b2432f1084d2042ff549a0ab6e453",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_appearance_router/replication_input_preflight.json": "124043fc0645932da3882bea91c545650541e2590adb89a00f9e2905f77dca98",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_policy_lock.json": "677e2267342bedec9bd137df44378abeb646da919d85dbd706042d64b078db15",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_lock.json": "ee6c3044798494c11a403757c2f19ebcf96d2c1f7eac90ec3a1f39225f6aaba4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/static_context_routing/paired_completed_route_gates.json": "8bbd5a06ea4a095ffa16f12888e48485db627b61249b1504b7ce65b538dce11a",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_appearance_router/fresh_panel_lock.json": "d720a2b5d7b249dded5b52f2de6d667290cc20614aab34f4060ca5f708677273"
+  }
+}

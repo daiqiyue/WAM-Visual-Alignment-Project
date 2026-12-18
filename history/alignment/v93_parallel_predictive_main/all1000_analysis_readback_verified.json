@@ -1,0 +1,63 @@
+{
+  "status": "all3_GPU_reported1000_analysis_readbacks_passed",
+  "utc": "2026-11-19T01:13:43.036775+00:00",
+  "rows": [
+    {
+      "arm": "none",
+      "GPU_job": 7164001,
+      "receipt": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/none/GPU_7164001/checkpoint_01000_receipt.json",
+      "receipt_sha256": "d7a542f12c4e69eac1161ce67baa830cfe88b22837aa994c945bd09a37e5e205",
+      "checkpoint": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/none/GPU_7164001/checkpoint_01000.pt.gz",
+      "checkpoint_sha256": "178255d1ac4f2c2c14856587685849d62234d2694885529d6325e74cd06ec250",
+      "compressed_bytes": 125218933,
+      "roundtrip": {
+        "passed": true,
+        "step": 1000,
+        "parameters_exact": true,
+        "physical_actions_exact": true,
+        "optimizer_RNG_exact": false,
+        "optimizer_was_saved": false
+      }
+    },
+    {
+      "arm": "current",
+      "GPU_job": 7164002,
+      "receipt": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/current/GPU_7164002/checkpoint_01000_receipt.json",
+      "receipt_sha256": "be626b625c595f0eb1cd5e7e40e9d783efa23ea89b4d5539d820264e3df4ec69",
+      "checkpoint": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/current/GPU_7164002/checkpoint_01000.pt.gz",
+      "checkpoint_sha256": "2a3ef059e21dc56bc104df09fb4ccfd53b96cfcb2672f87e2a54df4b6e2d4344",
+      "compressed_bytes": 125291336,
+      "roundtrip": {
+        "passed": true,
+        "step": 1000,
+        "parameters_exact": true,
+        "physical_actions_exact": true,
+        "optimizer_RNG_exact": false,
+        "optimizer_was_saved": false
+      }
+    },
+    {
+      "arm": "future",
+      "GPU_job": 7164003,
+      "receipt": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/future/GPU_7164003/checkpoint_01000_receipt.json",
+      "receipt_sha256": "da00384534d86ea6cf6f947242221e69fe99804b21745146881c8aa595ec27ca",
+      "checkpoint": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/future/GPU_7164003/checkpoint_01000.pt.gz",
+      "checkpoint_sha256": "e4125106ed220fe61439b1bc88562e013c7c08f417bf25de58a27bb4653d23f0",
+      "compressed_bytes": 125285418,
+      "roundtrip": {
+        "passed": true,
+        "step": 1000,
+        "parameters_exact": true,
+        "physical_actions_exact": true,
+        "optimizer_RNG_exact": false,
+        "optimizer_was_saved": false
+      }
+    }
+  ],
+  "scope": "Read actual GPU-produced receipts. Same-runtime parameter/physical-action roundtrips, not independent cold reconstruction or optimizer resume. Main three handles confirmed RUNNING; fixed5000 remains uncompleted.",
+  "new_rollouts": 0,
+  "new_GPU_computation_this_check": 0,
+  "new_training_submissions": 0,
+  "previous_goal_turn_classification": "progress",
+  "current_goal_turn_classification": "verified_wait_with_new_all3_analysis_checkpoint_milestone"
+}

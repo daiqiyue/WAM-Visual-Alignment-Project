@@ -1,0 +1,35 @@
+additional_completed_execution_CPU_gate:
+  job: '7178819'
+  status: pending_after_7176964
+capacity_current_dependency: afterok:7176964:7178819
+already_completed_7_contract_CPU: '7177834'
+
+stage: completed_model_evaluation
+execution_plan_sha256: b9795d527bf5fb5198705eca16094478e6af57cd12a05d44786f2fe05acab7ef
+CPU_contract:
+  job: '7177834'
+  status: completed
+  tests_passed: 7
+require_completed_training_CPU: '7176964'
+capacity_admission:
+  job: '7178047'
+  status: pending
+clean:
+  GPU_array: '7178048'
+  CPU_summary: '7178049'
+  trials: 60
+  max_active: 2
+  status: pending
+OOD:
+  trials: 360
+  status: not_run
+  submitted: false
+  requires: completed_new_clean_and_recorded_AI_review_and_fresh_capacity
+new_rollouts: 0
+new_training_updates: 0
+scope: exposed_LIBERO10_Long_visual_development_subset
+new_evaluation_plus_logs_reservation_bytes: 1800000000
+own_asset_limit_bytes: 1750000000
+global_shared_limit_bytes: 400000000000
+old_results_reuse: false
+completed_model_selection: min_full142_clean_validation_actionFM_among_5k_10k_15k_20k_tie_earlier

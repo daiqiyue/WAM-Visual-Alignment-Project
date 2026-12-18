@@ -1,0 +1,208 @@
+{
+  "categories": {
+    "Clean": {
+      "cases": 10,
+      "selected_events": 10,
+      "matched_release": 10,
+      "matched_plus16": 7,
+      "base": {
+        "error_cm": 1.6310458020830818,
+        "bilateral": 10,
+        "placed16": 6
+      },
+      "anchor": {
+        "error_cm": 1.4775458082327524,
+        "bilateral": 10,
+        "placed16": 6
+      }
+    },
+    "Light Conditions": {
+      "cases": 10,
+      "selected_events": 8,
+      "matched_release": 8,
+      "matched_plus16": 5,
+      "base": {
+        "error_cm": 2.0175623945290426,
+        "bilateral": 7,
+        "placed16": 4
+      },
+      "anchor": {
+        "error_cm": 1.9066177512343931,
+        "bilateral": 7,
+        "placed16": 4
+      }
+    },
+    "Background Textures": {
+      "cases": 10,
+      "selected_events": 10,
+      "matched_release": 10,
+      "matched_plus16": 7,
+      "base": {
+        "error_cm": 1.8510300772277941,
+        "bilateral": 10,
+        "placed16": 6
+      },
+      "anchor": {
+        "error_cm": 1.6188050287486089,
+        "bilateral": 10,
+        "placed16": 5
+      }
+    },
+    "Sensor Noise": {
+      "cases": 10,
+      "selected_events": 9,
+      "matched_release": 9,
+      "matched_plus16": 7,
+      "base": {
+        "error_cm": 7.175800128509376,
+        "bilateral": 7,
+        "placed16": 3
+      },
+      "anchor": {
+        "error_cm": 7.176514544901019,
+        "bilateral": 6,
+        "placed16": 3
+      }
+    },
+    "OOD": {
+      "cases": 30,
+      "selected_events": 27,
+      "matched_release": 27,
+      "matched_plus16": 19,
+      "base": {
+        "error_cm": 3.675296336484988,
+        "bilateral": 24,
+        "placed16": 13
+      },
+      "anchor": {
+        "error_cm": 3.5566527111655706,
+        "bilateral": 23,
+        "placed16": 12
+      }
+    },
+    "All": {
+      "cases": 40,
+      "selected_events": 37,
+      "matched_release": 37,
+      "matched_plus16": 26,
+      "base": {
+        "error_cm": 3.12279619205204,
+        "bilateral": 34,
+        "placed16": 19
+      },
+      "anchor": {
+        "error_cm": 2.9947319265891332,
+        "bilateral": 33,
+        "placed16": 18
+      }
+    }
+  },
+  "clean_failures": [
+    {
+      "case": "clean_t04_i07",
+      "category": "Clean",
+      "arm": "base",
+      "source": 121,
+      "actions": "11a56f89aef7902bdaa872c1b34eb2bd7026b5421e825ec32414fe4dba02c8f0",
+      "success": 0,
+      "remaining": [
+        [
+          "on",
+          "porcelain_mug_1",
+          "plate_1"
+        ]
+      ],
+      "events": {
+        "147": {
+          "goal": [
+            "on",
+            "porcelain_mug_1",
+            "plate_1"
+          ],
+          "xy_error_cm": 4.703488427642362,
+          "bilateral": true,
+          "placed16": false
+        }
+      }
+    },
+    {
+      "case": "clean_t04_i07",
+      "category": "Clean",
+      "arm": "anchor",
+      "source": 121,
+      "actions": "23086e487bc8e412be94074ec3818b479a869df5ef065196067656770145c220",
+      "success": 0,
+      "remaining": [
+        [
+          "on",
+          "porcelain_mug_1",
+          "plate_1"
+        ]
+      ],
+      "events": {
+        "147": {
+          "goal": [
+            "on",
+            "porcelain_mug_1",
+            "plate_1"
+          ],
+          "xy_error_cm": 4.686521887407196,
+          "bilateral": true,
+          "placed16": false
+        }
+      }
+    },
+    {
+      "case": "clean_t09_i07",
+      "category": "Clean",
+      "arm": "base",
+      "source": 285,
+      "actions": "24a6393ac471b820824c1fc6ca55ee1f0c3042b138cd6881dcaafcb777562f44",
+      "success": 0,
+      "remaining": [
+        [
+          "close",
+          "microwave_1"
+        ]
+      ],
+      "events": {
+        "168": {
+          "goal": [
+            "in",
+            "white_yellow_mug_1",
+            "microwave_1_heating_region"
+          ],
+          "xy_error_cm": 2.6719305025058264,
+          "bilateral": true,
+          "placed16": true
+        }
+      }
+    },
+    {
+      "case": "clean_t09_i07",
+      "category": "Clean",
+      "arm": "anchor",
+      "source": 285,
+      "actions": "89c5ec9ae8be8f67e75582dd067dfac7e0ad7c1440d9cbbd372297913537facf",
+      "success": 0,
+      "remaining": [
+        [
+          "close",
+          "microwave_1"
+        ]
+      ],
+      "events": {
+        "168": {
+          "goal": [
+            "in",
+            "white_yellow_mug_1",
+            "microwave_1_heating_region"
+          ],
+          "xy_error_cm": 2.6210117300568925,
+          "bilateral": true,
+          "placed16": true
+        }
+      }
+    }
+  ]
+}

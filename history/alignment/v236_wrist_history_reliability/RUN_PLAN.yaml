@@ -1,0 +1,13 @@
+version: v236
+data: original_clean_libero10_heldout_142_windows
+checkpoint: v184_native_10000
+arms: [native, same_index, transported]
+changes: [observed_current, observed_past, observed_both, future_latent]
+motion_readout: wrist_translation_over_past_eight_frames
+motion_threshold_metres: 0.02
+stages:
+  cpu_preflight: {status: completed, evidence: plan.json}
+  frozen_action_readout: {status: completed, job: 7219393}
+  independent_verification: {status: completed, job: 7219394, dependency: 'afterok:7219393', evidence: verified.json}
+  policy_updates: {status: not_run}
+  closed_loop: {status: not_run}

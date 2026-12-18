@@ -1,0 +1,4605 @@
+{
+  "utc": "2026-11-21T18:50:17.853786+00:00",
+  "status": "completed",
+  "plan": "56029f026dc7e156c8a44f777f254f6970854c7356f33814fbbaaa91272dc904",
+  "source": "64ed6dd6224a9f7b3bf47bfbf7a1842a52f51ac8705beba96c50f02a9172b5e7",
+  "stats": {
+    "standard": {
+      "windows": 103,
+      "episodes": 53,
+      "tasks": 9,
+      "mae_mm": {
+        "standard_only": {
+          "proprio": 47.451142494989405,
+          "native": 32.52639276784127,
+          "native_reordered": 39.1534743437851,
+          "dinov2": 36.76754385818308,
+          "dinov2_reordered": 49.771997505228214
+        },
+        "with_terminal": {
+          "proprio": 49.248269613061744,
+          "native": 33.400500223741275,
+          "native_reordered": 39.61978764745718,
+          "dinov2": 38.095944636091346,
+          "dinov2_reordered": 49.951121153775105
+        }
+      },
+      "orig_native_vs_proprio_ci": [
+        -18.078206799694666,
+        -11.840178602197645
+      ],
+      "orig_native_vs_reordered_ci": [
+        -8.9890322113551,
+        -4.155223606420211
+      ],
+      "mixed_vs_original_native_ci": [
+        -0.2923580163371885,
+        2.0151336282001098
+      ]
+    },
+    "terminal": {
+      "windows": 53,
+      "episodes": 29,
+      "tasks": 5,
+      "mae_mm": {
+        "standard_only": {
+          "proprio": 63.31029861511754,
+          "native": 43.08891056928312,
+          "native_reordered": 49.283522684388906,
+          "dinov2": 62.214155982489984,
+          "dinov2_reordered": 62.05220372033907
+        },
+        "with_terminal": {
+          "proprio": 53.97580045807033,
+          "native": 35.17073964437101,
+          "native_reordered": 41.71231547620324,
+          "dinov2": 37.89028977212787,
+          "dinov2_reordered": 55.03208536506462
+        }
+      },
+      "orig_native_vs_proprio_ci": [
+        -27.11074180157444,
+        -13.382089918908035
+      ],
+      "orig_native_vs_reordered_ci": [
+        -11.195781600639101,
+        -1.4388699779799858
+      ],
+      "mixed_vs_original_native_ci": [
+        -13.560524978210957,
+        -2.277116146970735
+      ]
+    }
+  },
+  "predictions": {
+    "standard": [
+      {
+        "window": {
+          "episode_index": 33,
+          "frame": 103,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          -0.015639231946651823,
+          0.006669019229660732,
+          0.02685141438655059
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 26.285254585769593,
+            "native": 32.36418670045914,
+            "native_reordered": 31.886712125343074,
+            "dinov2": 9.254686795468793,
+            "dinov2_reordered": 25.61225725186303
+          },
+          "with_terminal": {
+            "proprio": 26.857771363186842,
+            "native": 27.398342439359883,
+            "native_reordered": 27.382742492061645,
+            "dinov2": 10.056470859160287,
+            "dinov2_reordered": 22.328462394405637
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 33,
+          "frame": 87,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          -0.04371939074520169,
+          0.040512306477585754,
+          0.11524375518317269
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 72.75205752468686,
+            "native": 39.27514235270128,
+            "native_reordered": 72.0672036031179,
+            "dinov2": 43.94598406148094,
+            "dinov2_reordered": 91.90321578410516
+          },
+          "with_terminal": {
+            "proprio": 74.25414342688939,
+            "native": 50.12909305656746,
+            "native_reordered": 73.74851946614251,
+            "dinov2": 49.6096508590231,
+            "dinov2_reordered": 86.94549874268378
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 125,
+          "frame": 89,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          -0.02366767033587535,
+          0.008748412018458704,
+          0.026575817178812907
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 29.488922865526032,
+            "native": 35.47863317936696,
+            "native_reordered": 37.42652071075739,
+            "dinov2": 36.09435248901916,
+            "dinov2_reordered": 20.77671870175241
+          },
+          "with_terminal": {
+            "proprio": 31.716948766287388,
+            "native": 42.683112619645804,
+            "native_reordered": 36.23406980246762,
+            "dinov2": 38.96685898896516,
+            "dinov2_reordered": 18.876683896877662
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 125,
+          "frame": 73,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          0.025549268991917555,
+          0.04968367766144362,
+          0.08937345859257527
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 60.038956434339546,
+            "native": 32.42880828234665,
+            "native_reordered": 39.207568100909675,
+            "dinov2": 42.01089688861241,
+            "dinov2_reordered": 57.27392366656804
+          },
+          "with_terminal": {
+            "proprio": 77.78179301071233,
+            "native": 41.65482267464955,
+            "native_reordered": 49.57633623907159,
+            "dinov2": 47.05062866081512,
+            "dinov2_reordered": 81.42506549491232
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 129,
+          "frame": 94,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          0.017377053249735222,
+          0.018836261186454536,
+          0.010976557484278716
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 53.31407458939704,
+            "native": 41.23626791692899,
+            "native_reordered": 40.84691700965355,
+            "dinov2": 22.74801273543299,
+            "dinov2_reordered": 58.28705070518868
+          },
+          "with_terminal": {
+            "proprio": 54.14773544873855,
+            "native": 48.35078531933811,
+            "native_reordered": 46.22678485092642,
+            "dinov2": 27.67230694374104,
+            "dinov2_reordered": 54.447306445299624
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 257,
+          "frame": 147,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          0.0031850302535556445,
+          0.005854137963091265,
+          0.01590962075169798
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 31.83453138304599,
+            "native": 26.889213522948772,
+            "native_reordered": 26.648175311880856,
+            "dinov2": 9.08019738959222,
+            "dinov2_reordered": 34.085163409566775
+          },
+          "with_terminal": {
+            "proprio": 40.27630747794214,
+            "native": 27.867867536578217,
+            "native_reordered": 32.34140356823197,
+            "dinov2": 18.40766361848315,
+            "dinov2_reordered": 39.902605962680774
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 257,
+          "frame": 131,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          0.019294927481874766,
+          -0.010096645798016918,
+          0.003711986509307136
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 51.147760079288865,
+            "native": 29.544928834275847,
+            "native_reordered": 31.753511474218705,
+            "dinov2": 32.27690007322602,
+            "dinov2_reordered": 51.459585893387754
+          },
+          "with_terminal": {
+            "proprio": 53.803934634161756,
+            "native": 25.06580197841218,
+            "native_reordered": 33.337280087497106,
+            "dinov2": 41.798661155366084,
+            "dinov2_reordered": 49.054675582825126
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 346,
+          "frame": 88,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          -0.01474198240926956,
+          0.030513951485272986,
+          0.04633793666704874
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 9.17005492848518,
+            "native": 24.516042285937413,
+            "native_reordered": 35.45472781266187,
+            "dinov2": 37.52744436191804,
+            "dinov2_reordered": 36.113685477924186
+          },
+          "with_terminal": {
+            "proprio": 17.569551264097207,
+            "native": 25.67168466644554,
+            "native_reordered": 29.820517744100922,
+            "dinov2": 29.184613204575967,
+            "dinov2_reordered": 30.638737121830133
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 362,
+          "frame": 103,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          -0.022331430651971206,
+          -0.0020828307383225666,
+          0.02625692710817218
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 25.15017298873629,
+            "native": 32.70373279370631,
+            "native_reordered": 30.28256947783063,
+            "dinov2": 18.494572776481572,
+            "dinov2_reordered": 27.1301489698621
+          },
+          "with_terminal": {
+            "proprio": 25.313783304379758,
+            "native": 36.59177300980875,
+            "native_reordered": 30.850141776290286,
+            "dinov2": 20.2326475576125,
+            "dinov2_reordered": 22.625671798115558
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 362,
+          "frame": 87,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          -0.04079132997786839,
+          0.023515439289987554,
+          0.09731203114517696
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 56.006328539360986,
+            "native": 41.11932691138527,
+            "native_reordered": 46.30725389407416,
+            "dinov2": 40.568962698092136,
+            "dinov2_reordered": 61.37566391461817
+          },
+          "with_terminal": {
+            "proprio": 55.13794076982722,
+            "native": 51.97382866664428,
+            "native_reordered": 48.18906510974825,
+            "dinov2": 57.30526954880201,
+            "dinov2_reordered": 56.475224824386935
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 19,
+          "frame": 115,
+          "task_index": 1,
+          "split": "validation"
+        },
+        "target": [
+          -0.00040178277773726743,
+          -0.004426382689011869,
+          0.07283764663492702
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 26.274874898903022,
+            "native": 6.763299664443867,
+            "native_reordered": 29.364799017564142,
+            "dinov2": 11.248995830685136,
+            "dinov2_reordered": 33.842272262044354
+          },
+          "with_terminal": {
+            "proprio": 26.57564007581202,
+            "native": 10.731890015182875,
+            "native_reordered": 30.53058388354022,
+            "dinov2": 14.118040588784831,
+            "dinov2_reordered": 31.449019465418637
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 62,
+          "frame": 113,
+          "task_index": 1,
+          "split": "validation"
+        },
+        "target": [
+          -0.007745272986403308,
+          -0.004074853708642938,
+          0.046187936512806706
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 7.118541679370205,
+            "native": 12.98339936044392,
+            "native_reordered": 3.188902677280446,
+            "dinov2": 9.861358134351281,
+            "dinov2_reordered": 15.535194223653658
+          },
+          "with_terminal": {
+            "proprio": 8.10834321568749,
+            "native": 6.924384217770434,
+            "native_reordered": 12.6493315599167,
+            "dinov2": 6.930761230107573,
+            "dinov2_reordered": 8.441072120486043
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 62,
+          "frame": 97,
+          "task_index": 1,
+          "split": "validation"
+        },
+        "target": [
+          0.058067664951936056,
+          -0.0247319144328968,
+          0.09452311989840542
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 66.66198446315731,
+            "native": 29.940667242146816,
+            "native_reordered": 57.06712471609734,
+            "dinov2": 55.318300516107385,
+            "dinov2_reordered": 78.18386304684314
+          },
+          "with_terminal": {
+            "proprio": 62.434965107157616,
+            "native": 25.117549529147492,
+            "native_reordered": 57.55243974604753,
+            "dinov2": 53.36035654990463,
+            "dinov2_reordered": 73.45151735750436
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 152,
+          "frame": 105,
+          "task_index": 1,
+          "split": "validation"
+        },
+        "target": [
+          0.01515421173742951,
+          0.028985224665716836,
+          0.03555996080997266
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 42.84704323611181,
+            "native": 22.30559295029573,
+            "native_reordered": 37.12604119892034,
+            "dinov2": 41.428015097800284,
+            "dinov2_reordered": 41.93578564582137
+          },
+          "with_terminal": {
+            "proprio": 44.24074764456371,
+            "native": 22.04866895223386,
+            "native_reordered": 35.4762030199379,
+            "dinov2": 37.39339599477346,
+            "dinov2_reordered": 40.94433516779128
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 210,
+          "frame": 100,
+          "task_index": 1,
+          "split": "validation"
+        },
+        "target": [
+          -0.01654360705404119,
+          0.0030783969144428246,
+          0.022684177707207077
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 30.93368307830106,
+            "native": 19.568733649384114,
+            "native_reordered": 24.981053965727195,
+            "dinov2": 20.17831279422965,
+            "dinov2_reordered": 30.969346576200547
+          },
+          "with_terminal": {
+            "proprio": 31.32591185872207,
+            "native": 18.06449411827493,
+            "native_reordered": 25.29744197198298,
+            "dinov2": 20.629733387860522,
+            "dinov2_reordered": 31.943141936282846
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 252,
+          "frame": 120,
+          "task_index": 1,
+          "split": "validation"
+        },
+        "target": [
+          -0.008781137992775745,
+          0.004614744517152481,
+          0.01858341708124472
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 30.30169372553958,
+            "native": 29.89665485203505,
+            "native_reordered": 28.76087094875999,
+            "dinov2": 10.675267579529699,
+            "dinov2_reordered": 17.40000429988925
+          },
+          "with_terminal": {
+            "proprio": 29.923561454660017,
+            "native": 25.954583277824707,
+            "native_reordered": 28.6170619912521,
+            "dinov2": 10.845335070715926,
+            "dinov2_reordered": 16.83790430281357
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 252,
+          "frame": 104,
+          "task_index": 1,
+          "split": "validation"
+        },
+        "target": [
+          0.002967902586039794,
+          -0.006167371413112059,
+          0.09343138050429406
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 41.83657011507883,
+            "native": 15.877004241112953,
+            "native_reordered": 14.954626279893501,
+            "dinov2": 27.885638501681814,
+            "dinov2_reordered": 50.33179351252677
+          },
+          "with_terminal": {
+            "proprio": 40.286932502220786,
+            "native": 19.1812266061794,
+            "native_reordered": 16.328648710043947,
+            "dinov2": 29.539728619152868,
+            "dinov2_reordered": 54.31202858474101
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 355,
+          "frame": 128,
+          "task_index": 1,
+          "split": "validation"
+        },
+        "target": [
+          -0.018841062979222112,
+          0.0024708628921632134,
+          0.03454158027152247
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 14.525757977593013,
+            "native": 15.67523081353695,
+            "native_reordered": 28.94717963702535,
+            "dinov2": 20.827292073629074,
+            "dinov2_reordered": 30.47889573834533
+          },
+          "with_terminal": {
+            "proprio": 18.034635712763528,
+            "native": 21.752480751196643,
+            "native_reordered": 28.934157241573082,
+            "dinov2": 17.912064809517283,
+            "dinov2_reordered": 30.18715546349948
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 355,
+          "frame": 112,
+          "task_index": 1,
+          "split": "validation"
+        },
+        "target": [
+          -0.0031876863527873795,
+          -0.014274974212617858,
+          0.09565098392212168
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 41.315694563533114,
+            "native": 23.543494635850706,
+            "native_reordered": 31.30284518210473,
+            "dinov2": 52.98887503215338,
+            "dinov2_reordered": 40.40209430856304
+          },
+          "with_terminal": {
+            "proprio": 39.17115347660785,
+            "native": 15.746331569456206,
+            "native_reordered": 19.929214300193358,
+            "dinov2": 50.803867682336794,
+            "dinov2_reordered": 39.18707574035301
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 369,
+          "frame": 97,
+          "task_index": 1,
+          "split": "validation"
+        },
+        "target": [
+          0.0011701788313027252,
+          -0.002230912628369443,
+          0.04447714307287837
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 4.101585018938173,
+            "native": 27.80647614404129,
+            "native_reordered": 19.02190914937809,
+            "dinov2": 9.253056807391042,
+            "dinov2_reordered": 16.15894634512451
+          },
+          "with_terminal": {
+            "proprio": 6.678882690285301,
+            "native": 22.600425770026487,
+            "native_reordered": 18.59700247508436,
+            "dinov2": 11.777770690823553,
+            "dinov2_reordered": 13.806326250808619
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 369,
+          "frame": 81,
+          "task_index": 1,
+          "split": "validation"
+        },
+        "target": [
+          0.06757259835268146,
+          -0.019224128915587727,
+          0.08874736373863554
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 66.03232625632279,
+            "native": 23.277352647558853,
+            "native_reordered": 43.65307985956953,
+            "dinov2": 56.969044300038014,
+            "dinov2_reordered": 67.1144641966937
+          },
+          "with_terminal": {
+            "proprio": 61.61673612853996,
+            "native": 14.25414246516232,
+            "native_reordered": 35.8097347508957,
+            "dinov2": 54.1844040247889,
+            "dinov2_reordered": 60.28301204865193
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 84,
+          "frame": 142,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          -0.016151845995960052,
+          -0.0036059466051488603,
+          0.036850010717101006
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 27.920035611585092,
+            "native": 22.77642844915491,
+            "native_reordered": 10.445205621877882,
+            "dinov2": 20.588224380225604,
+            "dinov2_reordered": 20.427916297213038
+          },
+          "with_terminal": {
+            "proprio": 28.0193571608213,
+            "native": 24.161066858526933,
+            "native_reordered": 18.497729284895442,
+            "dinov2": 21.510919098122397,
+            "dinov2_reordered": 21.79861152782383
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 84,
+          "frame": 126,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          -0.10455033569379316,
+          -0.008114606243568573,
+          0.0802072958909119
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 68.54079611745796,
+            "native": 43.88110371409372,
+            "native_reordered": 37.5752793338538,
+            "dinov2": 57.33697358369573,
+            "dinov2_reordered": 74.45438869812453
+          },
+          "with_terminal": {
+            "proprio": 72.6472580309119,
+            "native": 49.509267140914794,
+            "native_reordered": 38.15517276525241,
+            "dinov2": 56.49430428896964,
+            "dinov2_reordered": 79.96810779885561
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 140,
+          "frame": 145,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          -0.0014062454650533166,
+          -0.00380222062603033,
+          0.017916185996467687
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 41.02225344318892,
+            "native": 36.17863987468374,
+            "native_reordered": 26.890068362406055,
+            "dinov2": 33.02401462193354,
+            "dinov2_reordered": 37.38711209522535
+          },
+          "with_terminal": {
+            "proprio": 39.774305704010594,
+            "native": 23.451274224814078,
+            "native_reordered": 27.87165662118526,
+            "dinov2": 36.759243172672974,
+            "dinov2_reordered": 36.693899700195765
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 140,
+          "frame": 129,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          -0.037362737249843576,
+          -0.0233971501395464,
+          0.10543854834772759
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 50.1834066980232,
+            "native": 50.47040199250578,
+            "native_reordered": 57.26763423416594,
+            "dinov2": 70.4822214027525,
+            "dinov2_reordered": 50.702839772686865
+          },
+          "with_terminal": {
+            "proprio": 59.48231943256316,
+            "native": 50.254490889658825,
+            "native_reordered": 66.74558015016038,
+            "dinov2": 64.12704934101492,
+            "dinov2_reordered": 58.03891355242231
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 142,
+          "frame": 160,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          0.00711170863522699,
+          -0.0019492289699715132,
+          0.013585875319642348
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 54.345620983518884,
+            "native": 14.88359770616355,
+            "native_reordered": 17.94326681442002,
+            "dinov2": 26.87793636460839,
+            "dinov2_reordered": 48.068812715966764
+          },
+          "with_terminal": {
+            "proprio": 54.55361426359277,
+            "native": 9.672840480233841,
+            "native_reordered": 20.061437088823947,
+            "dinov2": 34.03725120513288,
+            "dinov2_reordered": 49.58368008215971
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 142,
+          "frame": 144,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          -0.06169046782613103,
+          0.011281835783330356,
+          0.0858219618009662
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 43.78402006661434,
+            "native": 12.869104914909135,
+            "native_reordered": 8.820675024758518,
+            "dinov2": 24.307907232063773,
+            "dinov2_reordered": 42.734349224642195
+          },
+          "with_terminal": {
+            "proprio": 45.83331369210604,
+            "native": 17.160227538574375,
+            "native_reordered": 16.349268156287682,
+            "dinov2": 24.54337972826575,
+            "dinov2_reordered": 48.86846952476462
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 226,
+          "frame": 137,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          -0.01248486867026197,
+          -0.0072086439354763455,
+          0.05691751971508974
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 20.18198493408337,
+            "native": 18.058920404864907,
+            "native_reordered": 27.06863851676005,
+            "dinov2": 31.129407708993725,
+            "dinov2_reordered": 22.088247850658565
+          },
+          "with_terminal": {
+            "proprio": 21.70501550690547,
+            "native": 29.207056524140178,
+            "native_reordered": 31.088042390491033,
+            "dinov2": 29.771807202226515,
+            "dinov2_reordered": 16.551750247509407
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 226,
+          "frame": 121,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          -0.0872163843471126,
+          0.019205111055538654,
+          0.12331089369620793
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 87.29315501878666,
+            "native": 27.047074296226135,
+            "native_reordered": 57.092253785021576,
+            "dinov2": 63.44834738259099,
+            "dinov2_reordered": 93.67246921759941
+          },
+          "with_terminal": {
+            "proprio": 89.46025342914355,
+            "native": 32.620447168591426,
+            "native_reordered": 62.80445029502926,
+            "dinov2": 64.35912567280491,
+            "dinov2_reordered": 91.26068309497155
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 339,
+          "frame": 129,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          -0.01109580991059543,
+          0.0071484719167621115,
+          0.045882976135557973
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 31.905647333362445,
+            "native": 24.595502255637992,
+            "native_reordered": 18.306261090793683,
+            "dinov2": 28.607272290878665,
+            "dinov2_reordered": 36.21190557009153
+          },
+          "with_terminal": {
+            "proprio": 28.326684102283217,
+            "native": 22.88105430859561,
+            "native_reordered": 19.935527034028354,
+            "dinov2": 24.365153154069606,
+            "dinov2_reordered": 27.72955908220518
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 339,
+          "frame": 113,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          -0.10955330747116356,
+          0.03040229871174049,
+          0.13494336774301566
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 101.03390929041096,
+            "native": 62.92572306281956,
+            "native_reordered": 54.05278106313123,
+            "dinov2": 73.24030039169577,
+            "dinov2_reordered": 93.70390428120531
+          },
+          "with_terminal": {
+            "proprio": 104.9548498236045,
+            "native": 67.79149168222928,
+            "native_reordered": 65.26185682420267,
+            "dinov2": 70.80682146308808,
+            "dinov2_reordered": 95.75726638787522
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 342,
+          "frame": 248,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          -0.005199426433308518,
+          0.019767918111070145,
+          0.009233291361209992
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 30.83085505111902,
+            "native": 22.556091653063287,
+            "native_reordered": 19.41668835125952,
+            "dinov2": 29.298584120466828,
+            "dinov2_reordered": 23.776642436770306
+          },
+          "with_terminal": {
+            "proprio": 30.950706953336034,
+            "native": 12.961917971579428,
+            "native_reordered": 14.894457321139786,
+            "dinov2": 36.965453468965414,
+            "dinov2_reordered": 17.508643333537456
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 342,
+          "frame": 232,
+          "task_index": 2,
+          "split": "validation"
+        },
+        "target": [
+          -0.03494815903436795,
+          0.0636288154118155,
+          0.026672543412530315
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 78.34875792120775,
+            "native": 82.38121767454778,
+            "native_reordered": 65.34286913503009,
+            "dinov2": 72.31562441357013,
+            "dinov2_reordered": 77.9990297391446
+          },
+          "with_terminal": {
+            "proprio": 75.24672937083166,
+            "native": 68.08182169604859,
+            "native_reordered": 53.84818495502542,
+            "dinov2": 76.92372461390188,
+            "dinov2_reordered": 73.67395436022207
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 48,
+          "frame": 77,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          0.010071924319597818,
+          0.02315895539172874,
+          -0.0023880819784212466
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 17.08536413675178,
+            "native": 10.428099578891638,
+            "native_reordered": 26.886950361721173,
+            "dinov2": 14.775538435810072,
+            "dinov2_reordered": 25.426481109394246
+          },
+          "with_terminal": {
+            "proprio": 26.793485319635366,
+            "native": 13.02234139517076,
+            "native_reordered": 24.50450152344975,
+            "dinov2": 18.98917314665613,
+            "dinov2_reordered": 32.01663657155812
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 87,
+          "frame": 61,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          0.010345653812120048,
+          0.022535065297614225,
+          -0.0015177868588753499
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 20.876502693273743,
+            "native": 18.335750492487577,
+            "native_reordered": 22.081565170581637,
+            "dinov2": 19.911152677699164,
+            "dinov2_reordered": 28.955361273937733
+          },
+          "with_terminal": {
+            "proprio": 31.53431011199972,
+            "native": 18.193325646949514,
+            "native_reordered": 19.185118158072022,
+            "dinov2": 22.807360827554405,
+            "dinov2_reordered": 34.36960251145708
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 93,
+          "frame": 78,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          0.02341003557960453,
+          0.01150530709929934,
+          0.0037631077473499874
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 28.234837966151062,
+            "native": 13.09511836100439,
+            "native_reordered": 28.629209010630802,
+            "dinov2": 12.16876599836381,
+            "dinov2_reordered": 31.299763247376227
+          },
+          "with_terminal": {
+            "proprio": 33.8071925874332,
+            "native": 23.860822643903916,
+            "native_reordered": 41.71487194525146,
+            "dinov2": 6.007012627497122,
+            "dinov2_reordered": 36.60225022162663
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 184,
+          "frame": 80,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          0.003977093805710905,
+          0.022994943158819458,
+          -0.0013455937394064679
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 8.239799242897886,
+            "native": 24.72436542469152,
+            "native_reordered": 26.928446387411345,
+            "dinov2": 10.276714578573278,
+            "dinov2_reordered": 3.413719438479856
+          },
+          "with_terminal": {
+            "proprio": 22.197609206741525,
+            "native": 22.90057685019889,
+            "native_reordered": 23.694915025241112,
+            "dinov2": 23.89426667944073,
+            "dinov2_reordered": 17.450682173895082
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 184,
+          "frame": 64,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          0.01845890844752309,
+          0.03816577729521489,
+          -0.0026807563664508352
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 35.801079611686106,
+            "native": 20.33877685738427,
+            "native_reordered": 35.42865357656091,
+            "dinov2": 40.47420058466399,
+            "dinov2_reordered": 42.937474107652044
+          },
+          "with_terminal": {
+            "proprio": 45.41046506931971,
+            "native": 19.8261620623648,
+            "native_reordered": 40.29272161338956,
+            "dinov2": 44.3520408324307,
+            "dinov2_reordered": 51.240732641516075
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 41,
+          "frame": 98,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.01961892142511383,
+          0.0026778470877963545,
+          0.029837499512643962
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 22.117674042775878,
+            "native": 7.829382231291102,
+            "native_reordered": 16.78101931381449,
+            "dinov2": 9.67316851991464,
+            "dinov2_reordered": 17.82130224767354
+          },
+          "with_terminal": {
+            "proprio": 20.860780171344064,
+            "native": 13.101235421455627,
+            "native_reordered": 17.40434042133174,
+            "dinov2": 8.761598329883004,
+            "dinov2_reordered": 14.339670384839982
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 41,
+          "frame": 82,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.07688073185965018,
+          -0.08483590177109786,
+          0.09766926249005402
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 44.426020128439156,
+            "native": 21.390952369002385,
+            "native_reordered": 27.205787858751002,
+            "dinov2": 21.656487306419123,
+            "dinov2_reordered": 37.659685997784855
+          },
+          "with_terminal": {
+            "proprio": 54.80354363382952,
+            "native": 25.698323920119993,
+            "native_reordered": 30.70832641528793,
+            "dinov2": 26.564169796545052,
+            "dinov2_reordered": 54.395328027122424
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 98,
+          "frame": 132,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.017086648006461966,
+          -0.006872728365529544,
+          0.007579365797800681
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 45.09545826532234,
+            "native": 17.498183175230874,
+            "native_reordered": 32.88554354221879,
+            "dinov2": 23.989064031666434,
+            "dinov2_reordered": 43.02614638655274
+          },
+          "with_terminal": {
+            "proprio": 39.96550105620491,
+            "native": 16.63995325034844,
+            "native_reordered": 33.26467986812372,
+            "dinov2": 26.377810010568314,
+            "dinov2_reordered": 34.56599162612383
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 98,
+          "frame": 116,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.13463787127316545,
+          -0.09796349399850021,
+          0.08698337850162527
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 86.74592565453435,
+            "native": 49.0245258995961,
+            "native_reordered": 56.69430538075821,
+            "dinov2": 50.844394572696665,
+            "dinov2_reordered": 71.34994169387681
+          },
+          "with_terminal": {
+            "proprio": 98.18055870082799,
+            "native": 50.855875334872174,
+            "native_reordered": 68.45447288065132,
+            "dinov2": 59.39001372006824,
+            "dinov2_reordered": 85.25009684270063
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 196,
+          "frame": 101,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.03585012717251627,
+          -0.07156874542500966,
+          0.08706574941104596
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 29.75964075659742,
+            "native": 27.885721350138077,
+            "native_reordered": 29.07809941694591,
+            "dinov2": 29.348416156536253,
+            "dinov2_reordered": 30.75212720349921
+          },
+          "with_terminal": {
+            "proprio": 30.896126808849456,
+            "native": 22.623527245167242,
+            "native_reordered": 23.01023322240122,
+            "dinov2": 23.992134091972265,
+            "dinov2_reordered": 31.088745227016446
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 222,
+          "frame": 102,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.017919092970108935,
+          0.00044754455644050806,
+          0.005822345762880468
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 31.88238043353731,
+            "native": 17.25496110034009,
+            "native_reordered": 25.65009491572826,
+            "dinov2": 24.23670790834496,
+            "dinov2_reordered": 36.17167276027836
+          },
+          "with_terminal": {
+            "proprio": 34.21702606755852,
+            "native": 11.619656316567834,
+            "native_reordered": 30.928387532739368,
+            "dinov2": 27.116441717012542,
+            "dinov2_reordered": 41.749383930354604
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 222,
+          "frame": 86,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.07596458236743013,
+          -0.05083315671031574,
+          0.09161292659827543
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 40.453217763855584,
+            "native": 16.5760622254703,
+            "native_reordered": 23.117684444359345,
+            "dinov2": 34.74030155248291,
+            "dinov2_reordered": 27.381769075554548
+          },
+          "with_terminal": {
+            "proprio": 51.111162203110474,
+            "native": 26.615264128383863,
+            "native_reordered": 31.446786167895514,
+            "dinov2": 40.70994571465917,
+            "dinov2_reordered": 48.24172956912643
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 223,
+          "frame": 88,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.018304471978379158,
+          -0.004818774890983191,
+          0.04777645850803552
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 60.21386018398256,
+            "native": 20.162611536352735,
+            "native_reordered": 32.99789756248184,
+            "dinov2": 24.481345614289914,
+            "dinov2_reordered": 67.99974690341978
+          },
+          "with_terminal": {
+            "proprio": 49.99019805345208,
+            "native": 21.4397413905563,
+            "native_reordered": 28.59731132037562,
+            "dinov2": 25.338283795164042,
+            "dinov2_reordered": 57.126354377301595
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 223,
+          "frame": 72,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.10379121019805101,
+          -0.15980734682519052,
+          0.08643177322660847
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 92.79922137138992,
+            "native": 44.95803817104692,
+            "native_reordered": 78.77600481354506,
+            "dinov2": 56.53682620288496,
+            "dinov2_reordered": 103.10900070838572
+          },
+          "with_terminal": {
+            "proprio": 99.2120715125584,
+            "native": 52.275125992431526,
+            "native_reordered": 79.72284825755072,
+            "dinov2": 66.70767328905094,
+            "dinov2_reordered": 106.8182824696434
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 266,
+          "frame": 90,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.01553252035862909,
+          -0.028015392707827356,
+          0.047704193758987955
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 37.859306746568485,
+            "native": 30.01995472903575,
+            "native_reordered": 48.19870840272728,
+            "dinov2": 13.636121484889001,
+            "dinov2_reordered": 25.472937250379175
+          },
+          "with_terminal": {
+            "proprio": 28.508663316067302,
+            "native": 28.78976164423061,
+            "native_reordered": 43.52387965910913,
+            "dinov2": 13.830461312521386,
+            "dinov2_reordered": 18.96292617580871
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 266,
+          "frame": 74,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.09480220003401024,
+          -0.1866137961702098,
+          0.06552837001085383
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 118.48407968230168,
+            "native": 75.7440023549832,
+            "native_reordered": 97.661238566154,
+            "dinov2": 59.49244793933571,
+            "dinov2_reordered": 127.50069382095388
+          },
+          "with_terminal": {
+            "proprio": 121.70327300378149,
+            "native": 84.22959562387292,
+            "native_reordered": 97.91333314816173,
+            "dinov2": 75.49582548228794,
+            "dinov2_reordered": 124.08381380678861
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 92,
+          "frame": 119,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          -0.013868926133096765,
+          -0.04588355725179112,
+          0.04970421842438552
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 27.191235072699463,
+            "native": 43.49788281266292,
+            "native_reordered": 49.752857249353774,
+            "dinov2": 14.848885178003648,
+            "dinov2_reordered": 34.98758572600848
+          },
+          "with_terminal": {
+            "proprio": 19.663296578022347,
+            "native": 35.69632686787621,
+            "native_reordered": 47.20624973349171,
+            "dinov2": 18.166543021177684,
+            "dinov2_reordered": 29.5234656834373
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 92,
+          "frame": 103,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          0.044750428660890997,
+          -0.2123368295641583,
+          0.09009776900856181
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 154.52750813128145,
+            "native": 89.05078005151005,
+            "native_reordered": 93.64782144050871,
+            "dinov2": 123.17422969325608,
+            "dinov2_reordered": 150.00109160253348
+          },
+          "with_terminal": {
+            "proprio": 152.2541308746031,
+            "native": 89.10696505071928,
+            "native_reordered": 98.80967293924982,
+            "dinov2": 131.3749735067904,
+            "dinov2_reordered": 148.23691170495493
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 132,
+          "frame": 143,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          -0.013953529388740234,
+          -0.015182366659366103,
+          0.01719849184614192
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 29.63586375799976,
+            "native": 44.12410318733485,
+            "native_reordered": 33.208094688134935,
+            "dinov2": 23.005841997764097,
+            "dinov2_reordered": 25.020824424217608
+          },
+          "with_terminal": {
+            "proprio": 30.544213816923822,
+            "native": 40.49572976752285,
+            "native_reordered": 39.23366203482784,
+            "dinov2": 18.758132056294315,
+            "dinov2_reordered": 20.25531905357958
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 132,
+          "frame": 127,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          -0.03626755198520938,
+          -0.07923813637813217,
+          0.06595867528035082
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 27.762817992042308,
+            "native": 31.930874793426266,
+            "native_reordered": 33.07426961763375,
+            "dinov2": 19.248634822935575,
+            "dinov2_reordered": 31.48118947090149
+          },
+          "with_terminal": {
+            "proprio": 32.12604763633345,
+            "native": 28.609272360269756,
+            "native_reordered": 20.733463916457712,
+            "dinov2": 13.950411505622142,
+            "dinov2_reordered": 32.75260342128613
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 234,
+          "frame": 98,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          0.005198198770592745,
+          -0.06574607908332876,
+          0.030401803235455254
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 39.48542486271245,
+            "native": 79.71134731044442,
+            "native_reordered": 59.28008717437383,
+            "dinov2": 65.17001556332295,
+            "dinov2_reordered": 52.35589174900037
+          },
+          "with_terminal": {
+            "proprio": 33.54001838342397,
+            "native": 70.19625526443637,
+            "native_reordered": 61.13426454659258,
+            "dinov2": 57.02926262305522,
+            "dinov2_reordered": 39.384207419135805
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 234,
+          "frame": 82,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          0.044455839464861945,
+          -0.22388777787563727,
+          0.022538031536245937
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 169.53026024135517,
+            "native": 130.89040538774898,
+            "native_reordered": 151.9501172957587,
+            "dinov2": 155.69695800826864,
+            "dinov2_reordered": 178.254301231408
+          },
+          "with_terminal": {
+            "proprio": 161.4410883185581,
+            "native": 132.08859533362494,
+            "native_reordered": 147.2508636005185,
+            "dinov2": 155.12374475995466,
+            "dinov2_reordered": 164.44089420965426
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 234,
+          "frame": 227,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          -0.014340520452013939,
+          -0.008308046996854529,
+          0.03541836448262554
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 21.45860294738545,
+            "native": 25.033923151537042,
+            "native_reordered": 31.7046635704733,
+            "dinov2": 21.719827161108896,
+            "dinov2_reordered": 12.64683648104617
+          },
+          "with_terminal": {
+            "proprio": 17.521841726716417,
+            "native": 22.389295123252115,
+            "native_reordered": 20.23455533076328,
+            "dinov2": 18.721911771397334,
+            "dinov2_reordered": 9.055217269272536
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 234,
+          "frame": 211,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          -0.030733033106152777,
+          -0.14761893990094835,
+          0.07850196819539978
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 62.13197398017883,
+            "native": 21.722082061372998,
+            "native_reordered": 47.87692382372833,
+            "dinov2": 35.00746679968403,
+            "dinov2_reordered": 61.37852253554732
+          },
+          "with_terminal": {
+            "proprio": 58.39526339626115,
+            "native": 24.979290647666055,
+            "native_reordered": 45.18088662627802,
+            "dinov2": 34.981749381847905,
+            "dinov2_reordered": 52.80428485155397
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 340,
+          "frame": 109,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          -0.010748509931891838,
+          -0.023439910735884997,
+          0.039951258812659804
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 21.235584557453443,
+            "native": 12.657944610159994,
+            "native_reordered": 37.77532024855893,
+            "dinov2": 35.420136113230996,
+            "dinov2_reordered": 19.696350970006414
+          },
+          "with_terminal": {
+            "proprio": 21.05411278956741,
+            "native": 10.536268454639742,
+            "native_reordered": 31.493207705230265,
+            "dinov2": 29.125444493374104,
+            "dinov2_reordered": 20.61902392617373
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 340,
+          "frame": 93,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          0.03433089875007763,
+          -0.1465697142396852,
+          0.07993796729189291
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 99.05510515128036,
+            "native": 54.527407857278675,
+            "native_reordered": 65.1704314562313,
+            "dinov2": 56.2959706944584,
+            "dinov2_reordered": 93.09203283892106
+          },
+          "with_terminal": {
+            "proprio": 90.26271014035333,
+            "native": 47.716319838348646,
+            "native_reordered": 54.810787023762806,
+            "dinov2": 53.205370111746795,
+            "dinov2_reordered": 89.44518183381425
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 340,
+          "frame": 255,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          -0.008936261824756821,
+          0.019649025915754542,
+          0.04960182463468315
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 57.452915880983376,
+            "native": 26.667459178610095,
+            "native_reordered": 47.66398721023682,
+            "dinov2": 49.32310334953191,
+            "dinov2_reordered": 50.274045084001855
+          },
+          "with_terminal": {
+            "proprio": 52.37732490387866,
+            "native": 27.94597321771355,
+            "native_reordered": 46.11088750940514,
+            "dinov2": 45.923180224170586,
+            "dinov2_reordered": 48.320503618709026
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 340,
+          "frame": 239,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          -0.04170787496204004,
+          -0.0939806747875986,
+          0.015365710519973957
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 49.675120220111914,
+            "native": 43.08083363811526,
+            "native_reordered": 39.065822790078556,
+            "dinov2": 37.47961215525639,
+            "dinov2_reordered": 53.24072907754886
+          },
+          "with_terminal": {
+            "proprio": 46.74967883658405,
+            "native": 54.44306454654866,
+            "native_reordered": 47.94980608890425,
+            "dinov2": 43.57730082227964,
+            "dinov2_reordered": 55.39846178523126
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 350,
+          "frame": 130,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          0.010691253526143057,
+          -0.024384975653163735,
+          0.03382307325786
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 36.42651102522558,
+            "native": 16.271878264917593,
+            "native_reordered": 23.316724442080865,
+            "dinov2": 6.069920977739702,
+            "dinov2_reordered": 32.79914393434761
+          },
+          "with_terminal": {
+            "proprio": 34.60903910855454,
+            "native": 15.596110155518474,
+            "native_reordered": 17.024743109988908,
+            "dinov2": 7.634747786913375,
+            "dinov2_reordered": 24.101630633473555
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 350,
+          "frame": 114,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          0.05087433499816055,
+          -0.1810865798031554,
+          0.06670692159493778
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 128.20501154452836,
+            "native": 78.10554072480947,
+            "native_reordered": 87.32393324004951,
+            "dinov2": 87.06929694026306,
+            "dinov2_reordered": 116.85178571792655
+          },
+          "with_terminal": {
+            "proprio": 121.27399396299478,
+            "native": 78.69643870399979,
+            "native_reordered": 86.52897998175531,
+            "dinov2": 85.4399070523558,
+            "dinov2_reordered": 114.04787880137059
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 350,
+          "frame": 251,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          -0.021956640872278173,
+          -0.009324863078923317,
+          0.019343857033370153
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 30.47911571193699,
+            "native": 23.700733704426565,
+            "native_reordered": 24.920281395160433,
+            "dinov2": 38.36086519886253,
+            "dinov2_reordered": 43.129318158841706
+          },
+          "with_terminal": {
+            "proprio": 26.476399002416077,
+            "native": 21.05196597881401,
+            "native_reordered": 21.231843937013306,
+            "dinov2": 26.107475421438128,
+            "dinov2_reordered": 30.67773483864537
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 350,
+          "frame": 235,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          -0.039709244567025924,
+          -0.11771002407317513,
+          0.08029576461430349
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 72.13573229225918,
+            "native": 37.60951498870648,
+            "native_reordered": 49.35292303397694,
+            "dinov2": 54.39066573739832,
+            "dinov2_reordered": 78.10411430678725
+          },
+          "with_terminal": {
+            "proprio": 64.75720336612498,
+            "native": 32.2946528337515,
+            "native_reordered": 47.48656551259986,
+            "dinov2": 45.14009324048408,
+            "dinov2_reordered": 56.84680100118622
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 363,
+          "frame": 123,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          -0.008765899610390374,
+          -0.024307491576534092,
+          0.04228773821733702
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 9.036449642438658,
+            "native": 15.070630820207533,
+            "native_reordered": 25.71557127397475,
+            "dinov2": 23.745985826650664,
+            "dinov2_reordered": 10.197711317660998
+          },
+          "with_terminal": {
+            "proprio": 5.573401272403161,
+            "native": 18.121968618915716,
+            "native_reordered": 26.420465189504007,
+            "dinov2": 20.018845499901953,
+            "dinov2_reordered": 7.03356338600379
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 363,
+          "frame": 107,
+          "task_index": 5,
+          "split": "validation"
+        },
+        "target": [
+          0.015247959619334821,
+          -0.120056565701022,
+          0.11601463271301377
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 82.73811900772439,
+            "native": 38.939320466955905,
+            "native_reordered": 54.12674466415733,
+            "dinov2": 58.754414934449045,
+            "dinov2_reordered": 90.32280337412043
+          },
+          "with_terminal": {
+            "proprio": 85.8802048696483,
+            "native": 37.04010402497139,
+            "native_reordered": 46.23461817986852,
+            "dinov2": 61.65409969607315,
+            "dinov2_reordered": 87.05187042139657
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 10,
+          "frame": 169,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.02489302334102359,
+          0.020843479993326072,
+          0.010520317687161558
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 34.8803364260296,
+            "native": 34.276236794935336,
+            "native_reordered": 37.59278398006116,
+            "dinov2": 32.443099989162064,
+            "dinov2_reordered": 32.4449751909239
+          },
+          "with_terminal": {
+            "proprio": 32.223226639975685,
+            "native": 28.585197852205283,
+            "native_reordered": 39.86542163669487,
+            "dinov2": 34.573866000599885,
+            "dinov2_reordered": 29.653403624933386
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 10,
+          "frame": 153,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.06094891353611827,
+          0.05872491424006333,
+          -0.00024931476722053585
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 61.27113204296505,
+            "native": 36.84697230540113,
+            "native_reordered": 52.658699919217966,
+            "dinov2": 58.96277640864146,
+            "dinov2_reordered": 89.72875883347395
+          },
+          "with_terminal": {
+            "proprio": 59.151430295391386,
+            "native": 37.51590338587009,
+            "native_reordered": 52.818369036725585,
+            "dinov2": 68.18542886105222,
+            "dinov2_reordered": 69.53858036349392
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 115,
+          "frame": 170,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.0378612571147699,
+          0.022042851640145564,
+          -0.00038526419402030304
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 38.128415174289316,
+            "native": 33.37438922664696,
+            "native_reordered": 30.66191383657189,
+            "dinov2": 35.42982753577526,
+            "dinov2_reordered": 41.05641133551158
+          },
+          "with_terminal": {
+            "proprio": 41.75389711327332,
+            "native": 34.355589490984975,
+            "native_reordered": 32.50123665797982,
+            "dinov2": 41.856150387181785,
+            "dinov2_reordered": 40.45378498388435
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 115,
+          "frame": 154,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.08188686296637786,
+          0.044928035746918726,
+          0.057091293213842084
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 50.20006386772624,
+            "native": 62.99864351884342,
+            "native_reordered": 55.257460980689494,
+            "dinov2": 36.57719278177472,
+            "dinov2_reordered": 46.7320951428766
+          },
+          "with_terminal": {
+            "proprio": 55.802888817814626,
+            "native": 74.39901318598453,
+            "native_reordered": 60.76858957896781,
+            "dinov2": 43.526894524818914,
+            "dinov2_reordered": 49.200974009005414
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 314,
+          "frame": 166,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.021966983815682403,
+          0.018128073393271504,
+          0.044185241624623076
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 18.950614653567193,
+            "native": 16.269484901382935,
+            "native_reordered": 27.69504359401908,
+            "dinov2": 24.757627304076543,
+            "dinov2_reordered": 28.410953939552225
+          },
+          "with_terminal": {
+            "proprio": 19.705252934327575,
+            "native": 12.45486729762921,
+            "native_reordered": 22.28910583404612,
+            "dinov2": 20.581710416037566,
+            "dinov2_reordered": 29.170414148244127
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 314,
+          "frame": 150,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.0625727368763587,
+          0.07567457097387355,
+          0.09626004907916136
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 77.34359171951971,
+            "native": 64.85184123587304,
+            "native_reordered": 77.21968946388543,
+            "dinov2": 71.2881456175761,
+            "dinov2_reordered": 76.06729636657003
+          },
+          "with_terminal": {
+            "proprio": 84.86716734690445,
+            "native": 72.86919197408281,
+            "native_reordered": 84.04122571025512,
+            "dinov2": 81.34346291345994,
+            "dinov2_reordered": 86.47860724965999
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 376,
+          "frame": 173,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.04646387111616368,
+          0.01321907735359067,
+          0.05167651547749144
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 28.991164504771056,
+            "native": 8.196915847993264,
+            "native_reordered": 28.95043346932709,
+            "dinov2": 13.439310906247545,
+            "dinov2_reordered": 29.683078467234445
+          },
+          "with_terminal": {
+            "proprio": 36.87165324486313,
+            "native": 11.894816043154307,
+            "native_reordered": 27.452583057932085,
+            "dinov2": 18.141258939478785,
+            "dinov2_reordered": 42.008029006658205
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 17,
+          "frame": 110,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          0.004719053104562372,
+          -0.06669228506599038,
+          0.026645635671884396
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 47.06679315810774,
+            "native": 41.777542875098554,
+            "native_reordered": 42.71926294360169,
+            "dinov2": 29.913703670433108,
+            "dinov2_reordered": 45.44566173240895
+          },
+          "with_terminal": {
+            "proprio": 42.05767868810588,
+            "native": 40.96397555401944,
+            "native_reordered": 38.054436347747874,
+            "dinov2": 24.297151438980368,
+            "dinov2_reordered": 31.878349405040716
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 17,
+          "frame": 94,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          0.0022476308689283117,
+          -0.24256750963478516,
+          0.016259625800617603
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 165.94141066178034,
+            "native": 126.92121356345068,
+            "native_reordered": 141.4647354654338,
+            "dinov2": 146.2549077454276,
+            "dinov2_reordered": 169.49455873173932
+          },
+          "with_terminal": {
+            "proprio": 163.16273536964792,
+            "native": 126.7901842907894,
+            "native_reordered": 134.63169069365637,
+            "dinov2": 154.0800537765131,
+            "dinov2_reordered": 159.83612936362493
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 17,
+          "frame": 217,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.02113170638311264,
+          -0.04360495385578304,
+          0.021144993047567305
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 17.8587393045451,
+            "native": 33.11889159570175,
+            "native_reordered": 40.05171183616249,
+            "dinov2": 22.358841771391706,
+            "dinov2_reordered": 20.022988388315746
+          },
+          "with_terminal": {
+            "proprio": 32.253183312914985,
+            "native": 33.90428902578885,
+            "native_reordered": 33.11538360170814,
+            "dinov2": 15.063530905738514,
+            "dinov2_reordered": 36.15651863967395
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 17,
+          "frame": 201,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.03127920994560748,
+          -0.2250864207029455,
+          0.008538343670620722
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 163.86877228550168,
+            "native": 88.85938828801793,
+            "native_reordered": 110.84178087362201,
+            "dinov2": 115.136972732093,
+            "dinov2_reordered": 159.85832234034413
+          },
+          "with_terminal": {
+            "proprio": 148.76525308358785,
+            "native": 81.38960007602584,
+            "native_reordered": 98.99215094221859,
+            "dinov2": 104.58090679388452,
+            "dinov2_reordered": 150.12226415001408
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 42,
+          "frame": 118,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.005499519419519095,
+          -0.01902823797449851,
+          0.02118982236259174
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 34.889406750475985,
+            "native": 24.845832962815056,
+            "native_reordered": 35.79810784871613,
+            "dinov2": 37.70348969851335,
+            "dinov2_reordered": 44.54348104378816
+          },
+          "with_terminal": {
+            "proprio": 36.05694380057262,
+            "native": 24.903248028065775,
+            "native_reordered": 31.958891481864427,
+            "dinov2": 29.859346148851927,
+            "dinov2_reordered": 42.88240674203015
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 42,
+          "frame": 102,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.10462689209130975,
+          -0.09709336334331636,
+          0.1066603279317576
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 70.13261091817039,
+            "native": 52.41008027658822,
+            "native_reordered": 60.483402241799546,
+            "dinov2": 54.22802569366962,
+            "dinov2_reordered": 69.26820264087203
+          },
+          "with_terminal": {
+            "proprio": 75.90908939959186,
+            "native": 53.733643995473564,
+            "native_reordered": 65.5422543761612,
+            "dinov2": 64.68917209367525,
+            "dinov2_reordered": 74.75500686460582
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 201,
+          "frame": 117,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.028926208597496818,
+          -0.009853674879068129,
+          0.05255774584502124
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 31.31585213792211,
+            "native": 13.96319300139604,
+            "native_reordered": 19.767464196229973,
+            "dinov2": 53.75123098280385,
+            "dinov2_reordered": 35.28259328387281
+          },
+          "with_terminal": {
+            "proprio": 29.934093076993193,
+            "native": 13.596610369610042,
+            "native_reordered": 20.23138987723776,
+            "dinov2": 44.953768709141016,
+            "dinov2_reordered": 40.78981334755121
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 201,
+          "frame": 101,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.08928363763827299,
+          -0.12952518179315609,
+          0.09431090121389557
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 71.1508766092248,
+            "native": 33.063609684127805,
+            "native_reordered": 46.709378876718176,
+            "dinov2": 25.375895750140096,
+            "dinov2_reordered": 82.89071369301078
+          },
+          "with_terminal": {
+            "proprio": 78.32281900604333,
+            "native": 33.99012776572624,
+            "native_reordered": 51.00232965687166,
+            "dinov2": 31.26670012786501,
+            "dinov2_reordered": 88.30120265725495
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 215,
+          "frame": 126,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.0038447890438173885,
+          -0.019691924980331805,
+          0.008808736349155511
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 36.48106275961052,
+            "native": 15.474208117748487,
+            "native_reordered": 43.17573168240247,
+            "dinov2": 20.08703547957828,
+            "dinov2_reordered": 43.38394598611147
+          },
+          "with_terminal": {
+            "proprio": 37.738678528677,
+            "native": 20.987163705547772,
+            "native_reordered": 34.66373127818964,
+            "dinov2": 30.147694699134213,
+            "dinov2_reordered": 40.1541075187575
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 215,
+          "frame": 110,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.05474925842731203,
+          -0.06154733851805036,
+          0.10135397370580654
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 41.95859167418782,
+            "native": 28.913747683666216,
+            "native_reordered": 24.568167318145576,
+            "dinov2": 20.968922377484922,
+            "dinov2_reordered": 34.348680466414
+          },
+          "with_terminal": {
+            "proprio": 47.27538941081179,
+            "native": 27.45202145354417,
+            "native_reordered": 28.46541366880066,
+            "dinov2": 25.03497040632534,
+            "dinov2_reordered": 40.64458062752719
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 305,
+          "frame": 107,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.017740451452290265,
+          -0.014948852630070692,
+          0.03299157351000266
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 25.015771848366022,
+            "native": 10.274637982455305,
+            "native_reordered": 7.117622639644531,
+            "dinov2": 33.59971457061255,
+            "dinov2_reordered": 25.277665378268583
+          },
+          "with_terminal": {
+            "proprio": 18.76638651079053,
+            "native": 9.94341909431396,
+            "native_reordered": 2.5861972303099225,
+            "dinov2": 27.164564992627156,
+            "dinov2_reordered": 16.457037565409518
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 305,
+          "frame": 91,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.06513732805750691,
+          -0.12872060807335103,
+          0.12539717725497507
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 78.01037068062949,
+            "native": 45.91538530760216,
+            "native_reordered": 45.45640952334513,
+            "dinov2": 36.00152230673659,
+            "dinov2_reordered": 66.08289662758277
+          },
+          "with_terminal": {
+            "proprio": 89.7754322406267,
+            "native": 47.51106598731566,
+            "native_reordered": 53.492887807781955,
+            "dinov2": 43.42136970275892,
+            "dinov2_reordered": 85.24623769547968
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 328,
+          "frame": 128,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.005941157453944771,
+          -0.018342891528230255,
+          0.03822542983118348
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 24.814416935213288,
+            "native": 15.47054204587086,
+            "native_reordered": 25.3302343277885,
+            "dinov2": 17.69862166022999,
+            "dinov2_reordered": 34.42634607359577
+          },
+          "with_terminal": {
+            "proprio": 23.236533822058316,
+            "native": 19.68017359932217,
+            "native_reordered": 25.677129604029687,
+            "dinov2": 11.805934569565785,
+            "dinov2_reordered": 27.74431032254158
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 328,
+          "frame": 112,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.017972864633467405,
+          -0.16602842905591067,
+          0.13338605937342027
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 112.61415818809802,
+            "native": 57.99911938097523,
+            "native_reordered": 81.32113641378426,
+            "dinov2": 66.99352313885728,
+            "dinov2_reordered": 103.04475033896463
+          },
+          "with_terminal": {
+            "proprio": 114.26262820120434,
+            "native": 60.21371585305494,
+            "native_reordered": 81.28730983979244,
+            "dinov2": 79.73503368702416,
+            "dinov2_reordered": 96.25094563705058
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 347,
+          "frame": 107,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.018157935005907767,
+          -0.01019732859385225,
+          0.021897027130368882
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 43.7458284849628,
+            "native": 36.4170941431128,
+            "native_reordered": 37.7413559610194,
+            "dinov2": 23.353138176841448,
+            "dinov2_reordered": 57.05512193101811
+          },
+          "with_terminal": {
+            "proprio": 41.73275460563026,
+            "native": 28.26546198757875,
+            "native_reordered": 31.237433347355964,
+            "dinov2": 29.186230165101612,
+            "dinov2_reordered": 53.997962980165376
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 347,
+          "frame": 91,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.061668383800913426,
+          -0.14131726850375817,
+          0.09398576314731477
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 67.73567711001473,
+            "native": 30.5760287392499,
+            "native_reordered": 49.90390392282941,
+            "dinov2": 22.712351785687893,
+            "dinov2_reordered": 68.63572933432023
+          },
+          "with_terminal": {
+            "proprio": 71.8744902544047,
+            "native": 41.82393873213824,
+            "native_reordered": 51.853698613339866,
+            "dinov2": 33.755364733449184,
+            "dinov2_reordered": 63.950330252170204
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 14,
+          "frame": 153,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.014699198779729274,
+          -0.009438356153436925,
+          0.013314874991504785
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 55.224048983490185,
+            "native": 28.86765936020181,
+            "native_reordered": 34.902040530694045,
+            "dinov2": 48.89172686589514,
+            "dinov2_reordered": 49.195603978264856
+          },
+          "with_terminal": {
+            "proprio": 55.270947411536035,
+            "native": 27.698712966999068,
+            "native_reordered": 27.845211639606354,
+            "dinov2": 55.190158099300355,
+            "dinov2_reordered": 56.72005019151427
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 14,
+          "frame": 137,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.06244774853545929,
+          0.061154782146772266,
+          0.09331315852738446
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 62.007478801299094,
+            "native": 34.19103680686084,
+            "native_reordered": 47.33680470062448,
+            "dinov2": 39.710342068471505,
+            "dinov2_reordered": 51.321233921073336
+          },
+          "with_terminal": {
+            "proprio": 64.64090810795712,
+            "native": 33.774348706892155,
+            "native_reordered": 50.15325612700817,
+            "dinov2": 36.294213860457404,
+            "dinov2_reordered": 61.825336067958375
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 177,
+          "frame": 158,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.002567332515658516,
+          0.020535641769430065,
+          0.034872013887093156
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 34.886454440756054,
+            "native": 27.225602489675005,
+            "native_reordered": 28.607343504801484,
+            "dinov2": 20.970679909782678,
+            "dinov2_reordered": 36.46888234718957
+          },
+          "with_terminal": {
+            "proprio": 35.597545842804756,
+            "native": 35.50896184778255,
+            "native_reordered": 29.232676746090707,
+            "dinov2": 19.22014813974968,
+            "dinov2_reordered": 37.02806657732024
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 177,
+          "frame": 142,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.029364996973320463,
+          0.039258328222636266,
+          0.023692271816075947
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 40.14888920570359,
+            "native": 46.38403917759323,
+            "native_reordered": 56.58847107810574,
+            "dinov2": 27.63306699974837,
+            "dinov2_reordered": 64.52255003841617
+          },
+          "with_terminal": {
+            "proprio": 44.61687744184015,
+            "native": 59.801665043338794,
+            "native_reordered": 61.1796121300573,
+            "dinov2": 31.39789786234995,
+            "dinov2_reordered": 57.221424653063565
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 189,
+          "frame": 137,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.009341119955908486,
+          0.027380190047763896,
+          0.09978624475837546
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 43.14590480042296,
+            "native": 38.17830242580678,
+            "native_reordered": 40.42084638883382,
+            "dinov2": 44.35944965910012,
+            "dinov2_reordered": 41.8519703667006
+          },
+          "with_terminal": {
+            "proprio": 42.665076858865355,
+            "native": 39.17516253122185,
+            "native_reordered": 34.541500620456134,
+            "dinov2": 33.39733982446164,
+            "dinov2_reordered": 45.70280067503587
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 192,
+          "frame": 147,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.011058736422758628,
+          0.015090128201010335,
+          0.02713091888046137
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 39.13753319975599,
+            "native": 31.03601110908354,
+            "native_reordered": 15.421193297424661,
+            "dinov2": 27.50400335948049,
+            "dinov2_reordered": 53.48552903988277
+          },
+          "with_terminal": {
+            "proprio": 41.87489129369,
+            "native": 31.19140681226561,
+            "native_reordered": 22.249804654795856,
+            "dinov2": 35.593011631808494,
+            "dinov2_reordered": 52.749088224780145
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 192,
+          "frame": 131,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.05340037612006158,
+          0.08207693555487726,
+          0.12597779454326843
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 84.14433257261992,
+            "native": 90.04065385608705,
+            "native_reordered": 68.20051961774324,
+            "dinov2": 57.844505518298696,
+            "dinov2_reordered": 74.15134297312272
+          },
+          "with_terminal": {
+            "proprio": 84.89767244243558,
+            "native": 86.12806337487486,
+            "native_reordered": 69.12945993032854,
+            "dinov2": 63.177256545266566,
+            "dinov2_reordered": 74.2538584943988
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 274,
+          "frame": 146,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.005211407574248854,
+          0.018342726230997693,
+          0.03570975415186475
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 19.965906578018323,
+            "native": 13.088100035349793,
+            "native_reordered": 14.667942312361513,
+            "dinov2": 19.351850129749508,
+            "dinov2_reordered": 29.613501503690834
+          },
+          "with_terminal": {
+            "proprio": 20.494724263850422,
+            "native": 15.575921099388495,
+            "native_reordered": 23.868441971762778,
+            "dinov2": 21.63185022132394,
+            "dinov2_reordered": 34.148332842394545
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 274,
+          "frame": 130,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.022140404663814933,
+          0.04935456784606553,
+          0.11413999468082905
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 80.39923912435988,
+            "native": 33.95862514983282,
+            "native_reordered": 30.972257790375817,
+            "dinov2": 63.203949922090956,
+            "dinov2_reordered": 66.83184991349441
+          },
+          "with_terminal": {
+            "proprio": 82.16919777974047,
+            "native": 35.983603496554906,
+            "native_reordered": 37.43111112669337,
+            "dinov2": 69.61522591121208,
+            "dinov2_reordered": 70.68668158229542
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 304,
+          "frame": 171,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.028483979018517055,
+          0.008996786976872569,
+          -0.0012369985674199136
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 62.720091710878805,
+            "native": 45.838109375067056,
+            "native_reordered": 35.00711267874375,
+            "dinov2": 65.6786330745148,
+            "dinov2_reordered": 47.28874534076644
+          },
+          "with_terminal": {
+            "proprio": 63.80269811429921,
+            "native": 41.64641749887634,
+            "native_reordered": 29.03424466285919,
+            "dinov2": 62.938426510797434,
+            "dinov2_reordered": 47.49428991896788
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 304,
+          "frame": 155,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.016364071469949962,
+          0.013685049077866747,
+          0.011673671344706512
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 56.69116021463613,
+            "native": 39.845756930429935,
+            "native_reordered": 31.734411792760334,
+            "dinov2": 75.46048395551371,
+            "dinov2_reordered": 46.17820207881089
+          },
+          "with_terminal": {
+            "proprio": 59.659705877651554,
+            "native": 40.77028418373539,
+            "native_reordered": 37.99980903462963,
+            "dinov2": 70.8344651555532,
+            "dinov2_reordered": 55.56029169613781
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 371,
+          "frame": 150,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.002469148648663156,
+          0.019850025490749115,
+          0.021748972160224537
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 32.119535199567565,
+            "native": 19.524328422050743,
+            "native_reordered": 24.75980114731953,
+            "dinov2": 20.556207800473217,
+            "dinov2_reordered": 20.670518789331748
+          },
+          "with_terminal": {
+            "proprio": 31.04746696652197,
+            "native": 20.7521981822282,
+            "native_reordered": 20.6610146153561,
+            "dinov2": 12.735039673871956,
+            "dinov2_reordered": 22.216147294902285
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 371,
+          "frame": 134,
+          "task_index": 8,
+          "split": "validation"
+        },
+        "target": [
+          -0.009906579264720931,
+          0.09459299381706254,
+          0.08972713950870467
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 76.46923096468936,
+            "native": 66.94545400432041,
+            "native_reordered": 81.18281803850572,
+            "dinov2": 107.54312372879282,
+            "dinov2_reordered": 133.56216424455553
+          },
+          "with_terminal": {
+            "proprio": 73.09682924097125,
+            "native": 65.86454879062063,
+            "native_reordered": 89.31337997339855,
+            "dinov2": 101.86621191824082,
+            "dinov2_reordered": 114.60457363925786
+          }
+        }
+      }
+    ],
+    "terminal": [
+      {
+        "window": {
+          "episode_index": 33,
+          "frame": 223,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          0.003765610358892681,
+          -0.033320635429312524,
+          0.03815859607587727
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 21.0148181141416,
+            "native": 30.086871949657684,
+            "native_reordered": 20.748716782390062,
+            "dinov2": 64.18149620523207,
+            "dinov2_reordered": 21.581714941902895
+          },
+          "with_terminal": {
+            "proprio": 14.9476897860625,
+            "native": 10.62742681252773,
+            "native_reordered": 12.862696172162135,
+            "dinov2": 23.74727581246429,
+            "dinov2_reordered": 17.56687165284923
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 125,
+          "frame": 227,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          -0.0032492559204450283,
+          -0.008292148703246554,
+          0.02277631085645538
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 17.7838426190524,
+            "native": 27.524015998616093,
+            "native_reordered": 9.680782473740999,
+            "dinov2": 36.76903013657023,
+            "dinov2_reordered": 14.445510238123159
+          },
+          "with_terminal": {
+            "proprio": 22.868805760317837,
+            "native": 3.716701963744183,
+            "native_reordered": 5.473285337319397,
+            "dinov2": 20.136553935291985,
+            "dinov2_reordered": 29.278893804485357
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 125,
+          "frame": 211,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          0.013167352393405742,
+          -0.09681744365836203,
+          0.0679104376093948
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 64.28489340025286,
+            "native": 41.44587655082627,
+            "native_reordered": 40.93619488984647,
+            "dinov2": 75.30517511501507,
+            "dinov2_reordered": 76.95454528923949
+          },
+          "with_terminal": {
+            "proprio": 50.16095532551397,
+            "native": 25.73391791324643,
+            "native_reordered": 19.81453884590656,
+            "dinov2": 26.109177461275987,
+            "dinov2_reordered": 51.816014533250794
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 129,
+          "frame": 227,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          -0.008089664635604102,
+          -0.019369350651116116,
+          0.029871467050576868
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 17.377637485021122,
+            "native": 42.84251923314113,
+            "native_reordered": 15.715793792240685,
+            "dinov2": 34.131988035424754,
+            "dinov2_reordered": 30.160961916639952
+          },
+          "with_terminal": {
+            "proprio": 14.373911071565448,
+            "native": 18.448277569353003,
+            "native_reordered": 16.888513636597448,
+            "dinov2": 9.83440061767118,
+            "dinov2_reordered": 24.967506455996215
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 129,
+          "frame": 211,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          0.017129579685632793,
+          -0.12408220526727079,
+          0.05461623029453842
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 103.72494059805832,
+            "native": 72.39572577353879,
+            "native_reordered": 64.65858267805548,
+            "dinov2": 105.95007734111515,
+            "dinov2_reordered": 95.84002444573747
+          },
+          "with_terminal": {
+            "proprio": 81.35319502061364,
+            "native": 35.0149414495699,
+            "native_reordered": 40.240191140498474,
+            "dinov2": 43.872257098361665,
+            "dinov2_reordered": 77.85204869651027
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 257,
+          "frame": 275,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          -0.012131909613321038,
+          -0.004398020342512847,
+          0.017510634145142742
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 16.11401089981399,
+            "native": 20.421651660782857,
+            "native_reordered": 15.578283191558354,
+            "dinov2": 61.79903649156408,
+            "dinov2_reordered": 24.46565697082733
+          },
+          "with_terminal": {
+            "proprio": 12.469519432185436,
+            "native": 32.00873543515548,
+            "native_reordered": 17.06439408492032,
+            "dinov2": 31.686630022882177,
+            "dinov2_reordered": 16.14592443383929
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 257,
+          "frame": 259,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          0.010467974347640407,
+          -0.08623113573617674,
+          0.08885088464367495
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 87.91642030144753,
+            "native": 38.22222063784308,
+            "native_reordered": 37.37985972145584,
+            "dinov2": 114.76031216484456,
+            "dinov2_reordered": 83.07739775154236
+          },
+          "with_terminal": {
+            "proprio": 64.02325860466894,
+            "native": 23.552763883720225,
+            "native_reordered": 38.28216825669073,
+            "dinov2": 42.28987954686021,
+            "dinov2_reordered": 62.71613891248026
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 264,
+          "frame": 249,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          0.01535719063277998,
+          -0.020142404400828578,
+          0.011523477731148288
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 29.840261245036334,
+            "native": 48.237492637789714,
+            "native_reordered": 27.459265487087233,
+            "dinov2": 35.640515360188886,
+            "dinov2_reordered": 27.300449511715378
+          },
+          "with_terminal": {
+            "proprio": 36.34794796248819,
+            "native": 38.55653323641456,
+            "native_reordered": 28.928917805825566,
+            "dinov2": 33.82150673951065,
+            "dinov2_reordered": 38.05156671032153
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 346,
+          "frame": 241,
+          "task_index": 0,
+          "split": "validation"
+        },
+        "target": [
+          0.011770067824855197,
+          0.0032362942324005283,
+          0.034000948327154404
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 9.033603808490147,
+            "native": 4.9679140357544505,
+            "native_reordered": 29.91374961674161,
+            "dinov2": 26.510935139669247,
+            "dinov2_reordered": 16.31559322155184
+          },
+          "with_terminal": {
+            "proprio": 28.628113790632398,
+            "native": 31.470519100934194,
+            "native_reordered": 26.696442908918414,
+            "dinov2": 9.817561317151819,
+            "dinov2_reordered": 36.7054164048436
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 48,
+          "frame": 263,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          0.013015565353904732,
+          -0.011848421247196265,
+          0.023398356850631845
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 43.651116079521465,
+            "native": 18.957991720725015,
+            "native_reordered": 26.762327327654873,
+            "dinov2": 67.01724036755914,
+            "dinov2_reordered": 24.1844724156577
+          },
+          "with_terminal": {
+            "proprio": 30.01737189697567,
+            "native": 10.709320209632864,
+            "native_reordered": 7.24132212881078,
+            "dinov2": 28.266228952787106,
+            "dinov2_reordered": 43.21084879884233
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 48,
+          "frame": 247,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          0.1296047169288041,
+          -0.07210250652896152,
+          0.08110157564047689
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 156.67973423380926,
+            "native": 152.53290968763494,
+            "native_reordered": 164.02057474771033,
+            "dinov2": 173.91696615390723,
+            "dinov2_reordered": 145.02876662477462
+          },
+          "with_terminal": {
+            "proprio": 119.55768275080767,
+            "native": 102.85655976157096,
+            "native_reordered": 127.20163450970689,
+            "dinov2": 77.84373944069854,
+            "dinov2_reordered": 116.38641815597654
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 87,
+          "frame": 248,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          -0.026057999391662975,
+          -0.003456990764118118,
+          0.03644629713644797
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 47.73284245594442,
+            "native": 45.844244990679066,
+            "native_reordered": 54.12035093449106,
+            "dinov2": 63.63841416995641,
+            "dinov2_reordered": 62.42583713358579
+          },
+          "with_terminal": {
+            "proprio": 29.489872786931404,
+            "native": 25.77997918379669,
+            "native_reordered": 30.22514662281569,
+            "dinov2": 18.954995081867054,
+            "dinov2_reordered": 34.41460571090941
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 87,
+          "frame": 232,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          0.012249487685454703,
+          -0.05206689462837123,
+          0.11880410913028071
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 118.44912265748619,
+            "native": 89.67250694903507,
+            "native_reordered": 100.92576538941076,
+            "dinov2": 137.80756184815286,
+            "dinov2_reordered": 112.36579636372376
+          },
+          "with_terminal": {
+            "proprio": 69.19592359774853,
+            "native": 43.55253403895645,
+            "native_reordered": 58.392998276018936,
+            "dinov2": 60.57826570062274,
+            "dinov2_reordered": 73.25005039649518
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 93,
+          "frame": 218,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          0.022736060857413337,
+          -0.011292897062515881,
+          0.04557062622811978
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 53.31728783662278,
+            "native": 66.30135732456336,
+            "native_reordered": 68.87258033553445,
+            "dinov2": 75.21588592120166,
+            "dinov2_reordered": 41.22270303936993
+          },
+          "with_terminal": {
+            "proprio": 17.805811716033425,
+            "native": 36.113059081103266,
+            "native_reordered": 37.95843656471035,
+            "dinov2": 17.816970541750603,
+            "dinov2_reordered": 22.967233299423107
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 93,
+          "frame": 202,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          0.10707365381962262,
+          -0.04535505537712817,
+          0.0992991577507231
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 137.68254582526868,
+            "native": 128.91961215792793,
+            "native_reordered": 138.71360587956931,
+            "dinov2": 163.25333823044377,
+            "dinov2_reordered": 138.27248745978358
+          },
+          "with_terminal": {
+            "proprio": 98.26900230424137,
+            "native": 78.01260277609596,
+            "native_reordered": 92.44568630180846,
+            "dinov2": 86.61546911212463,
+            "dinov2_reordered": 97.19429240179973
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 184,
+          "frame": 213,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          -0.00436653392614055,
+          0.0014573886560387038,
+          0.027471896549828644
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 38.962596010864885,
+            "native": 34.278591480315704,
+            "native_reordered": 42.071785246914416,
+            "dinov2": 34.402616311512304,
+            "dinov2_reordered": 49.3596485216042
+          },
+          "with_terminal": {
+            "proprio": 37.5621749019771,
+            "native": 27.07041719283668,
+            "native_reordered": 44.1331714575541,
+            "dinov2": 29.98452079096423,
+            "dinov2_reordered": 55.64213275898048
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 184,
+          "frame": 197,
+          "task_index": 3,
+          "split": "validation"
+        },
+        "target": [
+          0.08629688578524444,
+          -0.04562436360087784,
+          0.10892771870492181
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 131.24054491755302,
+            "native": 116.32872431651204,
+            "native_reordered": 112.81414123419773,
+            "dinov2": 170.35694887661148,
+            "dinov2_reordered": 122.1289576154004
+          },
+          "with_terminal": {
+            "proprio": 87.67046784720748,
+            "native": 58.58687965568336,
+            "native_reordered": 63.21280970938566,
+            "dinov2": 73.19560321765543,
+            "dinov2_reordered": 81.71372684252654
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 41,
+          "frame": 217,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.04825405838840293,
+          0.0027330261898370943,
+          0.04149197948051816
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 40.40690131000438,
+            "native": 19.280481681958868,
+            "native_reordered": 29.060509143273958,
+            "dinov2": 65.09505175567415,
+            "dinov2_reordered": 46.1393770902671
+          },
+          "with_terminal": {
+            "proprio": 42.76104769865552,
+            "native": 26.027393813111317,
+            "native_reordered": 30.82257683416475,
+            "dinov2": 50.4062284691165,
+            "dinov2_reordered": 48.49862217067185
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 41,
+          "frame": 201,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          0.03299503595398024,
+          -0.06084027388646584,
+          0.10643165288389242
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 81.8356739395364,
+            "native": 45.92457798144555,
+            "native_reordered": 47.494593049557366,
+            "dinov2": 62.16889571062027,
+            "dinov2_reordered": 75.89148704687676
+          },
+          "with_terminal": {
+            "proprio": 70.04213445638467,
+            "native": 48.86742827063906,
+            "native_reordered": 46.719521947221445,
+            "dinov2": 42.252477422984846,
+            "dinov2_reordered": 65.33690213176747
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 74,
+          "frame": 223,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          0.012544483454075262,
+          -0.10657166889343966,
+          0.0828514972080159
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 75.72606917052835,
+            "native": 24.444920821200697,
+            "native_reordered": 49.66259833193379,
+            "dinov2": 35.364429052275256,
+            "dinov2_reordered": 79.54094423407352
+          },
+          "with_terminal": {
+            "proprio": 52.093903141595945,
+            "native": 33.27366906883535,
+            "native_reordered": 46.85743438788447,
+            "dinov2": 24.000864289471945,
+            "dinov2_reordered": 51.28219064851691
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 98,
+          "frame": 259,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          0.002004214159276227,
+          0.024729952563654435,
+          -0.007104229896718276
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 44.896273101948054,
+            "native": 38.90149093587878,
+            "native_reordered": 34.277916526701844,
+            "dinov2": 30.15887172125026,
+            "dinov2_reordered": 37.21114496438083
+          },
+          "with_terminal": {
+            "proprio": 56.0086865568063,
+            "native": 41.79137132437874,
+            "native_reordered": 38.23401557555791,
+            "dinov2": 42.41128024030219,
+            "dinov2_reordered": 55.7119808537384
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 98,
+          "frame": 243,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          0.002538205740741411,
+          -0.04344510851307646,
+          0.05317954284684255
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 29.11931389229329,
+            "native": 38.44198188463642,
+            "native_reordered": 31.035946293893247,
+            "dinov2": 35.56239939751379,
+            "dinov2_reordered": 21.01268890273993
+          },
+          "with_terminal": {
+            "proprio": 29.766659781672978,
+            "native": 51.969941873217124,
+            "native_reordered": 37.37744868502325,
+            "dinov2": 43.404311859122615,
+            "dinov2_reordered": 25.898994740674176
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 196,
+          "frame": 243,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.030000636305804834,
+          -0.01279163591326991,
+          0.01481567643103893
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 34.79946204999339,
+            "native": 19.873517156922098,
+            "native_reordered": 31.00645189707711,
+            "dinov2": 32.389690276709054,
+            "dinov2_reordered": 40.02886387266146
+          },
+          "with_terminal": {
+            "proprio": 45.554602343556475,
+            "native": 30.541177375430443,
+            "native_reordered": 32.609314922560394,
+            "dinov2": 35.728451159800365,
+            "dinov2_reordered": 45.96683192818103
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 196,
+          "frame": 227,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          0.039876741545811514,
+          -0.1307333377721176,
+          0.022604994506992916
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 81.93212125922535,
+            "native": 37.44056070099934,
+            "native_reordered": 32.372349957409746,
+            "dinov2": 44.395853026450105,
+            "dinov2_reordered": 70.75303016547048
+          },
+          "with_terminal": {
+            "proprio": 64.35622926232683,
+            "native": 12.863126966341223,
+            "native_reordered": 20.748216203502853,
+            "dinov2": 21.88463065240388,
+            "dinov2_reordered": 65.5619532319371
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 222,
+          "frame": 218,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          0.0005722437314297358,
+          -0.03602397846818263,
+          0.037529238999815896
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 29.281027427816728,
+            "native": 9.287648662543837,
+            "native_reordered": 30.484870728333405,
+            "dinov2": 9.648321915359341,
+            "dinov2_reordered": 18.519988294077038
+          },
+          "with_terminal": {
+            "proprio": 29.809869466917256,
+            "native": 13.353211762473995,
+            "native_reordered": 27.37537037458149,
+            "dinov2": 18.752426410604794,
+            "dinov2_reordered": 26.291814946135425
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 222,
+          "frame": 202,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          0.06558191734312177,
+          -0.17255744385797211,
+          0.01384854599677722
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 132.47370894815577,
+            "native": 96.32744701793604,
+            "native_reordered": 99.83827512988348,
+            "dinov2": 87.38891758668744,
+            "dinov2_reordered": 126.80886255247592
+          },
+          "with_terminal": {
+            "proprio": 111.97843439651061,
+            "native": 72.55466466949686,
+            "native_reordered": 75.2642195601675,
+            "dinov2": 60.1480641792184,
+            "dinov2_reordered": 94.03952756952675
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 223,
+          "frame": 201,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.00904336094380905,
+          -0.010933294483047588,
+          0.05489758501114066
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 29.515123909619742,
+            "native": 8.398466659975407,
+            "native_reordered": 25.4303125735257,
+            "dinov2": 11.508801697003072,
+            "dinov2_reordered": 20.98329353447445
+          },
+          "with_terminal": {
+            "proprio": 32.17543781652414,
+            "native": 14.264964418907967,
+            "native_reordered": 25.62381488051261,
+            "dinov2": 15.362492078884756,
+            "dinov2_reordered": 32.820671218307574
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 223,
+          "frame": 185,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          0.09520073174671904,
+          -0.1358527107637496,
+          0.07822982658083634
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 139.40942383200925,
+            "native": 94.57240181397083,
+            "native_reordered": 104.78461071759749,
+            "dinov2": 86.56235630279433,
+            "dinov2_reordered": 139.90571047603441
+          },
+          "with_terminal": {
+            "proprio": 118.39843353344574,
+            "native": 73.81200914040471,
+            "native_reordered": 83.21655617045045,
+            "dinov2": 56.57128627910142,
+            "dinov2_reordered": 123.60853967023118
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 297,
+          "frame": 210,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.01884682177053203,
+          -0.013867707304435992,
+          0.02049314207500737
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 24.352574003373995,
+            "native": 23.46578621258675,
+            "native_reordered": 39.85836920227823,
+            "dinov2": 26.0549758035519,
+            "dinov2_reordered": 17.440469840832773
+          },
+          "with_terminal": {
+            "proprio": 32.8370699941267,
+            "native": 21.671058904248873,
+            "native_reordered": 26.866285493132544,
+            "dinov2": 24.58141419276087,
+            "dinov2_reordered": 23.198845450580425
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 297,
+          "frame": 194,
+          "task_index": 4,
+          "split": "validation"
+        },
+        "target": [
+          -0.06422866653768443,
+          -0.13710476572865873,
+          0.06746110483484295
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 103.36880512838361,
+            "native": 24.94530159609055,
+            "native_reordered": 56.967183301961946,
+            "dinov2": 65.14079205496739,
+            "dinov2_reordered": 88.52961224128208
+          },
+          "with_terminal": {
+            "proprio": 96.7611718148185,
+            "native": 36.28162744832051,
+            "native_reordered": 62.1136787541635,
+            "dinov2": 79.17796127959764,
+            "dinov2_reordered": 87.19625640733283
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 10,
+          "frame": 364,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.009865841201221623,
+          0.01567486047273934,
+          0.049843839256311806
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 68.7111392887393,
+            "native": 63.39369233769365,
+            "native_reordered": 43.03476517862898,
+            "dinov2": 93.96671450967094,
+            "dinov2_reordered": 88.76483807418673
+          },
+          "with_terminal": {
+            "proprio": 40.708945421107636,
+            "native": 34.99467274920982,
+            "native_reordered": 38.65005995174317,
+            "dinov2": 27.7390085110505,
+            "dinov2_reordered": 51.139070742920644
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 10,
+          "frame": 348,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.08800133705832139,
+          0.07564469436981765,
+          0.0624305036537288
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 82.68446289134575,
+            "native": 15.370774648450595,
+            "native_reordered": 42.79869828389059,
+            "dinov2": 36.093402172740745,
+            "dinov2_reordered": 67.34206789936043
+          },
+          "with_terminal": {
+            "proprio": 82.66740723395947,
+            "native": 38.70094991731773,
+            "native_reordered": 54.14109640068376,
+            "dinov2": 63.75192175144187,
+            "dinov2_reordered": 74.2186622314746
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 54,
+          "frame": 385,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.016662483307165816,
+          0.015613047738328022,
+          0.023116901443539766
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 57.796830539616266,
+            "native": 73.86024081959073,
+            "native_reordered": 54.01046095067084,
+            "dinov2": 121.98963918967341,
+            "dinov2_reordered": 54.808310468188616
+          },
+          "with_terminal": {
+            "proprio": 24.016909643196627,
+            "native": 32.097661530400565,
+            "native_reordered": 39.20136715307118,
+            "dinov2": 38.98474788721967,
+            "dinov2_reordered": 35.37763059158517
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 54,
+          "frame": 369,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.09486909732228241,
+          0.04629064621106755,
+          -0.008235188871330963
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 53.87178301014918,
+            "native": 56.95790621030436,
+            "native_reordered": 52.43339254083105,
+            "dinov2": 60.49185025642298,
+            "dinov2_reordered": 56.25845705447686
+          },
+          "with_terminal": {
+            "proprio": 69.91785769460549,
+            "native": 41.039417028443744,
+            "native_reordered": 51.92225423024863,
+            "dinov2": 23.852680674881015,
+            "dinov2_reordered": 68.56467804119903
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 314,
+          "frame": 360,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.012354673628856656,
+          0.015950662061364643,
+          0.036929488365161266
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 60.05621261457962,
+            "native": 68.96368743381744,
+            "native_reordered": 55.73426029223402,
+            "dinov2": 103.93409883278265,
+            "dinov2_reordered": 55.24414315230331
+          },
+          "with_terminal": {
+            "proprio": 31.647074656506216,
+            "native": 36.3074050256664,
+            "native_reordered": 42.461797078275886,
+            "dinov2": 40.42411375639526,
+            "dinov2_reordered": 35.119553495286695
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 314,
+          "frame": 344,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.07241776067816223,
+          0.0654826071765585,
+          0.02889151584220686
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 64.2214687131882,
+            "native": 17.87248455014441,
+            "native_reordered": 46.149334167937646,
+            "dinov2": 12.48100377632859,
+            "dinov2_reordered": 60.33887897606076
+          },
+          "with_terminal": {
+            "proprio": 71.68765044129748,
+            "native": 29.070130052328523,
+            "native_reordered": 54.35499437478081,
+            "dinov2": 40.209428227288434,
+            "dinov2_reordered": 65.4352480781146
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 376,
+          "frame": 442,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          -0.002757306791152294,
+          0.022611659298629166,
+          0.022639708636746605
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 102.54892791196738,
+            "native": 54.11908275757687,
+            "native_reordered": 60.02147847463883,
+            "dinov2": 98.93513957871643,
+            "dinov2_reordered": 107.59160055097475
+          },
+          "with_terminal": {
+            "proprio": 56.92041960967513,
+            "native": 23.105259619810507,
+            "native_reordered": 32.92197036690377,
+            "dinov2": 12.377335013358792,
+            "dinov2_reordered": 75.09093565829012
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 376,
+          "frame": 426,
+          "task_index": 6,
+          "split": "validation"
+        },
+        "target": [
+          0.07333501986318335,
+          0.09337997902797435,
+          0.02164001124922959
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 92.61793776300958,
+            "native": 35.72014803553214,
+            "native_reordered": 75.15530153207625,
+            "dinov2": 34.910161436137024,
+            "dinov2_reordered": 104.1175238214552
+          },
+          "with_terminal": {
+            "proprio": 82.20700038534244,
+            "native": 53.64251239241432,
+            "native_reordered": 83.92326816961936,
+            "dinov2": 60.51947920224681,
+            "dinov2_reordered": 99.90119699890249
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 42,
+          "frame": 218,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.033559663522427736,
+          -0.017782189407409672,
+          0.02545243002581806
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 36.220826887957315,
+            "native": 26.50489948856052,
+            "native_reordered": 34.16482428464082,
+            "dinov2": 28.767423964634865,
+            "dinov2_reordered": 40.51790444820958
+          },
+          "with_terminal": {
+            "proprio": 39.51144244455459,
+            "native": 37.424738653530135,
+            "native_reordered": 39.24287178144319,
+            "dinov2": 27.47532261054166,
+            "dinov2_reordered": 37.72472783974693
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 42,
+          "frame": 202,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.14552625228065852,
+          -0.13212447763967583,
+          0.018996152873487493
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 132.36082638792607,
+            "native": 74.62836043959399,
+            "native_reordered": 101.88281136425805,
+            "dinov2": 103.50126681945433,
+            "dinov2_reordered": 137.4313282809948
+          },
+          "with_terminal": {
+            "proprio": 121.74124955369045,
+            "native": 76.34812110859399,
+            "native_reordered": 87.19176623518457,
+            "dinov2": 90.74688576398812,
+            "dinov2_reordered": 121.43590921794046
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 128,
+          "frame": 231,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.01187157259908355,
+          -0.011979769296490897,
+          0.03811569480157779
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 35.95280803010569,
+            "native": 25.65323858983653,
+            "native_reordered": 16.66233122212028,
+            "dinov2": 24.48953177970585,
+            "dinov2_reordered": 33.85668667668708
+          },
+          "with_terminal": {
+            "proprio": 37.42998295306843,
+            "native": 19.46163888266636,
+            "native_reordered": 22.77006006875278,
+            "dinov2": 9.369450818685179,
+            "dinov2_reordered": 38.248264377947876
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 128,
+          "frame": 215,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.09485386618663458,
+          -0.14213276044437867,
+          0.07150543060226894
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 85.87496646061265,
+            "native": 45.41316893365004,
+            "native_reordered": 48.90821807847264,
+            "dinov2": 49.38911772746338,
+            "dinov2_reordered": 85.12173019174548
+          },
+          "with_terminal": {
+            "proprio": 73.39679130559813,
+            "native": 46.7963486863953,
+            "native_reordered": 38.04174857031883,
+            "dinov2": 39.28056755207803,
+            "dinov2_reordered": 67.18095696245078
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 201,
+          "frame": 217,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.033090622246646134,
+          -0.022474105416001748,
+          0.031130399644285496
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 47.474148874962715,
+            "native": 25.23538992033491,
+            "native_reordered": 35.954448262024385,
+            "dinov2": 33.186673500824995,
+            "dinov2_reordered": 42.534306947786675
+          },
+          "with_terminal": {
+            "proprio": 51.22420654401561,
+            "native": 31.338137066483654,
+            "native_reordered": 34.480640848773106,
+            "dinov2": 25.138281205926862,
+            "dinov2_reordered": 51.88644931909481
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 201,
+          "frame": 201,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.06346035042393991,
+          -0.1651842799876904,
+          -0.019106517749547795
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 121.21832168632476,
+            "native": 95.63172585560038,
+            "native_reordered": 113.08250911740512,
+            "dinov2": 91.2463730820286,
+            "dinov2_reordered": 115.3835270116384
+          },
+          "with_terminal": {
+            "proprio": 98.6054115722233,
+            "native": 64.1184164988763,
+            "native_reordered": 93.18149399844897,
+            "dinov2": 69.65480926677529,
+            "dinov2_reordered": 92.65459151030576
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 215,
+          "frame": 221,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.0374340178848325,
+          -0.01190089021295932,
+          0.03987591919133585
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 54.02638652661146,
+            "native": 13.100282402587135,
+            "native_reordered": 30.12585361781323,
+            "dinov2": 38.268938775683395,
+            "dinov2_reordered": 51.44855984191923
+          },
+          "with_terminal": {
+            "proprio": 46.555322557545615,
+            "native": 13.7616593800521,
+            "native_reordered": 25.446324034579863,
+            "dinov2": 20.752034545206502,
+            "dinov2_reordered": 39.044289536892016
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 215,
+          "frame": 205,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.1112358742057773,
+          -0.1552815090970015,
+          0.025620404281508857
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 113.66071691367529,
+            "native": 35.065023583164866,
+            "native_reordered": 93.84955248695933,
+            "dinov2": 95.00948949806593,
+            "dinov2_reordered": 104.93049368569126
+          },
+          "with_terminal": {
+            "proprio": 97.006591120553,
+            "native": 26.17518808389869,
+            "native_reordered": 72.31061195208125,
+            "dinov2": 63.5319269568507,
+            "dinov2_reordered": 96.4399188131132
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 305,
+          "frame": 217,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.013092108212298947,
+          0.013745420485568075,
+          0.011366900017166217
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 43.68332961291144,
+            "native": 4.863537591808598,
+            "native_reordered": 20.67482550765179,
+            "dinov2": 22.844392975684062,
+            "dinov2_reordered": 36.610828852414656
+          },
+          "with_terminal": {
+            "proprio": 44.210025787868986,
+            "native": 7.978410926135826,
+            "native_reordered": 13.941471164306359,
+            "dinov2": 16.74051415065573,
+            "dinov2_reordered": 42.28055819077411
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 305,
+          "frame": 201,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.05084294890053531,
+          -0.0860681327283565,
+          0.10042961374808118
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 49.96047213855133,
+            "native": 22.330614768265914,
+            "native_reordered": 20.724512719405507,
+            "dinov2": 54.59541989582033,
+            "dinov2_reordered": 45.157750550658
+          },
+          "with_terminal": {
+            "proprio": 52.85887960709182,
+            "native": 27.242545732219916,
+            "native_reordered": 29.55058000610388,
+            "dinov2": 43.010666781020625,
+            "dinov2_reordered": 50.92830019012414
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 320,
+          "frame": 218,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.0016055876447741426,
+          -0.009430775737390469,
+          0.02710060099781
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 13.906182581997184,
+            "native": 15.30873574089462,
+            "native_reordered": 12.444281388227914,
+            "dinov2": 18.199208610693084,
+            "dinov2_reordered": 17.71167873349918
+          },
+          "with_terminal": {
+            "proprio": 15.40220280934282,
+            "native": 20.293137408717516,
+            "native_reordered": 6.5677714547553485,
+            "dinov2": 14.39784373798222,
+            "dinov2_reordered": 19.64813130057315
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 320,
+          "frame": 202,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.023040735251215146,
+          -0.11397132850747063,
+          0.09839433452420587
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 59.94057709378839,
+            "native": 37.49611082539157,
+            "native_reordered": 40.50242192480668,
+            "dinov2": 62.761762509076156,
+            "dinov2_reordered": 54.998088708508604
+          },
+          "with_terminal": {
+            "proprio": 59.607493625816375,
+            "native": 42.14085571491833,
+            "native_reordered": 49.15658718806009,
+            "dinov2": 71.11772280384875,
+            "dinov2_reordered": 57.67779246256448
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 328,
+          "frame": 229,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.06505253530813573,
+          -0.05216243119239364,
+          0.07770681854486632
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 57.18141894445732,
+            "native": 31.629166379105698,
+            "native_reordered": 37.78211043935493,
+            "dinov2": 58.058713091836985,
+            "dinov2_reordered": 56.51163322429348
+          },
+          "with_terminal": {
+            "proprio": 52.34536499277112,
+            "native": 38.27822006602389,
+            "native_reordered": 43.686044378908754,
+            "dinov2": 43.75232896348964,
+            "dinov2_reordered": 53.46815586442447
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 347,
+          "frame": 257,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.018762448029487212,
+          -0.022559189772005765,
+          0.03654340031164542
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 16.14166216510847,
+            "native": 10.740780566178476,
+            "native_reordered": 10.460309138443986,
+            "dinov2": 36.099954052168556,
+            "dinov2_reordered": 24.33397480909177
+          },
+          "with_terminal": {
+            "proprio": 20.304388840283014,
+            "native": 13.968775108279463,
+            "native_reordered": 17.817181994733154,
+            "dinov2": 11.337453698261887,
+            "dinov2_reordered": 20.843133290682232
+          }
+        }
+      },
+      {
+        "window": {
+          "episode_index": 347,
+          "frame": 241,
+          "task_index": 7,
+          "split": "validation"
+        },
+        "target": [
+          -0.10459570566448698,
+          -0.13233402649254686,
+          0.08477066498448022
+        ],
+        "errors_mm": {
+          "standard_only": {
+            "proprio": 87.16704489530487,
+            "native": 49.64658508534074,
+            "native_reordered": 63.67482748252942,
+            "dinov2": 77.34778792977839,
+            "dinov2_reordered": 88.86717200915764
+          },
+          "with_terminal": {
+            "proprio": 78.97540327510245,
+            "native": 54.3295151562513,
+            "native_reordered": 68.42999301573894,
+            "dinov2": 59.07982187882397,
+            "dinov2_reordered": 75.185774241253
+          }
+        }
+      }
+    ]
+  },
+  "new_policy_rollouts": 0
+}

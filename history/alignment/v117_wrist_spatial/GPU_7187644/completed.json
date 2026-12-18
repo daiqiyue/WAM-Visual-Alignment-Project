@@ -1,0 +1,55 @@
+{
+  "utc": "2026-11-20T06:31:58.988899+00:00",
+  "status": "actual_C0_wrist_only_training_path_verified",
+  "GPU_job": "7187644",
+  "CPU_job": "7187643",
+  "node": "compute-node",
+  "initial_parameters_sha256": "b53083b21814b2b3a504a596c36c5958207950f99907f60b1c7c59442b0c7cd0",
+  "verified_sources": {
+    "objective.py": "60f165b70c1f4c61b388caa9838ccc6b54f9f31d65299767a4499c39102d4102",
+    "runtime.py": "874e60b12765d17b537c2f8b838d7e4970f84d1f6a3f88a3584803611bfb8598",
+    "test_cpu.py": "8d56153262348c803b44bce97dbded559f047932bf462594018e00043e039033",
+    "qualify_gpu.py": "54f3a27dd55df6ea5b084cd0b1f431a405c7222327a0e310ff9be553fd3d3ca1",
+    "GPU.sbatch": "5db9319f3c26da598a207b9f5a9e701aa96aabcb5ca64f7046be25f80bc51e8b",
+    "CPU.sbatch": "8411f2fb4c7872592bd32dea2ff4b3936b4f053fa7b2d869b14a3809255ef9a8"
+  },
+  "gradient_evidence": {
+    "aux_loss": 0.14498625695705414,
+    "action_loss": 0.0016120076179504395,
+    "action_H17_grad": 0.00010726784239523113,
+    "wrist_H17_grad_by_time": [
+      4.9575364755582996e-06,
+      1.7010340798151447e-06
+    ],
+    "external_H17_aux_grad": 0,
+    "shared_video_LoRA_aux_grad": 0.005292286854211909,
+    "probe_weight": 2.0466086573858413
+  },
+  "first": {
+    "step": 1,
+    "sample": "episode190:frame12",
+    "action_loss": 0.001293741981498897,
+    "video_loss": 0.0031155748292803764,
+    "gradient_norm": 0.017982585355639458,
+    "weight": 2.0466086573858413,
+    "diagnostics": null,
+    "spatial_affinity_MSE": 0.14498625695705414
+  },
+  "second": {
+    "step": 2,
+    "sample": "episode168:frame50",
+    "action_loss": 0.0009392428328283131,
+    "video_loss": 0.009439758956432343,
+    "gradient_norm": 0.015484479255974293,
+    "weight": 2.0466086573858413,
+    "diagnostics": null,
+    "spatial_affinity_MSE": 0.14633654057979584
+  },
+  "exact_optimizer_and_RNG_replay": true,
+  "inference_teacher_removal_exact": true,
+  "action_memory_tokens": 784,
+  "online_teacher": false,
+  "transient_train_step_calls": 3,
+  "retained_optimizer_updates": 0,
+  "new_policy_rollouts": 0
+}

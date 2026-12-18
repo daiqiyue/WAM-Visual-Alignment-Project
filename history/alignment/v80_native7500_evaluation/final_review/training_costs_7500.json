@@ -1,0 +1,112 @@
+{
+  "utc": "2026-11-18T19:11:55.687814+00:00",
+  "status": "completed_existing_CPU_proof_analysis_only",
+  "checkpoint_step": 7500,
+  "retained_main_GPU_seconds_by_arm": {
+    "none": 11650,
+    "current": 13452,
+    "future": 14078
+  },
+  "retained_main_GPU_hours_by_arm": {
+    "none": 3.236111111111111,
+    "current": 3.736666666666667,
+    "future": 3.9105555555555553
+  },
+  "total_retained_main_GPU_seconds": 39180,
+  "total_retained_main_GPU_hours": 10.883333333333333,
+  "scope": "Nine retained training segments only, includes load/validation/restore within allocations; excludes initial qualification/common readout prefit/diagnostics/evaluation and unused10000 continuation. GPU classes are recorded per segment; hours are not hardware-normalized.",
+  "segments": [
+    {
+      "arm": "none",
+      "target_step": 2500,
+      "retained_updates_in_segment": 2500,
+      "GPU_job": 7155016,
+      "allocated_GPU_seconds": 4105,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "proof": "alignment/v72_native_anchor/none_2500_verified.json",
+      "proof_sha256": "c4534c001a544efb28254be2073ad44a4d1d2d8b0061eaf40c7eaac63a5ac88f"
+    },
+    {
+      "arm": "none",
+      "target_step": 5000,
+      "retained_updates_in_segment": 2500,
+      "GPU_job": 7157287,
+      "allocated_GPU_seconds": 3767,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "proof": "alignment/v72_native_anchor/none_5000_verified.json",
+      "proof_sha256": "a8b9cefc36b72a192047085e1b0550c768ad095bb0a1ada47d71ab19d812b063"
+    },
+    {
+      "arm": "none",
+      "target_step": 7500,
+      "retained_updates_in_segment": 2500,
+      "GPU_job": 7158013,
+      "allocated_GPU_seconds": 3778,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "proof": "alignment/v72_native_anchor/none_7500_verified.json",
+      "proof_sha256": "ebff1e29728649d60111721df70ecc074af7ac301f958e7a8c420bf626148b8e"
+    },
+    {
+      "arm": "current",
+      "target_step": 2500,
+      "retained_updates_in_segment": 2500,
+      "GPU_job": 7155018,
+      "allocated_GPU_seconds": 4589,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "proof": "alignment/v72_native_anchor/current_2500_verified.json",
+      "proof_sha256": "8a0cbeada3d6d21c4c47a966f9a8511606cfea7111b75a332a05fb668cc5a6bd"
+    },
+    {
+      "arm": "current",
+      "target_step": 5000,
+      "retained_updates_in_segment": 2500,
+      "GPU_job": 7157236,
+      "allocated_GPU_seconds": 4494,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "proof": "alignment/v72_native_anchor/current_5000_verified.json",
+      "proof_sha256": "35e2bbdb8690630cc3dfdb3bce72a5d1ba86f53452bbe0ddbe4d51aa1ce23cbe"
+    },
+    {
+      "arm": "current",
+      "target_step": 7500,
+      "retained_updates_in_segment": 2500,
+      "GPU_job": 7158014,
+      "allocated_GPU_seconds": 4369,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "proof": "alignment/v72_native_anchor/current_7500_verified.json",
+      "proof_sha256": "6d5f97848cc852188afa7b73702d3544b2641941a555b770b14d6c15d1489771"
+    },
+    {
+      "arm": "future",
+      "target_step": 2500,
+      "retained_updates_in_segment": 2500,
+      "GPU_job": 7155065,
+      "allocated_GPU_seconds": 5075,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "proof": "alignment/v72_native_anchor/future_2500_verified.json",
+      "proof_sha256": "02b8764a6f658c78796b0a78121634a30c1ca67ec5ff28cff1dd28d7f464fad1"
+    },
+    {
+      "arm": "future",
+      "target_step": 5000,
+      "retained_updates_in_segment": 2500,
+      "GPU_job": 7157180,
+      "allocated_GPU_seconds": 4640,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "proof": "alignment/v72_native_anchor/future_5000_verified.json",
+      "proof_sha256": "9e4b45c449b855c6f6d27d02f932e04a62dfb19db9131c776bbe1e51d394c4b6"
+    },
+    {
+      "arm": "future",
+      "target_step": 7500,
+      "retained_updates_in_segment": 2500,
+      "GPU_job": 7158017,
+      "allocated_GPU_seconds": 4363,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "proof": "alignment/v72_native_anchor/future_7500_verified.json",
+      "proof_sha256": "63529485aaff28fd722a838203f2a4f432bdcb0fd196a3063940905fecfb6a7b"
+    }
+  ],
+  "new_training_updates": 0,
+  "new_rollouts": 0
+}

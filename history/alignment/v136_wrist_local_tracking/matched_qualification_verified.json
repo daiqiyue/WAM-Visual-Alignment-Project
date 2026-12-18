@@ -1,0 +1,41 @@
+{
+  "source_sha256": "412de2f98af1c44bc8e2f8d8fd86552acbdc7ec6e3d8e8d3c37d1c59361cc790",
+  "gpu": "7194424",
+  "matched_original_action_video_updates": 128,
+  "action_MAE": {
+    "readout_only": 0.011933237596073662,
+    "align_future_wrist": 0.011913993660361395
+  },
+  "relative_MAE_percent_change": -0.1612633248716855,
+  "targets": {
+    "4": {
+      "readout_only": {
+        "moving_vector_endpoint_error_px": 9.401283980764589,
+        "motion_logit_average_precision": 0.504907989274011
+      },
+      "align_future_wrist": {
+        "moving_vector_endpoint_error_px": 9.401267709261898,
+        "motion_logit_average_precision": 0.504826011967666
+      }
+    },
+    "8": {
+      "readout_only": {
+        "moving_vector_endpoint_error_px": 13.306005644644264,
+        "motion_logit_average_precision": 0.5731873828062543
+      },
+      "align_future_wrist": {
+        "moving_vector_endpoint_error_px": 13.3066138171867,
+        "motion_logit_average_precision": 0.5733927703237586
+      }
+    }
+  },
+  "auxiliary_gradients": {
+    "current": 0.0,
+    "exterior": 0.0,
+    "future_wrist": 6.309741729637608e-05,
+    "video_LoRA": 0.0052193187575329284
+  },
+  "rollouts": 0,
+  "recommended_scaleup": false,
+  "scope": "128 verified updates per arm, 142 independent clean validation windows; no Plus scores"
+}

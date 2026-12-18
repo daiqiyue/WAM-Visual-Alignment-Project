@@ -1,0 +1,141 @@
+{
+  "status": "completed",
+  "utc": "2026-11-18T15:29:11.750126+00:00",
+  "source_jobs": {
+    "none": 7158553,
+    "current": 7158554,
+    "future": 7158555
+  },
+  "checkpoint_step": 10000,
+  "proofs": {
+    "none": {
+      "status": "completed",
+      "utc": "2026-11-18T15:28:24.130737+00:00",
+      "GPU_job": 7158553,
+      "allocated_GPU_seconds": 3909,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "main_plan_sha256": "aadc880e1d00660eeaed55fdbc02e0c860fd94f92510fd95e98a2d8fc49c9fad",
+      "arm": "none",
+      "target": 10000,
+      "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v72_native_anchor/main_outputs/none_to10000_attempt0/latest.pt",
+      "checkpoint_sha256": "89fbd80d798bf53b0328dcb30c58ae4c18c4c4f7ff3f65d47e3e910462c6e399",
+      "train_episodes": 308,
+      "validation_episodes": 71,
+      "validation_windows": 142,
+      "train_windows": 9452,
+      "points": [
+        {
+          "step": 7500,
+          "mean_action_loss": 0.00429948689260284,
+          "mean_representation_loss": 0.0
+        },
+        {
+          "step": 8000,
+          "mean_action_loss": 0.004283277355286155,
+          "mean_representation_loss": 0.0
+        },
+        {
+          "step": 9000,
+          "mean_action_loss": 0.004320528984158366,
+          "mean_representation_loss": 0.0
+        },
+        {
+          "step": 10000,
+          "mean_action_loss": 0.004293130833694947,
+          "mean_representation_loss": 0.0
+        }
+      ],
+      "teacher_readout_frozen": true,
+      "parameters_optimizer_RNG_nextupdate_exact": true,
+      "teacher_free_deployment_exact": true,
+      "new_rollouts": 0
+    },
+    "current": {
+      "status": "completed",
+      "utc": "2026-11-18T15:28:48.851907+00:00",
+      "GPU_job": 7158554,
+      "allocated_GPU_seconds": 4378,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "main_plan_sha256": "aadc880e1d00660eeaed55fdbc02e0c860fd94f92510fd95e98a2d8fc49c9fad",
+      "arm": "current",
+      "target": 10000,
+      "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v72_native_anchor/main_outputs/current_to10000_attempt0/latest.pt",
+      "checkpoint_sha256": "247dca75a88bd6ac02499f7e87b51ef4b83064b1f6c275bc936c6af01134da69",
+      "train_episodes": 308,
+      "validation_episodes": 71,
+      "validation_windows": 142,
+      "train_windows": 9452,
+      "points": [
+        {
+          "step": 7500,
+          "mean_action_loss": 0.0042988788717734615,
+          "mean_representation_loss": 0.5909296970971873
+        },
+        {
+          "step": 8000,
+          "mean_action_loss": 0.004276720786973027,
+          "mean_representation_loss": 0.5908936522376369
+        },
+        {
+          "step": 9000,
+          "mean_action_loss": 0.004301908108304111,
+          "mean_representation_loss": 0.5908372515523937
+        },
+        {
+          "step": 10000,
+          "mean_action_loss": 0.004298430447844611,
+          "mean_representation_loss": 0.5907212067657793
+        }
+      ],
+      "teacher_readout_frozen": true,
+      "parameters_optimizer_RNG_nextupdate_exact": true,
+      "teacher_free_deployment_exact": true,
+      "new_rollouts": 0
+    },
+    "future": {
+      "status": "completed",
+      "utc": "2026-11-18T15:29:10.672470+00:00",
+      "GPU_job": 7158555,
+      "allocated_GPU_seconds": 4372,
+      "allocation": "billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1",
+      "main_plan_sha256": "aadc880e1d00660eeaed55fdbc02e0c860fd94f92510fd95e98a2d8fc49c9fad",
+      "arm": "future",
+      "target": 10000,
+      "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v72_native_anchor/main_outputs/future_to10000_attempt0/latest.pt",
+      "checkpoint_sha256": "0a5dcd9ac91916091b0769305f2ba9a7888f91a4833dddc484c1373ee3500466",
+      "train_episodes": 308,
+      "validation_episodes": 71,
+      "validation_windows": 142,
+      "train_windows": 9452,
+      "points": [
+        {
+          "step": 7500,
+          "mean_action_loss": 0.004302334585997709,
+          "mean_representation_loss": 0.49476624521571144
+        },
+        {
+          "step": 8000,
+          "mean_action_loss": 0.004282723211898127,
+          "mean_representation_loss": 0.49473649032518896
+        },
+        {
+          "step": 9000,
+          "mean_action_loss": 0.004301109142469498,
+          "mean_representation_loss": 0.49468174975522805
+        },
+        {
+          "step": 10000,
+          "mean_action_loss": 0.004281561764926178,
+          "mean_representation_loss": 0.49456879979288076
+        }
+      ],
+      "teacher_readout_frozen": true,
+      "parameters_optimizer_RNG_nextupdate_exact": true,
+      "teacher_free_deployment_exact": true,
+      "new_rollouts": 0
+    }
+  },
+  "new_training_submissions": 0,
+  "continuation": "Stopped; no12500-or-higher submission",
+  "evaluation": "Separate fixed7500 cohort; these10000 weights are not substituted"
+}

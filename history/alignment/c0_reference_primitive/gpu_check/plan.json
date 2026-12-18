@@ -1,0 +1,634 @@
+{
+  "created_utc": "2026-11-24T15:13:00.070112+00:00",
+  "sources": {
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/CPU.sbatch": "f2d2ebdf9216cc5d040978bf6a4a3be108a26e3100d6dc5adb206e120ba6a696",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/GPU.sbatch": "46ed14df7476814e09ef0f653f435bce9b9d06cee4ec1d6aa88ae06dd4c21de4",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/audit.py": "f70de46138c322831435a1c19cbb7ff38c06ed19842deb14b91b87815c0ad181",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/authorization.json": "b494cd64a23a033ede7102b1a6d88027ac24c85fdc7997ec4dec7384267dabdf",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/common.py": "823a5c1a2f8a7c8e9f7ac1dd635b415c82cc2f6dc37917f75278c45b095c7bb7",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/cpu_fixture_verified.json": "32b4c10bec64ce2e26dd04188b894b53f59c2e7d0d0733209b0d4de8afda78a4",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/entry.py": "8e23dbfc754de178d261fd01a914b201eba0ae1bf06429b1bd59278c23410ea5",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/freeze.py": "9ace8c2d40d455ba7aac5006a2df7d82fe34a80965212fbabe048a92d30fe43f",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/plan.json": "f39a160bee2395528ecb8f55ce52c57ac00c8f94e18c280e1090eeadb03eb362",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/test_cpu.py": "26fd27c3db7437aa2196ed40363248521c8290c2d61807bd5c5297101c8c5e97",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/training.py": "9ff7d9d059375d84ab1836583268186121f917b31256cb2ae3c572528682a2d3",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/update.py": "935a86a3c486242291a026b708c4efedd00bc9c55139110f89dfe6c8e93f58c3",
+    "/path/to/Conv_AI/alignment/storage_preservation_20261123/preserved_7259590.json": "db3e6314b88b41b507c780afb91c7b96f17acb2c67d42c0f08ed15050233ef95",
+    "/path/to/Conv_AI/alignment/v124_future_noise_medoid/screen.py": "9f4180cdc70ad841f8b11fb63c09d231cf4c1d948a92f54cfe0ec7c9a5785e17",
+    "/path/to/Conv_AI/alignment/v143_spatial_grasp_policy/GPU_ENV.sh": "139586d7609af243b7e281e544a6c0805e9db2ec353592f50fc9203e28f475db",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/development/matched_15000_verified.json": "cb3407ccb206e49493074dda33570828cf85a687116f47cf151fb379c3c2c834",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/completed.json": "c4479b1394507f197a98be98e6956acfa94c91534b66e5dace45899269834bab",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/updates.jsonl": "526b984cf678a0dc5c71df629f6f602b133bd82fc201975696f1800b2205241c",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/plan.json": "25258da9829cd127ca926272f77f2a47d5c217ccfa3c720c4efc8e755ae4f0cf",
+    "/path/to/Conv_AI/alignment/v3/data.py": "559178f734ea787711223eb18604257519f77018b7e9fc173ab203d1023d2d19",
+    "/path/to/Conv_AI/alignment/v499_authorized_ice_evaluation/dispatch.py": "ba198a226f8dede31508405acd3a776586636c3fa2dadd29a22eaa7f7f253580",
+    "/path/to/Conv_AI/alignment/v506_paired_visual_readout/objective.py": "c8cb88dbcb4dfbb2874999f93f76c6b0350dc5877ae8ff4ea48f81af25f1d3f4",
+    "/path/to/Conv_AI/alignment/v508_paired_visual_training_path/losses.py": "b04687c39a58908960548bdc2389ebff9c6875a685359737df0d2a37e9c39be3",
+    "/path/to/Conv_AI/alignment/v508_paired_visual_training_path/train_reader_weight_calibration.json": "7e234a29908a1c956effc28fd17eae1ac75737d4d8fa900803eb578a8918b7f8",
+    "/path/to/Conv_AI/alignment/v508_paired_visual_training_path/verified.json": "cba575ab5ddd45ae48d1c025b82320781875c1288ae5c117d03c4dfdd9a9076f",
+    "/path/to/Conv_AI/alignment/v511_joint_target_background_transfer/task_grouped_readback.json": "e692f084714f2cef15bde04a5e70d11269f651b28e68514e416f51f0b677bf1f",
+    "/path/to/Conv_AI/alignment/v511_joint_target_background_transfer/verified.json": "95af6111914bdbf721a4bc51e47cf60e2a4b2430454d553034d1138c9f0fd5b6",
+    "/path/to/Conv_AI/alignment/v516_teacher_reference_gpu/short_phase_verified.json": "57c2044a16137161d1bff75915228b4623c4ad93a0edad7565eb465432b94c90",
+    "/path/to/Conv_AI/alignment/v6/data.py": "44b5e13900a0756f5809733b8fb1aaa0559fb447788bdb4ec782ee5f96b38c08",
+    "/path/to/Conv_AI/alignment/v66_arps/teacher_fields.py": "3d7b3bcf3bedc7bd4a84128a7a48010c34e36c7b406df771cc65a1d39f3c756a",
+    "/path/to/Conv_AI/alignment/v66_arps/temporal.py": "11a5dfa94d932c2abbfcb56447634465d33bfcc0a868adefa787e568c4626609",
+    "/path/to/Conv_AI/alignment/v67_arps/teacher.py": "fdb4b53a8b8d29a73ca10558133de4dfe8c282b37e0c423585c3371d2624636d",
+    "/path/to/Conv_AI/alignment/v7/readout.py": "9067b4ba91d0263e0a3bc608afa5a3ac816c684472853983a6ceed4b0ae8da37",
+    "/path/to/Conv_AI/alignment/v7/runtime.py": "0b33228262152a253d7e2a9cba62aa3bd23033d7b615f4e10576bbbca3c871a9",
+    "/path/to/Conv_AI/alignment/v84_head_fit/checkpoint.py": "8141b3c4a210d347f259f3fa020b994052f1e16f191d6b09d4031c372b6e9666",
+    "/path/to/Conv_AI/alignment/v92_checkpoint_io/checkpoint.py": "0a92dc71fabaae14591cabd478bfad84e40a9de1d7d6cc6aad59bc75ee8a408f",
+    "/path/to/Conv_AI/alignment/v98_native_relation_qualification/runtime.py": "28a97947affd6c2905629798c2268a71466d858df6aed63ed8cdc49d0f1d5248",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/recover.py": "2638a6da496728e01d9c01536b804109b79c3eade1532c117bcc53a97034e037",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/RECOVER_CPU.sbatch": "56318660c3b887bc2478c61b93f5bf49e1974ac1d0da557ca3f5c23506c700f8",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/recovery_7259965/cpu_verified.json": "83f77726b6b151a13ca325eaf4432ab5250a9877f9816da8941fce62354a5ef3",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/segments.py": "ee8c33cbfaeeff9d18ae43610664380596aa71891e16450efcc1deaea473f9b3",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/segment_cpu.py": "edb275703c15c0380cd9cded2ef5fb8f07596b3f4f5ef52100e63bb9d07bd619",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/state_digest.py": "21d57fab91499f4c36d15206f551a74dac48c5d3b4afc6726992bc4965e4c770",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/SEGMENT_CPU.sbatch": "b1a008a22f14b5fb3b23df619a6a42abc2566c016d6ccb5b17748484d406aebb",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/SEGMENT_GPU.sbatch": "60e5fe67cb56030fc9e0828ab06eb35fa35c158ed5be063d3628c56bf5f14bcd",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development.py": "8a5a6d339a0a0078c1b37d6e93d9c5c6784720f4dd8a62b4abe52444fe48bef5",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/execution_plan.json": "6029e870d4dac748ee61fbb756aee5b90c5544770bf6d197033c6d632bc328ab",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/REQUEUE_FIXTURE_CPU.sbatch": "3e2b2f54a1ed3042114801eccc7da9418254937eef73d787fb540709cc1b5584",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/REQUEUE_DEPENDENCY_CPU.sbatch": "c8dc43dc8c25f7e730681213a5651e8b5780b26f06af444c1bb6f7f2872b056b",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/segmentation/requeue_lifecycle_verified.json": "0b5b3347c2f4ca1f025f033334acd884dabf7116313b02394101b864b3c1b804",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/segmentation/cpu_exact_resume_verified.json": "7ba7069b2e145cad89b5a797d60fcc1c3e8ac7f51f72c5baa243dbe8d4bdcb93",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/training.py": "9ff7d9d059375d84ab1836583268186121f917b31256cb2ae3c572528682a2d3",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/common.py": "1ffcff66522eaf3243d73676469ee8a01dee5670eacf9696e71413163dd7b67a",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/test_cpu.py": "26fd27c3db7437aa2196ed40363248521c8290c2d61807bd5c5297101c8c5e97",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development.py": "fd3c4d10f30b2da2583510bc8f5bdaf90124314e2c0a86309e87fbff8008f34c",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/review.py": "4b6d47faeb1ffd9222547ba366e6780ada3283cfc861c6bdf04904c53dfa6c9b",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/segment_cpu.py": "50e202f3b2efb6b7e81da67d4b7ecdfdb5095168cd33306b563c812f2ead3870",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/update.py": "935a86a3c486242291a026b708c4efedd00bc9c55139110f89dfe6c8e93f58c3",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/state_digest.py": "21d57fab91499f4c36d15206f551a74dac48c5d3b4afc6726992bc4965e4c770",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/audit.py": "f70de46138c322831435a1c19cbb7ff38c06ed19842deb14b91b87815c0ad181",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/__init__.py": "03d6ee2bf9bb4a3b76cc8c697c27c580d14965272e54c465e218273b5735e71b",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/segments.py": "ee8c33cbfaeeff9d18ae43610664380596aa71891e16450efcc1deaea473f9b3",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/entry.py": "8e23dbfc754de178d261fd01a914b201eba0ae1bf06429b1bd59278c23410ea5",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/final_state_audit.py": "514579aac18cfdab0d42eefe15168655b622f608706dd1ae52f2bebee7a442c9",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/prepare.py": "e58645a9833a9dc93f7e8bf793018b45e781a4d13dd598d25e0049f60cde7ecb",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/launch.py": "2769e88ccce9b98561f2609aa02c473dc98b67e121f681a0382e977d71d9ced9",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/EVAL_CPU.sbatch": "610583527e00d4f14235fe9790eb9abf5e6b4c480e29179f4dcb22df41ede3f1",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/SEGMENT_CPU.sbatch": "ba212409783f2808f84fa2aa615817fde6a7fdd78f6c1f3aa5b9d898c13bd121",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/CPU.sbatch": "5b0b793e31bc05945360670241678de1537008a3914777d5d7b2b4a3f0c50d96",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/REVIEW_CPU.sbatch": "091cfce2564704ae28bd2559144d63af4ed97e97ac05d7427cde87c4922fb1d5",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/SEGMENT_GPU.sbatch": "15ba0fba29101f972ba3138766cee66afc87e827c79a5b6c1d01d779b79ffe8b",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/PREPARE_CPU.sbatch": "2f872320f1d64ede05db96a9e197df3d0748df7c430083f8adf3f97ffdce516d",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/EVAL_GPU.sbatch": "8fbfe71df6f60a9ad458fe752ce11808c5d77984090b6060d74c63a8a8b80b2f",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/LAUNCH_CPU.sbatch": "82c7a89800bb3e0b247ed1e6c3fbefe1501dbf03a9582dc9af493795d97ceaaa",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/GPU.sbatch": "16fb5a497b8247efc27acfc50ba54edb9b9c390f1f97ffdd74fad6b8101cba5b",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/plan.json": "98759619537d485509b1dc309c62dde7bdd1834e702564e5dd118e15a878ab6e",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/cpu_fixture_verified.json": "4c28aefceff8ab9932e39f7e64a6ad4f2395182b0b2382e23d6b2ca12f1b3f84",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development_contract.json": "f95e3d62f0754fc4246a92aa9114580a3d9c9465a1aa44a13546aaf4525bfe31",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/segmented_plan.json": "39ebc0bb8ebcf4136a2e6725c0ddfb92f30896d1c4f05207c52bf877af54e21d",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/results_review.py": "649ce89e31488146407dc05aa8f64062d2535550c6b81e8f9abb4e8604263950",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/weight_scale_preview/conditional_followup.json": "8c506264109aaea9c85dd48baa209b28b0e8f4c61208a59589aeea3c104ef18d",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/execution_plan.json": "ae788781ae45c564794538e3f4c3d66e72a6091aff351c7e7c6446275478086c",
+    "/path/to/Conv_AI/alignment/c0_reference_primitive/gpu_check/prepare.py": "b70133d305cafe940dbae0b3bc30c0f76e73d6e559f358879027064a3ad4307c",
+    "/path/to/Conv_AI/alignment/c0_reference_primitive/gpu_check/run.py": "e947d7fb1d3051fc38d8d725c90a82de828e99859188a13e6866f111a7d11e81",
+    "/path/to/Conv_AI/alignment/c0_reference_primitive/gpu_check/GPU.sbatch": "66ce91c6f4edef330a7b4ad22e4735453836b0910dd9d13ab9999ecf79af8ada",
+    "/path/to/Conv_AI/alignment/c0_reference_primitive/reference.py": "263e7db21cd3ef03a5b0c5602bb15ccb2bfd8ae178a9e811dbe7202011db4230",
+    "/path/to/Conv_AI/alignment/c0_reference_primitive/independently_verified.json": "4b261b27464311dde25d15dfe617602755b79d16c85c6717ec744618e338565d",
+    "/path/to/Conv_AI/alignment/c0_reference_primitive/CPU_7285875/summary.json": "d8befbad1f55f98aec96cf0d79acc74613b86692427f5dda2593f7bb0f4423e1",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/results_review/LATEST.json": "67f66dd833fbbcf835b3a3c3db687f265def9a47633c70e81affa116e2b3b4c2",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/results_review/CPU_7286116/summary.json": "087e34faeefaa5bf3e2ad364d57a6d03eda5a088d565749ba0bfd4166553b9cb",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/summary.json": "0a2c5e3ffd90d4e8d4be9240430a5473d76967e2fc84e28088db60c1d45ccc86",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/training_verified.json": "f03678b9c21629df533cae6a4a8e66d7bed865ce592893b8f5b3650534ea3d07",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/training_verified.json": "cbb727f7b38f011a78b4fdac24e024bfb1857a3e372b16835d8fbfa8c2421735",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/learning_review/CPU_7273788/validation_by_window.csv": "1b4e09fab1fb1bae896f06a8825c86b4ce7cd354f81cb58392b6418942aced64",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/learning_review/CPU_7262994/validation_by_window.csv": "f33adaa5f1d00f08723da2cb1d1bb1ccc38aef617df16c905444638c6efb427c",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/plan.json": "524419c0692d82cd15e8e1bb9608085b4c19f16e895af8293670d5a294b58259",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/segmented_plan.json": "516ea21a329aebb075df8230152b47601df8f9552c3fcb4155149392b8b02dc8"
+  },
+  "previous_completed_report": {
+    "cpu_job": "7286116",
+    "status": "completed",
+    "path": "/path/to/Conv_AI/alignment/native_kv_weight_followup/results_review/CPU_7286116",
+    "summary_sha256": "087e34faeefaa5bf3e2ad364d57a6d03eda5a088d565749ba0bfd4166553b9cb"
+  },
+  "primitive_CPU": {
+    "observed_utc": "2026-11-24T14:41:57.318035+00:00",
+    "CPU_job": "7285875",
+    "actual_state": "COMPLETED",
+    "actual_allocation_seconds": 120,
+    "exit_code": "0:0",
+    "all_eight_CPU_properties_passed": true,
+    "exact_source_content_and_canonical_paths_match_admission": true,
+    "summary_sha256": "d8befbad1f55f98aec96cf0d79acc74613b86692427f5dda2593f7bb0f4423e1",
+    "synthetic_optimizer_steps": 3,
+    "policy_optimizer_steps": 0,
+    "GPU_calls": 0,
+    "actual_Cosmos_GPU_qualification": "not run",
+    "actual_policy_training": "not run",
+    "CUDA_RNG_on_real_GPU": "not run"
+  },
+  "points": [
+    {
+      "label": "common_10k",
+      "step": 10000,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/training/checkpoint_10000.pt.gz",
+        "bytes": 90760512,
+        "sha256": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98544981,
+        "uncompressed_sha256": "881fb6b7d65d6afbc436079f49932b4329b1f9f2fef830b2abe18683337f7a44",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8",
+      "checkpoint_plan": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/plan.json",
+      "expected_validation": {
+        "0": {
+          "key": "episode33:frame64",
+          "episode": 33,
+          "action_fm": 0.0010350079974159598
+        },
+        "1": {
+          "key": "episode33:frame193",
+          "episode": 33,
+          "action_fm": 0.002161602955311537
+        },
+        "14": {
+          "key": "episode19:frame62",
+          "episode": 19,
+          "action_fm": 0.0006346196751110256
+        },
+        "15": {
+          "key": "episode19:frame186",
+          "episode": 19,
+          "action_fm": 0.0005378182395361364
+        },
+        "28": {
+          "key": "episode84:frame61",
+          "episode": 84,
+          "action_fm": 0.0006964202038943768
+        },
+        "29": {
+          "key": "episode84:frame184",
+          "episode": 84,
+          "action_fm": 0.0011690823594108224
+        },
+        "40": {
+          "key": "episode48:frame69",
+          "episode": 48,
+          "action_fm": 0.002852232428267598
+        },
+        "41": {
+          "key": "episode48:frame207",
+          "episode": 48,
+          "action_fm": 0.00214070500805974
+        },
+        "56": {
+          "key": "episode41:frame58",
+          "episode": 41,
+          "action_fm": 0.0007098817150108516
+        },
+        "57": {
+          "key": "episode41:frame176",
+          "episode": 41,
+          "action_fm": 0.003837635973468423
+        },
+        "72": {
+          "key": "episode92:frame69",
+          "episode": 92,
+          "action_fm": 0.00037158027407713234
+        },
+        "73": {
+          "key": "episode92:frame209",
+          "episode": 92,
+          "action_fm": 0.0012259853538125753
+        },
+        "84": {
+          "key": "episode10:frame95",
+          "episode": 10,
+          "action_fm": 0.0008228482911363244
+        },
+        "85": {
+          "key": "episode10:frame286",
+          "episode": 10,
+          "action_fm": 0.0003757183440029621
+        },
+        "94": {
+          "key": "episode17:frame62",
+          "episode": 17,
+          "action_fm": 0.0012120504397898912
+        },
+        "95": {
+          "key": "episode17:frame186",
+          "episode": 17,
+          "action_fm": 0.0033020866103470325
+        },
+        "112": {
+          "key": "episode14:frame64",
+          "episode": 14,
+          "action_fm": 0.0022714161314070225
+        },
+        "113": {
+          "key": "episode14:frame192",
+          "episode": 14,
+          "action_fm": 0.0016772262752056122
+        },
+        "126": {
+          "key": "episode27:frame58",
+          "episode": 27,
+          "action_fm": 0.0017080240650102496
+        },
+        "127": {
+          "key": "episode27:frame174",
+          "episode": 27,
+          "action_fm": 0.0007297691190615296
+        }
+      }
+    },
+    {
+      "label": "matched_native",
+      "step": 15000,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v216_contact_direct/training/matched_native/checkpoint_15000.pt.gz",
+        "bytes": 91019328,
+        "sha256": "235cd63ff35a030d7435355271bf48a504afe188598f2db43e41b44943a1f3ec",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98525525,
+        "uncompressed_sha256": "1f2883cf4540a32461cf469436dfdf0c197fdbc1e16ff5aa9c8245c44609134f",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "fingerprint": "209110ac1796144e58351d85e5215c87cfbd23b8094709f9927f12b061a69be9",
+      "checkpoint_plan": "/path/to/Conv_AI/alignment/v216_contact_direct/production/plan.json",
+      "expected_validation": {
+        "0": {
+          "key": "episode33:frame64",
+          "episode": 33,
+          "action_fm": 0.0010831058025360107
+        },
+        "1": {
+          "key": "episode33:frame193",
+          "episode": 33,
+          "action_fm": 0.0021523351315408945
+        },
+        "14": {
+          "key": "episode19:frame62",
+          "episode": 19,
+          "action_fm": 0.0006673618336208165
+        },
+        "15": {
+          "key": "episode19:frame186",
+          "episode": 19,
+          "action_fm": 0.0005252446280792356
+        },
+        "28": {
+          "key": "episode84:frame61",
+          "episode": 84,
+          "action_fm": 0.0006875148974359035
+        },
+        "29": {
+          "key": "episode84:frame184",
+          "episode": 84,
+          "action_fm": 0.0011889638844877481
+        },
+        "40": {
+          "key": "episode48:frame69",
+          "episode": 48,
+          "action_fm": 0.0030224358197301626
+        },
+        "41": {
+          "key": "episode48:frame207",
+          "episode": 48,
+          "action_fm": 0.0021456689573824406
+        },
+        "56": {
+          "key": "episode41:frame58",
+          "episode": 41,
+          "action_fm": 0.0006947163492441177
+        },
+        "57": {
+          "key": "episode41:frame176",
+          "episode": 41,
+          "action_fm": 0.003908737096935511
+        },
+        "72": {
+          "key": "episode92:frame69",
+          "episode": 92,
+          "action_fm": 0.0003658486530184746
+        },
+        "73": {
+          "key": "episode92:frame209",
+          "episode": 92,
+          "action_fm": 0.001315198722295463
+        },
+        "84": {
+          "key": "episode10:frame95",
+          "episode": 10,
+          "action_fm": 0.0008402826497331262
+        },
+        "85": {
+          "key": "episode10:frame286",
+          "episode": 10,
+          "action_fm": 0.0003746778820641339
+        },
+        "94": {
+          "key": "episode17:frame62",
+          "episode": 17,
+          "action_fm": 0.0012294769985601306
+        },
+        "95": {
+          "key": "episode17:frame186",
+          "episode": 17,
+          "action_fm": 0.0034283797722309828
+        },
+        "112": {
+          "key": "episode14:frame64",
+          "episode": 14,
+          "action_fm": 0.0022092268336564302
+        },
+        "113": {
+          "key": "episode14:frame192",
+          "episode": 14,
+          "action_fm": 0.0017918342491611838
+        },
+        "126": {
+          "key": "episode27:frame58",
+          "episode": 27,
+          "action_fm": 0.0017780631314963102
+        },
+        "127": {
+          "key": "episode27:frame174",
+          "episode": 27,
+          "action_fm": 0.0007336661219596863
+        }
+      }
+    },
+    {
+      "label": "weight_001",
+      "step": 15000,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/native_kv_alignment_followup/training/checkpoint_15000.pt.gz",
+        "bytes": 91017668,
+        "sha256": "b85f8c7b588be1191e525095dca505302f9eedbd665ab9c48d00452beb020271",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98522453,
+        "uncompressed_sha256": "1ebdb47ff45f361d6d9e43fb3a4d159c15cd093c9b75d0da05bed0e9f27a00c4",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "fingerprint": "4f30a63ac5f65954c716c409507216be7e9b73c56bf81ca2203f9b7188e350e6",
+      "checkpoint_plan": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/segmented_plan.json",
+      "expected_validation": {
+        "0": {
+          "key": "episode33:frame64",
+          "episode": 33,
+          "action_fm": 0.0010675659868866205
+        },
+        "1": {
+          "key": "episode33:frame193",
+          "episode": 33,
+          "action_fm": 0.002236210973933339
+        },
+        "14": {
+          "key": "episode19:frame62",
+          "episode": 19,
+          "action_fm": 0.0006810830091126263
+        },
+        "15": {
+          "key": "episode19:frame186",
+          "episode": 19,
+          "action_fm": 0.0005167999188415706
+        },
+        "28": {
+          "key": "episode84:frame61",
+          "episode": 84,
+          "action_fm": 0.0006754231872037053
+        },
+        "29": {
+          "key": "episode84:frame184",
+          "episode": 84,
+          "action_fm": 0.0011966228485107422
+        },
+        "40": {
+          "key": "episode48:frame69",
+          "episode": 48,
+          "action_fm": 0.003004776081070304
+        },
+        "41": {
+          "key": "episode48:frame207",
+          "episode": 48,
+          "action_fm": 0.002192572457715869
+        },
+        "56": {
+          "key": "episode41:frame58",
+          "episode": 41,
+          "action_fm": 0.000713340996298939
+        },
+        "57": {
+          "key": "episode41:frame176",
+          "episode": 41,
+          "action_fm": 0.0038277606945484877
+        },
+        "72": {
+          "key": "episode92:frame69",
+          "episode": 92,
+          "action_fm": 0.0003571270208340138
+        },
+        "73": {
+          "key": "episode92:frame209",
+          "episode": 92,
+          "action_fm": 0.0012625899398699403
+        },
+        "84": {
+          "key": "episode10:frame95",
+          "episode": 10,
+          "action_fm": 0.0008267931989394128
+        },
+        "85": {
+          "key": "episode10:frame286",
+          "episode": 10,
+          "action_fm": 0.00038841544301249087
+        },
+        "94": {
+          "key": "episode17:frame62",
+          "episode": 17,
+          "action_fm": 0.001199430669657886
+        },
+        "95": {
+          "key": "episode17:frame186",
+          "episode": 17,
+          "action_fm": 0.0034157324116677046
+        },
+        "112": {
+          "key": "episode14:frame64",
+          "episode": 14,
+          "action_fm": 0.002268287818878889
+        },
+        "113": {
+          "key": "episode14:frame192",
+          "episode": 14,
+          "action_fm": 0.0018066478660330176
+        },
+        "126": {
+          "key": "episode27:frame58",
+          "episode": 27,
+          "action_fm": 0.0017722172196954489
+        },
+        "127": {
+          "key": "episode27:frame174",
+          "episode": 27,
+          "action_fm": 0.000756339926738292
+        }
+      }
+    },
+    {
+      "label": "weight_01",
+      "step": 15000,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/native_kv_weight_followup/training/checkpoint_15000.pt.gz",
+        "bytes": 91007425,
+        "sha256": "ce65a58eda7216223ea9ac2eb0504f7f89c7dc4112a3bca05311748d19ed85c5",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98526677,
+        "uncompressed_sha256": "dfe2c62e4863a096e9e6f2dfeae09834b4c40c23f78f14d6ef47337fbc2ab193",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "fingerprint": "99ca97d2455fc4a98cb601bcc6ef7ab0a94ac1600d2078b85843d48f08a926af",
+      "checkpoint_plan": "/path/to/Conv_AI/alignment/native_kv_weight_followup/segmented_plan.json",
+      "expected_validation": {
+        "0": {
+          "key": "episode33:frame64",
+          "episode": 33,
+          "action_fm": 0.0011734797153621912
+        },
+        "1": {
+          "key": "episode33:frame193",
+          "episode": 33,
+          "action_fm": 0.0023374322336167097
+        },
+        "14": {
+          "key": "episode19:frame62",
+          "episode": 19,
+          "action_fm": 0.0009429238853044808
+        },
+        "15": {
+          "key": "episode19:frame186",
+          "episode": 19,
+          "action_fm": 0.0004924790118820965
+        },
+        "28": {
+          "key": "episode84:frame61",
+          "episode": 84,
+          "action_fm": 0.0007198612438514829
+        },
+        "29": {
+          "key": "episode84:frame184",
+          "episode": 84,
+          "action_fm": 0.0012435407843440771
+        },
+        "40": {
+          "key": "episode48:frame69",
+          "episode": 48,
+          "action_fm": 0.002694822382181883
+        },
+        "41": {
+          "key": "episode48:frame207",
+          "episode": 48,
+          "action_fm": 0.002402371494099498
+        },
+        "56": {
+          "key": "episode41:frame58",
+          "episode": 41,
+          "action_fm": 0.0007819087477400899
+        },
+        "57": {
+          "key": "episode41:frame176",
+          "episode": 41,
+          "action_fm": 0.0041424864903092384
+        },
+        "72": {
+          "key": "episode92:frame69",
+          "episode": 92,
+          "action_fm": 0.0003612053405959159
+        },
+        "73": {
+          "key": "episode92:frame209",
+          "episode": 92,
+          "action_fm": 0.0011209946824237704
+        },
+        "84": {
+          "key": "episode10:frame95",
+          "episode": 10,
+          "action_fm": 0.0007839351310394704
+        },
+        "85": {
+          "key": "episode10:frame286",
+          "episode": 10,
+          "action_fm": 0.00036653431016020477
+        },
+        "94": {
+          "key": "episode17:frame62",
+          "episode": 17,
+          "action_fm": 0.0011288279201835394
+        },
+        "95": {
+          "key": "episode17:frame186",
+          "episode": 17,
+          "action_fm": 0.003956110682338476
+        },
+        "112": {
+          "key": "episode14:frame64",
+          "episode": 14,
+          "action_fm": 0.0021461835131049156
+        },
+        "113": {
+          "key": "episode14:frame192",
+          "episode": 14,
+          "action_fm": 0.002052106661722064
+        },
+        "126": {
+          "key": "episode27:frame58",
+          "episode": 27,
+          "action_fm": 0.0016568932915106416
+        },
+        "127": {
+          "key": "episode27:frame174",
+          "episode": 27,
+          "action_fm": 0.0008231374667957425
+        }
+      }
+    }
+  ],
+  "validation_indices": [
+    0,
+    1,
+    14,
+    15,
+    28,
+    29,
+    40,
+    41,
+    56,
+    57,
+    72,
+    73,
+    84,
+    85,
+    94,
+    95,
+    112,
+    113,
+    126,
+    127
+  ],
+  "independent_validation_episodes": 10,
+  "policy_optimizer_updates": 0,
+  "scored_rollouts": 0,
+  "new_Shared_assets": 0,
+  "expected_trainable_tensors": 336,
+  "expected_trainable_elements": 8160256,
+  "native_action_training_repeats": 4,
+  "comparisons": "Exact archived FM and exact fixed common-C0 reference at all four endpoints; no tolerance relaxation.",
+  "future_RGB_tripwire_points": [
+    "common_10k",
+    "weight_01"
+  ],
+  "scope": "Actual-model reference qualification only. No new alignment method training or control-performance claim."
+}

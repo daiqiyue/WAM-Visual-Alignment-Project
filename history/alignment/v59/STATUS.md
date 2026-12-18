@@ -1,0 +1,1 @@
+2026-11-16T11:39:38.613767+00:00: GPU7110992COMPLETED370s; actualnative/RNGexact16,alltrainablefingerprintsunchanged; H17/videoLoRA/actiongradpositive; teacher/capture/projectorremovednative8x7repeatsexact. Coef0.00021384427546209826,heldout20windows10episodesnotfit. Newupdates0/newrollouts0. Onlyv60finitequalificationadmitted; mainnotadmitted.

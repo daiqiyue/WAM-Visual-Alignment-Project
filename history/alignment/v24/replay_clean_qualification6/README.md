@@ -1,0 +1,9 @@
+# Same-state canonical rendering with an independent native camera reference
+
+The original task0/plus_case001 and capture steps0/64/128 remain fixed. The completed attempt2 unmodified OOD control replay is reused read-only. Two new isolated processes run (1) all304 commands in the unperturbed Plus base task and (2) the original OOD task with the sensor-time canonical probe. No policy is loaded or action resampled.
+
+Require all305 physical states identical across all three passes, all3 original OOD RGB/proprio pairs unchanged, all78 physical model checks, exact per-sensor copied state/RNG/source transparency, and all3 canonical two-camera RGB pairs identical to the independent native Plus-base replay. Renderer contexts are explicitly switched and restored; native sensor return objects and modality metadata are preserved. The CPU hook and contact fixtures are reused with byte-identical source.
+
+Attempt5 proved the original OOD first input and canonical wrist/proprio exact, but historical original-LIBERO clean external RGB differs. Source code shows Plus zero-view pose/quaternion rounding to4 decimals, absent from original LIBERO. This is not a reason to modify old evaluation cameras or relax pixel checks. This version uses an independent native Plus-base reference with identical Plus cameras, preserves the cross-package mismatch, and verifies all capture RGB exactly. The old clean video is lossy and is visual context, not a byte reference. No original-policy bug is inferred.
+
+Entries: evidence/plan.json,provenance.json,submission.json;outputs/canonical_control/result.json;outputs/probe/result.json;evidence/completed.json. Qualification is one-case infrastructure evidence only, not a new success rate or proof of the original full trajectory, whose beyond-initial states were not saved. No exposed development trajectory enters training. All logs/assets/snapshots use shared course storage; source remains personal.

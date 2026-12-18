@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "utc": "2026-11-15T05:33:46.946633+00:00",
+  "plan_sha256": "54cad77ecc3a076c2038df07981e7e68689add85f27a0479f7a13102548c8aae",
+  "native_bypass_exact_common_parameters_optimizer_rng": true,
+  "native_bypass_exact_updates": true,
+  "all_four_restore_and_native_inference_passed": true,
+  "both_readouts_receive_action_gradient_and_update": true,
+  "both_small_fit_action_losses_improved": true,
+  "small_fit": {
+    "online_current": {
+      "initial": 0.0008835827320581302,
+      "final": 0.0007900102791609243,
+      "improved": true
+    },
+    "distilled_current": {
+      "initial": 0.0008835827320581302,
+      "final": 0.0007800600433256477,
+      "improved": true
+    }
+  },
+  "main_optimizer_updates": 320,
+  "restore_probe_updates": 12,
+  "rollouts": 0,
+  "variants": {
+    "native": {
+      "updates": 16,
+      "status": "completed"
+    },
+    "zero": {
+      "updates": 16,
+      "status": "completed"
+    },
+    "online_current": {
+      "updates": 16,
+      "status": "completed"
+    },
+    "distilled_current": {
+      "updates": 16,
+      "status": "completed"
+    },
+    "online_current_smallfit128": {
+      "updates": 128,
+      "status": "completed"
+    },
+    "distilled_current_smallfit128": {
+      "updates": 128,
+      "status": "completed"
+    }
+  },
+  "source_sha256": "c07f6c78ce728dbbb9e61accdf57f6e9bbf0e7b5732b85ce7023136bc2612469"
+}

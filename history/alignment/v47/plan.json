@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-15T23:17:12.381713+00:00",
+  "scope": "CPU readout diagnostic onexisting350teacherfeatures/30same-statepairs; no student orpolicy training",
+  "fixed_comparison": [
+    "rawTheiaencoderpatches",
+    "singlepretrainedTheiaDINOv2-largereadout"
+  ],
+  "target": "Theia-predictedDINOv2 features, not actualDINOv2encoding",
+  "cases": "all30previouslyexposedLongvisualdevelopmentpairs;10tasks3categories5offsets2views;nofiltering",
+  "precision": "CPUFP32readout on existingBF16encoderpatches; noGPU-BF16equivalenceclaim",
+  "metrics": [
+    "rawcosinereproduction",
+    "withinspacepatchcosine",
+    "withinspaceabsolute-relative-L2",
+    "withinspaceOODerror/cleantemporalchange",
+    "withinspaceclean-temporal-fractional-change",
+    "sameview/timecorrect-pairvsmean9wrong-taskcosmargin"
+  ],
+  "correctness": [
+    "strictallselectedreadoutweights",
+    "officialheadASTonly;noAutoModelconstructor/network",
+    "196patchwithoutCLSvsdummyCLSparity",
+    "frozenreadoutinputgradientrealclean0/+2pair;nooptimizer"
+  ],
+  "decision": "Requires agent review before anypolicyqualification; no automaticnewtraining. Reducedmismatchalone orcollapseisnotsufficient; preserveallviews/perturbations anddiscrimination. AnylatertrainingonlycleanLIBERO.",
+  "training_updates": 0,
+  "new_GPU_compute": 0,
+  "new_RGBencodings": 0,
+  "new_rollouts": 0,
+  "sources": {
+    "alignment/v47/probe.py": "76e8b085d741204ad05d1a7d4f5de0a7ade8cf9aa43bf86b7cd430e50ff8efc7",
+    "alignment/v47/readout.py": "ae1e9e39c59a7fb7710163846a7c4bc2edfe30674a971c590f95b418d4688ca4",
+    "alignment/v47/probe.sbatch": "e172fe0637df8cfc95a58c63c5ea3d9559fc43115992c6ec0b50c6ce26303f05",
+    "alignment/v43/plan_v2.json": "18cbc73acecf6f5acc8c0a0dd5005585e1adba9f0166e755ea5d04565f89d26a",
+    "alignment/v43/revision_check_v2/result.json": "62619d653ea4b31dc0414c1279fbb9bcc25e818471d34eda830f76b02eb766ac",
+    "alignment/v6/evidence/theia_assets.json": "25bb6d0d50b9cb4c65714ad5b93ef20ec54ba9071547a3907ac40f4c78c3faae",
+    "alignment/v33/common.py": "c423e49f16c14e593ed9ef92d436cdec470a9731a76bf839b11a50f1de227b9c"
+  },
+  "identity_sha256": "80119d0e8688650d11a784b5a2c9fc874f184d7a777cf592f02c60908552a1ba"
+}

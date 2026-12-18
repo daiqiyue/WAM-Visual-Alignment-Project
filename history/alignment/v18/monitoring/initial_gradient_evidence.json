@@ -1,0 +1,43 @@
+{
+  "checked_UTC": "2026-11-09T20:10:51.656841+00:00",
+  "source": "existing calibration and first update diagnostics only; no new backward pass",
+  "calibration_clean_semantic_parameter_norms": {
+    "projector": 1.259506102811358,
+    "video_LoRA": 0.0016327517813779161
+  },
+  "weighted_clean_semantic_parameter_norms": {
+    "projector": 2.1939339100189272,
+    "video_LoRA": 0.0028440906255341384
+  },
+  "first_update_logged_norms": [
+    {
+      "mode": "native_theia_current",
+      "phase": "zero_teacher16_attempt0",
+      "first_global_preclip_norm": 0.11474093049764633,
+      "first_video_postclip_norm": 0.0150523092597723
+    },
+    {
+      "mode": "native_theia_current",
+      "phase": "theia5000_attempt0",
+      "first_global_preclip_norm": 2.214423894882202,
+      "first_video_postclip_norm": 0.007036563009023666
+    },
+    {
+      "mode": "native_memory_theia_current",
+      "phase": "zero_teacher16_attempt0",
+      "first_global_preclip_norm": 0.1147565245628357,
+      "first_video_postclip_norm": 0.015170726925134659
+    },
+    {
+      "mode": "native_memory_theia_current",
+      "phase": "theia5000_attempt0",
+      "first_global_preclip_norm": 2.2144253253936768,
+      "first_video_postclip_norm": 0.007140809204429388
+    }
+  ],
+  "source_location": "alignment/v18/objective.py:85-88; global norm returned by clip_grad_norm before clipping; video norm computed after clipping",
+  "limits": "Calibration per-parameter probe is clean semantic only, not the whole clean/aug/video joint gradient. H17-median0.1 does not bound projector parameter norm. Extra head is a documented shared-global-clip difference. Postclip gradient scaling is not an effective AdamW learning-rate ratio and is not proof of a control failure cause. No recipe changed.",
+  "new_GPU_jobs": 0,
+  "new_rollouts": 0,
+  "new_training": 0
+}

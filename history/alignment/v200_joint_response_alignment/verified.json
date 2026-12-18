@@ -1,0 +1,54 @@
+{
+  "utc": "2026-11-21T02:08:50.606730+00:00",
+  "job": "7208100",
+  "source": "9c7f8210ddb6ff54188b520c84b8885470247c9143966666bc21373b3ce2251a",
+  "plan": "82bff22b047a46d922e98c00538d06a812bfd5098f35e6301631ffe937976680",
+  "training_steps_per_arm": 128,
+  "all_matched_baseline_steps_exact": true,
+  "restore_exact": true,
+  "gradient": {
+    "video_lora_gradient": 0.00046446501955478006,
+    "only_current_visible_tokens_direct": true
+  },
+  "result": {
+    "motion": {
+      "still": {
+        "episodes": 64,
+        "matched": 0.015642043895324826,
+        "aligned": 0.015641643223633733,
+        "difference": -4.0067169109426137e-07,
+        "episode95_m": [
+          -4.061008331325607e-06,
+          3.416760610462508e-06
+        ]
+      },
+      "moving": {
+        "episodes": 54,
+        "matched": 0.020360208103445986,
+        "aligned": 0.02035679348264259,
+        "difference": -3.414620803395093e-06,
+        "episode95_m": [
+          -7.431576975139381e-06,
+          6.778669891572427e-07
+        ]
+      }
+    },
+    "action": {
+      "action_mae": {
+        "matched": 0.011985757913683134,
+        "aligned": 0.011978356292355967
+      },
+      "first_four": {
+        "matched": 0.012005998303370709,
+        "aligned": 0.011964646076813325
+      }
+    }
+  },
+  "short_clean_gate": true,
+  "trace_sha256": {
+    "/path/to/Conv_AI/alignment/v200_joint_response_alignment/GPU_7208100/matched_native_updates.jsonl": "2c0dc07774af23884b0683f1b2f70abf488912bce0ed5f4d144fbb3f9f4dc3c2",
+    "/path/to/Conv_AI/alignment/v200_joint_response_alignment/GPU_7208100/joint_response_updates.jsonl": "54216409a4bbf2f688cfabe476f99485aa5cafc3a369abc592764e7e6eb2298d"
+  },
+  "new_rollouts": 0,
+  "shared_writes": 0
+}

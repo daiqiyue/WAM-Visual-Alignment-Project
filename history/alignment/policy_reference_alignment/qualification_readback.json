@@ -1,0 +1,49 @@
+{
+  "utc": "2026-11-24T16:37:27.560806+00:00",
+  "status": "GPU_and_independent_CPU_qualification_completed_main_queue_active",
+  "GPU_job": "7287194",
+  "GPU_seconds": 908,
+  "CPU_audit_job": "7287295",
+  "CPU_seconds": 39,
+  "zero_reference_original17_updates_exact": true,
+  "fixed10_train_windows_gradient_proof": true,
+  "retained_updates_per_arm": 16,
+  "new_valid_rollouts": 0,
+  "main_jobs": {
+    "reference_control": "7287300",
+    "reference_and_KV": "7287301"
+  },
+  "main_status": "PENDING Priority at readback, not completed",
+  "model_outputs": {
+    "reference_control": {
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/policy_reference_alignment/qualification/reference_control/checkpoint_10016.pt.gz",
+        "bytes": 90749115,
+        "sha256": "8a19ad7b1c1a1a36594be4a24a7af9442594f9bbe244a0dc47b3432e1ec87285",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98390933,
+        "uncompressed_sha256": "ef19dfa14d15cf618b59d0db363790945dd187b22ca3c511d440c1e6d19cbcab",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "checkpoint_fingerprint": "6c9bdc17f831d68c1ed921c49bfe5a78b3f800bba9bbf950b922b53eaae2266e",
+      "full_state_sha256": "24bc38f194bafe80f95cf74f56af6f6f37b5d9b0c0a5ec42ded5b73472d57b63",
+      "fixed_reference_fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8"
+    },
+    "reference_and_KV": {
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/policy_reference_alignment/qualification/reference_and_KV/checkpoint_10016.pt.gz",
+        "bytes": 90745743,
+        "sha256": "da352b9c7b99266986e6c8cc3f1f333ca764e046485a42f657de52c7917e6a64",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98390933,
+        "uncompressed_sha256": "0351ebdbe88fbb7b06359050b68d9779d1bde52f0c197931a5426dbae934f492",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "checkpoint_fingerprint": "f561f39b6bd7fbaf547b56721ae39cb2acab0f2b02fb59e0afdeea21613cf01b",
+      "full_state_sha256": "13600eead9dab7eb3ae2932221400065c1cf97a4234ee37a5867f9fb5e321886",
+      "fixed_reference_fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8"
+    }
+  }
+}

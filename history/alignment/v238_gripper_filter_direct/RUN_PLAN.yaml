@@ -1,0 +1,10 @@
+version: v238
+checkpoint: v184_clean_post_train_10000
+policy_change: fixed_v220_gripper_reversal_filter
+stages:
+  archived_trigger_check: {status: completed}
+  initial_dispatch: {status: failed, job: 7219855, evidence: recovery_submission.json}
+  direct_dispatch: {status: running, job: 7220151}
+  clean: {status: completed, job: 7219899, cases: 20, evidence: development/verified_filter_prefix_20.json}
+  plus_development: {status: running, current_job: 7220213, cases: 120}
+  optimizer_updates: {status: not_run}

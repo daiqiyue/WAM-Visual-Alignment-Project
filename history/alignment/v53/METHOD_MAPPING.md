@@ -1,0 +1,1 @@
+Theia768维clean时间变化norm→external196patch概率图；真实未来教师仅为loss候选目标，不是actor输入。无新图像增强。保留全特征teacher监督与均匀图对照；候选尚未训练。

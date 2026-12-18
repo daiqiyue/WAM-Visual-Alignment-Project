@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-16T14:59:57.930310+00:00",
+  "failed_GPU": 7114374,
+  "allocated_GPU_seconds": 489,
+  "error": "ExistingKLrequires targetshape(1,196); new helper supplied(196,).",
+  "affected_scope": "Onlyv63newreadonly probe, firsttrainwindow; zerooptimizerupdates/rollouts, no oldmodels/results changed.",
+  "CPU_GPU_labels_completed": 40,
+  "max_label_abs_error": 1.3713724911212921e-06,
+  "max_label_TV": 4.8157526180148125e-06,
+  "gradients_completed": 0,
+  "checkpoint_restore_test": "not run",
+  "minimal_repro": "test_contract.py usesall40actualCSA labels; verify referenceKL/gradient and bitwise probabilities.",
+  "repair": "Onlyadd policyKLbatchdimension in subclass target(); rawmap_rgb/weights/teacher/RNG/coefficient/data unchanged."
+}

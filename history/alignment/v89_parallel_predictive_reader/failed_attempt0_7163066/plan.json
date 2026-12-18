@@ -1,0 +1,26 @@
+{
+  "status": "CPU_only_prototype_before_GPU_or_training",
+  "utc": "2026-11-18T22:52:38.602228+00:00",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v89_parallel_predictive_reader/test_cpu.py": "93dfecd1b4738868eae293a01c5ed26707a31ff440fad75a66261a810cf3307a",
+    "/path/to/Conv_AI/alignment/v89_parallel_predictive_reader/__init__.py": "ae31952b9a1cdf1a2434bb134eb74c73a9677be37d580aeba6ac44282f74a63d",
+    "/path/to/Conv_AI/alignment/v89_parallel_predictive_reader/reader.py": "f92a3e772bf50bb747a3a16adf049d113dcc56fd7fde684a99177c7d08dee73c",
+    "/path/to/Conv_AI/alignment/v89_parallel_predictive_reader/CPU.sbatch": "869f637d7570135e8b84c062fe098fecf46e150fce0baa7663bffa9ee547d01e",
+    "/path/to/Conv_AI/phase1/vendor/DiT4DiT/DiT4DiT/model/modules/action_model/flow_matching_head/cross_attention_dit.py": "8ac2ab966e09aecaf888ca0e021ed1d8652e02cd84613dbcfba641e0da25570f",
+    "/path/to/Conv_AI/alignment/v66_arps/state.py": "2be0c25946d71374ea4da8a5d3b77979008ded950a6022b26de80802aac502aa"
+  },
+  "baseline": "Original native784 memory and original action DiT unchanged",
+  "new_architecture": "Separate normalized attention from original action queries to predicted32states; zero output projection; add action-space response before original final dropout",
+  "representation_source": "Future integration: existing clean-current-only PredictiveState using H8/H17/H27 video-pass tensors; current/future horizons and two views. Real future remains loss-only.",
+  "difference_from_v36": "v36 adds teacher-space projection to current video memory before native KV projection; this candidate has separately normalized action-query attention and never modifies native KV memory",
+  "difference_from_failed32": "No replacement of the original784memory; no concatenation changing native attention denominator",
+  "limitations": [
+    "CPU fixture uses actual vendor blocks at small width, not full-C0 sampler",
+    "At zero output initialization action gradient reaches output projections; states initially require their independent visual distillation loss",
+    "Hypothesis only; no evidence yet of target learning, control recovery, or OOD benefit"
+  ],
+  "optimizer_updates": 0,
+  "new_rollouts": 0,
+  "new_GPU_jobs": 0,
+  "training_admitted": false
+}

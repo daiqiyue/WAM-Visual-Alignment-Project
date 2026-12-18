@@ -1,0 +1,127 @@
+{
+  "status": "completed_all3_fixed5000_training_CPU_verified_evaluation_startup_running",
+  "utc": "2026-11-19T03:34:27.349425+00:00",
+  "training_CPU_job": 7164004,
+  "training_plan_sha256": "65584430f483c223aebae65d516924e5a85630642a92984692a8c2c209a2c0fa",
+  "rows": [
+    {
+      "arm": "none",
+      "initial_action_FM": 0.004338923799698766,
+      "final_action_FM": 0.004306003683358169,
+      "initial_own_aux": 0.0,
+      "final_own_aux": 0.0,
+      "updates": 5000,
+      "episodes": 308,
+      "windows": 4877,
+      "allocated_H100_seconds": 7169,
+      "allocated_H100_hours": 1.9913888888888889,
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/none/GPU_7164001/checkpoint_05000.pt.gz",
+        "bytes": 328787134,
+        "sha256": "585f38a6598b9c46aca2d1155c651816d34bde23850f24f4c2791639f734fefe",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 353667021,
+        "uncompressed_sha256": "6a5db83d6ceeadd169464ce38079a84e89cbc95ff97dbefe11559d25e82d6a04",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "GPU_roundtrip": {
+        "passed": true,
+        "step": 5000,
+        "parameters_exact": true,
+        "physical_actions_exact": true,
+        "optimizer_RNG_exact": true,
+        "optimizer_was_saved": true
+      }
+    },
+    {
+      "arm": "current",
+      "initial_action_FM": 0.004338923799698766,
+      "final_action_FM": 0.004289339133374341,
+      "initial_own_aux": 2.9644899469026376,
+      "final_own_aux": 1.6258000597147875,
+      "updates": 5000,
+      "episodes": 308,
+      "windows": 4877,
+      "allocated_H100_seconds": 11037,
+      "allocated_H100_hours": 3.0658333333333334,
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/current/GPU_7164002/checkpoint_05000.pt.gz",
+        "bytes": 376168019,
+        "sha256": "117bb87183ab4944b160ba87cdd8704bfa067a7a4305e5e50ba0e82471f4c3a9",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 406257889,
+        "uncompressed_sha256": "274700ef6cc0cbf02e6448bfdbb9e6818503f56b5a83ede6a0c1a0d034d0d1b8",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "GPU_roundtrip": {
+        "passed": true,
+        "step": 5000,
+        "parameters_exact": true,
+        "physical_actions_exact": true,
+        "optimizer_RNG_exact": true,
+        "optimizer_was_saved": true
+      }
+    },
+    {
+      "arm": "future",
+      "initial_action_FM": 0.004338923799698766,
+      "final_action_FM": 0.004304934970618055,
+      "initial_own_aux": 2.663459734177925,
+      "final_own_aux": 1.8510437406284708,
+      "updates": 5000,
+      "episodes": 308,
+      "windows": 4877,
+      "allocated_H100_seconds": 8406,
+      "allocated_H100_hours": 2.335,
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/future/GPU_7164003/checkpoint_05000.pt.gz",
+        "bytes": 376066645,
+        "sha256": "e278410855f63e2b08fff024be55a60ee6c22e58dd2f0bbbf9e332e9494b6a1a",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 406257889,
+        "uncompressed_sha256": "54554a4161d40731454187089c7fa99212fac11cacc922af4a8482e57b459406",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "GPU_roundtrip": {
+        "passed": true,
+        "step": 5000,
+        "parameters_exact": true,
+        "physical_actions_exact": true,
+        "optimizer_RNG_exact": true,
+        "optimizer_was_saved": true
+      }
+    }
+  ],
+  "total_retained_updates": 15000,
+  "allocated_training_H100_seconds": 26612,
+  "allocated_training_H100_hours": 7.392222222222222,
+  "capacity": {
+    "utc": "2026-11-19T03:30:17.888403+00:00",
+    "used_bytes": 397051189248,
+    "anticipated_bytes": 2150000000,
+    "cap_bytes": 400000000000,
+    "passed": true,
+    "implementation": "safe_storage atomic-rename retry",
+    "CPU_job": "7164498",
+    "execution_plan_sha256": "f411fa8cdbc21ee542d535373fbf9cfb02f73ead23a8a8c05e97e9f3ab2d24b3",
+    "training_completed_sha256": "63f0e667bf0f0b37e72966f1b427e7aeca83a52314a53a9a18b2f7a30c5ab8c9",
+    "initial_evaluation_asset_bytes": 997376,
+    "all3_training_finished": true,
+    "actual_GPU_deployment": "not run",
+    "new_rollouts": 0,
+    "note": "Serialized own-asset leases bound this cohort; unrelated external writes require a new whole-Team scan"
+  },
+  "plot_CPU_job": 7166032,
+  "clean_GPU_jobs": {
+    "none": 7164499,
+    "current": 7164500,
+    "future": 7164501
+  },
+  "completed_new_rollouts": 0,
+  "OOD_submitted": false,
+  "no_extra_training": true,
+  "scope": "Allocated GPU wall includes staging/validation/scans/save; no new control success rate"
+}

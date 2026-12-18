@@ -1,0 +1,157 @@
+{
+  "state": "completed240_valid_development_trials_not_goal_complete",
+  "checked_UTC": "2026-11-09T16:34:01.736332+00:00",
+  "primary_summary_sha256": "2e94e57b746412b7bcdbc49615a8200209434258047240107d1964bd9b050891",
+  "paired_summary_sha256": "18fcacf2e18a18adb61a79c3929a139a86b9ef23a482dbd86d45da4fe0904412",
+  "training_plan_sha256": "beb2641f801629522f50c213dea780d1fd7273d22e9de990d3b348569ae0c8ff",
+  "new_valid_rollouts": 160,
+  "reused_valid_rollouts": 80,
+  "total_policy_executions": 240,
+  "unique_case_specs": 40,
+  "task_initialization_groups": 10,
+  "raw_policy_failures": 66,
+  "all_failed_trials_steps520": true,
+  "new_policy_failures": 44,
+  "infrastructure_errors": 0,
+  "all_six_common_failure_cases": [
+    {
+      "case_id": "plus_case002",
+      "task_index": 0,
+      "category": "Sensor Noise"
+    },
+    {
+      "case_id": "plus_case013",
+      "task_index": 4,
+      "category": "Background Textures"
+    },
+    {
+      "case_id": "plus_case014",
+      "task_index": 4,
+      "category": "Sensor Noise"
+    },
+    {
+      "case_id": "plus_case019",
+      "task_index": 6,
+      "category": "Background Textures"
+    },
+    {
+      "case_id": "plus_case022",
+      "task_index": 7,
+      "category": "Background Textures"
+    },
+    {
+      "case_id": "plus_case023",
+      "task_index": 7,
+      "category": "Sensor Noise"
+    },
+    {
+      "case_id": "plus_case028",
+      "task_index": 9,
+      "category": "Background Textures"
+    },
+    {
+      "case_id": "plus_case029",
+      "task_index": 9,
+      "category": "Sensor Noise"
+    }
+  ],
+  "paired_ranges": [
+    {
+      "group": "Clean",
+      "control_successes": 29,
+      "method_successes": 29,
+      "policy_trials_per_model": 30,
+      "unique_case_specs": 10,
+      "training_seeds": 3,
+      "difference_pp": 0.0,
+      "descriptive_crossed_percentile2p5_pp": -16.666666666666664,
+      "descriptive_crossed_percentile97p5_pp": 13.33333333333333,
+      "seed0_difference_pp": -10.0,
+      "seed1_difference_pp": 10.0,
+      "seed2_difference_pp": 0.0,
+      "positive_seeds": 1,
+      "negative_seeds": 1,
+      "zero_seeds": 1
+    },
+    {
+      "group": "OOD",
+      "control_successes": 55,
+      "method_successes": 61,
+      "policy_trials_per_model": 90,
+      "unique_case_specs": 30,
+      "training_seeds": 3,
+      "difference_pp": 6.666666666666667,
+      "descriptive_crossed_percentile2p5_pp": -2.2222222222222254,
+      "descriptive_crossed_percentile97p5_pp": 16.666666666666668,
+      "seed0_difference_pp": 10.0,
+      "seed1_difference_pp": 6.666666666666667,
+      "seed2_difference_pp": 3.3333333333333335,
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "zero_seeds": 0
+    },
+    {
+      "group": "Light",
+      "control_successes": 26,
+      "method_successes": 27,
+      "policy_trials_per_model": 30,
+      "unique_case_specs": 10,
+      "training_seeds": 3,
+      "difference_pp": 3.3333333333333335,
+      "descriptive_crossed_percentile2p5_pp": -9.999999999999998,
+      "descriptive_crossed_percentile97p5_pp": 19.999999999999996,
+      "seed0_difference_pp": 10.0,
+      "seed1_difference_pp": 0.0,
+      "seed2_difference_pp": 0.0,
+      "positive_seeds": 1,
+      "negative_seeds": 0,
+      "zero_seeds": 2
+    },
+    {
+      "group": "Background",
+      "control_successes": 16,
+      "method_successes": 17,
+      "policy_trials_per_model": 30,
+      "unique_case_specs": 10,
+      "training_seeds": 3,
+      "difference_pp": 3.3333333333333335,
+      "descriptive_crossed_percentile2p5_pp": -13.33333333333333,
+      "descriptive_crossed_percentile97p5_pp": 20.0,
+      "seed0_difference_pp": 0.0,
+      "seed1_difference_pp": 10.0,
+      "seed2_difference_pp": 0.0,
+      "positive_seeds": 1,
+      "negative_seeds": 0,
+      "zero_seeds": 2
+    },
+    {
+      "group": "Sensor",
+      "control_successes": 13,
+      "method_successes": 17,
+      "policy_trials_per_model": 30,
+      "unique_case_specs": 10,
+      "training_seeds": 3,
+      "difference_pp": 13.333333333333334,
+      "descriptive_crossed_percentile2p5_pp": 0.0,
+      "descriptive_crossed_percentile97p5_pp": 36.66666666666667,
+      "seed0_difference_pp": 20.0,
+      "seed1_difference_pp": 10.0,
+      "seed2_difference_pp": 10.0,
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "zero_seeds": 0
+    }
+  ],
+  "resources": {
+    "new_model_cohort_GPU_seconds": 38260,
+    "extra_existing_checkpoint_diagnostic_GPU_seconds": 290,
+    "total_new_v17_GPU_seconds": 38550,
+    "reused_v16_GPU_seconds": 19050,
+    "combined_v16_plus_v17_GPU_seconds": 57600,
+    "checkpoint_bytes_all_six_retained_outputs_unique_inodes": 4131983138,
+    "checkpoint_storage_scope": "logical bytes of top-level retained/latest delta checkpoint files, including optimizer/RNG; hardlinks deduplicated, excludes common C0, environments/data and prior project versions"
+  },
+  "goal_achieved": false,
+  "reserved140": "not_run_not_submitted",
+  "next_decision": "Fixed C0 anchoring not selected: pooled clean unchanged and seed0 loss did not replicate. Next test frozen Theia CURRENT-frame semantic supervision as one new factor on augmentation-only and memory settings, all fresh C0; first real teacher-cache/correctness/gradient gates. No new teacher download or action-head/LR change, no v3-final/reserved use."
+}

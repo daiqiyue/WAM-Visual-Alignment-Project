@@ -1,0 +1,64 @@
+{
+  "checked_UTC": "2026-11-09T20:50:16.664244+00:00",
+  "source": "existing fixed5000 validation only",
+  "summary": [
+    {
+      "model": "Theia",
+      "metric": "action_loss",
+      "episodes": 10,
+      "method_lower": 2,
+      "method_higher": 8
+    },
+    {
+      "model": "Theia",
+      "metric": "official_optical_action_loss",
+      "episodes": 10,
+      "method_lower": 6,
+      "method_higher": 4
+    },
+    {
+      "model": "Theia",
+      "metric": "background_action_loss",
+      "episodes": 10,
+      "method_lower": 9,
+      "method_higher": 1
+    },
+    {
+      "model": "Theia",
+      "metric": "video_loss",
+      "episodes": 10,
+      "method_lower": 1,
+      "method_higher": 9
+    },
+    {
+      "model": "Memory+Theia",
+      "metric": "action_loss",
+      "episodes": 10,
+      "method_lower": 2,
+      "method_higher": 8
+    },
+    {
+      "model": "Memory+Theia",
+      "metric": "official_optical_action_loss",
+      "episodes": 10,
+      "method_lower": 3,
+      "method_higher": 7
+    },
+    {
+      "model": "Memory+Theia",
+      "metric": "background_action_loss",
+      "episodes": 10,
+      "method_lower": 9,
+      "method_higher": 1
+    },
+    {
+      "model": "Memory+Theia",
+      "metric": "video_loss",
+      "episodes": 10,
+      "method_lower": 1,
+      "method_higher": 9
+    }
+  ],
+  "data": "alignment/v18/monitoring/final_validation_task_tradeoffs.csv",
+  "limits": "One heldout episode per dataset task, two windows each. Dataset task indices differ from official evaluation task indices; do not join integers blindly. Offline losses, not control gains. No new evaluation, teacher computation or GPU."
+}

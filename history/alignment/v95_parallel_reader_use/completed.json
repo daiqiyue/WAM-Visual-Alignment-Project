@@ -1,0 +1,92 @@
+{
+  "status": "completed_independent_CPU_trained_reader_diagnostic_audit",
+  "utc": "2026-11-19T05:08:39.445688+00:00",
+  "CPU_job": "7167053",
+  "GPU_job": 7167003,
+  "verification_plan_sha256": "10ed59f106d03c9b30e078253896b3ee8efe1b8316a2445422e2c4c23d83bb42",
+  "GPU_result_sha256": "86ac7758c0df739c1ad2f58e97e92e9737f31f7fc8c062c68d50f1be7f320ceb",
+  "sampled_validation_sources": {
+    "none": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/none/GPU_7164001/validation_full_00000.json",
+      "sha256": "af4641a7d6ec2f1a5831a64f6a7e1d5151650abfece2ac4d8195050a0f918b20"
+    },
+    "current": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/current/GPU_7164002/validation_full_00000.json",
+      "sha256": "da0b0869701727998d6280f7328820a593ee6650b33c9385bf0dc1e7f0e53f9a"
+    },
+    "future": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/future/GPU_7164003/validation_full_00000.json",
+      "sha256": "cd1fe12c2c97245ca440b41bcdbbf1c16104915fd7c7d0a4f11a042a7f1b1ec3"
+    }
+  },
+  "raw_actions": 1920,
+  "raw_additions": 7680,
+  "all60_native_replay_chunks_byte_exact": true,
+  "native_BF16_dtype_measured": true,
+  "all_raw_action_differences_recomputed": true,
+  "new_training_updates": 0,
+  "new_rollouts": 0,
+  "results": [
+    {
+      "arm": "none",
+      "BF16_addition_changed_fraction": 0.8142645941840277,
+      "FP32_sum_changed_fraction": 0.9999986436631945,
+      "mean_native_RMS": 10.98424602597952,
+      "mean_raw_branch_RMS": 0.10421501902746969,
+      "mean_effective_added_RMS": 0.10558269617613406,
+      "zero_states": {
+        "windows_with_action_change": 20,
+        "windows": 20,
+        "mean_motion6_RMSE": 0.0013622928597539416,
+        "gripper_decision_changes": 0
+      },
+      "zero_response": {
+        "windows_with_action_change": 20,
+        "windows": 20,
+        "mean_motion6_RMSE": 0.0013495361613800867,
+        "gripper_decision_changes": 0
+      }
+    },
+    {
+      "arm": "current",
+      "BF16_addition_changed_fraction": 0.7945070619936343,
+      "FP32_sum_changed_fraction": 0.9999963831018519,
+      "mean_native_RMS": 10.987949012219905,
+      "mean_raw_branch_RMS": 0.08523143152706325,
+      "mean_effective_added_RMS": 0.08686826127232053,
+      "zero_states": {
+        "windows_with_action_change": 20,
+        "windows": 20,
+        "mean_motion6_RMSE": 0.001307736441038043,
+        "gripper_decision_changes": 0
+      },
+      "zero_response": {
+        "windows_with_action_change": 20,
+        "windows": 20,
+        "mean_motion6_RMSE": 0.0012645041676088535,
+        "gripper_decision_changes": 0
+      }
+    },
+    {
+      "arm": "future",
+      "BF16_addition_changed_fraction": 0.7763762297453703,
+      "FP32_sum_changed_fraction": 0.9999963831018519,
+      "mean_native_RMS": 10.98690341413021,
+      "mean_raw_branch_RMS": 0.07942386789072771,
+      "mean_effective_added_RMS": 0.08099725840147584,
+      "zero_states": {
+        "windows_with_action_change": 20,
+        "windows": 20,
+        "mean_motion6_RMSE": 0.0011937754403708405,
+        "gripper_decision_changes": 0
+      },
+      "zero_response": {
+        "windows_with_action_change": 20,
+        "windows": 20,
+        "mean_motion6_RMSE": 0.0011645231217152251,
+        "gripper_decision_changes": 0
+      }
+    }
+  ],
+  "limitations": "Fixed clean validation observations only. Whole parallel branch interventions are not future-only removal and do not establish closed-loop benefit; zero-states changes input distribution."
+}

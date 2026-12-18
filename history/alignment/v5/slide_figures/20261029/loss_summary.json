@@ -1,0 +1,63 @@
+{
+  "checkpoint_updates": 8000,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "train_probe_clips": 30,
+  "validation_clips": 30,
+  "validation_episodes": 10,
+  "three_seed_means": {
+    "train": {
+      "semantic_mse": 0.215836039185524,
+      "geometry_mse": 0.3822987284925249,
+      "semantic_future_mse": 0.2258644731508361,
+      "geometry_future_mse": 0.40154205030865137,
+      "semantic_future_cosine": 0.8342185278733572,
+      "geometry_future_cosine": 0.9006019638644325,
+      "summed_all_time_MSE": 0.598134767678049,
+      "summed_future_MSE": 0.6274065234594874
+    },
+    "validation": {
+      "semantic_mse": 0.23061410403913923,
+      "geometry_mse": 0.4143819209602144,
+      "semantic_future_mse": 0.2407058083348804,
+      "geometry_future_mse": 0.43808018498950535,
+      "semantic_future_cosine": 0.8267288241121504,
+      "geometry_future_cosine": 0.9021198478009965,
+      "summed_all_time_MSE": 0.6449960249993536,
+      "summed_future_MSE": 0.6787859933243857
+    }
+  },
+  "repeat_current_teacher": {
+    "semantic": {
+      "all_time_MSE": 0.30395494898160297,
+      "future_MSE": 0.3457561438282331,
+      "future_cosine": 0.7795639892419179,
+      "current_cosine": 0.9128425260384877,
+      "future_external_cosine": 0.8791456401348114,
+      "future_wrist_cosine": 0.679982316493988
+    },
+    "geometry": {
+      "all_time_MSE": 0.6111456364393234,
+      "future_MSE": 0.7010259509086609,
+      "future_cosine": 0.8605189263820648,
+      "current_cosine": 0.9442760030428569,
+      "future_external_cosine": 0.9202235221862793,
+      "future_wrist_cosine": 0.8008143723011016
+    }
+  },
+  "distillation_training_objective": "semantic all-time MSE + geometry all-time MSE; includes T0\u2013T4",
+  "future_metrics": "T1\u2013T4 only; checkpoint selection uses summed future validation MSE",
+  "policy_training_alignment_field": "0.0 placeholder; frozen decouplers, no auxiliary alignment term during action adaptation",
+  "new_training_or_GPU_inference": false,
+  "input_sha256": {
+    "formal_by_seed_v3.csv": "3e63e289af8ccba9a529c0b5b50b7c935caafeba8d008e9fe2f023df4eccb844",
+    "alignment/v5/learning/svam_measured_points.csv": "ddbd8492cd706e58bc3ed8ebbbc2f78963840d49768205fe857301210b47b9aa",
+    "alignment/v5/learning/repeat_current_CPU.json": "32fe418ce50c9ab16f276531fe28b1baef295841f0355d351027785f1e38a567",
+    "alignment/v3/outputs/distillation/seed0/validation_08000.json": "76897a25197be31b280810a70b6a74d53a78efdf787f2ec8bd9f40dfe46a9e55",
+    "alignment/v3/outputs/distillation/seed1/validation_08000.json": "314ac6d22b01a3cdeedc7a8b41f2e1bdcac1ce88f4891c920e87675f09213d3d",
+    "alignment/v3/outputs/distillation/seed2/validation_08000.json": "a378a0affe9ace3cc88598f9f65e14189bcdea948f22e13d6ca0f6afe0d88819"
+  }
+}

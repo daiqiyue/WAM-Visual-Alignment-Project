@@ -1,0 +1,109 @@
+{
+  "status": "completed",
+  "utc": "2026-11-16T00:00:59.667928+00:00",
+  "CPU_job": "7097007",
+  "plan_sha256": "f34f2cc86e897d4598eed92476d69794399779d9ccfadafb2482d3aea246f722",
+  "weights_sha256": "8899faf998dedbc230261ab736fa57015280727399429122d44d4f9e7aac2ddd",
+  "weights_revision": "8615eefb62f2db4f8d6ebaa59160086981672829",
+  "weights_bytes": 6759558100,
+  "model_header": {
+    "config": {
+      "backbone": {
+        "name": "vitg",
+        "out_layers": [
+          19,
+          27,
+          33,
+          39
+        ],
+        "alt_start": 13,
+        "qknorm_start": 13,
+        "rope_start": 13,
+        "cat_token": true
+      },
+      "head": {
+        "dim_in": 3072,
+        "output_dim": 2,
+        "features": 256,
+        "out_channels": [
+          256,
+          512,
+          1024,
+          1024
+        ]
+      }
+    },
+    "components": {
+      "backbone": {
+        "prefix": "model.da3.backbone.",
+        "tensors": 675,
+        "expected_state_dict_keys": 675,
+        "parameters": 1136489216,
+        "reconstructed_aliases": {}
+      },
+      "head": {
+        "prefix": "model.da3.head.",
+        "tensors": 156,
+        "expected_state_dict_keys": 162,
+        "parameters": 50114878,
+        "reconstructed_aliases": {
+          "scratch.output_conv2_aux.1.2.weight": "scratch.output_conv2_aux.0.2.weight",
+          "scratch.output_conv2_aux.2.2.weight": "scratch.output_conv2_aux.0.2.weight",
+          "scratch.output_conv2_aux.3.2.weight": "scratch.output_conv2_aux.0.2.weight",
+          "scratch.output_conv2_aux.1.2.bias": "scratch.output_conv2_aux.0.2.bias",
+          "scratch.output_conv2_aux.2.2.bias": "scratch.output_conv2_aux.0.2.bias",
+          "scratch.output_conv2_aux.3.2.bias": "scratch.output_conv2_aux.0.2.bias"
+        }
+      }
+    },
+    "source": "Depth-onlyrelativeanyview backbone+fullDualDPThead; sharedLNaliasesrestoredbyidentity, no invented orrandomweights; no metric/pose/GS."
+  },
+  "expected_sequences": "deduplicatecurrent/+2RGBpairs perview; no guessedduplicates",
+  "training_updates": 0,
+  "new_GPU_compute": 0,
+  "new_policy_rollouts": 0,
+  "new_downloads": 0,
+  "reused_weight_and_header_proof": "/path/to/Conv_AI/alignment/v48/alias_v2/preflight_completed.json",
+  "reused_proof_sha256": "b592bffe2eae6799de44e40dccff0009837ea1911f01470f0bda1c87243c2b60",
+  "new_weight_downloads": 0,
+  "repeated_full_header_or_weight_scan": false,
+  "preprocessing_regression": [
+    {
+      "view": 0,
+      "original_shape": [
+        2,
+        3,
+        504,
+        504
+      ],
+      "API_shape": [
+        1,
+        2,
+        3,
+        504,
+        504
+      ],
+      "pixels_exact": true,
+      "sequence_order_unchanged": true
+    },
+    {
+      "view": 1,
+      "original_shape": [
+        2,
+        3,
+        504,
+        504
+      ],
+      "API_shape": [
+        1,
+        2,
+        3,
+        504,
+        504
+      ],
+      "pixels_exact": true,
+      "sequence_order_unchanged": true
+    }
+  ],
+  "new_training_updates": 0
+}

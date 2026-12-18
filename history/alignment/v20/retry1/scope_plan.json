@@ -1,0 +1,41 @@
+{
+  "state": "implementation_started_not_frozen_not_GPU_tested",
+  "created_UTC": "2026-11-09T23:52:29.986099+00:00",
+  "selection_decision": "/path/to/Conv_AI/alignment/v19/next_decision.json",
+  "selection_decision_sha256": "39b91e27271678e847705ce9c076525f4d20cead8faf4029ef1b697ac5b4efe7",
+  "selection_policy_sha256": "8f654a7f2b492e8078c98acae3a8555c5e66ffc3196d750844d28140ca4d3831",
+  "only_change": "moving detached clean student memories -> frozen C0 H17 repeated8; baseline reference-off calls unchanged v16 update/validate",
+  "primary_comparator": "Existing v16 native_official_memory seed0 fixed5000 clean9/10 OOD21/30, same40 cases",
+  "training_seed": 0,
+  "planned_updates": 5000,
+  "training_episodes": 308,
+  "training_unique_windows": 1987,
+  "validation_windows": 20,
+  "validation_episodes": 10,
+  "original_episode_split": [
+    308,
+    71
+  ],
+  "trainable_tensors": 336,
+  "memory_weight": 0.1,
+  "LR": 1e-05,
+  "optimizer": "unchanged v7 AdamW betas(.9,.95),weight_decay1e-8",
+  "global_clip": 1,
+  "teacher": "same frozen base C0 projections via tested custom-LoRA context; typed current RGB/instruction and same future Gaussian only",
+  "reference_modes": "C0 reference eval; student original train mode; first-target equality in train vs eval is measured, not presumed; actor FM/video/augmentation primitives must match at initialization",
+  "required_before_GPU": [
+    "Complete independent driver/config/source freeze",
+    "CPU actual native data/augmentation reads and source-contract audit"
+  ],
+  "required_before_full": [
+    "16 oldMemory reference-off exact parameter/optimizer/loss/native parity",
+    "16 newfixed actual optimizer updates, teacher stability, nofutureleak, gradient, saved/restored optimizer/RNG/nextloss and native action checks"
+  ],
+  "initial_GPU_state": "not_submitted",
+  "new_success_rate": null,
+  "user_GPU_hour_cap": null,
+  "estimated_training_GPU_hours_rough": 2.32,
+  "final140": "not_run",
+  "v3_final": "unchanged_exposed_no_rerun",
+  "goal_achieved": false
+}

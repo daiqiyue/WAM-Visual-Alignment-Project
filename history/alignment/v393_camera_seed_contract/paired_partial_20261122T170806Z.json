@@ -1,0 +1,206 @@
+{
+  "utc": "2026-11-22T17:11:55.512438+00:00",
+  "protocol": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+  "full_development_complete": false,
+  "audited": {
+    "external_to_current_wrist": {
+      "completed": 26,
+      "each_chunk_seed_checked": 900,
+      "final_summary_sha256": null
+    },
+    "static_external_keys": {
+      "completed": 26,
+      "each_chunk_seed_checked": 915,
+      "final_summary_sha256": null
+    },
+    "calibrated_video_links": {
+      "completed": 27,
+      "each_chunk_seed_checked": 898,
+      "final_summary_sha256": null
+    }
+  },
+  "common_cases": {
+    "Clean": {
+      "cases": 20,
+      "native_successes": 20,
+      "candidates": {
+        "external_to_current_wrist": {
+          "successes": 20,
+          "gains": [],
+          "losses": []
+        },
+        "static_external_keys": {
+          "successes": 20,
+          "gains": [],
+          "losses": []
+        },
+        "calibrated_video_links": {
+          "successes": 20,
+          "gains": [],
+          "losses": []
+        }
+      },
+      "case_ids": [
+        "clean_t00_i07",
+        "clean_t00_i08",
+        "clean_t01_i07",
+        "clean_t01_i08",
+        "clean_t02_i07",
+        "clean_t02_i08",
+        "clean_t03_i07",
+        "clean_t03_i08",
+        "clean_t04_i07",
+        "clean_t04_i08",
+        "clean_t05_i07",
+        "clean_t05_i08",
+        "clean_t06_i07",
+        "clean_t06_i08",
+        "clean_t07_i07",
+        "clean_t07_i08",
+        "clean_t08_i07",
+        "clean_t08_i08",
+        "clean_t09_i07",
+        "clean_t09_i08"
+      ]
+    },
+    "Light Conditions": {
+      "cases": 4,
+      "native_successes": 4,
+      "candidates": {
+        "external_to_current_wrist": {
+          "successes": 3,
+          "gains": [],
+          "losses": [
+            "plus_t05_c0_v1_i07"
+          ]
+        },
+        "static_external_keys": {
+          "successes": 3,
+          "gains": [],
+          "losses": [
+            "plus_t05_c0_v1_i07"
+          ]
+        },
+        "calibrated_video_links": {
+          "successes": 3,
+          "gains": [],
+          "losses": [
+            "plus_t05_c0_v0_i07"
+          ]
+        }
+      },
+      "case_ids": [
+        "plus_t05_c0_v0_i07",
+        "plus_t05_c0_v0_i08",
+        "plus_t05_c0_v1_i07",
+        "plus_t05_c0_v1_i08"
+      ]
+    },
+    "Background Textures": {
+      "cases": 2,
+      "native_successes": 1,
+      "candidates": {
+        "external_to_current_wrist": {
+          "successes": 1,
+          "gains": [
+            "plus_t05_c1_v0_i07"
+          ],
+          "losses": [
+            "plus_t05_c1_v0_i08"
+          ]
+        },
+        "static_external_keys": {
+          "successes": 1,
+          "gains": [
+            "plus_t05_c1_v0_i07"
+          ],
+          "losses": [
+            "plus_t05_c1_v0_i08"
+          ]
+        },
+        "calibrated_video_links": {
+          "successes": 2,
+          "gains": [
+            "plus_t05_c1_v0_i07"
+          ],
+          "losses": []
+        }
+      },
+      "case_ids": [
+        "plus_t05_c1_v0_i07",
+        "plus_t05_c1_v0_i08"
+      ]
+    },
+    "Sensor Noise": {
+      "cases": 0,
+      "native_successes": 0,
+      "candidates": {
+        "external_to_current_wrist": {
+          "successes": 0,
+          "gains": [],
+          "losses": []
+        },
+        "static_external_keys": {
+          "successes": 0,
+          "gains": [],
+          "losses": []
+        },
+        "calibrated_video_links": {
+          "successes": 0,
+          "gains": [],
+          "losses": []
+        }
+      },
+      "case_ids": []
+    },
+    "Plus": {
+      "cases": 6,
+      "native_successes": 5,
+      "candidates": {
+        "external_to_current_wrist": {
+          "successes": 4,
+          "gains": [
+            "plus_t05_c1_v0_i07"
+          ],
+          "losses": [
+            "plus_t05_c0_v1_i07",
+            "plus_t05_c1_v0_i08"
+          ]
+        },
+        "static_external_keys": {
+          "successes": 4,
+          "gains": [
+            "plus_t05_c1_v0_i07"
+          ],
+          "losses": [
+            "plus_t05_c0_v1_i07",
+            "plus_t05_c1_v0_i08"
+          ]
+        },
+        "calibrated_video_links": {
+          "successes": 5,
+          "gains": [
+            "plus_t05_c1_v0_i07"
+          ],
+          "losses": [
+            "plus_t05_c0_v0_i07"
+          ]
+        }
+      },
+      "case_ids": [
+        "plus_t05_c0_v0_i07",
+        "plus_t05_c0_v0_i08",
+        "plus_t05_c0_v1_i07",
+        "plus_t05_c0_v1_i08",
+        "plus_t05_c1_v0_i07",
+        "plus_t05_c1_v0_i08"
+      ]
+    }
+  },
+  "scope": "Fixed exposed development cases. For unfinished runs this is only the completed intersection.",
+  "sources": {
+    "alignment/v393_camera_seed_contract/external_to_current_wrist/readback_20261122T170806Z.json": "c79da6f6992e46cce89699dc641f815f4151ac697f2efce562af252f5b4a1fcf",
+    "alignment/v393_camera_seed_contract/static_external_keys/readback_20261122T170806Z.json": "086e5660687cad47a319aacb331011f62c577db8c04b0a2a0cbbaf25ceec1a28",
+    "alignment/v393_camera_seed_contract/calibrated_video_links/readback_20261122T170806Z.json": "52613158a256623fd54f9f4eb187da0d0c80b26523d4eae54757c0099ad42e72"
+  }
+}

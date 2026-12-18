@@ -1,0 +1,13 @@
+#!/bin/bash
+#SBATCH --job-name=v94-eval-contract-CPU
+#SBATCH --account=YOUR_ACCOUNT
+#SBATCH --qos=coc-ice
+#SBATCH --partition=ice-cpu
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=1G
+#SBATCH --time=00:10:00
+#SBATCH --no-requeue
+#SBATCH --output=alignment/v94_parallel_predictive_evaluation/CPU-%j.log
+set -euo pipefail
+export CUDA_VISIBLE_DEVICES=''
+python3 -u alignment/v94_parallel_predictive_evaluation/test_cpu.py

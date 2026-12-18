@@ -1,0 +1,1 @@
+Completed CPU7094567 0:0/17s; all original raw cosine exactly reproduced. Fixed spatial centering did not improve cosine and only modestly reduced relative mismatch. Negative screen retained; no centered-policy training admitted. No new GPU/teacher encoding/training/rendering/rollout. See findings.md and decision.json.

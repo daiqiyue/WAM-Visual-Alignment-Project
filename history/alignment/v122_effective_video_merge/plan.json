@@ -1,0 +1,34 @@
+{
+  "utc": "2026-11-20T09:02:04.008557+00:00",
+  "status": "locked_clean_only",
+  "v121_plan_sha256": "0de131f3badaf6ab61b0bf3802b8c44b727af517abe94b75db3dc4b1f5b7e200",
+  "CPU_audit_sha256": "3804131b664a862df96ea66cc05df11111fb9bc3ba71bbfbc77807a508c3d0cd",
+  "endpoints": {
+    "native": "66c74716a72de7e2428897f6b25465f32e43f0214edee068da4bd0fda20d638e",
+    "spatial": "c578c1ed2116e0cd7b28975f07db8f8c57674ebc60b19bd6ac327f9ddc91df96"
+  },
+  "alphas": [
+    0.125,
+    0.25,
+    0.5
+  ],
+  "variants": [
+    "factor_video_control",
+    "effective_video_rank8"
+  ],
+  "training_split": "clean LIBERO-10 only",
+  "samples": 142,
+  "episodes": 71,
+  "max_relative_clean_FM": 1.05,
+  "selection": "Highest fixed alpha of effective rank8 method within clean threshold after replay; video-only factor variants diagnostic only.",
+  "inference_actor_trainables": "Native 5k exact: all action LoRA and warm residual bridge tensors",
+  "Plus_outcomes_used": false,
+  "existing_model_update_count": 0,
+  "sources": {
+    "merge.py": "b2d253c68c98d25fe1e1cbc40434f9da9bdfa9601b73b50cd4c03c7806cb2cbc",
+    "audit_cpu.py": "0296153c41467d2d8adc75b72a365f37fbc9e47a38c75cbc3d082ce334bc45a7",
+    "screen_gpu.py": "0b7e340ca6e48813eb295586f40d12e42e075d7f1e812fa08e65febb1b57bf0a",
+    "SCREEN_GPU.sbatch": "a7f5e7b776a5743da82dae2c5c1e9fadfdfa047020c204f7ff6974e68a368d28"
+  },
+  "identity_sha256": "7afce3f96d8e3289cf116eafcaaf051783a2b7b24a166b4135f85367ff9717da"
+}

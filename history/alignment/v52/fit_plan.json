@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-11-16T04:57:03.424292+00:00",
+  "scope": "New clean motion-derived teacher channel subspace, CPU fit only, no policy training admission",
+  "rank": 32,
+  "training_cache": "alignment/v6/cache/theia/c91c89f743135cbc",
+  "training_episodes": 308,
+  "frame_offset": 2,
+  "cameras": [
+    "external",
+    "wrist"
+  ],
+  "selection_rule": "Snapshot existing train-prefixed cache filenames; per308clean train episode choose available validcurrent/+2 two-view frames nearest25% and75%, no replacement, earliesttie; exactly2 per episode; no model outcomes or validation/OODfeatures in selection or fitting.",
+  "fit": "Centered covariance of per-patchF(t+2)-F(t), pooledtwo views; top32 eigenvectors. No absolute-feature centering; proposed eventualloss usesabsoluteF@U, notdelta regression.",
+  "no_augmentation": true,
+  "policy_training_admitted": false,
+  "new_policy_updates": 0,
+  "new_rollouts": 0,
+  "no_new_teacher_encoding": true,
+  "storage_bound_bytes": 25000000,
+  "shared_cap_bytes": 400000000000,
+  "sources": {
+    "alignment/v52/fit.py": "661c19bf7ad09b7af0546e11b71a2241fbe73c34fe6c38c8c639c98568045cb0",
+    "alignment/v52/fit.sbatch": "5dfc54d94328ceff9bdabf152834b11f814d46a5dd144d41de934e2f8361c78b",
+    "alignment/v33/common.py": "c423e49f16c14e593ed9ef92d436cdec470a9731a76bf839b11a50f1de227b9c",
+    "alignment/v34/safe_storage.py": "a6af02cd4e6e70c29c8e693decc1d4c1811191c9f1c06d6b31d64f5baa56a0aa",
+    "dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "alignment/v6/cache/theia/c91c89f743135cbc/identity.json": "298660130e2667df48afea5b64cfcfe115850142b79c640bba74c9f0c01464e4"
+  },
+  "identity_sha256": "1f44341e2f65917341142baec055102c3821b4c87d57ecfb2a61e2c77fd8aaed"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "failed_CPU_only",
+  "utc": "2026-11-18T10:28:58.534080+00:00",
+  "CPU_job": 7156931,
+  "accounting": "7156931|OUT_OF_MEMORY|00:00:02|0:125|\n7156931.batch|OUT_OF_MEMORY|00:00:02|0:125|1049380K\n7156931.extern|COMPLETED|00:00:02|0:0|\n",
+  "cause": "Whole-file SHA256 read of inherited1.710540580GB CLIPweight exceeded1GB CPU allocation; failed before submission_intent, no GPUjob admitted.",
+  "GPU_job": null,
+  "new_training_updates": 0,
+  "new_scored_rollouts": 0,
+  "fix": "Stream source hashing in8MB blocks; preserve source-integrity checks and original failure; remove inheritedCUDA env from GPU sbatch; guard unresolved submission intent."
+}

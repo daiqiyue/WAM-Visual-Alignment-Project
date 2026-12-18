@@ -1,0 +1,23 @@
+{
+  "continuous_probe_plan": "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/plan.json",
+  "continuous_probe_receipt": "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/CPU_7541608/receipt.json",
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/plan.json": "3aaad5553b91b9e9afa6937a16cc18e6003e93cf6ab321c716318caf2b4d0434",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_action_information/CPU_7541608/receipt.json": "f4bff6d8b8738dbe7f047c529b63bbd50f3c1d7057bb9506ec666a9d09201ae6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/gripper_information/probe.py": "0650e32670ebc13ab91c560248988cda53cf6aaa50445700e7c2b9fa16b3ecc4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/gripper_information/CPU.sbatch": "1adea7cfdd638c29752135f56698faab11f55d9f14007fab2d1cc72e929cc36a"
+  },
+  "probes": [
+    "persist",
+    "context",
+    "native",
+    "teacher",
+    "native_teacher",
+    "native_mismatched_teacher"
+  ],
+  "primary": "Fixed clean val: Brier score for any command change vs last issued command within 8 steps and bitwise 8-command Brier averaged by window.",
+  "contrast": "Incremental teacher given native, versus native alone and wrong training correspondence. Fixed ridge 1 and command threshold 0.5 for all readouts. Training-only centering, chronological command t-1 provided to all fitted probes. No validation tuning.",
+  "selection": "Existing predetermined 924 train and 142 validation windows; include all and report switch prevalence. Sign labels represent raw stored dataset commands, not actual physical finger contacts. Extra task and recorded phase are supplied to offline probes only.",
+  "policy_updates": 0,
+  "rollouts": 0
+}

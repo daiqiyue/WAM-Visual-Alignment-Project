@@ -1,0 +1,44 @@
+{
+  "utc": "2026-11-21T18:43:57.319766+00:00",
+  "raw_clean_only": true,
+  "teacher_only_target": true,
+  "source_checkpoint": {
+    "step": 10000,
+    "receipt": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/training/checkpoint_10000.pt.gz",
+      "bytes": 90760512,
+      "sha256": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98544981,
+      "uncompressed_sha256": "881fb6b7d65d6afbc436079f49932b4329b1f9f2fef830b2abe18683337f7a44",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    },
+    "full_restore_exact": true,
+    "fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8",
+    "validation": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/GPU_7205171/validation_10000.json",
+    "validation_sha256": "3b7999d8ea7b806b8747de68b2cab896e70becfc0bd19eccc9b51147eec85b75"
+  },
+  "checkpoint_plan": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/plan.json",
+  "source_archive": "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/GPU_7225866/completed.json",
+  "leads": [
+    8,
+    24
+  ],
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v286_terminal_release_readout/run.py": "f606de8e1d455db5169f2222280cd579fd425ea3bc09eb170111ec3bf3436b5f",
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/readout.py": "0bf613d96215389c4a960f9431ff1e817403d20514ebf0e70b73d98223fd17d4",
+    "/path/to/Conv_AI/alignment/v283_terminal_expert_release/plan.json": "ba6f0c34d1c9a62b30b96a6a8ab52b7d710989072b3d73bc05bbd3d1e6a07bf4",
+    "/path/to/Conv_AI/alignment/v283_terminal_expert_release/verified.json": "6ddcde228f05cbb5e4cab9127034a476fcd36184840182a7d088ddaa44ec821c",
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/plan.json": "2a425ad1c2c3c135aca1183261a1252b0dea676456ff0b5720baa777b123504f",
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/clean_targets.json": "6c4c7c5b4aa78a65a70119605b9d052530e0f212d8c2366a7177560255f21e86",
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/GPU_7225866/completed.json": "1f4fc75f7a32af32051849703c97cdb620b83f40ffc68a85798f6f6ffc925919",
+    "/path/to/Conv_AI/alignment/v276_expert_release_waypoint/verified.json": "b5d64a55ddea7d1c43e0860a6d46159b5c8aa46db363bac67bffde3199a2b0e9",
+    "/path/to/Conv_AI/alignment/v286_terminal_release_readout/PROBE_GPU.sbatch": "aab7111a53969251270efbb8fb34165643a7ddbcdc24565d570ae8c9a4c81f4a",
+    "/path/to/Conv_AI/alignment/v286_terminal_release_readout/AUDIT_CPU.sbatch": "12f47df7461844bff5cbf5e2711daa261b7f3efc831d32e09fd76f18044819fd"
+  },
+  "rule": "Compare historical-only and mixture-trained decoders at the same regularization on both independent validation cohorts",
+  "fit_scope": "Only the original training split; validation is separated by demonstration",
+  "units": "3D expert gripper release vector; no true object displacement or policy movement implied",
+  "identity_sha256": "56029f026dc7e156c8a44f777f254f6970854c7356f33814fbbaaa91272dc904"
+}

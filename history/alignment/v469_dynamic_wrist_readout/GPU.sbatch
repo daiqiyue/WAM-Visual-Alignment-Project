@@ -1,0 +1,22 @@
+#!/bin/bash
+#SBATCH --job-name=cosmos-dynamic-wrist-readout
+#SBATCH --account=YOUR_ACCOUNT
+#SBATCH --qos=coe-ice
+#SBATCH --partition=coe-gpu
+#SBATCH --gres=gpu:h100:1
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=96G
+#SBATCH --time=00:40:00
+#SBATCH --time-min=00:18:00
+#SBATCH --no-requeue
+#SBATCH --output=alignment/v469_dynamic_wrist_readout/gpu-%j.log
+set -euo pipefail
+export PYTHONPATH="$PWD/alignment:$PWD/alignment/scripts:$PWD/alignment/env_overlay:$PWD/phase1:$PWD/phase1/scripts"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 CUBLAS_WORKSPACE_CONFIG=:4096:8
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
+export LD_LIBRARY_PATH="$PWD/alignment/env_overlay/native/root/usr/lib64${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export MAGICK_HOME="$PWD/alignment/env_overlay/native/root/usr"
+export MAGICK_CODER_MODULE_PATH="$MAGICK_HOME/lib64/ImageMagick-6.9.13/modules-Q16/coders"
+export MAGICK_CONFIGURE_PATH="$MAGICK_HOME/etc/ImageMagick-6"
+exec phase1/envs/models/bin/python -B -u -m v469_dynamic_wrist_readout.probe run "$1"

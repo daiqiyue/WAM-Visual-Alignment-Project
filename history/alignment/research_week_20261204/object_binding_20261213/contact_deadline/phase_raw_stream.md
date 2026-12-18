@@ -1,0 +1,3 @@
+# Rate-limited original HDF5 recovery
+
+The bounded multi-task range reader received HTTP 429 responses in CPU job 7734559. It wrote no complete registered feature input. The retry reads each pinned original clean HDF5 file in one streaming request in a temporary directory on a CPU node. Only two transfers may run simultaneously inside the new allocation. HTTP Retry-After is honored up to five minutes per request with no credential change. The temporary original file is removed when that task exits, and only the registered frames are written as intermediate experiment data. The previous source, selected RGB indices, registered physical labels and split are unchanged.

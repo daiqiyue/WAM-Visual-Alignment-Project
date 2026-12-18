@@ -1,0 +1,165 @@
+{
+  "state": "completed240_valid_development_trials_not_goal_complete",
+  "checked_UTC": "2026-11-09T16:34:01.736332+00:00",
+  "training_plan_sha256": "beb2641f801629522f50c213dea780d1fd7273d22e9de990d3b348569ae0c8ff",
+  "smoke_GPUs": [
+    {
+      "job": "6896793",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 636
+    },
+    {
+      "job": "6896799",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 636
+    }
+  ],
+  "smoke_CPUs": [
+    "6896794",
+    "6896800"
+  ],
+  "full_models": [
+    {
+      "training_seed": 1,
+      "mode": "native_official_aug",
+      "GPU_job": "6896795",
+      "state": "completed",
+      "node": "compute-node",
+      "allocated": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+      "actual_update_rows": 5000,
+      "initial_C0_validation_passed": true,
+      "own_smoke_prefix16_exact": true,
+      "status_reported_updates": 5000,
+      "full_CPU_admission_passed": true
+    },
+    {
+      "training_seed": 1,
+      "mode": "native_official_memory",
+      "GPU_job": "6896797",
+      "state": "completed",
+      "node": "compute-node",
+      "allocated": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+      "actual_update_rows": 5000,
+      "initial_C0_validation_passed": true,
+      "own_smoke_prefix16_exact": true,
+      "status_reported_updates": 5000,
+      "full_CPU_admission_passed": true
+    },
+    {
+      "training_seed": 2,
+      "mode": "native_official_aug",
+      "GPU_job": "6896801",
+      "state": "completed",
+      "node": "compute-node",
+      "allocated": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+      "actual_update_rows": 5000,
+      "initial_C0_validation_passed": true,
+      "own_smoke_prefix16_exact": true,
+      "status_reported_updates": 5000,
+      "full_CPU_admission_passed": true
+    },
+    {
+      "training_seed": 2,
+      "mode": "native_official_memory",
+      "GPU_job": "6896803",
+      "state": "completed",
+      "node": "compute-node",
+      "allocated": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+      "actual_update_rows": 5000,
+      "initial_C0_validation_passed": true,
+      "own_smoke_prefix16_exact": true,
+      "status_reported_updates": 5000,
+      "full_CPU_admission_passed": true
+    }
+  ],
+  "actual_smoke_GPU_seconds": 1272,
+  "new_success_rate": {
+    "control_clean": "29/30",
+    "memory_clean": "29/30",
+    "control_OOD": "55/90",
+    "memory_OOD": "61/90"
+  },
+  "new_development160": "completed160_valid",
+  "reused_seed0_valid_trials": 80,
+  "conditional_evaluation_dispatch": "6896805",
+  "terminal_raw_curves_CPU": "6896863_COMPLETED17sec",
+  "reserved140": "not_run_not_submitted",
+  "user_GPU_hour_cap": null,
+  "goal_achieved": false,
+  "next": "Fixed C0 anchoring not selected: pooled clean unchanged and seed0 loss did not replicate. Next test frozen Theia CURRENT-frame semantic supervision as one new factor on augmentation-only and memory settings, all fresh C0; first real teacher-cache/correctness/gradient gates. No new teacher download or action-head/LR change, no v3-final/reserved use.",
+  "prefix_proof": "alignment/v17/monitoring/full_first16_CPU_replay.json",
+  "active_exec_sessions": [],
+  "next_command": "squeue -u researcher; read alignment/v17/outputs/native5000_attempt0/*/seed*/status.json and alignment/v17/training_jobs/after_full.json when present; do not duplicate the conditional dispatcher",
+  "actual500_CPU": "6897366_COMPLETED43sec",
+  "actual500_entry": "alignment/v17/training500_findings.md",
+  "existing_video_CPU": "6897186_COMPLETED41sec",
+  "existing_video_review": "alignment/v17/diagnostics/v16_fixed_video_review/report.md",
+  "new_GPU_jobs_this_goal_turn": 0,
+  "new_policy_rollouts_this_goal_turn": 0,
+  "CPU_milestone_watcher_job": "6897463",
+  "watcher_recovery": "Original session54957 actually exited143 and PID absent; failure evidence kept; new CPU-only Slurm watcher submitted, no GPU/rollout restart",
+  "watcher_recovery_checked_UTC": "2026-11-09T14:10:04.267053+00:00",
+  "CPU_milestone_watcher_state": "COMPLETED_all_five_fixed_CPU_dispatches_4088sec",
+  "actual_progress_this_goal_turn": [
+    "Four fixed5000 trainings completed and all recovery admissions passed",
+    "All six full raw learning curves generated and AI inspected",
+    "All four new evaluation GPU jobs actually running",
+    "Independent CPU source/audit evidence confirmed FP32 LoRA; no precision/teacher change"
+  ],
+  "actual1000_CPU": "6897554_completed79sec",
+  "actual1000_entry": "alignment/v17/training1000_findings.md",
+  "prospective_native_teacher_CPU": "6897547_completed198sec",
+  "prospective_native_teacher_entry": "alignment/v17/diagnostics/native_teacher_contract/report.md",
+  "new_Theia_training": "not_run_not_submitted",
+  "actual2000_CPU": "6898034_COMPLETED28sec",
+  "actual2000_entry": "alignment/v17/training2000_findings.md",
+  "feature_drift_GPU": "6897892_COMPLETED290sec",
+  "feature_drift_CPU_gate": "6897891_COMPLETED2sec",
+  "feature_drift_CPU_report": "6898038_COMPLETED6sec",
+  "feature_drift_entry": "alignment/v17/diagnostics/feature_drift/report.md",
+  "extra_GPU_seconds_beyond_model_cohort": 290,
+  "extra_GPU_accounting": "alignment/v17/diagnostics/feature_drift/GPU_accounting_supplement.json",
+  "new_training_jobs_this_goal_turn": 0,
+  "actual2500_CPU": "6898274_COMPLETED28sec",
+  "actual2500_entry": "alignment/v17/training2500_findings.md",
+  "actual3500_CPU": "6898836_COMPLETED110sec",
+  "actual3500_entry": "alignment/v17/training3500_findings.md",
+  "full_CPU_admissions_passed": [
+    "6896796",
+    "6896798",
+    "6896802",
+    "6896804"
+  ],
+  "actual5000_entry": "alignment/v17/training5000_findings.md",
+  "new_evaluation_GPU_jobs": [
+    "6899872",
+    "6899873",
+    "6899874",
+    "6899875"
+  ],
+  "new_evaluation_primary_CPU": "6899876_COMPLETED15sec",
+  "predeclared_paired_analysis_CPU": "6899881_COMPLETED8sec",
+  "completed_GPU_accounting": {
+    "completed_new_full_training_GPU_seconds": 30789,
+    "completed_smoke_GPU_seconds": 1272,
+    "completed_diagnostic_GPU_seconds": 290,
+    "completed_GPU_job_seconds_so_far_excluding_running_evaluations": 32351,
+    "reused_v16_GPU_seconds_separate": 19050,
+    "evaluation_GPU_cost": "not_final_running_jobs_excluded"
+  },
+  "fixed_C0_candidate": "CPU_source_feasibility_only_not_selected_not_run",
+  "latest_evaluation_progress": "completed_and_audited160_new_plus80_reused",
+  "CPU_training_component_curves": "6899987_COMPLETED12sec",
+  "CPU_training_component_entry": "alignment/v17/monitoring/training_components/report.md",
+  "new_evaluation_GPU_jobs_state": "all_COMPLETED_exit0",
+  "completed_entry": "alignment/v17/completed_findings.md",
+  "resources_final": {
+    "new_model_cohort_GPU_seconds": 38260,
+    "extra_existing_checkpoint_diagnostic_GPU_seconds": 290,
+    "total_new_v17_GPU_seconds": 38550,
+    "reused_v16_GPU_seconds": 19050,
+    "combined_v16_plus_v17_GPU_seconds": 57600,
+    "checkpoint_bytes_all_six_retained_outputs_unique_inodes": 4131983138,
+    "checkpoint_storage_scope": "logical bytes of top-level retained/latest delta checkpoint files, including optimizer/RNG; hardlinks deduplicated, excludes common C0, environments/data and prior project versions"
+  }
+}

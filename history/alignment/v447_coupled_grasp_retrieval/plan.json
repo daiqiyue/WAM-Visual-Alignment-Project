@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v447_coupled_grasp_retrieval/analyze.py": "29a3ad5383e643fe115084a72691383eaa413e89f56616cda8de3ea8ca50ccec",
+    "/path/to/Conv_AI/alignment/v440_clean_patch_memory_retrieval/verified.json": "8ab0a17071421af41695ce9df8231252d5cd9342198a6ec339c81841e8584ae3",
+    "/path/to/Conv_AI/alignment/v251_pregrasp_action_causality/GPU_7222482/completed.json": "e3406248f61b1cec14b54ab8087a02f34d2fe1610bea17bb0a7a317357ea94ec",
+    "/path/to/Conv_AI/alignment/v445_archived_policy_coverage/completed.json": "5a0787e02fa60d9e1da5eb0d448910691139b7850ee1f0a3431f342baab51296"
+  },
+  "arms": [
+    "native",
+    "xyz_only",
+    "gripper_only",
+    "xyz_and_gripper",
+    "consensus_gripper",
+    "coupled_gate",
+    "shifted_xyz_gate"
+  ],
+  "rule": "Close means binary 0 before simulator conversion. A soon event starts three continuous closing commands in the first four proposed positions.",
+  "coupling": "If native starts open and both retrievals disagree with native on whether to close soon, allow same-step shared gripper decisions and replace XYZ. Alternate control uses shifted XYZ at the same trigger.",
+  "comparison": "Compare xyz and gripper separately to native. Count strict improvements of both and Pareto improvements. Keep native rotation everywhere.",
+  "protection": "Interventions read only policy proposals from the same observable state. Exact clean-twin plans are targets used only for scoring.",
+  "new_updates": 0,
+  "plus_fit_inputs": 0,
+  "new_scored_rollouts": 0
+}

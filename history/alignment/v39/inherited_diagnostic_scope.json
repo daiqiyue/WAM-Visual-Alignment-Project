@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-15T12:46:11.357597+00:00",
+  "source": "alignment/v6/train.py:update diagnostics",
+  "inherited_field": "teacher_and_alignment_projector_are_not_action_inputs",
+  "actual_checked_in_parent": "autograd(alignment_loss, first action-head parameter) is None",
+  "correct_v39_meaning": "The loss-only teacher and action-head parameters are separate; the shared alignment projector IS an action input.",
+  "treatment": "Do not use inherited field as evidence of projector exclusion; action_reads_projector.json directly tests positive action gradient in P.",
+  "impact": "Inherited diagnostic wording only. No parameter, optimizer, label path, result or source hash changed.",
+  "new_updates": 0,
+  "new_rollouts": 0
+}

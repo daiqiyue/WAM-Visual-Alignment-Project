@@ -1,0 +1,44 @@
+{
+  "status": "completed_RAM_only_retention_sizing",
+  "source_checkpoint": {
+    "path": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/training/checkpoint_10000.pt.gz",
+    "bytes": 90760512,
+    "sha256": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+    "format": "gzip_of_original_torch_serialization",
+    "uncompressed_bytes": 98544981,
+    "uncompressed_sha256": "881fb6b7d65d6afbc436079f49932b4329b1f9f2fef830b2abe18683337f7a44",
+    "exact_training_resume_available": true,
+    "tensor_or_optimizer_precision_changed": false
+  },
+  "hypothetical_coverage_windows": 20000,
+  "actual_source_checkpoint_global_step": 10000,
+  "sizes": {
+    "full_optimizer": {
+      "raw_bytes": 98946325,
+      "gzip3_bytes": 90818018,
+      "full_FP32_parameter_bits_preserved": true,
+      "exact_training_resume_available": true
+    },
+    "weights_only": {
+      "raw_bytes": 33375323,
+      "gzip3_bytes": 30381377,
+      "full_FP32_parameter_bits_preserved": true,
+      "exact_training_resume_available": false
+    }
+  },
+  "permanent_policy_snapshots": "New-study16/5k/10k inference snapshots keep every FP32 trainable weight; mark optimizer resume unavailable. New final20k and latest rolling recovery retain full AdamW/RNG. Old experiments unchanged.",
+  "proposed_three_arm_upper_bounds": {
+    "permanent_inference_snapshots_before_final": 360000000,
+    "one_full_recovery_or_final_per_arm": 300000000,
+    "serialized_atomic_headroom": 100000000,
+    "evaluation_assets": 384000000,
+    "total_regular_bound": 1144000000,
+    "one_preserved_failed_partial_extra": 100000000,
+    "proposed_reservation": 1300000000
+  },
+  "limitations": "Sizing uses actual C0 tensors with20k coverage metadata, not future trained values. Future compression and actual save/restore still need runtime checks. Immutable old checkpoints never repacked. Rolling recovery reuse must be explicitly implemented, lineage-guarded and documented before admission.",
+  "policy_updates": 0,
+  "new_GPU_calls": 0,
+  "new_Shared_files": 0,
+  "new_policy_training_admitted": false
+}

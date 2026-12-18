@@ -1,0 +1,94 @@
+{
+  "through": 500,
+  "CPU_job": "6897366",
+  "CPU_elapsed_seconds": 43,
+  "method_relative_to_control_percent": [
+    {
+      "training_seed": 0,
+      "mean_action_loss": -0.28369393805121046,
+      "mean_official_optical_action_loss": 0.02360327505253057,
+      "mean_photometric_action_loss": -0.9407904723453431,
+      "mean_background_action_loss": 0.14129613483675474,
+      "mean_alignment_loss": -1.18312899755193,
+      "mean_video_loss": 0.07124094968318229
+    },
+    {
+      "training_seed": 1,
+      "mean_action_loss": 0.3174285627991713,
+      "mean_official_optical_action_loss": -0.8824470416568975,
+      "mean_photometric_action_loss": -0.7730824046543128,
+      "mean_background_action_loss": -1.0304129465403378,
+      "mean_alignment_loss": -1.006225282187423,
+      "mean_video_loss": 0.07535599582126906
+    },
+    {
+      "training_seed": 2,
+      "mean_action_loss": 0.41077491300585134,
+      "mean_official_optical_action_loss": -2.342878685651606,
+      "mean_photometric_action_loss": -0.8237329441853736,
+      "mean_background_action_loss": -0.37901641669213504,
+      "mean_alignment_loss": -1.054482138916779,
+      "mean_video_loss": 0.03443940532936729
+    }
+  ],
+  "actual_coverage": [
+    {
+      "model": "native_official_aug",
+      "training_seed": 0,
+      "actual_action_updates": 500,
+      "actual_video_updates": 481,
+      "unique_windows": 500,
+      "unique_episodes": 308,
+      "same_sequence_and_augmented_pixels_across_all_six": true
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 0,
+      "actual_action_updates": 500,
+      "actual_video_updates": 481,
+      "unique_windows": 500,
+      "unique_episodes": 308,
+      "same_sequence_and_augmented_pixels_across_all_six": true
+    },
+    {
+      "model": "native_official_aug",
+      "training_seed": 1,
+      "actual_action_updates": 500,
+      "actual_video_updates": 481,
+      "unique_windows": 500,
+      "unique_episodes": 308,
+      "same_sequence_and_augmented_pixels_across_all_six": true
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 1,
+      "actual_action_updates": 500,
+      "actual_video_updates": 481,
+      "unique_windows": 500,
+      "unique_episodes": 308,
+      "same_sequence_and_augmented_pixels_across_all_six": true
+    },
+    {
+      "model": "native_official_aug",
+      "training_seed": 2,
+      "actual_action_updates": 500,
+      "actual_video_updates": 481,
+      "unique_windows": 500,
+      "unique_episodes": 308,
+      "same_sequence_and_augmented_pixels_across_all_six": true
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 2,
+      "actual_action_updates": 500,
+      "actual_video_updates": 481,
+      "unique_windows": 500,
+      "unique_episodes": 308,
+      "same_sequence_and_augmented_pixels_across_all_six": true
+    }
+  ],
+  "source_summary_sha256": "9576368ef00f439d15eb4f437add26cc939d2544eb29d870f2ce16099a6b30a9",
+  "new_rollouts": 0,
+  "new_GPU_jobs": 0,
+  "conclusion": "Memory target fit is slightly better in all three seeds, action differences are small and mixed; no new control or convergence evidence. Continue pre-fixed5000; no checkpoint selection, teacher/head/LR/weight changes."
+}

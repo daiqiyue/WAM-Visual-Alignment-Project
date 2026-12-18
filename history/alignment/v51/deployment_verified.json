@@ -1,0 +1,44 @@
+{
+  "status": "completed",
+  "utc": "2026-11-16T04:24:50.719462+00:00",
+  "GPU_job": "7102889",
+  "deployment_plan_sha256": "cc0557a5b23e2a185b6ef73f51cd0e463136464155be3cb9226884ddfc03c0fd",
+  "checkpoint_sha256": "ff1519ff02240de5827e87b1ae0b90aeb53f60cd4c0c932a7575e49e6590b770",
+  "inference_contract": {
+    "arm": "dinov3",
+    "checkpoint_step": 16,
+    "strictly_restored_trainable_tensors": 340,
+    "label_teacher_absent": true,
+    "loss_only_projector_removed": true,
+    "teacher_features_absent_from_action_path": true,
+    "original_native_action_head": true,
+    "original_eight_residual_readers": true,
+    "online_teacher": false,
+    "new_action_input": false
+  },
+  "native_physical_equals_policy": true,
+  "IPC_equivalence": {
+    "passed": true,
+    "bitwise_equal_physical_actions": true,
+    "shape": [
+      8,
+      7
+    ],
+    "source": "training current observation, no formal image or future teacher",
+    "action_sha256": "ff33d0d87033d8d72ef713b49adaf97cc7fa3001be12d15e0fb21121e21a9bf2",
+    "policy_weights_and_core_code_unchanged": true
+  },
+  "original_action_head_unchanged": true,
+  "reset": {
+    "counter": 0,
+    "action_chunk_index": 0,
+    "reference_cache_entries_after": 0,
+    "entries_cleared": 0,
+    "RNG_seed": 7,
+    "immutable_prompt_cache": "keyed by instruction and frozen text weights; reused, never future-dependent"
+  },
+  "teacher_and_loss_projector_absent": true,
+  "no_optimizer_updates": true,
+  "new_rollouts": 0,
+  "scope": "Deployment contract on fixed16 checkpoint; no control-success claim."
+}

@@ -1,0 +1,151 @@
+{
+  "status": "completed_one_raw_file_HDF5_metadata_probe",
+  "repo": "yifengzhu-hf/LIBERO-datasets",
+  "checked_UTC": "2026-11-08T05:36:19.618953+00:00",
+  "byte_cap": 16777216,
+  "HDF5_array_values_read": false,
+  "new_training_updates": 0,
+  "new_rollouts": 0,
+  "simulator_initialized": false,
+  "revision": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
+  "declared_files": 10,
+  "declared_bytes": 13730608904,
+  "selection": "lexicographically first raw LIBERO10 file, independent of any rollout outcome",
+  "selected_path": "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_demo.hdf5",
+  "selected_bytes": 1319613988,
+  "root_keys": [
+    "data"
+  ],
+  "data_attribute_keys": [
+    "bddl_file_name",
+    "env_args",
+    "env_name",
+    "macros_image_convention",
+    "num_demos",
+    "problem_info",
+    "tag",
+    "total"
+  ],
+  "selected_demo": "demo_0",
+  "demo_count": 50,
+  "demo_attribute_keys": [
+    "init_state",
+    "model_file",
+    "num_samples"
+  ],
+  "demo_keys": [
+    "actions",
+    "dones",
+    "obs",
+    "rewards",
+    "robot_states",
+    "states"
+  ],
+  "selected_demo_schema": {
+    "actions": {
+      "shape": [
+        272,
+        7
+      ],
+      "dtype": "float64",
+      "chunks": null
+    },
+    "dones": {
+      "shape": [
+        272
+      ],
+      "dtype": "uint8",
+      "chunks": null
+    },
+    "obs/agentview_rgb": {
+      "shape": [
+        272,
+        128,
+        128,
+        3
+      ],
+      "dtype": "uint8",
+      "chunks": null
+    },
+    "obs/ee_ori": {
+      "shape": [
+        272,
+        3
+      ],
+      "dtype": "float64",
+      "chunks": null
+    },
+    "obs/ee_pos": {
+      "shape": [
+        272,
+        3
+      ],
+      "dtype": "float64",
+      "chunks": null
+    },
+    "obs/ee_states": {
+      "shape": [
+        272,
+        6
+      ],
+      "dtype": "float64",
+      "chunks": null
+    },
+    "obs/eye_in_hand_rgb": {
+      "shape": [
+        272,
+        128,
+        128,
+        3
+      ],
+      "dtype": "uint8",
+      "chunks": null
+    },
+    "obs/gripper_states": {
+      "shape": [
+        272,
+        2
+      ],
+      "dtype": "float64",
+      "chunks": null
+    },
+    "obs/joint_states": {
+      "shape": [
+        272,
+        7
+      ],
+      "dtype": "float64",
+      "chunks": null
+    },
+    "rewards": {
+      "shape": [
+        272
+      ],
+      "dtype": "uint8",
+      "chunks": null
+    },
+    "robot_states": {
+      "shape": [
+        272,
+        9
+      ],
+      "dtype": "float64",
+      "chunks": null
+    },
+    "states": {
+      "shape": [
+        272,
+        47
+      ],
+      "dtype": "float64",
+      "chunks": null
+    }
+  },
+  "has_states_dataset": true,
+  "has_model_xml_attribute": true,
+  "HDF5_metadata_bytes_transferred": 898596,
+  "HTTP_range_requests": 14,
+  "torch_imported": false,
+  "scope": "one deterministic file/demo schema; no episode/frame alignment or clean rerender verified",
+  "source_sha256": "4043902e3c12a0ffcfb840da7f93adcc5fa8c9ad488ba653b6eb1a27d9da5216"
+}

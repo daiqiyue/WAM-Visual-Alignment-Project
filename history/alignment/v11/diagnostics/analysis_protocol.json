@@ -1,0 +1,51 @@
+{
+  "created_UTC": "2026-11-08T06:40:11.502133+00:00",
+  "role": "descriptive paired analysis only; no new rollout or model selection",
+  "new_rollout_outcomes_available_at_lock": 0,
+  "training_plan_sha256": "491c4072572b1cdf21a77c2ffde10440eaae50da0e6395d2b6f537e8cc50bafe",
+  "cases_sha256": "36850c8490151f9a324587cafbb3d5b7df17d6d3619f268045b39d79c3c0a179",
+  "comparisons": [
+    [
+      "Theia_augmented",
+      "Augmentation_only"
+    ],
+    [
+      "Theia_augmented",
+      "Self_consistency"
+    ]
+  ],
+  "historical_implementation_check": [
+    "Self_consistency",
+    "Augmentation_only"
+  ],
+  "groups": [
+    "clean",
+    "plus",
+    "Light Conditions",
+    "Background Textures",
+    "Sensor Noise"
+  ],
+  "bootstrap_unit": "whole task, preserving all three OOD perturbations and paired outcomes",
+  "bootstrap_seed": 20261108,
+  "bootstrap_replicates": 20000,
+  "quantile_method": "linear",
+  "leave_one_task_out": "report min/max paired effect over all ten task exclusions; do not drop any task from primary result",
+  "scope": "single training seed, ten fixed exposed-development tasks, clean10/OOD30; not full LIBERO-Plus",
+  "limitations": [
+    "Descriptive task resampling cannot establish performance on unseen variants or training seeds.",
+    "A positive interval alone does not establish universal significance or completion of the robustness goal.",
+    "Report every gain and every loss, retained clean success and absolute OOD success; loss reduction is not control improvement.",
+    "No formal, reserved, extra seed or extra rollout is run by this analysis.",
+    "Native Theia versus self-consistency differs in target space, projector, loss and teacher cost."
+  ],
+  "source_sha256": {
+    "alignment/v11/diagnostics/__init__.py": "8bf1fd4713bdcc556ae3db33211eb5d7121b9e88b5e60a5948cb8b4c8e96e84e",
+    "alignment/v11/diagnostics/paired_effects.py": "be9e5774bab3c18e20d48aaa0c904899a1720bf05ca23a77d393b6ce608d6aa7",
+    "alignment/v11/diagnostics/queue_completed.py": "9dc4eafeb74c84f0fee835be0da541853c5522050afa85cff86e20c286b3db97",
+    "alignment/v11/diagnostics/completed_effects.sbatch": "dd41131d2d5fab9c01aa0b3b420e008177990e2e1c2a0726c700d334ebfec11f",
+    "alignment/v11/diagnostics/historical_check.sbatch": "004c216729dbc2655137d762e34898a834d8ee061ecf5ebc5c049a677d36016b",
+    "alignment/v11/diagnostics/queue_completed.sbatch": "321c515f47d2043c6d0953b4535e14dbf5cae3a00fa5538f55e822101d5aced9",
+    "alignment/v11/evaluation/analyze.py": "6114067c1c76564c8b532055f6f18125621aed65cf518bf8ff0104c902dc3a3f"
+  },
+  "identity_sha256": "24f926855d4d45940329a7547cd051e1243060d9be0dcad043f49ebedffed284"
+}

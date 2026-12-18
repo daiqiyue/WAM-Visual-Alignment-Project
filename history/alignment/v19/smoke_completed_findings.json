@@ -1,0 +1,253 @@
+{
+  "state": "completed_and_CPU_admitted",
+  "checked_UTC": "2026-11-09T21:09:27.076025+00:00",
+  "GPU_job": "6907567",
+  "actual_GPU_seconds": 456,
+  "CPU_admission_job": "6907568",
+  "CPU_admission_seconds": 42,
+  "CPU_source_preflight_job": "6907566",
+  "CPU_source_preflight_seconds": 92,
+  "evaluation_source_preflight_job": "6907631",
+  "evaluation_source_preflight_seconds": 21,
+  "zero_teacher_old336_parameters_optimizer_native_actions_exact": true,
+  "new340_tensors_full_checkpoint_RNG_optimizer_and_next_losses_exact": true,
+  "new_native_repeat_actions_exact": true,
+  "initial_losses_and_augmentation_exact_old_full_weight": true,
+  "records": [
+    {
+      "setting": "zero_Theia",
+      "updates": 16,
+      "global_clip_triggered": 1,
+      "first_global_norm": 0.1147565245628357,
+      "first_semantic_weight": 0.0,
+      "validation16": {
+        "mean_action_loss": 0.0385926651826594,
+        "mean_photometric_action_loss": 0.12564929299987854,
+        "mean_photometric_readout_error": 1.0058073356747628,
+        "mean_photometric_memory_error": 0.12088813446462154,
+        "mean_background_action_loss": 0.6479878334328533,
+        "mean_background_readout_error": 2.299237108230591,
+        "mean_background_memory_error": 0.3680421158671379,
+        "mean_official_optical_action_loss": 0.13083839500322939,
+        "mean_official_optical_readout_error": 0.8791138377040625,
+        "mean_official_optical_memory_error": 0.0970743083395064,
+        "mean_augmented_action_loss": 0.13083839500322939,
+        "mean_alignment_loss": 0.0970743083395064,
+        "mean_video_loss": 0.23265241887420415
+      },
+      "initial_losses": {
+        "sample": "episode190:frame12",
+        "action_loss": 0.036368824541568756,
+        "clean_action_loss": 0.03138987347483635,
+        "augmented_action_loss": 0.04134777560830116,
+        "alignment_loss": 0.10502606630325317,
+        "video_loss": 0.049626048654317856,
+        "semantic_loss": null,
+        "clean_semantic_loss": null,
+        "augmented_semantic_loss": null,
+        "augmentation": {
+          "branch": "original_v8",
+          "seed": 1200000,
+          "original_bit_exact": true,
+          "original_metadata": {
+            "seed": 1200000,
+            "cameras": [
+              {
+                "gain": 0.7881567056873426,
+                "contrast": 0.72262169768598,
+                "channel_gain": [
+                  0.8758035947899246,
+                  0.8613298653156893,
+                  0.9930570826717948
+                ],
+                "noise_sigma": 0.021505157238903873
+              },
+              {
+                "gain": 0.9612606856789403,
+                "contrast": 0.9733914218080696,
+                "channel_gain": [
+                  0.9084598094836753,
+                  0.9068230567789919,
+                  1.146919598382095
+                ],
+                "noise_sigma": 0.028585181102447677
+              }
+            ],
+            "geometric_transform": "identity",
+            "uses_future": false,
+            "proprio_unchanged": true,
+            "instruction_unchanged": true
+          },
+          "uses_future": false,
+          "changed_cameras": [
+            "external",
+            "wrist"
+          ],
+          "proprio_unchanged": true,
+          "instruction_unchanged": true
+        }
+      }
+    },
+    {
+      "setting": "Theia_tenth",
+      "updates": 16,
+      "global_clip_triggered": 1,
+      "first_global_norm": 0.24916034936904907,
+      "first_semantic_weight": 0.1741900182239548,
+      "validation16": {
+        "mean_action_loss": 0.03859749227995053,
+        "mean_semantic_clean_loss": 0.9855285584926605,
+        "mean_photometric_action_loss": 0.12581126498989761,
+        "mean_photometric_readout_error": 1.0058081507682801,
+        "mean_photometric_memory_error": 0.1208782248198986,
+        "mean_semantic_photometric_loss": 0.9815305531024933,
+        "mean_background_action_loss": 0.6515932574868202,
+        "mean_background_readout_error": 2.299827879667282,
+        "mean_background_memory_error": 0.3680266186594963,
+        "mean_semantic_background_loss": 0.986967021226883,
+        "mean_official_optical_action_loss": 0.13067271625623106,
+        "mean_official_optical_readout_error": 0.8785792410373687,
+        "mean_official_optical_memory_error": 0.09705951921641827,
+        "mean_semantic_official_optical_loss": 0.9881847113370895,
+        "mean_augmented_action_loss": 0.13067271625623106,
+        "mean_alignment_loss": 0.09705951921641827,
+        "mean_semantic_loss": 0.9868566349148751,
+        "mean_video_loss": 0.2325779940932989
+      },
+      "initial_losses": {
+        "sample": "episode190:frame12",
+        "action_loss": 0.036368824541568756,
+        "clean_action_loss": 0.03138987347483635,
+        "augmented_action_loss": 0.04134777560830116,
+        "alignment_loss": 0.10502606630325317,
+        "video_loss": 0.049626048654317856,
+        "semantic_loss": 1.0108366012573242,
+        "clean_semantic_loss": 1.0104814767837524,
+        "augmented_semantic_loss": 1.0111918449401855,
+        "augmentation": {
+          "branch": "original_v8",
+          "seed": 1200000,
+          "original_bit_exact": true,
+          "original_metadata": {
+            "seed": 1200000,
+            "cameras": [
+              {
+                "gain": 0.7881567056873426,
+                "contrast": 0.72262169768598,
+                "channel_gain": [
+                  0.8758035947899246,
+                  0.8613298653156893,
+                  0.9930570826717948
+                ],
+                "noise_sigma": 0.021505157238903873
+              },
+              {
+                "gain": 0.9612606856789403,
+                "contrast": 0.9733914218080696,
+                "channel_gain": [
+                  0.9084598094836753,
+                  0.9068230567789919,
+                  1.146919598382095
+                ],
+                "noise_sigma": 0.028585181102447677
+              }
+            ],
+            "geometric_transform": "identity",
+            "uses_future": false,
+            "proprio_unchanged": true,
+            "instruction_unchanged": true
+          },
+          "uses_future": false,
+          "changed_cameras": [
+            "external",
+            "wrist"
+          ],
+          "proprio_unchanged": true,
+          "instruction_unchanged": true
+        }
+      }
+    },
+    {
+      "setting": "previous_Theia_full_weight",
+      "updates": 16,
+      "global_clip_triggered": 16,
+      "first_global_norm": 2.2144253253936768,
+      "first_semantic_weight": 1.741900182239548,
+      "validation16": {
+        "mean_action_loss": 0.03852145802229643,
+        "mean_semantic_clean_loss": 0.985388332605362,
+        "mean_photometric_action_loss": 0.12585317925550044,
+        "mean_photometric_readout_error": 1.0061698257923126,
+        "mean_photometric_memory_error": 0.12088436223566532,
+        "mean_semantic_photometric_loss": 0.9813888639211654,
+        "mean_background_action_loss": 0.6496543297544122,
+        "mean_background_readout_error": 2.2996452927589415,
+        "mean_background_memory_error": 0.368022570759058,
+        "mean_semantic_background_loss": 0.9868413180112838,
+        "mean_official_optical_action_loss": 0.13065925808623433,
+        "mean_official_optical_readout_error": 0.8792315259575844,
+        "mean_official_optical_memory_error": 0.09705871604382992,
+        "mean_semantic_official_optical_loss": 0.988013070821762,
+        "mean_augmented_action_loss": 0.13065925808623433,
+        "mean_alignment_loss": 0.09705871604382992,
+        "mean_semantic_loss": 0.9867007017135621,
+        "mean_video_loss": 0.23247836884111167
+      },
+      "initial_losses": {
+        "sample": "episode190:frame12",
+        "action_loss": 0.036368824541568756,
+        "clean_action_loss": 0.03138987347483635,
+        "augmented_action_loss": 0.04134777560830116,
+        "alignment_loss": 0.10502606630325317,
+        "video_loss": 0.049626048654317856,
+        "semantic_loss": 1.0108366012573242,
+        "clean_semantic_loss": 1.0104814767837524,
+        "augmented_semantic_loss": 1.0111918449401855,
+        "augmentation": {
+          "branch": "original_v8",
+          "seed": 1200000,
+          "original_bit_exact": true,
+          "original_metadata": {
+            "seed": 1200000,
+            "cameras": [
+              {
+                "gain": 0.7881567056873426,
+                "contrast": 0.72262169768598,
+                "channel_gain": [
+                  0.8758035947899246,
+                  0.8613298653156893,
+                  0.9930570826717948
+                ],
+                "noise_sigma": 0.021505157238903873
+              },
+              {
+                "gain": 0.9612606856789403,
+                "contrast": 0.9733914218080696,
+                "channel_gain": [
+                  0.9084598094836753,
+                  0.9068230567789919,
+                  1.146919598382095
+                ],
+                "noise_sigma": 0.028585181102447677
+              }
+            ],
+            "geometric_transform": "identity",
+            "uses_future": false,
+            "proprio_unchanged": true,
+            "instruction_unchanged": true
+          },
+          "uses_future": false,
+          "changed_cameras": [
+            "external",
+            "wrist"
+          ],
+          "proprio_unchanged": true,
+          "instruction_unchanged": true
+        }
+      }
+    }
+  ],
+  "new_policy_rollouts": 0,
+  "new_success_rate": null,
+  "limits": "Correctness and first16 gradient-footprint evidence only. Not convergence, effective AdamW learning-rate change or control benefit. One semantic weight changed; fixed5000 remains independentC0, not inherited smoke."
+}

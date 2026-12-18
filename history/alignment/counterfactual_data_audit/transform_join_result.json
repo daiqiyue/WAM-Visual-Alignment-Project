@@ -1,0 +1,55 @@
+{
+  "status": "completed_no_unique_transformed_join",
+  "checked_UTC": "2026-11-08T09:16:53.140805+00:00",
+  "CPU_job": "6869937",
+  "selected_episode": {
+    "episode_index": 6,
+    "tasks": [
+      "turn on the stove and put the moka pot on it"
+    ],
+    "length": 279,
+    "task_index": 3,
+    "instruction": "turn on the stove and put the moka pot on it",
+    "split": "train"
+  },
+  "raw_repo": "yifengzhu-hf/LIBERO-datasets",
+  "raw_revision": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
+  "raw_path": "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_demo.hdf5",
+  "reason": "Actual identity action scan found no match; local gripper uniquely0/1, motion and gripper are now tested separately",
+  "fixed_gripper_transform_names": [
+    "identity",
+    "one_minus_raw_over_two",
+    "raw_plus_one_over_two",
+    "negative_raw"
+  ],
+  "fixed_raw_observation_offsets": [
+    -1,
+    0,
+    1
+  ],
+  "new_training_updates": 0,
+  "new_rollouts": 0,
+  "simulator_initialized": false,
+  "current_state_rerender_verified": false,
+  "source_sha256": {
+    "alignment/counterfactual_data_audit/transform_join.py": "8197f8878e8727caa19ecfe7969fd117ee342288cd6cdc68829458394e24c591",
+    "alignment/counterfactual_data_audit/join.py": "4da0aa28f8f6bac163b03c1421de89784d209928cde22e5d280d28dce1719a79",
+    "alignment/counterfactual_data_audit/join_result.json": "539e88064b4e81fe0f97ea412b53b2ac3e126bff5ee53fe0df7927b0e66bf3b9",
+    "phase1/assets/IPEC-COMMUNITY/libero_10_no_noops_1.0.0_lerobot/data/chunk-000/episode_000006.parquet": "e33287d42f03f8de6954ed31aaf800a41cfc1eb810607de00ad148b2f173edad",
+    "phase1/vendor/LIBERO/scripts/create_dataset.py": "6ff09687a6ca8cb5df16b828cce2326467099da2b4dd6e5af557644d3e60f37f"
+  },
+  "motion6D_candidate_demos": [
+    "demo_1"
+  ],
+  "transformed_action_candidates": [
+    {
+      "demo": "demo_1",
+      "transform": "one_minus_raw_over_two"
+    }
+  ],
+  "joint_candidates": [],
+  "raw_bytes_transferred": 8369700,
+  "HTTP_range_requests": 128,
+  "torch_imported": false,
+  "note": "Offline train-episode provenance only; no policy protocol/action normalization modified, no new training pair admitted without clean-render verification."
+}

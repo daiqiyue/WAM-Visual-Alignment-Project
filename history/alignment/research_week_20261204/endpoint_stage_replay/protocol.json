@@ -1,0 +1,41 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/endpoint_stage_replay/analyze.py": "5e235e8e9f3b1dae21af62093f7a45a4f6bde29c2ce9cdedad928187e0af78d7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/endpoint_stage_replay/CPU.sbatch": "3e5058c3f6205cf572d3cac43ad10f292cfe00c272c4321fbfef54108e7f3511",
+    "/path/to/Conv_AI/alignment/research_week_20261204/ood_failure_stages/replay.py": "80437afccdeec5943d07d83706b2db0c6ceb063b4cd80a7096a61a6b691a1679",
+    "/path/to/Conv_AI/alignment/research_week_20261204/verified_development.py": "0ba22039032f7bc48201c0ec8e17519796060c5e69014a4c396445a51b88b6b3",
+    "/path/to/Conv_AI/alignment/research_week_20261204/research_manifest.json": "e173847418fc8e517ae16a2ce120f0e56393f397c4889c2d77761a6509a4c5ef",
+    "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/replay.py": "94b93d5b4b4c3c4eb517745bb30376b7c34e94986af2940b5a96910c093dca6e",
+    "/path/to/Conv_AI/alignment/v149_background_contact_replay/replay.py": "3cda5082c2c00c7b4838094d6c15f2d0c9eb3ec5777472e308379acd1e6f6a7e",
+    "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/verified.json": "e06ee6c1af0fcf08e2a616ec3754ae808342c23ce53df41a2cb63da8268fdf62",
+    "/path/to/Conv_AI/alignment/v110_key_selected_evaluation/evaluation_protocol.json": "bfceaa0ba6acbdd8958f98161b2c73d438edd0ca2db849b8be5566f11e927faa",
+    "/path/to/Conv_AI/alignment/v243_target_approach/plan.json": "d8230e79b9da9239652e7f80d1606e049dfba8156833cff7aca558aec34a6348"
+  },
+  "pairs": {
+    "baseline": [
+      [
+        "parent",
+        "mean_none"
+      ]
+    ],
+    "aligned": [
+      [
+        "mean_none",
+        "mean_task"
+      ],
+      [
+        "mean_none",
+        "mean_teacher"
+      ],
+      [
+        "mean_task",
+        "mean_teacher"
+      ]
+    ]
+  },
+  "selection": {
+    "baseline": "Post-hoc all discordant OOD cases between verified no-mean 20k and its common initialization.",
+    "aligned": "Before any aligned-arm policy scores: all OOD cases where any of the three independently trained 20k policies differ in binary task success."
+  },
+  "scope": "Replay only saved executed controls. No policy call, rendering, Plus training, selection, or new scored trial. Verify enabled official task predicates at recorded termination and exact earlier termination behavior. Reuse already validated traces only by case and command SHA. Physical goal predicates describe observed failure stage; do not establish its visual cause."
+}

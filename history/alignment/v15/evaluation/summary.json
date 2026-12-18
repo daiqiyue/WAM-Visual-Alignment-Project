@@ -1,0 +1,712 @@
+{
+  "status": "completed_new40_and_reused120_valid_development_rollouts",
+  "CPU_job": "6890992",
+  "checked_UTC": "2026-11-09T09:14:03.833188+00:00",
+  "training_plan_sha256": "7938b1903bc5db013b7b1014d74ce63299ea1a61fe019c73f55f674b90962cb0",
+  "parent_result_sha256": "cbc81d2c124e874784d265e3de3461d0a1a958b7a8a546975994e83c17ae391e",
+  "cases_sha256": "36850c8490151f9a324587cafbb3d5b7df17d6d3619f268045b39d79c3c0a179",
+  "new_valid_trials": 40,
+  "reused_valid_trials": 120,
+  "unique_model_case_records": 160,
+  "unique_initial_cases": 40,
+  "summary": [
+    {
+      "model": "native_photometric",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "model": "native_photometric",
+      "group": "OOD",
+      "successes": 19,
+      "trials": 30,
+      "rate": 0.6333333333333333
+    },
+    {
+      "model": "native_photometric",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_photometric",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "model": "native_photometric",
+      "group": "Sensor",
+      "successes": 4,
+      "trials": 10,
+      "rate": 0.4
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_aug",
+      "group": "OOD",
+      "successes": 18,
+      "trials": 30,
+      "rate": 0.6
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Background",
+      "successes": 5,
+      "trials": 10,
+      "rate": 0.5
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Sensor",
+      "successes": 4,
+      "trials": 10,
+      "rate": 0.4
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_readout",
+      "group": "OOD",
+      "successes": 17,
+      "trials": 30,
+      "rate": 0.5666666666666667
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Background",
+      "successes": 5,
+      "trials": 10,
+      "rate": 0.5
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Sensor",
+      "successes": 3,
+      "trials": 10,
+      "rate": 0.3
+    },
+    {
+      "model": "native_photometric_readout",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_photometric_readout",
+      "group": "OOD",
+      "successes": 17,
+      "trials": 30,
+      "rate": 0.5666666666666667
+    },
+    {
+      "model": "native_photometric_readout",
+      "group": "Light",
+      "successes": 8,
+      "trials": 10,
+      "rate": 0.8
+    },
+    {
+      "model": "native_photometric_readout",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "model": "native_photometric_readout",
+      "group": "Sensor",
+      "successes": 3,
+      "trials": 10,
+      "rate": 0.3
+    }
+  ],
+  "paired_differences": [
+    {
+      "control": "native_photometric",
+      "method": "native_photometric_readout",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "clean_case009"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_photometric_readout",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": -6.666666666666667,
+      "descriptive_task_percentile95_pp": [
+        -20.0,
+        10.0
+      ],
+      "gains": [
+        "plus_case013",
+        "plus_case026"
+      ],
+      "losses": [
+        "plus_case005",
+        "plus_case008",
+        "plus_case016",
+        "plus_case018"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_photometric_readout",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "plus_case018"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_photometric_readout",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        30.0
+      ],
+      "gains": [
+        "plus_case013"
+      ],
+      "losses": [
+        "plus_case016"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_photometric_readout",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -40.0,
+        20.0
+      ],
+      "gains": [
+        "plus_case026"
+      ],
+      "losses": [
+        "plus_case005",
+        "plus_case008"
+      ]
+    },
+    {
+      "control": "native_background_readout",
+      "method": "native_photometric_readout",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "native_background_readout",
+      "method": "native_photometric_readout",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        -20.0,
+        20.0
+      ],
+      "gains": [
+        "plus_case011",
+        "plus_case013",
+        "plus_case025",
+        "plus_case026"
+      ],
+      "losses": [
+        "plus_case005",
+        "plus_case008",
+        "plus_case016",
+        "plus_case018"
+      ]
+    },
+    {
+      "control": "native_background_readout",
+      "method": "native_photometric_readout",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "plus_case018"
+      ]
+    },
+    {
+      "control": "native_background_readout",
+      "method": "native_photometric_readout",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": 10.0,
+      "descriptive_task_percentile95_pp": [
+        -20.0,
+        40.0
+      ],
+      "gains": [
+        "plus_case013",
+        "plus_case025"
+      ],
+      "losses": [
+        "plus_case016"
+      ]
+    },
+    {
+      "control": "native_background_readout",
+      "method": "native_photometric_readout",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        -40.0,
+        40.0
+      ],
+      "gains": [
+        "plus_case011",
+        "plus_case026"
+      ],
+      "losses": [
+        "plus_case005",
+        "plus_case008"
+      ]
+    },
+    {
+      "control": "native_background_aug",
+      "method": "native_background_readout",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "native_background_aug",
+      "method": "native_background_readout",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": -3.3333333333333335,
+      "descriptive_task_percentile95_pp": [
+        -16.666666666666668,
+        10.0
+      ],
+      "gains": [
+        "plus_case001",
+        "plus_case005"
+      ],
+      "losses": [
+        "plus_case011",
+        "plus_case013",
+        "plus_case026"
+      ]
+    },
+    {
+      "control": "native_background_aug",
+      "method": "native_background_readout",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "native_background_aug",
+      "method": "native_background_readout",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        30.0
+      ],
+      "gains": [
+        "plus_case001"
+      ],
+      "losses": [
+        "plus_case013"
+      ]
+    },
+    {
+      "control": "native_background_aug",
+      "method": "native_background_readout",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -40.0,
+        20.0
+      ],
+      "gains": [
+        "plus_case005"
+      ],
+      "losses": [
+        "plus_case011",
+        "plus_case026"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_aug",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "clean_case009"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_aug",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": -3.3333333333333335,
+      "descriptive_task_percentile95_pp": [
+        -13.333333333333334,
+        6.666666666666667
+      ],
+      "gains": [
+        "plus_case013",
+        "plus_case026"
+      ],
+      "losses": [
+        "plus_case001",
+        "plus_case005",
+        "plus_case025"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_aug",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_aug",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -40.0,
+        20.0
+      ],
+      "gains": [
+        "plus_case013"
+      ],
+      "losses": [
+        "plus_case001",
+        "plus_case025"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_aug",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        30.0
+      ],
+      "gains": [
+        "plus_case026"
+      ],
+      "losses": [
+        "plus_case005"
+      ]
+    }
+  ],
+  "descriptive_interactions": [
+    {
+      "group": "Clean",
+      "description": "(background readout minus background no-readout) minus (photometric readout minus photometric no-readout)",
+      "difference_of_differences_pp": 10.0,
+      "scope": "Descriptive post-v14 adaptive design; single training seed"
+    },
+    {
+      "group": "OOD",
+      "description": "(background readout minus background no-readout) minus (photometric readout minus photometric no-readout)",
+      "difference_of_differences_pp": 3.3333333333333335,
+      "scope": "Descriptive post-v14 adaptive design; single training seed"
+    },
+    {
+      "group": "Light",
+      "description": "(background readout minus background no-readout) minus (photometric readout minus photometric no-readout)",
+      "difference_of_differences_pp": 10.0,
+      "scope": "Descriptive post-v14 adaptive design; single training seed"
+    },
+    {
+      "group": "Background",
+      "description": "(background readout minus background no-readout) minus (photometric readout minus photometric no-readout)",
+      "difference_of_differences_pp": 0.0,
+      "scope": "Descriptive post-v14 adaptive design; single training seed"
+    },
+    {
+      "group": "Sensor",
+      "description": "(background readout minus background no-readout) minus (photometric readout minus photometric no-readout)",
+      "difference_of_differences_pp": 0.0,
+      "scope": "Descriptive post-v14 adaptive design; single training seed"
+    }
+  ],
+  "new_GPU_accounting": [
+    {
+      "job_id": "6890216",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 584,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6890338",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 3473,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6890991",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 1694,
+      "exit_code": "0:0"
+    }
+  ],
+  "allocated_new_GPU_seconds": 5751,
+  "formal_or_reserved": false,
+  "human_reviews": 0,
+  "scope": "One seed, fixed exposed40 development cases; adaptive after v14; not full LIBERO-Plus",
+  "metadata_sha256": {
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case000/metadata.json": "1e0d2bcdc254f7b65ce290749e5e10abf2cc60242d0d919e649b7d659e9beece",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case001/metadata.json": "9300132d34def5a43dd1ffdccdc22f8d0e5382d0968e75155c8744e8d7500786",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case002/metadata.json": "e763f3e2e4f2d1d332d013f6a6d848e6cf31628a5ea12f64b9e20225a97eccb6",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case003/metadata.json": "54da05856864c7dd67be2ddeef4ff905d4fccac7b0bbe8d17ae8db5bf687c56e",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case004/metadata.json": "07ae1c5c1654294c7f93462499e820a98969ad0ffd8412780e03912143309433",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case005/metadata.json": "52b6caf66d6c8640fcda8c89cd218b385baa676941ca3fef9c7944482074ace1",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case006/metadata.json": "f7603302dd71d219b04b5157a21b5fd143e2558684acd1002abadd12ae0b7930",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case007/metadata.json": "7a6e4e909ed0e5e88b48965b1016dc0daab964ff6f0206ff4474aecd7d1c6564",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case008/metadata.json": "f2883e547a78420a9d490e0efe7fcb2fadfacb4215b0d67f631fe0031886e985",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/clean/clean_case009/metadata.json": "a3dd4a8650b412171f46f9599750e662d152bf89c259b2d59e94aa9d8450ac01",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case000/metadata.json": "fec4534d7c4337774a6c35fcf366696e64bce58f28c8da1461cdf195224bca11",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case001/metadata.json": "aba447754092f5b76943d7884f941d3d9669f5a70de81740caf54ea80a4d0fdc",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case002/metadata.json": "71ef58e5c9378ff5d071bbab3193883f06637a11b253e720bf87b61bd8d2863f",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case003/metadata.json": "1eec665ff6ca5fbc7a66b63cdcaaa7cc385fc79e5c0dd8e549c2f09df2f6cb00",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case004/metadata.json": "03fee992c2ffeba8f0d191b2f1e06d2ead5865da69d563fefbbc38fd1e41f492",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case005/metadata.json": "c7c182a0a663f81afe9915776cccb5895f443ab4ce155c67df7124abb23bbc18",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case006/metadata.json": "195f4bedb37ebe53b224302f09523e3359df00da3be335796ea7a33c6ac422df",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case007/metadata.json": "0243579983dd1789ff6e2cf117e0da834842bf564ee438daf285e98f40bdd637",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case008/metadata.json": "67a85b99f41f2cbd027cf2f06fed87a440be22be1b0bd2c13decf304f93ac9cf",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case009/metadata.json": "895f8bba1d5f31475bbefb3b5722929dda53f75b7c9d463b1603cba7213994f7",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case010/metadata.json": "c58423c006dfc34ffa20bb87fb7fba856b4b5debed5cafbb341cd7dbb5ad6be3",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case011/metadata.json": "20537dc82e9db0304e5383adbdc7035ed80d592d4e17d977a5280c9f94bb4563",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case012/metadata.json": "0783d9ab2d0b4a6723141a12e4036e8a04e5fbf75f9e86eedd61943c3702cd1b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case013/metadata.json": "8e76e93ac5433f048b61f1aeb5a38be9b09a478fb23a03edbf416ab4a96a140c",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case014/metadata.json": "59d0b83919603d2c8eaab2cfe3f0b3e1a0d62f16b7c1e389ecff8008aeec9c04",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case015/metadata.json": "1eeb4ad9673e320b5f15546de255b98b34ed26268d606fb1db9d173e0edb3cf2",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case016/metadata.json": "eafa03ec38cada095cdc38a9dd1e5909a96566cb13cc9c258a9a6602c817de32",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case017/metadata.json": "04a20e24c2616ef715b1de426fee19b5f99e7976f3d281f7f7a2166439912acf",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case018/metadata.json": "e2dc3c38464fe018d6967ab6777f827af1d9fe53f16cfb4ddcc31837e4ea9581",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case019/metadata.json": "d8d9f4f5ece3df098c03ef18ff8f1e8ba087190a76a724e8a4538b0310cdec94",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case020/metadata.json": "09161528def185d9041df76cf1744995ec638897ca5234f377a15ca1c6425ced",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case021/metadata.json": "d4f3cabfde53e3fba58027dd655cb25f881c4a148ad7714255b2e04264115b33",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case022/metadata.json": "135b99e7750364dd053d8d927abb967bb876949d4fd800230a75e981e678f116",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case023/metadata.json": "396604a24a19caa34c29336462606f1ecc5261fea530a16408d3310a08cab96b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case024/metadata.json": "a7c18d7a5551701411b8f252734669dce2e7ede6834bd04719a92e51f8872715",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case025/metadata.json": "c83418a7641185551ba11f1d71037a84a181e23e02ccab67fc9dd4f707dab4c5",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case026/metadata.json": "6c4a3cb300cce951537f04e0cf6b80c7fb981d4c44eb94124c0c2af5d85d7ffb",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case027/metadata.json": "061828ce84e0ad3a4bfd00305672e920275f6b9ce1bf2104aefa32786893e7a5",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case028/metadata.json": "6f4050a6214207563bbfa7d08fddd3d99a24a221133642ccb7cfd55aa2d31c46",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_photometric/seed0/plus/plus_case029/metadata.json": "89d0e4a9687f560d51c02379b807f837e5e2d5924947896dd87a9ecd54042e07",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case000/metadata.json": "a9adec47e3cdc21ce8266e25aa41ffd79562f8ca888b609b04f4755dba686073",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case001/metadata.json": "35c09e7b6d4579e50b41ac5f69eda1bd410eb7e2f21705255f8ba2a893dc1869",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case002/metadata.json": "cb13bb6e56f98cb47096e4d9601d181305ed0a4f8c60b52896406a4657c4c14d",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case003/metadata.json": "7d88f18d8f725ce824bbed2dcb4ec35728576d180ccea39bd6deaf464fd06d45",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case004/metadata.json": "09be467d126b46826cc93daed9305da39b4a734c0ee72988e26da2986f1757f2",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case005/metadata.json": "ca40bb2ed438129a5fc727907fafe53f33e831bab6fe158d4324f30aa6c6da37",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case006/metadata.json": "dca96edc9524587dd1c74e9d6710af1eebf4e770ff76e5ad9372652ca6f35540",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case007/metadata.json": "d3615872a1da011e1d829ad5c7e2c78b4336f36ee7b052f8412e3a905b009b97",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case008/metadata.json": "c1a8b886323128f1b4a3b7f97464a9ad0b3562425c1d4ba7edd229a4bdc2f579",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/clean/clean_case009/metadata.json": "b08b45b85d0650a5d369f13416c38c817bc404c79f9044d64eaf5cc6a8c5724b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case000/metadata.json": "f56f6817a92943831da608b866eba8ea21492d3d4b1ab10debb0eebf8113737b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case001/metadata.json": "62388b7acf5e40f9d57c69623c15c01cdba688fe6ba8bbce7b5ff2365495fef9",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case002/metadata.json": "75337680efa627f661dc2a3a6ce7e6235a4a464529f9418f4560cc938206342d",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case003/metadata.json": "293918a57a864524f38dff637384f07f8de9da907d851736d545de633bc0a0c4",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case004/metadata.json": "7a283bc87fd66fafe8db1daeb0744da8198abde2c30c74b92c420511ecd0aba4",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case005/metadata.json": "2235b662b672f5d238074e11751c7e05dc513dd52d07b88d1d0af0bd60c62b0a",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case006/metadata.json": "1cb24557bb8e39111400e3f860269333f364261d7f77d0ee8eb2f1aeb4f0e3bc",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case007/metadata.json": "cdc96c40966fe18ffa8b29b175638e33a70125a81c4e702761a3c6b9982730be",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case008/metadata.json": "72f25e3c513e61f6330eed45d67bf7c533a145ed2442852a45c00248b567a931",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case009/metadata.json": "3805f2cd3a49a036340d24ce7272ffc63a95c28b0ce178630dae5d171aba3587",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case010/metadata.json": "dd90e17783fbb4daaccc2a86201881f54c716733da766d8196443931246ec22e",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case011/metadata.json": "c7440ac624f2746f4aa92c22c719217a774050ba148b2a4920a37968b048fcfb",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case012/metadata.json": "6e48155f3c2632993dda229015af2ad82d99670a3168e605e476970fff9a4d53",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case013/metadata.json": "80304d11b307d270da6aae4c1a8fe79f8be6a3168e806e40db6a373311d00814",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case014/metadata.json": "e458e5136a188023f2664b09eb7453819100077797926c48fba2e1d5be480a8c",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case015/metadata.json": "19fbebb5121d4439d087f0e6e519dea5f0496a74731b7f4bb46b50a4e5430bee",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case016/metadata.json": "dad74be66e9de985e4f3ef677fc43a0cd1e42c829bb8432a585ccf292e980d59",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case017/metadata.json": "4de5f4bac3383b7bd912dafedc43ee60438afc086220c632a6d29bfbf7812033",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case018/metadata.json": "2f4f1ea551cadd798b90e998e0ffa4c6403394cf964239bc9b2ce4769e4bbe5f",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case019/metadata.json": "dc444fdc7a9033f35edba483840d495113832395106bafa1725c63a7a8279af3",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case020/metadata.json": "e04106ed31786b4c80dc04d3b06173961dea769134a48aca01deeaf6bad8caa3",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case021/metadata.json": "772f0053b9496b6fac71d58419d27acbe5354dc89667f38ca628162e7916c8e2",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case022/metadata.json": "8b5b453477fad0ff347dd83dfe69f3dc5f927a043656c75a5e12c55a315c8c0b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case023/metadata.json": "e826ee1e29c81ab9be9e82fc03b8cbcf0669d52839cacb4577c88c44f7e53ad8",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case024/metadata.json": "3109f25fae6e24303267d65444dc317495fa890c2f46557e312686ebb5f4bbba",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case025/metadata.json": "3d5c774205f178e722ecff58f5399e09e6833c4334e951e87a6b9fd2dd8eed67",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case026/metadata.json": "17a9844f68f5d2304856ebc45e604145b643c7a45fa4c6bc0355553855d1e3d3",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case027/metadata.json": "7b83fb60acd8748f5dcc8b62bd89e9e27e0cc71d44a360228309c74dec73d5fd",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case028/metadata.json": "402f6edc8683a2e03414c3c2adab401b65b1b96b88d3e7cb37b98fdf79406cea",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_aug/seed0/plus/plus_case029/metadata.json": "305e6bbe1352e334324c5734abc6746b54fff8d09a21324d2c5d17f56bb29ee5",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case000/metadata.json": "3e4673cbb790344b3930a6c82dd16ff93a9b7d0ddfc617ade127be98d819427c",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case001/metadata.json": "0cd1f0202a3e14072213217fcb1f0371475710af7c953db4a140c483814b3d75",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case002/metadata.json": "cdfa09477bd7dd3d0496a659213dccc75d58ef04167afd608089bdee113a19a3",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case003/metadata.json": "5879e8dd15e27ea0592ea94f16411951cd4c3f42e7e207463832d4b5538f1cf2",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case004/metadata.json": "e54c7c848d0cdb815c5c97f8bc85b61f52e316726f909f4cb542c1af5b5dd787",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case005/metadata.json": "f8b809e541cd9d46739e70fb154a5724bcc5b8541e1dbbb8144eb1eb58ed3fc5",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case006/metadata.json": "7513abcbadfb2af96765465b4812efe8ce32340b02784b9ac0d3d47d9ffab937",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case007/metadata.json": "17eab62328e1db2d0fc09b3d7d2c25083dd62c0c86a8d11a97e5f3f467d43e42",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case008/metadata.json": "e22f5315e2094f028a3141559d1567eab1cc73bcc97859057bd419a1d91f51bf",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/clean/clean_case009/metadata.json": "ac22160acfb949c8206fa93ecb7a7d99d9179ceb33630ed22a4fa50ad9c36036",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case000/metadata.json": "adeec4fc1d16f50813c15aa673d84833cee178d675a884dd8d19555de34b2a2b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case001/metadata.json": "e05dab1820748b3422d77f3cac60b8b05eeab63478fe9101730d18e3d975f5de",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case002/metadata.json": "1f10bbe1f6b8c5212a8a1b842090381ab3f800bfcea97359ca85867e334a8c86",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case003/metadata.json": "6ea37e07669cd3c9fbbefce7b9fca3cb03309bf66599fc42ff9b6a38cca672a4",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case004/metadata.json": "657b18ebf0cec055541a014846de6f1a464bafa3d8184bd03a962ec0d3ada4af",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case005/metadata.json": "ed27b7de625c6e6fc829afeb3290516638b03117f104aeca1e9534e653b2d560",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case006/metadata.json": "c9c9c24c8edd677e52eada93084707dc2704937662b29654ebec60826a93139b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case007/metadata.json": "ca2079320543cbb9f265ecd8ba2c7da6adf8b4e249161e0c14afac0f3a16dd9e",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case008/metadata.json": "ba85cba125dafa2d0f5def86757950601913b7996e64fe9c14eab8978880bd35",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case009/metadata.json": "ce896d2f51ae42f7aa4bee5adcb9321e289a5a4a6d09377878a9ac16620bbb35",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case010/metadata.json": "ed812515d53377636c22073f2cd6882b1e056f4394567d17674253a4c5ea03c8",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case011/metadata.json": "58b82119238b88502c91bc1f1a1e7c602af44b7413e309237244d6508ded26f9",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case012/metadata.json": "42f446e4c0c1598503924763724e37591e8b46c520d3152871f383bef5fe7ebb",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case013/metadata.json": "264bb688770428aae7b18b32aee0de9b65d967cc1819cb421c43764328b1ee9b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case014/metadata.json": "8d6f47f8fa5b32be8b75bb363aa251b84ed0f70b33dc53eed7bd703d6f2b3bcc",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case015/metadata.json": "e156aa52f463a47da717c3120e761ab34b0ac321c423d30e57cdf030dc79ecce",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case016/metadata.json": "881d13d5cf82f72862bcbd52c23c1ebfd4488ccb3c9e52c13c3dcfdbf6d20008",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case017/metadata.json": "41c499228dcb18e4d4bbda04909d25540a5e81e3994eed51eb5b08f496bbd977",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case018/metadata.json": "e5c19ad49f797956a68e14facfe85a8ce053d069bac29bf368e54638754ee739",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case019/metadata.json": "85db5f3c8b3a19abccc35c065893ee9e725aebfc9d8190de6c38f4da69b095a9",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case020/metadata.json": "2e9b5f449724a5893a47c21f26392a09c266063e4c2b43b1a9504efab0e98a5b",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case021/metadata.json": "f9d34c407e0abe742cd49d72b4fb781fdc8b4967d377a2d82f44cc0c329776d8",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case022/metadata.json": "9098cec6446b3990bd70837e65eebb54b39abd72cd68d9e3d7b7ee87f663ac3c",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case023/metadata.json": "5472f1e849a2cef12a1b91131faa0d6cc83402ae2a6cdead2f8a6c567d40d3fe",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case024/metadata.json": "d2863addfad94b03898b338282c69659200679df232d4b6c54c44d98b13e7dd6",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case025/metadata.json": "11537af37bc39a04062beece3f21e0ad564f8f9efa4ae7c8b84dcfad5814c7b7",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case026/metadata.json": "2c9d22134148b492f2229595ac40af4457fc442d8b2c8e9bd3d641f7fb8db334",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case027/metadata.json": "e38163b0bad7fd9583d832b8a0c4e61e76e3e9da807cf81df437064168618eca",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case028/metadata.json": "0001d60938a42dc1a37458f26831334bed8bdaee700eba6ac66964fcd1f31dde",
+    "/path/to/Conv_AI/alignment/v14/outputs/native_eval2000_attempt0/native_background_readout/seed0/plus/plus_case029/metadata.json": "0b6cdb2d62fb4a1f242a6277b81fdd8cd95dd817a4686e2eab3f6b255ffb24ac",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/clean/clean_case000/metadata.json": "ac54944efab5377b338783437bcc54660bff18e708a258c82aa7dfe8f8b0d93b",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/clean/clean_case001/metadata.json": "44e7791554349827e2ce0e58b41841f25182a0e9724401444ac6708821369f0a",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/clean/clean_case002/metadata.json": "d1b2a399e09f1027cfa57a2adc50fb23415a4f226da23b8a5ec9ab990060e49d",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/clean/clean_case003/metadata.json": "0e094310ed8d95150f0705fdf24d27c8322705531565a4254764a3d6eeb9540f",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/clean/clean_case004/metadata.json": "51a058129080a148a214b630b138c37886ba6dc0f412d351a682ea29779b2658",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/clean/clean_case005/metadata.json": "7bf4882781f750f983d042cc1bbfe4c1b836cea54955064d403d8ce762afe706",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/clean/clean_case006/metadata.json": "1dbb37f0dd72f459419b6b5ca923e41bad081b0a4759051c7fa624eed9145ed5",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/clean/clean_case007/metadata.json": "90a48d69db16e17913bdee758946c61efea3578412fbd94e432aba7eb5de4b39",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/clean/clean_case008/metadata.json": "be6b584c071c1a01e71543eedd8debeb73d2d4a307e6388d7d6f357f18ec9b2b",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/clean/clean_case009/metadata.json": "5be34780db35c34d80e2500cc81da9b6346976c9f379b1346e5cd84cbbc78208",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case000/metadata.json": "1f59275b42fc02a1c24339fe66c3994d24e8b1045e88430b1669a9b9862c74f5",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case001/metadata.json": "54bb13f5af3e1ba33811e22f5415dc5501818a99451450ce844560d24083c88e",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case002/metadata.json": "9ef9faa8162f4cd6bf22a332292cadd3773f94083ace838ac424953c00ed88df",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case003/metadata.json": "4af768b84d4bed979d62c639130405037658a2930efe6778aac90b334ce072d0",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case004/metadata.json": "b53907d3e2b7fc442e58ccd7d2069b8093ab4354d1ace02c7ec8893d306492ae",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case005/metadata.json": "9750e849737826f778711036975dc6d994bf1ae4aa2cbb6c229fdaac70eeb4b5",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case006/metadata.json": "914ba3f4e279c7e28bd699575108029bd651588dfb53f87e56c8359ba50bee18",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case007/metadata.json": "5b68fde6e320d50d955072273147ce845db56dfbba39c78d4a5f5faf0b8fb52e",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case008/metadata.json": "6cae7d029bdf206566dd3a2950c1632fe4d4e20547d5d983f4996459e6abdfda",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case009/metadata.json": "8010b0bdede3709d5eb56afa6c49d8551c40f09a8eb8345eec6d69bbc67590ea",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case010/metadata.json": "4ecc98f9778801c9dd901b9110771e3ac98a1c41e4a1d6340de83bdc66ac4a0e",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case011/metadata.json": "f2244d630b9145d5853c7e9b2b58946a45e48820a5a9d85c6663c89f7d5fd0c9",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case012/metadata.json": "efd04edf965e4259e8cae58ee7f856f14d2b2e0372edb1be0dc8e97b7e45727e",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case013/metadata.json": "87064dd93f77558f38a4b0bff1561ce7b4f5c95c8ab832196bc2acdf4b218320",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case014/metadata.json": "ae524deeeb8fca5119d7ab722c8f504856d3c3d5dc8c15d7867960dddf819181",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case015/metadata.json": "bdbcebac7f1b2762063b8b36eab13b2f1b1f4328682c005bcf2f42136f2a9217",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case016/metadata.json": "1c5d19950d46933bf91fbd15f263022447b07f250d20c5d500889e4d5f95452c",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case017/metadata.json": "f1973b32126254167c649f5a38e24c5ef7ac3689f418cdd49797a896577d7c82",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case018/metadata.json": "683abc8b5660e946378242556698576b27c290eb39ca5ef706f6425af5ba4719",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case019/metadata.json": "88d86a58077f6074f8ed5d648507acb1175e5a2790603dd0d59202007e91d4a7",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case020/metadata.json": "87571be41c1f573b9929b387cd65c9578e44230463363a6255305d30a97d3d74",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case021/metadata.json": "5443e5378d24d41070316ccab575e9a3d5412e6c1a4f2ec38986216229e1c9e3",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case022/metadata.json": "d49a6d8888629e943d1994f6ea65c5536d1213df984c7fec19cb8bf472815670",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case023/metadata.json": "059cf2f64fb0d5bc0ab50ee9afe869302c8ca22c634c827ae4b1ca7810d770c8",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case024/metadata.json": "415331c699dfd03f393d7edbce728aa91fe0bf522541d1b1d73cbd1548ef0052",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case025/metadata.json": "96ab214c78112fb28c81150d03d0ee0bc84dd7bf39235a6b7cf84c08b0d1b6a7",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case026/metadata.json": "232b68d13698bae1ad2fa9828fe59d1aade2684f0d5328ff4edc01b1db2d197f",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case027/metadata.json": "15cb488c994a873c575b60005fe02a35e72e1dc756479b2b7d7a2165b38897e8",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case028/metadata.json": "526bfcf7f7ae3e668b8bbd7aada6405c1451334b9e76c1956dc3304c686467b5",
+    "/path/to/Conv_AI/alignment/v15/outputs/native_eval2000_attempt0/native_photometric_readout/seed0/plus/plus_case029/metadata.json": "054090eba96a763be23187689f4aefaa461b8a829609d4dec46fe93a34baf525"
+  }
+}

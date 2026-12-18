@@ -1,0 +1,316 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/broad_closed_loop_results/verified.json": "66e75ad4186c98ccacb27bab4f8a6275b1523af2715012f3031d0518948c8d76",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/broad_closed_loop_results/paired.csv": "27e0d8e84fdbb313d400a2e9b0a8fcb0afce08c1b8058c844ca0f9a249d4b4e6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/broad_closed_loop_lock.json": "2f916921913a146c2425b88302e85aa60bce8e7dca353565e96c8dbb74a216f7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_results/verified.json": "9e3fd819c366b5a772dca11d673e1c2f131f5e4d6cff536448a3c9ec350864e4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_results/paired.csv": "969907875f0be1dc31cf9d274cd3af55ee9c9a2d21e9362c583de4f1ad471461",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_policy_lock.json": "677e2267342bedec9bd137df44378abeb646da919d85dbd706042d64b078db15"
+  },
+  "scores": {
+    "Background Textures": {
+      "n": 40,
+      "successes": {
+        "native": 6,
+        "router": 28
+      },
+      "paired_wins": 22,
+      "paired_losses": 0,
+      "delta_points": 55.0,
+      "task_cluster_interval": [
+        42.5,
+        67.5
+      ]
+    },
+    "Camera Viewpoints": {
+      "n": 40,
+      "successes": {
+        "native": 11,
+        "router": 20
+      },
+      "paired_wins": 12,
+      "paired_losses": 3,
+      "delta_points": 22.5,
+      "task_cluster_interval": [
+        0.0,
+        45.0
+      ]
+    },
+    "Clean": {
+      "n": 40,
+      "successes": {
+        "native": 38,
+        "router": 38
+      },
+      "paired_wins": 0,
+      "paired_losses": 0,
+      "delta_points": 0.0,
+      "task_cluster_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "Language Instructions": {
+      "n": 40,
+      "successes": {
+        "native": 39,
+        "router": 39
+      },
+      "paired_wins": 0,
+      "paired_losses": 0,
+      "delta_points": 0.0,
+      "task_cluster_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "Light Conditions": {
+      "n": 40,
+      "successes": {
+        "native": 31,
+        "router": 33
+      },
+      "paired_wins": 7,
+      "paired_losses": 5,
+      "delta_points": 5.0,
+      "task_cluster_interval": [
+        -15.0,
+        25.0
+      ]
+    },
+    "Objects Layout": {
+      "n": 40,
+      "successes": {
+        "native": 37,
+        "router": 31
+      },
+      "paired_wins": 1,
+      "paired_losses": 7,
+      "delta_points": -15.0,
+      "task_cluster_interval": [
+        -30.0,
+        0.0
+      ]
+    },
+    "Robot Initial States": {
+      "n": 40,
+      "successes": {
+        "native": 24,
+        "router": 27
+      },
+      "paired_wins": 6,
+      "paired_losses": 3,
+      "delta_points": 7.5,
+      "task_cluster_interval": [
+        -2.5,
+        17.5
+      ]
+    },
+    "Sensor Noise": {
+      "n": 40,
+      "successes": {
+        "native": 22,
+        "router": 31
+      },
+      "paired_wins": 13,
+      "paired_losses": 4,
+      "delta_points": 22.5,
+      "task_cluster_interval": [
+        5.0,
+        45.0
+      ]
+    },
+    "OOD all seven": {
+      "n": 280,
+      "successes": {
+        "native": 170,
+        "router": 209
+      },
+      "paired_wins": 61,
+      "paired_losses": 22,
+      "delta_points": 13.928571428571429,
+      "task_cluster_interval": [
+        6.428571428571428,
+        21.071428571428573
+      ]
+    },
+    "OOD visual and physical": {
+      "n": 240,
+      "successes": {
+        "native": 131,
+        "router": 170
+      },
+      "paired_wins": 61,
+      "paired_losses": 22,
+      "delta_points": 16.25,
+      "task_cluster_interval": [
+        7.5,
+        24.583333333333336
+      ]
+    },
+    "OOD unknown name": {
+      "n": 226,
+      "successes": {
+        "native": 130,
+        "router": 172
+      },
+      "paired_wins": 54,
+      "paired_losses": 12,
+      "delta_points": 18.58407079646018,
+      "task_cluster_interval": [
+        9.26337544701675,
+        25.137833181311443
+      ]
+    },
+    "OOD previously named": {
+      "n": 54,
+      "successes": {
+        "native": 40,
+        "router": 37
+      },
+      "paired_wins": 7,
+      "paired_losses": 10,
+      "delta_points": -5.555555555555555,
+      "task_cluster_interval": [
+        -38.33333333333333,
+        8.952380952380953
+      ]
+    }
+  },
+  "gaps": {
+    "OOD all seven": {
+      "native": {
+        "gap_points": 34.285714285714285,
+        "task_cluster_interval": [
+          24.642857142857146,
+          41.42857142857143
+        ]
+      },
+      "router": {
+        "gap_points": 20.35714285714285,
+        "task_cluster_interval": [
+          11.785714285714285,
+          28.928571428571427
+        ]
+      },
+      "practical_targets": {
+        "ood_gain_at_least_10": true,
+        "gap_at_most_10": false,
+        "clean_decline_at_most_5": true
+      }
+    },
+    "OOD visual and physical": {
+      "native": {
+        "gap_points": 40.416666666666664,
+        "task_cluster_interval": [
+          30.0,
+          48.33333333333334
+        ]
+      },
+      "router": {
+        "gap_points": 24.166666666666657,
+        "task_cluster_interval": [
+          14.583333333333334,
+          33.75
+        ]
+      },
+      "practical_targets": {
+        "ood_gain_at_least_10": true,
+        "gap_at_most_10": false,
+        "clean_decline_at_most_5": true
+      }
+    }
+  },
+  "same_order_comparison": {
+    "Clean": {
+      "old_order_zero_delta_pp": 0.0,
+      "new_order_zero_delta_pp": 0.0,
+      "difference_pp": 0.0,
+      "descriptive_task_interval_pp": [
+        -15.0,
+        15.0
+      ]
+    },
+    "Background Textures": {
+      "old_order_zero_delta_pp": 55.00000000000001,
+      "new_order_zero_delta_pp": 55.00000000000001,
+      "difference_pp": 0.0,
+      "descriptive_task_interval_pp": [
+        -27.5,
+        32.5
+      ]
+    },
+    "Camera Viewpoints": {
+      "old_order_zero_delta_pp": 20.0,
+      "new_order_zero_delta_pp": 22.5,
+      "difference_pp": 2.5,
+      "descriptive_task_interval_pp": [
+        -22.5,
+        27.5
+      ]
+    },
+    "Language Instructions": {
+      "old_order_zero_delta_pp": 0.0,
+      "new_order_zero_delta_pp": 0.0,
+      "difference_pp": 0.0,
+      "descriptive_task_interval_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "Light Conditions": {
+      "old_order_zero_delta_pp": -5.0,
+      "new_order_zero_delta_pp": 5.0,
+      "difference_pp": 10.0,
+      "descriptive_task_interval_pp": [
+        -15.0,
+        32.5
+      ]
+    },
+    "Objects Layout": {
+      "old_order_zero_delta_pp": -5.0,
+      "new_order_zero_delta_pp": -15.0,
+      "difference_pp": -10.0,
+      "descriptive_task_interval_pp": [
+        -25.0,
+        0.0
+      ]
+    },
+    "Robot Initial States": {
+      "old_order_zero_delta_pp": 20.0,
+      "new_order_zero_delta_pp": 7.5,
+      "difference_pp": -12.5,
+      "descriptive_task_interval_pp": [
+        -32.5,
+        12.5
+      ]
+    },
+    "Sensor Noise": {
+      "old_order_zero_delta_pp": 25.0,
+      "new_order_zero_delta_pp": 22.5,
+      "difference_pp": -2.5,
+      "descriptive_task_interval_pp": [
+        -40.0,
+        32.5
+      ]
+    },
+    "OOD all seven": {
+      "old_order_zero_delta_pp": 15.714285714285712,
+      "new_order_zero_delta_pp": 13.928571428571429,
+      "difference_pp": -1.7857142857142843,
+      "descriptive_task_interval_pp": [
+        -12.857142857142856,
+        9.285714285714286
+      ]
+    },
+    "OOD visual and physical": {
+      "old_order_zero_delta_pp": 18.333333333333332,
+      "new_order_zero_delta_pp": 16.25,
+      "difference_pp": -2.083333333333332,
+      "descriptive_task_interval_pp": [
+        -14.999999999999996,
+        10.833333333333332
+      ]
+    }
+  }
+}

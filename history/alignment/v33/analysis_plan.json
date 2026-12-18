@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-12T03:37:39.254576+00:00",
+  "scores_examined_for_analysis_choices": false,
+  "known_prior_exception": "4 baseline clean outcomes appeared in infrastructure error status before cross-view training; not used for method or analysis decisions",
+  "groups": [
+    "Clean",
+    "Light Conditions",
+    "Background Textures",
+    "Sensor Noise",
+    "OOD"
+  ],
+  "primary_reporting": "raw successes, denominators, paired wins and losses against both controls",
+  "uncertainty": {
+    "method": "paired cluster bootstrap over 10 tasks",
+    "draws": 10000,
+    "seed": 20261111,
+    "percentile": [
+      2.5,
+      97.5
+    ],
+    "scope": "exploratory case/task uncertainty; training-seed variance omitted; no multiple-comparison correction"
+  },
+  "source_sha256": "4823cc0123e236e7552090e5069fe8248fa8d2131c246d36f5089a7981308883"
+}

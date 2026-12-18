@@ -1,0 +1,79 @@
+{
+  "utc": "2026-11-18T18:15:39.091282+00:00",
+  "status": "locked_before_new_GPU_forward",
+  "purpose": "Complete the previously unavailable whole-video actual train/eval path check without parameter updates or rollout",
+  "model": {
+    "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v67_arps/outputs/none_main20000_attempt0/latest.pt",
+    "sha256": "908b2c731b1b68abd603928c18a9304c05d3736213ab5580c557f7b47ae89184",
+    "step": 20000,
+    "arm": "none"
+  },
+  "stages": [
+    "C0",
+    "none20000"
+  ],
+  "validation_indices": [
+    0,
+    1,
+    14,
+    15
+  ],
+  "validation_sample_keys": {
+    "0": "episode33:frame64",
+    "1": "episode33:frame193",
+    "14": "episode19:frame62",
+    "15": "episode19:frame186"
+  },
+  "selection": "First four of the previously locked v68 validation windows; two phases in each of the first two tasks; no result-based selection",
+  "seed_families": {
+    "validation_rule": 900,
+    "training_rule": 100000
+  },
+  "forward_conditions": [
+    "eval_A",
+    "eval_B",
+    "actual_train_mode_and_grad_enabled"
+  ],
+  "layers_zero_based_postblock": [
+    8,
+    17,
+    27
+  ],
+  "action_routes": [
+    "learned32",
+    "native_dense784"
+  ],
+  "metrics": [
+    "input_tensor_hashes",
+    "mode_and_grad_flags",
+    "flow_hidden_max_abs_relative_L2",
+    "numerical_and_byte_equality",
+    "normalized_and_environment_action_delta"
+  ],
+  "sources": {
+    "alignment/v81_video_mode_audit/__init__.py": "cbf8f61dc11edae51a62b70b85f8969f76027b7b860d8c3338022fb2a30290a0",
+    "alignment/v81_video_mode_audit/probe.py": "c99d3425456f19df934f55ce0cec2b36c7586af958268c7b80f0dd091fa76bd0",
+    "alignment/v81_video_mode_audit/verify.py": "9a6cc9f3ba0848959606cc6753626456b17c0b19bb05197a6cebfcd4ddd68afe",
+    "alignment/v81_video_mode_audit/run.sbatch": "1db7b63e19eac601ae7a42b1142d8de33ddbf014594fc4cbc6032ef2b752f924",
+    "alignment/v81_video_mode_audit/verify.sbatch": "009423180c56232b8fe7ae853d4efdd2752591a218e1aa7995f307ae333ad794",
+    "alignment/v67_arps/runtime.py": "54d4cb24b2fd5caf0ed72df277d50d160516da101ae95c518fdec47dabefa56e",
+    "alignment/v67_arps/update.py": "201f28fd17f5c70e0798f02412caf7a0a04e5d3237f6211e3029c372379fb17d",
+    "alignment/v67_arps/utils.py": "30b332e1473506b2d3325e214a0053271e2cdc4661ad40fa564954bf9bc7a6e0",
+    "alignment/v3/runtime.py": "7146242bd9e8e6efde04935f3b5551cc47abc5225c4ba4608073d6693e8211ab",
+    "alignment/src/runtime.py": "baaa74996c6c2c02f14557903f80e13f67fd3e2da5ade40dc245582456ad464c",
+    "alignment/v6/data.py": "44b5e13900a0756f5809733b8fb1aaa0559fb447788bdb4ec782ee5f96b38c08",
+    "alignment/v6/checkpoint.py": "6285c3a9bcc558e8e5cd0c1f6b72b0182dbd119e33eaa338240029e5f3df122e",
+    "alignment/v68_interface_audit/probe.py": "c0081285a400a2ce4c8b595efb9b4a44608dbd0aac86c0588d7bf543a77c74d0",
+    "alignment/v68_interface_audit/memory_probe_plan.json": "638b766399bb36234f438696204565d3d56bf0386dfca834d16d1dedf6a5b1a5",
+    "alignment/configs/C0.json": "5076c9244ad3ed7099887363adc9abbe04aec19cd77cb2a7cebbcc71878bbce6"
+  },
+  "new_parameter_updates": 0,
+  "backward_calls": 0,
+  "new_rollouts": 0,
+  "optimizer_constructed": false,
+  "source_training_noises_compared_at_identical_inputs": true,
+  "current_future_input_protocol_unchanged": true,
+  "no_official_result_or_checkpoint_overwrite": true,
+  "interpretation": "A mode difference is a measurement, not automatically a bug or proof it explains clean failure. Four windows/two episodes; noise draws and two checkpoints are not independent demonstrations.",
+  "identity_sha256": "d0aad113754a3f405ebbd55fe257a777aa339fe67d25b62afaf02ce84f900d4a"
+}

@@ -1,0 +1,118 @@
+{
+  "status": "completed",
+  "scope": "CPU recomputation of archived paired offline diagnostics, no model execution",
+  "new_training_updates": 0,
+  "new_gpu_jobs": 0,
+  "new_rollouts": 0,
+  "source": "alignment/v68_interface_audit/native_memory_completed.json",
+  "source_sha256": "6d129f3aa9ff31d8de80ed7fe7a85c06b3cefe1cd1aa72916e8cbc727a41efa7",
+  "source_slurm_job": "7152105",
+  "fixed_windows": 20,
+  "episodes": 10,
+  "comparisons": {
+    "learned32_vs_native_at_initialization": {
+      "FM_loss": {
+        "test_mean": 0.5825424410402775,
+        "reference_mean": 0.0018944912939332426,
+        "ratio_of_means": 307.4928044830619,
+        "median_paired_ratio": 416.748688069001,
+        "paired_ratio_range": [
+          81.49088105944482,
+          808.372711434999
+        ],
+        "windows_worse": 20,
+        "windows_improved": 0
+      },
+      "sampled_normalized_MSE": {
+        "test_mean": 0.1897888557985425,
+        "reference_mean": 0.000240777349245036,
+        "ratio_of_means": 788.2338450590584,
+        "median_paired_ratio": 910.3004624164482,
+        "paired_ratio_range": [
+          104.51019134332176,
+          2090.3095591878514
+        ],
+        "windows_worse": 20,
+        "windows_improved": 0
+      }
+    },
+    "learned32_vs_native_after_20k": {
+      "FM_loss": {
+        "test_mean": 0.0579777121078223,
+        "reference_mean": 0.003233042650390416,
+        "ratio_of_means": 17.93286336659401,
+        "median_paired_ratio": 15.003249702893815,
+        "paired_ratio_range": [
+          5.109961480823318,
+          72.08225836853534
+        ],
+        "windows_worse": 20,
+        "windows_improved": 0
+      },
+      "sampled_normalized_MSE": {
+        "test_mean": 0.013773564260918646,
+        "reference_mean": 0.000466439390584128,
+        "ratio_of_means": 29.529161856741638,
+        "median_paired_ratio": 22.117651109381402,
+        "paired_ratio_range": [
+          5.405482974124149,
+          130.93565735274666
+        ],
+        "windows_worse": 20,
+        "windows_improved": 0
+      }
+    },
+    "pooled32_vs_native_after_20k": {
+      "FM_loss": {
+        "test_mean": 0.058963792375288905,
+        "reference_mean": 0.003233042650390416,
+        "ratio_of_means": 18.237864065346788,
+        "median_paired_ratio": 12.777693348684242,
+        "paired_ratio_range": [
+          5.527640698475852,
+          60.4489973667738
+        ],
+        "windows_worse": 20,
+        "windows_improved": 0
+      },
+      "sampled_normalized_MSE": {
+        "test_mean": 0.014214720216114075,
+        "reference_mean": 0.000466439390584128,
+        "ratio_of_means": 30.474956667602193,
+        "median_paired_ratio": 17.895899977091062,
+        "paired_ratio_range": [
+          6.106814591203668,
+          199.5800083081367
+        ],
+        "windows_worse": 20,
+        "windows_improved": 0
+      }
+    },
+    "learned32_20k_vs_learned32_initialization": {
+      "FM_loss": {
+        "test_mean": 0.0579777121078223,
+        "reference_mean": 0.5825424410402775,
+        "ratio_of_means": 0.09952530154590689,
+        "median_paired_ratio": 0.08946468669961045,
+        "paired_ratio_range": [
+          0.03125674635840431,
+          0.38939714607179643
+        ],
+        "windows_worse": 0,
+        "windows_improved": 20
+      },
+      "sampled_normalized_MSE": {
+        "test_mean": 0.013773564260918646,
+        "reference_mean": 0.1897888557985425,
+        "ratio_of_means": 0.0725730928877038,
+        "median_paired_ratio": 0.06133610862281398,
+        "paired_ratio_range": [
+          0.00882076216008436,
+          0.9576496527013711
+        ],
+        "windows_worse": 0,
+        "windows_improved": 20
+      }
+    }
+  }
+}

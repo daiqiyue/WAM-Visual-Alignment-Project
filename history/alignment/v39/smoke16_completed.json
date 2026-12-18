@@ -1,0 +1,139 @@
+{
+  "status": "completed_smoke_only",
+  "utc": "2026-11-15T12:56:39.119197+00:00",
+  "runs": [
+    {
+      "arm": "semantic_control",
+      "status": "COMPLETED0:0",
+      "job": "7082229",
+      "allocated_GPU_seconds": 734,
+      "main_updates": 16,
+      "restore": {
+        "passed": true,
+        "optimizer_exact": true,
+        "RNG_exact": true,
+        "all_losses_exact": true,
+        "parameters_exact_checked_by_core": true
+      },
+      "native_inference": {
+        "shape": [
+          8,
+          7
+        ],
+        "exact_repeat": true,
+        "routing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "checkpoint": {
+        "status": "completed",
+        "step": 16,
+        "sha256": "c3b77371d9186388db02b0f2656a691010d8d7259d515a966689cd04b6310e70",
+        "path": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v39/outputs/smoke16_attempt0/semantic_control/seed0/step_00016_locked.pt",
+        "same_inode_as_latest": true,
+        "source_plan_sha256": "714735f258432d50764e495a5b7c7127937126c3f1c4200b29a09f732c260018"
+      },
+      "action_gradient_projector_norm": 2.240355968475342
+    },
+    {
+      "arm": "semantic_theia",
+      "status": "COMPLETED0:0",
+      "job": "7082231",
+      "allocated_GPU_seconds": 734,
+      "main_updates": 16,
+      "restore": {
+        "passed": true,
+        "optimizer_exact": true,
+        "RNG_exact": true,
+        "all_losses_exact": true,
+        "parameters_exact_checked_by_core": true
+      },
+      "native_inference": {
+        "shape": [
+          8,
+          7
+        ],
+        "exact_repeat": true,
+        "routing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "checkpoint": {
+        "status": "completed",
+        "step": 16,
+        "sha256": "7c44c2c3553d100976e556c87e61ea74d4e21695510acaeff3dbed3ac0e7a8e2",
+        "path": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v39/outputs/smoke16_attempt0/semantic_theia/seed0/step_00016_locked.pt",
+        "same_inode_as_latest": true,
+        "source_plan_sha256": "714735f258432d50764e495a5b7c7127937126c3f1c4200b29a09f732c260018"
+      },
+      "action_gradient_projector_norm": 2.240355968475342
+    }
+  ],
+  "new_main_updates": 32,
+  "restore_probe_updates": 4,
+  "new_rollouts": 0,
+  "smallfit512": "RUNNING 7082230/7082232; not completed",
+  "independent_full_qualification": "pending7082234afterbothsmallfits"
+}

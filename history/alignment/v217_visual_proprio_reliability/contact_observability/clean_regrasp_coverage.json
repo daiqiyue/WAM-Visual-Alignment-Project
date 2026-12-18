@@ -1,0 +1,7726 @@
+{
+  "scope": "original clean demos; archived physics labels, no new policy or simulator run",
+  "frame_stride": 8,
+  "next_close_limit_steps": 48,
+  "same_object_identity_available": false,
+  "coverage": {
+    "train": {
+      "verified_episodes": 277,
+      "close_segments": 509,
+      "close_segments_with_physics_labels": 437,
+      "episodes_with_empty_first": 116
+    },
+    "validation": {
+      "verified_episodes": 62,
+      "close_segments": 111,
+      "close_segments_with_physics_labels": 96,
+      "episodes_with_empty_first": 26
+    }
+  },
+  "outcomes": {
+    "train_first_empty": {
+      "became_stable_in_same_close": 121,
+      "stable_in_next_close_within_48_steps": 10,
+      "no_measured_stable_in_either_window": 9
+    },
+    "validation_first_empty": {
+      "became_stable_in_same_close": 27,
+      "stable_in_next_close_within_48_steps": 2,
+      "no_measured_stable_in_either_window": 2
+    },
+    "train_two_consecutive_empty": {
+      "stable_in_next_close_within_48_steps": 7,
+      "no_measured_stable_in_either_window": 7,
+      "became_stable_in_same_close": 6
+    },
+    "validation_two_consecutive_empty": {
+      "became_stable_in_same_close": 2,
+      "no_measured_stable_in_either_window": 1
+    }
+  },
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/contact_observability/verified_contact_readout.json": "7b9864f944d71a92499fa8595c571b9aa19dfc592eff14bb1d2e7a29896f143a",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/contact_observability/CPU_7213461_t00/completed.json": "2795a4dabf05a58fe50230761b345ae350098ef29b131326b6b046636970fff4",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/contact_observability/CPU_7213462_t01/completed.json": "b9fd2e8c3c8e70903c1347c75ad985eb1d17f0dda6b26106687dfafd95e34ac1",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/contact_observability/CPU_7213463_t02/completed.json": "114e97ad81eeec0fa3a250a85c406dba8218de7a89346ccf727a19946f930531",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/contact_observability/CPU_7213464_t03/completed.json": "beb26f1e0a927f02f2dc10aa0ff0fe7621ecfc549785fc0ea7a55d913efb7993",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/contact_observability/CPU_7213465_t04/completed.json": "ee9d0aa6f92a311cc080b3251d57f2a16ccb5f295033d9aac7aec9b95a9c5639",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/contact_observability/CPU_7213466_t05/completed.json": "1a9017ed43536192c0056a988fab6151e872ba35f093f65404925d4b7de3b474",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/contact_observability/CPU_7213467_t06/completed.json": "58e6b16317a43d4b0122fdf3ed00747d8aad06d2735be0f2e8fe3b09d456a744",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/contact_observability/CPU_7213468_t07/completed.json": "5206ce7aa11751ace1c317698b20d62110f86e15502113d22fe51c992d7093da",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/contact_observability/CPU_7213469_t08/completed.json": "f8406e3c130a7de031dfeb0544a4b452281f60408c6f89642d712be382aadf75",
+    "/path/to/Conv_AI/alignment/v217_visual_proprio_reliability/contact_observability/CPU_7213458_t09/completed.json": "c2f87b44deb3037d9da98322db22953f9ca6de289f2ff8471d2f1d41582bbc8f"
+  },
+  "events": [
+    {
+      "close_start": 40,
+      "close_stop": 94,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 161,
+      "stable_in_next_close": 176,
+      "episode": 0,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 161,
+      "close_stop": 207,
+      "first_empty": 168,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 168,
+          "held": 0
+        },
+        {
+          "frame": 176,
+          "held": 1
+        },
+        {
+          "frame": 184,
+          "held": 1
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 176,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 0,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 206,
+      "close_stop": 256,
+      "first_empty": 216,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 216,
+          "held": 0
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 224,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 22,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 38,
+      "close_stop": 111,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 184,
+      "stable_in_next_close": 200,
+      "episode": 33,
+      "split": "validation",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 184,
+      "close_stop": 247,
+      "first_empty": 192,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 192,
+          "held": 0
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 200,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 33,
+      "split": "validation",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 177,
+      "close_stop": 249,
+      "first_empty": 184,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 184,
+          "held": 0
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 192,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 58,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 38,
+      "close_stop": 111,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 184,
+      "stable_in_next_close": 200,
+      "episode": 85,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 184,
+      "close_stop": 283,
+      "first_empty": 192,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 192,
+          "held": 0
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        },
+        {
+          "frame": 256,
+          "held": 1
+        },
+        {
+          "frame": 264,
+          "held": 1
+        },
+        {
+          "frame": 272,
+          "held": 1
+        },
+        {
+          "frame": 280,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 200,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 85,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 41,
+      "close_stop": 99,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 167,
+      "stable_in_next_close": 184,
+      "episode": 105,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 167,
+      "close_stop": 223,
+      "first_empty": 176,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 176,
+          "held": 0
+        },
+        {
+          "frame": 184,
+          "held": 1
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 184,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 105,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 183,
+      "close_stop": 231,
+      "first_empty": 192,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 192,
+          "held": 0
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 200,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 107,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 42,
+      "close_stop": 106,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 175,
+      "stable_in_next_close": 192,
+      "episode": 114,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 175,
+      "close_stop": 252,
+      "first_empty": 184,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 184,
+          "held": 0
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 192,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 114,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 81,
+      "close_stop": 147,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": 224,
+      "stable_in_next_close": 240,
+      "episode": 121,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 224,
+      "close_stop": 276,
+      "first_empty": 232,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 232,
+          "held": 0
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        },
+        {
+          "frame": 256,
+          "held": 1
+        },
+        {
+          "frame": 264,
+          "held": 1
+        },
+        {
+          "frame": 272,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 240,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 121,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 44,
+      "close_stop": 97,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 186,
+      "stable_in_next_close": 200,
+      "episode": 125,
+      "split": "validation",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 186,
+      "close_stop": 235,
+      "first_empty": 192,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 192,
+          "held": 0
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 200,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 125,
+      "split": "validation",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 40,
+      "close_stop": 118,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 0
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 189,
+      "stable_in_next_close": 200,
+      "episode": 129,
+      "split": "validation",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 31,
+      "close_stop": 91,
+      "first_empty": 40,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 40,
+          "held": 0
+        },
+        {
+          "frame": 48,
+          "held": 1
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": 48,
+      "next_close_start": 164,
+      "stable_in_next_close": 176,
+      "episode": 157,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 46,
+      "close_stop": 96,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 165,
+      "stable_in_next_close": 176,
+      "episode": 190,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 178,
+      "close_stop": 235,
+      "first_empty": 184,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 184,
+          "held": 0
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 192,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 207,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 46,
+      "close_stop": 123,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 212,
+      "stable_in_next_close": 224,
+      "episode": 211,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 50,
+      "close_stop": 124,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 193,
+      "stable_in_next_close": 208,
+      "episode": 231,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 193,
+      "close_stop": 254,
+      "first_empty": 200,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 200,
+          "held": 0
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 208,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 231,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 36,
+      "close_stop": 100,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 174,
+      "stable_in_next_close": 192,
+      "episode": 233,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 174,
+      "close_stop": 257,
+      "first_empty": 184,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 184,
+          "held": 0
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        },
+        {
+          "frame": 256,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 192,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 233,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 48,
+      "close_stop": 112,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 183,
+      "stable_in_next_close": 200,
+      "episode": 235,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 183,
+      "close_stop": 239,
+      "first_empty": 192,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 192,
+          "held": 0
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 200,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 235,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 186,
+      "close_stop": 238,
+      "first_empty": 192,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 192,
+          "held": 0
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 200,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 247,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 34,
+      "close_stop": 102,
+      "first_empty": 40,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 40,
+          "held": 0
+        },
+        {
+          "frame": 48,
+          "held": 1
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 48,
+      "next_close_start": 173,
+      "stable_in_next_close": 184,
+      "episode": 249,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 49,
+      "close_stop": 57,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 77,
+      "stable_in_next_close": 96,
+      "episode": 257,
+      "split": "validation",
+      "task": 0,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 77,
+      "close_stop": 155,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": 228,
+      "stable_in_next_close": 240,
+      "episode": 257,
+      "split": "validation",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 40,
+      "close_stop": 136,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 0
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 202,
+      "stable_in_next_close": 216,
+      "episode": 264,
+      "split": "validation",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 202,
+      "close_stop": 273,
+      "first_empty": 208,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 208,
+          "held": 0
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        },
+        {
+          "frame": 256,
+          "held": 1
+        },
+        {
+          "frame": 264,
+          "held": 1
+        },
+        {
+          "frame": 272,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 216,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 264,
+      "split": "validation",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 174,
+      "close_stop": 228,
+      "first_empty": 184,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 184,
+          "held": 0
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 192,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 267,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 49,
+      "close_stop": 109,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 182,
+      "stable_in_next_close": 200,
+      "episode": 295,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 182,
+      "close_stop": 254,
+      "first_empty": 192,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 192,
+          "held": 0
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 200,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 295,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 40,
+      "close_stop": 105,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 179,
+      "stable_in_next_close": 192,
+      "episode": 301,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 42,
+      "close_stop": 135,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 223,
+      "stable_in_next_close": 232,
+      "episode": 307,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 42,
+      "close_stop": 99,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 197,
+      "stable_in_next_close": 208,
+      "episode": 309,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 33,
+      "close_stop": 101,
+      "first_empty": 40,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 40,
+          "held": 0
+        },
+        {
+          "frame": 48,
+          "held": 1
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 48,
+      "next_close_start": 173,
+      "stable_in_next_close": 184,
+      "episode": 315,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 39,
+      "close_stop": 118,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 200,
+      "stable_in_next_close": 216,
+      "episode": 323,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 200,
+      "close_stop": 255,
+      "first_empty": 208,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 208,
+          "held": 0
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 216,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 323,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 39,
+      "close_stop": 98,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 168,
+      "stable_in_next_close": 184,
+      "episode": 343,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 168,
+      "close_stop": 230,
+      "first_empty": 176,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 176,
+          "held": 0
+        },
+        {
+          "frame": 184,
+          "held": 1
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 184,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 343,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 45,
+      "close_stop": 101,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 166,
+      "stable_in_next_close": 184,
+      "episode": 367,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 166,
+      "close_stop": 221,
+      "first_empty": 176,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 176,
+          "held": 0
+        },
+        {
+          "frame": 184,
+          "held": 1
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 184,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 367,
+      "split": "train",
+      "task": 0,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 40,
+      "close_stop": 138,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 201,
+      "stable_in_next_close": 208,
+      "episode": 5,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 39,
+      "close_stop": 120,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 177,
+      "stable_in_next_close": 184,
+      "episode": 11,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 201,
+      "close_stop": 249,
+      "first_empty": 208,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 208,
+          "held": 0
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 216,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 19,
+      "split": "validation",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 40,
+      "close_stop": 127,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 205,
+      "stable_in_next_close": 216,
+      "episode": 37,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 49,
+      "close_stop": 133,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 192,
+      "stable_in_next_close": 200,
+      "episode": 52,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 49,
+      "close_stop": 121,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 185,
+      "stable_in_next_close": 192,
+      "episode": 62,
+      "split": "validation",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 49,
+      "close_stop": 135,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 193,
+      "stable_in_next_close": 200,
+      "episode": 108,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 38,
+      "close_stop": 129,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 181,
+      "stable_in_next_close": 192,
+      "episode": 110,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 49,
+      "close_stop": 138,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 0
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 198,
+      "stable_in_next_close": 208,
+      "episode": 113,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 56,
+      "close_stop": 124,
+      "first_empty": 64,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 64,
+          "held": 0
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 72,
+      "next_close_start": 182,
+      "stable_in_next_close": 192,
+      "episode": 130,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 42,
+      "close_stop": 116,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 0
+        },
+        {
+          "frame": 112,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 172,
+      "stable_in_next_close": 184,
+      "episode": 138,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 38,
+      "close_stop": 109,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 162,
+      "stable_in_next_close": 176,
+      "episode": 168,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 162,
+      "close_stop": 203,
+      "first_empty": 168,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 168,
+          "held": 0
+        },
+        {
+          "frame": 176,
+          "held": 1
+        },
+        {
+          "frame": 184,
+          "held": 1
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 176,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 168,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 38,
+      "close_stop": 159,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 221,
+      "stable_in_next_close": 232,
+      "episode": 176,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 41,
+      "close_stop": 146,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 0
+        },
+        {
+          "frame": 144,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 206,
+      "stable_in_next_close": null,
+      "episode": 197,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 206,
+      "close_stop": 230,
+      "first_empty": 216,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 216,
+          "held": 0
+        },
+        {
+          "frame": 224,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 260,
+      "stable_in_next_close": 272,
+      "episode": 197,
+      "split": "train",
+      "task": 1,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 194,
+      "close_stop": 244,
+      "first_empty": 200,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 200,
+          "held": 0
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 208,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 206,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 41,
+      "close_stop": 113,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 181,
+      "stable_in_next_close": 192,
+      "episode": 212,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 177,
+      "close_stop": 232,
+      "first_empty": 184,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 184,
+          "held": 0
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 192,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 216,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 48,
+      "close_stop": 148,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 210,
+      "stable_in_next_close": 224,
+      "episode": 220,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 210,
+      "close_stop": 275,
+      "first_empty": 216,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 216,
+          "held": 0
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        },
+        {
+          "frame": 256,
+          "held": 1
+        },
+        {
+          "frame": 264,
+          "held": 1
+        },
+        {
+          "frame": 272,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 224,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 220,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 44,
+      "close_stop": 130,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 0
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 183,
+      "stable_in_next_close": 192,
+      "episode": 224,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 37,
+      "close_stop": 115,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 167,
+      "stable_in_next_close": 184,
+      "episode": 242,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 167,
+      "close_stop": 210,
+      "first_empty": 176,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 176,
+          "held": 0
+        },
+        {
+          "frame": 184,
+          "held": 1
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": 184,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 242,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 51,
+      "close_stop": 140,
+      "first_empty": 64,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 64,
+          "held": 0
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": 72,
+      "next_close_start": 194,
+      "stable_in_next_close": 208,
+      "episode": 248,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 194,
+      "close_stop": 235,
+      "first_empty": 200,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 200,
+          "held": 0
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 208,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 248,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 53,
+      "close_stop": 128,
+      "first_empty": 64,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 64,
+          "held": 0
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 72,
+      "next_close_start": 187,
+      "stable_in_next_close": 200,
+      "episode": 252,
+      "split": "validation",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 202,
+      "close_stop": 249,
+      "first_empty": 208,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 208,
+          "held": 0
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 216,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 302,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 53,
+      "close_stop": 136,
+      "first_empty": 64,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 64,
+          "held": 0
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 72,
+      "next_close_start": 191,
+      "stable_in_next_close": 200,
+      "episode": 355,
+      "split": "validation",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 40,
+      "close_stop": 104,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 167,
+      "stable_in_next_close": null,
+      "episode": 356,
+      "split": "train",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 167,
+      "close_stop": 191,
+      "first_empty": 176,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 176,
+          "held": 0
+        },
+        {
+          "frame": 184,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 284,
+      "stable_in_next_close": null,
+      "episode": 356,
+      "split": "train",
+      "task": 1,
+      "outcome": "no_measured_stable_in_either_window"
+    },
+    {
+      "close_start": 37,
+      "close_stop": 105,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        },
+        {
+          "frame": 56,
+          "held": 1
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 56,
+      "next_close_start": 159,
+      "stable_in_next_close": 168,
+      "episode": 369,
+      "split": "validation",
+      "task": 1,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 95,
+      "close_stop": 164,
+      "first_empty": 104,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 104,
+          "held": 0
+        },
+        {
+          "frame": 112,
+          "held": 0
+        },
+        {
+          "frame": 120,
+          "held": 0
+        },
+        {
+          "frame": 128,
+          "held": 0
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 136,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 3,
+      "split": "train",
+      "task": 2,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 168,
+      "close_stop": 276,
+      "first_empty": 176,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 176,
+          "held": 0
+        },
+        {
+          "frame": 184,
+          "held": 1
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 184,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 34,
+      "split": "train",
+      "task": 2,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 95,
+      "close_stop": 160,
+      "first_empty": 104,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 104,
+          "held": 0
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 112,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 44,
+      "split": "train",
+      "task": 2,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 88,
+      "close_stop": 174,
+      "first_empty": 96,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 96,
+          "held": 0
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        },
+        {
+          "frame": 168,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 104,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 123,
+      "split": "train",
+      "task": 2,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 74,
+      "close_stop": 186,
+      "first_empty": 80,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 80,
+          "held": 0
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 88,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 126,
+      "split": "train",
+      "task": 2,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 81,
+      "close_stop": 153,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 139,
+      "split": "train",
+      "task": 2,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 88,
+      "close_stop": 153,
+      "first_empty": 96,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 96,
+          "held": 0
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 104,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 140,
+      "split": "validation",
+      "task": 2,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 105,
+      "close_stop": 191,
+      "first_empty": 112,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 112,
+          "held": 0
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 120,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 186,
+      "split": "train",
+      "task": 2,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 81,
+      "close_stop": 145,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 226,
+      "split": "validation",
+      "task": 2,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 87,
+      "close_stop": 150,
+      "first_empty": 96,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 96,
+          "held": 0
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 104,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 230,
+      "split": "train",
+      "task": 2,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 97,
+      "close_stop": 180,
+      "first_empty": 104,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 104,
+          "held": 0
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 112,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 276,
+      "split": "train",
+      "task": 2,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 48,
+      "close_stop": 95,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 198,
+      "stable_in_next_close": null,
+      "episode": 45,
+      "split": "train",
+      "task": 3,
+      "outcome": "no_measured_stable_in_either_window"
+    },
+    {
+      "close_start": 58,
+      "close_stop": 107,
+      "first_empty": 64,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 64,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 192,
+      "stable_in_next_close": null,
+      "episode": 49,
+      "split": "train",
+      "task": 3,
+      "outcome": "no_measured_stable_in_either_window"
+    },
+    {
+      "close_start": 43,
+      "close_stop": 85,
+      "first_empty": 56,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 170,
+      "stable_in_next_close": null,
+      "episode": 66,
+      "split": "train",
+      "task": 3,
+      "outcome": "no_measured_stable_in_either_window"
+    },
+    {
+      "close_start": 49,
+      "close_stop": 102,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 72,
+          "held": 0
+        },
+        {
+          "frame": 80,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 171,
+      "stable_in_next_close": null,
+      "episode": 93,
+      "split": "validation",
+      "task": 3,
+      "outcome": "no_measured_stable_in_either_window"
+    },
+    {
+      "close_start": 59,
+      "close_stop": 103,
+      "first_empty": 72,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 72,
+          "held": 0
+        },
+        {
+          "frame": 80,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 190,
+      "stable_in_next_close": null,
+      "episode": 134,
+      "split": "train",
+      "task": 3,
+      "outcome": "no_measured_stable_in_either_window"
+    },
+    {
+      "close_start": 51,
+      "close_stop": 93,
+      "first_empty": 64,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 64,
+          "held": 0
+        },
+        {
+          "frame": 72,
+          "held": 0
+        },
+        {
+          "frame": 80,
+          "held": 0
+        },
+        {
+          "frame": 88,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 172,
+      "stable_in_next_close": 184,
+      "episode": 202,
+      "split": "train",
+      "task": 3,
+      "outcome": "no_measured_stable_in_either_window"
+    },
+    {
+      "close_start": 64,
+      "close_stop": 113,
+      "first_empty": 88,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 0
+        },
+        {
+          "frame": 104,
+          "held": 0
+        },
+        {
+          "frame": 112,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 219,
+      "stable_in_next_close": null,
+      "episode": 240,
+      "split": "train",
+      "task": 3,
+      "outcome": "no_measured_stable_in_either_window"
+    },
+    {
+      "close_start": 57,
+      "close_stop": 91,
+      "first_empty": 72,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 72,
+          "held": 0
+        },
+        {
+          "frame": 80,
+          "held": 0
+        },
+        {
+          "frame": 88,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 168,
+      "stable_in_next_close": 208,
+      "episode": 277,
+      "split": "train",
+      "task": 3,
+      "outcome": "no_measured_stable_in_either_window"
+    },
+    {
+      "close_start": 168,
+      "close_stop": 236,
+      "first_empty": 176,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 176,
+          "held": 0
+        },
+        {
+          "frame": 184,
+          "held": 0
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 208,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 277,
+      "split": "train",
+      "task": 3,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 59,
+      "close_stop": 105,
+      "first_empty": 72,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 72,
+          "held": 0
+        },
+        {
+          "frame": 80,
+          "held": 0
+        },
+        {
+          "frame": 88,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 181,
+      "stable_in_next_close": null,
+      "episode": 321,
+      "split": "train",
+      "task": 3,
+      "outcome": "no_measured_stable_in_either_window"
+    },
+    {
+      "close_start": 170,
+      "close_stop": 196,
+      "first_empty": 176,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 176,
+          "held": 0
+        },
+        {
+          "frame": 184,
+          "held": 0
+        },
+        {
+          "frame": 192,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 213,
+      "stable_in_next_close": 224,
+      "episode": 30,
+      "split": "train",
+      "task": 4,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 199,
+      "close_stop": 226,
+      "first_empty": 216,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 216,
+          "held": 0
+        },
+        {
+          "frame": 224,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 244,
+      "stable_in_next_close": 272,
+      "episode": 161,
+      "split": "train",
+      "task": 4,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 178,
+      "close_stop": 233,
+      "first_empty": 184,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 184,
+          "held": 0
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 192,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 265,
+      "split": "train",
+      "task": 4,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 190,
+      "close_stop": 211,
+      "first_empty": 200,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 200,
+          "held": 0
+        },
+        {
+          "frame": 208,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 234,
+      "stable_in_next_close": 240,
+      "episode": 373,
+      "split": "train",
+      "task": 4,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 58,
+      "close_stop": 75,
+      "first_empty": 64,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 64,
+          "held": 0
+        },
+        {
+          "frame": 72,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 72,
+      "next_close_start": 110,
+      "stable_in_next_close": 120,
+      "episode": 200,
+      "split": "train",
+      "task": 5,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 212,
+      "close_stop": 229,
+      "first_empty": 224,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 224,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 255,
+      "stable_in_next_close": 264,
+      "episode": 238,
+      "split": "train",
+      "task": 5,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 233,
+      "close_stop": 257,
+      "first_empty": 240,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 240,
+          "held": 0
+        },
+        {
+          "frame": 248,
+          "held": 0
+        },
+        {
+          "frame": 256,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 289,
+      "stable_in_next_close": 296,
+      "episode": 260,
+      "split": "train",
+      "task": 5,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 39,
+      "close_stop": 56,
+      "first_empty": 48,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 48,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 75,
+      "stable_in_next_close": 88,
+      "episode": 350,
+      "split": "validation",
+      "task": 5,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 279,
+      "close_stop": 372,
+      "first_empty": 288,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 288,
+          "held": 0
+        },
+        {
+          "frame": 296,
+          "held": 1
+        },
+        {
+          "frame": 304,
+          "held": 1
+        },
+        {
+          "frame": 312,
+          "held": 1
+        },
+        {
+          "frame": 320,
+          "held": 1
+        },
+        {
+          "frame": 328,
+          "held": 1
+        },
+        {
+          "frame": 336,
+          "held": 1
+        },
+        {
+          "frame": 344,
+          "held": 1
+        },
+        {
+          "frame": 352,
+          "held": 1
+        },
+        {
+          "frame": 360,
+          "held": 1
+        },
+        {
+          "frame": 368,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 296,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 10,
+      "split": "validation",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 90,
+      "close_stop": 163,
+      "first_empty": 96,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 96,
+          "held": 0
+        },
+        {
+          "frame": 104,
+          "held": 0
+        },
+        {
+          "frame": 112,
+          "held": 0
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 120,
+      "next_close_start": 276,
+      "stable_in_next_close": 288,
+      "episode": 20,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 105,
+      "close_stop": 190,
+      "first_empty": 112,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 112,
+          "held": 0
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        },
+        {
+          "frame": 168,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 120,
+      "next_close_start": 196,
+      "stable_in_next_close": null,
+      "episode": 46,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 105,
+      "close_stop": 188,
+      "first_empty": 112,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 112,
+          "held": 0
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        },
+        {
+          "frame": 168,
+          "held": 1
+        },
+        {
+          "frame": 176,
+          "held": 1
+        },
+        {
+          "frame": 184,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 120,
+      "next_close_start": 300,
+      "stable_in_next_close": 320,
+      "episode": 51,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 300,
+      "close_stop": 396,
+      "first_empty": 312,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 312,
+          "held": 0
+        },
+        {
+          "frame": 320,
+          "held": 1
+        },
+        {
+          "frame": 328,
+          "held": 1
+        },
+        {
+          "frame": 336,
+          "held": 1
+        },
+        {
+          "frame": 344,
+          "held": 1
+        },
+        {
+          "frame": 352,
+          "held": 1
+        },
+        {
+          "frame": 360,
+          "held": 1
+        },
+        {
+          "frame": 368,
+          "held": 1
+        },
+        {
+          "frame": 376,
+          "held": 1
+        },
+        {
+          "frame": 384,
+          "held": 1
+        },
+        {
+          "frame": 392,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 320,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 51,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 100,
+      "close_stop": 177,
+      "first_empty": 112,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 112,
+          "held": 0
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        },
+        {
+          "frame": 168,
+          "held": 1
+        },
+        {
+          "frame": 176,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 120,
+      "next_close_start": 272,
+      "stable_in_next_close": 288,
+      "episode": 57,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 272,
+      "close_stop": 362,
+      "first_empty": 280,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 280,
+          "held": 0
+        },
+        {
+          "frame": 288,
+          "held": 1
+        },
+        {
+          "frame": 296,
+          "held": 1
+        },
+        {
+          "frame": 304,
+          "held": 1
+        },
+        {
+          "frame": 312,
+          "held": 1
+        },
+        {
+          "frame": 320,
+          "held": 1
+        },
+        {
+          "frame": 328,
+          "held": 1
+        },
+        {
+          "frame": 336,
+          "held": 1
+        },
+        {
+          "frame": 344,
+          "held": 1
+        },
+        {
+          "frame": 352,
+          "held": 1
+        },
+        {
+          "frame": 360,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 288,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 57,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 114,
+      "close_stop": 203,
+      "first_empty": 120,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 120,
+          "held": 0
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        },
+        {
+          "frame": 168,
+          "held": 1
+        },
+        {
+          "frame": 176,
+          "held": 1
+        },
+        {
+          "frame": 184,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 128,
+      "next_close_start": 298,
+      "stable_in_next_close": null,
+      "episode": 67,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 338,
+      "close_stop": 438,
+      "first_empty": 344,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 344,
+          "held": 0
+        },
+        {
+          "frame": 352,
+          "held": 1
+        },
+        {
+          "frame": 360,
+          "held": 1
+        },
+        {
+          "frame": 368,
+          "held": 1
+        },
+        {
+          "frame": 376,
+          "held": 1
+        },
+        {
+          "frame": 384,
+          "held": 1
+        },
+        {
+          "frame": 392,
+          "held": 1
+        },
+        {
+          "frame": 400,
+          "held": 1
+        },
+        {
+          "frame": 408,
+          "held": 1
+        },
+        {
+          "frame": 416,
+          "held": 1
+        },
+        {
+          "frame": 424,
+          "held": 1
+        },
+        {
+          "frame": 432,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 352,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 73,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 104,
+      "close_stop": 129,
+      "first_empty": 112,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 112,
+          "held": 0
+        },
+        {
+          "frame": 120,
+          "held": 0
+        },
+        {
+          "frame": 128,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 157,
+      "stable_in_next_close": 168,
+      "episode": 143,
+      "split": "train",
+      "task": 6,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 266,
+      "close_stop": 360,
+      "first_empty": 272,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 272,
+          "held": 0
+        },
+        {
+          "frame": 280,
+          "held": 1
+        },
+        {
+          "frame": 288,
+          "held": 1
+        },
+        {
+          "frame": 296,
+          "held": 1
+        },
+        {
+          "frame": 304,
+          "held": 1
+        },
+        {
+          "frame": 312,
+          "held": 1
+        },
+        {
+          "frame": 320,
+          "held": 1
+        },
+        {
+          "frame": 328,
+          "held": 1
+        },
+        {
+          "frame": 336,
+          "held": 1
+        },
+        {
+          "frame": 344,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 280,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 149,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 110,
+      "close_stop": 185,
+      "first_empty": 120,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 120,
+          "held": 0
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        },
+        {
+          "frame": 168,
+          "held": 1
+        },
+        {
+          "frame": 176,
+          "held": 1
+        },
+        {
+          "frame": 184,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 128,
+      "next_close_start": 300,
+      "stable_in_next_close": 312,
+      "episode": 179,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 94,
+      "close_stop": 168,
+      "first_empty": 104,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 104,
+          "held": 0
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 112,
+      "next_close_start": 271,
+      "stable_in_next_close": 288,
+      "episode": 187,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 271,
+      "close_stop": 347,
+      "first_empty": 280,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 280,
+          "held": 0
+        },
+        {
+          "frame": 288,
+          "held": 1
+        },
+        {
+          "frame": 296,
+          "held": 1
+        },
+        {
+          "frame": 304,
+          "held": 1
+        },
+        {
+          "frame": 312,
+          "held": 1
+        },
+        {
+          "frame": 320,
+          "held": 1
+        },
+        {
+          "frame": 328,
+          "held": 1
+        },
+        {
+          "frame": 336,
+          "held": 1
+        },
+        {
+          "frame": 344,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 288,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 187,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 348,
+      "close_stop": 465,
+      "first_empty": 360,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 360,
+          "held": 0
+        },
+        {
+          "frame": 368,
+          "held": 1
+        },
+        {
+          "frame": 376,
+          "held": 1
+        },
+        {
+          "frame": 384,
+          "held": 1
+        },
+        {
+          "frame": 392,
+          "held": 1
+        },
+        {
+          "frame": 400,
+          "held": 1
+        },
+        {
+          "frame": 408,
+          "held": 1
+        },
+        {
+          "frame": 416,
+          "held": 1
+        },
+        {
+          "frame": 424,
+          "held": 1
+        },
+        {
+          "frame": 432,
+          "held": 1
+        },
+        {
+          "frame": 440,
+          "held": 1
+        },
+        {
+          "frame": 448,
+          "held": 1
+        },
+        {
+          "frame": 456,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 368,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 194,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 258,
+      "close_stop": 334,
+      "first_empty": 264,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 264,
+          "held": 0
+        },
+        {
+          "frame": 272,
+          "held": 0
+        },
+        {
+          "frame": 280,
+          "held": 0
+        },
+        {
+          "frame": 288,
+          "held": 1
+        },
+        {
+          "frame": 296,
+          "held": 1
+        },
+        {
+          "frame": 304,
+          "held": 1
+        },
+        {
+          "frame": 312,
+          "held": 1
+        },
+        {
+          "frame": 320,
+          "held": 1
+        },
+        {
+          "frame": 328,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 288,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 288,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 386,
+      "close_stop": 496,
+      "first_empty": 392,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 392,
+          "held": 0
+        },
+        {
+          "frame": 400,
+          "held": 1
+        },
+        {
+          "frame": 408,
+          "held": 1
+        },
+        {
+          "frame": 416,
+          "held": 1
+        },
+        {
+          "frame": 424,
+          "held": 1
+        },
+        {
+          "frame": 432,
+          "held": 1
+        },
+        {
+          "frame": 440,
+          "held": 1
+        },
+        {
+          "frame": 448,
+          "held": 1
+        },
+        {
+          "frame": 456,
+          "held": 1
+        },
+        {
+          "frame": 464,
+          "held": 1
+        },
+        {
+          "frame": 472,
+          "held": 1
+        },
+        {
+          "frame": 480,
+          "held": 1
+        },
+        {
+          "frame": 488,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 400,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 306,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 97,
+      "close_stop": 167,
+      "first_empty": 104,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 104,
+          "held": 0
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 112,
+      "next_close_start": 290,
+      "stable_in_next_close": 312,
+      "episode": 316,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 290,
+      "close_stop": 389,
+      "first_empty": 296,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 296,
+          "held": 0
+        },
+        {
+          "frame": 304,
+          "held": 0
+        },
+        {
+          "frame": 312,
+          "held": 1
+        },
+        {
+          "frame": 320,
+          "held": 1
+        },
+        {
+          "frame": 328,
+          "held": 1
+        },
+        {
+          "frame": 336,
+          "held": 1
+        },
+        {
+          "frame": 344,
+          "held": 1
+        },
+        {
+          "frame": 352,
+          "held": 1
+        },
+        {
+          "frame": 360,
+          "held": 1
+        },
+        {
+          "frame": 368,
+          "held": 1
+        },
+        {
+          "frame": 376,
+          "held": 1
+        },
+        {
+          "frame": 384,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 312,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 316,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 279,
+      "close_stop": 381,
+      "first_empty": 288,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 288,
+          "held": 0
+        },
+        {
+          "frame": 296,
+          "held": 0
+        },
+        {
+          "frame": 304,
+          "held": 1
+        },
+        {
+          "frame": 312,
+          "held": 1
+        },
+        {
+          "frame": 320,
+          "held": 1
+        },
+        {
+          "frame": 328,
+          "held": 1
+        },
+        {
+          "frame": 336,
+          "held": 1
+        },
+        {
+          "frame": 344,
+          "held": 1
+        },
+        {
+          "frame": 352,
+          "held": 1
+        },
+        {
+          "frame": 360,
+          "held": 1
+        },
+        {
+          "frame": 368,
+          "held": 1
+        },
+        {
+          "frame": 376,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 304,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 341,
+      "split": "train",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 112,
+      "close_stop": 197,
+      "first_empty": 120,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 120,
+          "held": 0
+        },
+        {
+          "frame": 128,
+          "held": 0
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        },
+        {
+          "frame": 168,
+          "held": 1
+        },
+        {
+          "frame": 176,
+          "held": 1
+        },
+        {
+          "frame": 184,
+          "held": 1
+        },
+        {
+          "frame": 192,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 136,
+      "next_close_start": 364,
+      "stable_in_next_close": 384,
+      "episode": 376,
+      "split": "validation",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 364,
+      "close_stop": 450,
+      "first_empty": 376,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 376,
+          "held": 0
+        },
+        {
+          "frame": 384,
+          "held": 1
+        },
+        {
+          "frame": 392,
+          "held": 1
+        },
+        {
+          "frame": 400,
+          "held": 1
+        },
+        {
+          "frame": 408,
+          "held": 1
+        },
+        {
+          "frame": 416,
+          "held": 1
+        },
+        {
+          "frame": 424,
+          "held": 1
+        },
+        {
+          "frame": 432,
+          "held": 1
+        },
+        {
+          "frame": 440,
+          "held": 1
+        },
+        {
+          "frame": 448,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 384,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 376,
+      "split": "validation",
+      "task": 6,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 177,
+      "close_stop": 189,
+      "first_empty": 184,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 184,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 207,
+      "stable_in_next_close": 216,
+      "episode": 12,
+      "split": "train",
+      "task": 7,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 196,
+      "close_stop": 214,
+      "first_empty": 208,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 208,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 234,
+      "stable_in_next_close": 248,
+      "episode": 56,
+      "split": "train",
+      "task": 7,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 234,
+      "close_stop": 292,
+      "first_empty": 240,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 240,
+          "held": 0
+        },
+        {
+          "frame": 248,
+          "held": 1
+        },
+        {
+          "frame": 256,
+          "held": 1
+        },
+        {
+          "frame": 264,
+          "held": 1
+        },
+        {
+          "frame": 272,
+          "held": 1
+        },
+        {
+          "frame": 280,
+          "held": 1
+        },
+        {
+          "frame": 288,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 248,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 56,
+      "split": "train",
+      "task": 7,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 202,
+      "close_stop": 253,
+      "first_empty": 208,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 208,
+          "held": 0
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        },
+        {
+          "frame": 232,
+          "held": 1
+        },
+        {
+          "frame": 240,
+          "held": 1
+        },
+        {
+          "frame": 248,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 216,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 78,
+      "split": "train",
+      "task": 7,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 50,
+      "close_stop": 129,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 183,
+      "stable_in_next_close": 192,
+      "episode": 117,
+      "split": "train",
+      "task": 7,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 181,
+      "close_stop": 204,
+      "first_empty": 192,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 192,
+          "held": 0
+        },
+        {
+          "frame": 200,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 224,
+      "stable_in_next_close": 232,
+      "episode": 183,
+      "split": "train",
+      "task": 7,
+      "outcome": "stable_in_next_close_within_48_steps"
+    },
+    {
+      "close_start": 178,
+      "close_stop": 225,
+      "first_empty": 184,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 184,
+          "held": 0
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 192,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 201,
+      "split": "validation",
+      "task": 7,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 66,
+      "close_stop": 148,
+      "first_empty": 72,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 72,
+          "held": 0
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 80,
+      "next_close_start": 208,
+      "stable_in_next_close": 216,
+      "episode": 232,
+      "split": "train",
+      "task": 7,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 170,
+      "close_stop": 217,
+      "first_empty": 176,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 176,
+          "held": 0
+        },
+        {
+          "frame": 184,
+          "held": 1
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 184,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 251,
+      "split": "train",
+      "task": 7,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 50,
+      "close_stop": 128,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": 177,
+      "stable_in_next_close": 184,
+      "episode": 294,
+      "split": "train",
+      "task": 7,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 167,
+      "close_stop": 190,
+      "first_empty": 176,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 176,
+          "held": 0
+        },
+        {
+          "frame": 184,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": null,
+      "next_close_start": 207,
+      "stable_in_next_close": null,
+      "episode": 347,
+      "split": "validation",
+      "task": 7,
+      "outcome": "no_measured_stable_in_either_window"
+    },
+    {
+      "close_start": 178,
+      "close_stop": 227,
+      "first_empty": 184,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 184,
+          "held": 0
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 192,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 360,
+      "split": "train",
+      "task": 7,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 86,
+      "close_stop": 161,
+      "first_empty": 96,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 96,
+          "held": 0
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 104,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 14,
+      "split": "validation",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 71,
+      "close_stop": 140,
+      "first_empty": 80,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 80,
+          "held": 0
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 0
+        }
+      ],
+      "stable_in_same_close": 88,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 15,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 82,
+      "close_stop": 158,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 36,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 79,
+      "close_stop": 158,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 75,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 78,
+      "close_stop": 142,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 90,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 78,
+      "close_stop": 183,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        },
+        {
+          "frame": 168,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 112,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 86,
+      "close_stop": 156,
+      "first_empty": 96,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 96,
+          "held": 0
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 104,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 120,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 78,
+      "close_stop": 207,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 144,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 82,
+      "close_stop": 194,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 155,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 71,
+      "close_stop": 166,
+      "first_empty": 80,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 80,
+          "held": 0
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 88,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 177,
+      "split": "validation",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 81,
+      "close_stop": 150,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 262,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 81,
+      "close_stop": 157,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 268,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 78,
+      "close_stop": 154,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 274,
+      "split": "validation",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 76,
+      "close_stop": 179,
+      "first_empty": 88,
+      "two_empty": true,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 0
+        },
+        {
+          "frame": 104,
+          "held": 0
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 112,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 304,
+      "split": "validation",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 65,
+      "close_stop": 142,
+      "first_empty": 72,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 72,
+          "held": 0
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 80,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 319,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 72,
+      "close_stop": 157,
+      "first_empty": 80,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 80,
+          "held": 0
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 88,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 327,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 63,
+      "close_stop": 150,
+      "first_empty": 72,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 72,
+          "held": 0
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 80,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 337,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 81,
+      "close_stop": 163,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 353,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 79,
+      "close_stop": 158,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 371,
+      "split": "validation",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 72,
+      "close_stop": 170,
+      "first_empty": 80,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 80,
+          "held": 0
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 88,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 375,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 82,
+      "close_stop": 162,
+      "first_empty": 88,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 88,
+          "held": 0
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 96,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 377,
+      "split": "train",
+      "task": 8,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 57,
+      "close_stop": 234,
+      "first_empty": 64,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 64,
+          "held": 0
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        },
+        {
+          "frame": 168,
+          "held": 1
+        },
+        {
+          "frame": 176,
+          "held": 1
+        },
+        {
+          "frame": 184,
+          "held": 1
+        },
+        {
+          "frame": 192,
+          "held": 1
+        },
+        {
+          "frame": 200,
+          "held": 1
+        },
+        {
+          "frame": 208,
+          "held": 1
+        },
+        {
+          "frame": 216,
+          "held": 1
+        },
+        {
+          "frame": 224,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 72,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 27,
+      "split": "validation",
+      "task": 9,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 65,
+      "close_stop": 178,
+      "first_empty": 72,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 72,
+          "held": 0
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 80,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 55,
+      "split": "validation",
+      "task": 9,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 50,
+      "close_stop": 174,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 81,
+      "split": "train",
+      "task": 9,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 49,
+      "close_stop": 167,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 109,
+      "split": "train",
+      "task": 9,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 74,
+      "close_stop": 181,
+      "first_empty": 80,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 80,
+          "held": 0
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 88,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 133,
+      "split": "train",
+      "task": 9,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 61,
+      "close_stop": 172,
+      "first_empty": 72,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 72,
+          "held": 0
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        },
+        {
+          "frame": 144,
+          "held": 1
+        },
+        {
+          "frame": 152,
+          "held": 1
+        },
+        {
+          "frame": 160,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 80,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 136,
+      "split": "train",
+      "task": 9,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 46,
+      "close_stop": 172,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 258,
+      "split": "train",
+      "task": 9,
+      "outcome": "became_stable_in_same_close"
+    },
+    {
+      "close_start": 49,
+      "close_stop": 150,
+      "first_empty": 56,
+      "two_empty": false,
+      "measured_windows": [
+        {
+          "frame": 56,
+          "held": 0
+        },
+        {
+          "frame": 64,
+          "held": 1
+        },
+        {
+          "frame": 72,
+          "held": 1
+        },
+        {
+          "frame": 80,
+          "held": 1
+        },
+        {
+          "frame": 88,
+          "held": 1
+        },
+        {
+          "frame": 96,
+          "held": 1
+        },
+        {
+          "frame": 104,
+          "held": 1
+        },
+        {
+          "frame": 112,
+          "held": 1
+        },
+        {
+          "frame": 120,
+          "held": 1
+        },
+        {
+          "frame": 128,
+          "held": 1
+        },
+        {
+          "frame": 136,
+          "held": 1
+        }
+      ],
+      "stable_in_same_close": 64,
+      "next_close_start": null,
+      "stable_in_next_close": null,
+      "episode": 290,
+      "split": "validation",
+      "task": 9,
+      "outcome": "became_stable_in_same_close"
+    }
+  ]
+}

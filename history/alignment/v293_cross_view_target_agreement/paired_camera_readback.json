@@ -1,0 +1,57 @@
+{
+  "source": "/path/to/Conv_AI/alignment/v293_cross_view_target_agreement/verified.json",
+  "sha256": "727e08f22a7485d526c84c39bc65452ab90f9b218ecd31ed6fe94d22741bad28",
+  "interpretation": "descriptive camera breakdown of the prelocked 47-window cohort",
+  "results": {
+    "native": {
+      "by_view": {
+        "external": {
+          "mean_px": {
+            "independent": 11.345408270804816,
+            "overlap_only": 7.507349327384467,
+            "joint_pose": 12.408589076854257,
+            "joint_visual": 10.909953441474858,
+            "shifted_partner": 12.185591944855359
+          },
+          "joint_improved_episodes": 16
+        },
+        "wrist": {
+          "mean_px": {
+            "independent": 34.41288723160838,
+            "overlap_only": 33.843193018806225,
+            "joint_pose": 23.922380813439986,
+            "joint_visual": 19.388832356463283,
+            "shifted_partner": 19.481233114197394
+          },
+          "joint_improved_episodes": 19
+        }
+      },
+      "median_oracle_overlap_px": 2.978419099141443
+    },
+    "dinov2": {
+      "by_view": {
+        "external": {
+          "mean_px": {
+            "independent": 11.345408270804816,
+            "overlap_only": 7.443064320069735,
+            "joint_pose": 12.408589076854257,
+            "joint_visual": 10.532464993416841,
+            "shifted_partner": 12.32698287382881
+          },
+          "joint_improved_episodes": 17
+        },
+        "wrist": {
+          "mean_px": {
+            "independent": 30.363807268397856,
+            "overlap_only": 28.32068032559424,
+            "joint_pose": 23.922380813439986,
+            "joint_visual": 18.738122356360037,
+            "shifted_partner": 19.28539594434413
+          },
+          "joint_improved_episodes": 20
+        }
+      },
+      "median_oracle_overlap_px": 2.978419099141443
+    }
+  }
+}

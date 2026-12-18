@@ -1,0 +1,90 @@
+{
+  "checked_UTC": "2026-11-10T09:35:34.587344+00:00",
+  "kind": "lightweight_CPU_only_existing_immutable_log_analysis_no_model",
+  "source_snapshot": "alignment/v22/monitoring/curves_CPU_6924831",
+  "sources": {
+    "alignment/v22/monitoring/curves_CPU_6924831/background_aug_updates.jsonl": "6c0669ca66fd3351b99a2f070142c1602c7038d0c323e3f98271ab119500cde9",
+    "alignment/v22/monitoring/curves_CPU_6924831/uniform_memory_updates.jsonl": "2f11c6ceae355cbd334459b6e337fe883bf4e5e239662883bbef6d6441fb5a82",
+    "alignment/v22/monitoring/curves_CPU_6924831/weighted_memory_updates.jsonl": "44832483a254e13d7f2ddd1dd40903f5b92ffa72496ace633099aab8b23e6225"
+  },
+  "actual_prefix_updates": 1651,
+  "identical_sample_sequence": true,
+  "identical_augmentation_metadata": true,
+  "identical_video_FM_availability": true,
+  "selection": "Top10 preclip gradient norms in already exported weighted1651 prefix; fixed shared step IDs shown for every control, not success selected",
+  "maximum_new_gradient_step": 1093,
+  "maximum_new_gradient_sample": "episode365:frame150",
+  "common_peak": [
+    {
+      "step": 1093,
+      "sample": "episode365:frame150",
+      "task_index": 2,
+      "grad_norm": 29.703601837158203,
+      "action_loss": 3.879173994064331,
+      "clean_action_loss": 4.437802314758301,
+      "augmented_action_loss": 3.3205456733703613,
+      "video_loss": 0.17855168879032135,
+      "setting": "background_aug",
+      "alignment_loss": 0.0907621756196022
+    },
+    {
+      "step": 1093,
+      "sample": "episode365:frame150",
+      "task_index": 2,
+      "grad_norm": 27.286502838134766,
+      "action_loss": 3.291088104248047,
+      "clean_action_loss": 3.848600149154663,
+      "augmented_action_loss": 2.7335758209228516,
+      "video_loss": 0.17914435267448425,
+      "setting": "uniform_memory",
+      "alignment_loss": 0.08067339658737183
+    },
+    {
+      "step": 1093,
+      "sample": "episode365:frame150",
+      "task_index": 2,
+      "grad_norm": 27.469953536987305,
+      "action_loss": 3.2969212532043457,
+      "clean_action_loss": 3.8217170238494873,
+      "augmented_action_loss": 2.772125720977783,
+      "video_loss": 0.1787879317998886,
+      "setting": "weighted_memory",
+      "alignment_loss": 0.1244296059012413
+    }
+  ],
+  "profiles": {
+    "background_aug": {
+      "updates": 1651,
+      "unique_episodes": 308,
+      "unique_windows": 1644,
+      "maximum_preclip_gradient_norm": 29.703601837158203,
+      "updates_clipped": 289,
+      "median_update_seconds": 1.4285713069839403,
+      "mean_update_seconds": 1.4544474674651917
+    },
+    "uniform_memory": {
+      "updates": 1651,
+      "unique_episodes": 308,
+      "unique_windows": 1644,
+      "maximum_preclip_gradient_norm": 27.286502838134766,
+      "updates_clipped": 300,
+      "median_update_seconds": 1.4304675940657035,
+      "mean_update_seconds": 1.4541397752200955
+    },
+    "weighted_memory": {
+      "updates": 1651,
+      "unique_episodes": 308,
+      "unique_windows": 1644,
+      "maximum_preclip_gradient_norm": 27.469953536987305,
+      "updates_clipped": 302,
+      "median_update_seconds": 1.4479767810553312,
+      "mean_update_seconds": 1.4796730219969652
+    }
+  },
+  "interpretation": "The largest observed weighted-model preclip gradient also appears at the identical sample/augmentation in both controls; global clip1 already applies. No evidence here of a new-method-specific instability. Descriptive logs, not an isolated causal timing benchmark or control result.",
+  "continue_same_frozen5000": true,
+  "hyperparameter_changes": 0,
+  "new_GPU_jobs": 0,
+  "new_rollouts": 0,
+  "goal_achieved": false
+}

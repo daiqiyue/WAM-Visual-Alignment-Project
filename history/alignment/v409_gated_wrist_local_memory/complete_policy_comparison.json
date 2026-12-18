@@ -1,0 +1,87 @@
+{
+  "utc": "2026-11-22T21:02:55.024668+00:00",
+  "same_cases": {
+    "Clean": {
+      "cases": 20,
+      "native": 20,
+      "full_rgb": 20,
+      "local": 20,
+      "texture_router": 20,
+      "gains": [],
+      "losses": []
+    },
+    "Light Conditions": {
+      "cases": 40,
+      "native": 36,
+      "full_rgb": 32,
+      "local": 34,
+      "texture_router": 36,
+      "gains": [],
+      "losses": [
+        "plus_t03_c0_v0_i08",
+        "plus_t03_c0_v1_i08"
+      ]
+    },
+    "Background Textures": {
+      "cases": 40,
+      "native": 13,
+      "full_rgb": 11,
+      "local": 14,
+      "texture_router": 14,
+      "gains": [
+        "plus_t02_c1_v1_i08",
+        "plus_t05_c1_v0_i07"
+      ],
+      "losses": [
+        "plus_t05_c1_v0_i08"
+      ]
+    },
+    "Sensor Noise": {
+      "cases": 40,
+      "native": 23,
+      "full_rgb": 23,
+      "local": 23,
+      "texture_router": 23,
+      "gains": [],
+      "losses": []
+    },
+    "Plus": {
+      "cases": 120,
+      "native": 72,
+      "full_rgb": 66,
+      "local": 71,
+      "texture_router": 73,
+      "gains": [
+        "plus_t02_c1_v1_i08",
+        "plus_t05_c1_v0_i07"
+      ],
+      "losses": [
+        "plus_t03_c0_v0_i08",
+        "plus_t03_c0_v1_i08",
+        "plus_t05_c1_v0_i08"
+      ]
+    }
+  },
+  "recorded_inference_timings": {
+    "clean/native_one_video_pass": {
+      "chunks": 648,
+      "median_seconds": 0.27822139498312026
+    },
+    "plus/native_one_video_pass": {
+      "chunks": 3514,
+      "median_seconds": 0.27757894445676357
+    },
+    "plus/local_two_video_passes": {
+      "chunks": 2083,
+      "median_seconds": 0.4343313390854746
+    }
+  },
+  "common_failures": 38,
+  "recovered": [],
+  "comparable_development_only": true,
+  "source_sha256": {
+    "alignment/v409_gated_wrist_local_memory/verified_dual_seed_prefix_140.json": "dc314ac04fbe954b6b3327cc2b9d795a9fdcf150c5bab95ef362ee7b74bec4d6",
+    "alignment/v398_texture_rank_routing/verified_direct.json": "23c7c54c5d9c40c763d697ebc138135aef0f11fc8f65f91a308f31e43cc10612",
+    "alignment/reports/native784_coverage_after_camera_and_noise_20261122.json": "1fb4c5d713c0bcd8f1f5021baaef3a0c43d2ede0481291181263e8f1f4c4b173"
+  }
+}

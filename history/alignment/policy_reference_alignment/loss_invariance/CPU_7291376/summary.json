@@ -1,0 +1,86 @@
+{
+  "status": "completed_CPU_loss_invariance_and_standard_attention_check",
+  "CPU_job": "7291376",
+  "utc": "2026-11-24T19:40:06.291151+00:00",
+  "synthetic_seed": 20261124,
+  "actual_existing_loss_functions": true,
+  "synthetic_native_geometry": {
+    "tokens": 784,
+    "current": 392,
+    "future": 392,
+    "cameras": 2,
+    "grid_per_view": [
+      14,
+      14
+    ],
+    "channels": 32
+  },
+  "conditions": [
+    {
+      "condition": "unchanged",
+      "paired_KL": 6.6979827880859375,
+      "absolute_KL_difference": 0.0,
+      "standard_attention_output_RMS_difference": 0.0,
+      "future_keys_values_bitwise_unchanged": true
+    },
+    {
+      "condition": "current_per_view_key_offset",
+      "paired_KL": 6.6979827880859375,
+      "absolute_KL_difference": 0.0,
+      "standard_attention_output_RMS_difference": 0.02628726325929165,
+      "future_keys_values_bitwise_unchanged": true
+    },
+    {
+      "condition": "current_per_view_value_offset",
+      "paired_KL": 6.6979827880859375,
+      "absolute_KL_difference": 0.0,
+      "standard_attention_output_RMS_difference": 0.40455162525177,
+      "future_keys_values_bitwise_unchanged": true
+    },
+    {
+      "condition": "current_per_view_both_offsets",
+      "paired_KL": 6.6979827880859375,
+      "absolute_KL_difference": 0.0,
+      "standard_attention_output_RMS_difference": 0.49642449617385864,
+      "future_keys_values_bitwise_unchanged": true
+    },
+    {
+      "condition": "positive_current_key_value_scales",
+      "paired_KL": 6.6979827880859375,
+      "absolute_KL_difference": 0.0,
+      "standard_attention_output_RMS_difference": 0.05405335873365402,
+      "future_keys_values_bitwise_unchanged": true
+    },
+    {
+      "condition": "independent_current_key_value_rotations",
+      "paired_KL": 6.6979827880859375,
+      "absolute_KL_difference": 0.0,
+      "standard_attention_output_RMS_difference": 0.059680454432964325,
+      "future_keys_values_bitwise_unchanged": true
+    }
+  ],
+  "mean_direction_gradient": {
+    "key": {
+      "current_per_view_spatial_gradient_sum_norm": 7.797532930453599e-08,
+      "relative_to_all_gradient_norm": 1.452959139669474e-07,
+      "future_direct_gradient_nonzeros": 0
+    },
+    "value": {
+      "current_per_view_spatial_gradient_sum_norm": 2.800097043120786e-08,
+      "relative_to_all_gradient_norm": 1.5951829368532344e-07,
+      "future_direct_gradient_nonzeros": 0
+    }
+  },
+  "teacher_detached": true,
+  "sources": {
+    "alignment/policy_reference_alignment/loss_invariance/check.py": "3648489738f48ab57f1aacbde8b8593230a7818174802467fa4dc929898734e0",
+    "alignment/v97_temporal_correspondence/objective.py": "93a6cece31a9497a71635836aba049b587a4def1d8e467fec4387dcc6401edfe",
+    "alignment/v506_paired_visual_readout/objective.py": "c8cb88dbcb4dfbb2874999f93f76c6b0350dc5877ae8ff4ea48f81af25f1d3f4"
+  },
+  "new_training_updates": 0,
+  "new_rollouts": 0,
+  "GPU_calls": 0,
+  "Shared_writes": 0,
+  "scope": "Synthetic CPU tensors and ordinary single-head attention, not the trained action DiT or a measured OOD cause. Centering/scaling/rotation are analytical invariances, not deployable fixes.",
+  "interpretation": "The existing relation objective cannot identify per-view current mean, positive scale, or channel basis. Those changes can alter ordinary attention while leaving this loss unchanged. Parameter coupling and the action/reference losses can indirectly constrain them; no claim that actual feature means never change."
+}

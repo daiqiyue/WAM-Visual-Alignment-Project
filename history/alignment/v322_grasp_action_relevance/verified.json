@@ -1,0 +1,1692 @@
+{
+  "utc": "2026-11-21T23:31:13.697596+00:00",
+  "plan": "84302d3453ae560ed37f28c8e2f22495793c38cdf0060fa31a7987561f4b184b",
+  "only_original_clean": true,
+  "new_policy_updates": 0,
+  "new_rollouts": 0,
+  "scopes": {
+    "0": {
+      "train": 31,
+      "validation": 7
+    },
+    "2": {
+      "train": 28,
+      "validation": 6
+    },
+    "4": {
+      "train": 35,
+      "validation": 8
+    },
+    "6": {
+      "train": 24,
+      "validation": 5
+    },
+    "8": {
+      "train": 28,
+      "validation": 6
+    },
+    "1": {
+      "train": 29,
+      "validation": 7
+    },
+    "3": {
+      "train": 33,
+      "validation": 8
+    },
+    "5": {
+      "train": 27,
+      "validation": 5
+    },
+    "7": {
+      "train": 39,
+      "validation": 9
+    },
+    "9": {
+      "train": 33,
+      "validation": 8
+    }
+  },
+  "skipped": [
+    {
+      "task": "5",
+      "episode": 92,
+      "split": "validation",
+      "frame": 46,
+      "reason": "out_of_frame"
+    },
+    {
+      "task": "7",
+      "episode": 76,
+      "split": "train",
+      "frame": 53,
+      "reason": "out_of_frame"
+    }
+  ],
+  "summary": {
+    "action_mae": {
+      "proprio_time": {
+        "mean": 0.08632509158087108,
+        "episode_wins": 0,
+        "task_equal_delta": 0.0,
+        "task_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "oracle_target_delta": {
+        "mean": 0.08311088989045039,
+        "episode_wins": 38,
+        "task_equal_delta": -0.003207365110898219,
+        "task_bootstrap_95": [
+          -0.005461279941225767,
+          -0.0009360587919106887
+        ]
+      },
+      "native_target_delta": {
+        "mean": 0.08319407174289568,
+        "episode_wins": 42,
+        "task_equal_delta": -0.0033135443697090926,
+        "task_bootstrap_95": [
+          -0.006248224850269339,
+          -0.0010501691005415108
+        ]
+      },
+      "dino_target_delta": {
+        "mean": 0.08409461792366514,
+        "episode_wins": 39,
+        "task_equal_delta": -0.002376595473550341,
+        "task_bootstrap_95": [
+          -0.004979407508197731,
+          -0.00010209018584940537
+        ]
+      }
+    },
+    "first_action_mae": {
+      "proprio_time": {
+        "mean": 0.08608187603176683,
+        "episode_wins": 0,
+        "task_equal_delta": 0.0,
+        "task_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "oracle_target_delta": {
+        "mean": 0.08436434462297453,
+        "episode_wins": 36,
+        "task_equal_delta": -0.0018553919865080793,
+        "task_bootstrap_95": [
+          -0.004383787554541928,
+          7.102910538171414e-05
+        ]
+      },
+      "native_target_delta": {
+        "mean": 0.08410752401837471,
+        "episode_wins": 38,
+        "task_equal_delta": -0.00228283402074136,
+        "task_bootstrap_95": [
+          -0.005524228626733803,
+          -0.00015207367854778867
+        ]
+      },
+      "dino_target_delta": {
+        "mean": 0.08486363617322246,
+        "episode_wins": 39,
+        "task_equal_delta": -0.0014538347174353143,
+        "task_bootstrap_95": [
+          -0.004133818618888139,
+          0.0007266066043411861
+        ]
+      }
+    },
+    "location_px": {
+      "proprio_time": {
+        "mean": 6.812030408934149,
+        "episode_wins": 0,
+        "task_equal_delta": 0.0,
+        "task_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "memory": {
+        "mean": 4.099489168167944,
+        "episode_wins": 60,
+        "task_equal_delta": -2.703977352329474,
+        "task_bootstrap_95": [
+          -3.512678018954018,
+          -1.9057994338128723
+        ]
+      },
+      "dino": {
+        "mean": 3.3254344843355947,
+        "episode_wins": 63,
+        "task_equal_delta": -3.4625451190457435,
+        "task_bootstrap_95": [
+          -4.163823096615127,
+          -2.7814324664310397
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "task": "0",
+      "episode": 33,
+      "frame": 37,
+      "location_px": {
+        "proprio_time": 3.6690785443483684,
+        "memory": 2.1505482237681073,
+        "dino": 1.6415920728289943
+      },
+      "action_mae": {
+        "proprio_time": 0.018622742150369034,
+        "oracle_target_delta": 0.017865744341078925,
+        "native_target_delta": 0.017437334703152927,
+        "dino_target_delta": 0.017348816125502278
+      },
+      "first_action_mae": {
+        "proprio_time": 0.030921087616607362,
+        "oracle_target_delta": 0.02629309324667044,
+        "native_target_delta": 0.02946649331106126,
+        "dino_target_delta": 0.02943642199444117
+      }
+    },
+    {
+      "task": "0",
+      "episode": 125,
+      "frame": 39,
+      "location_px": {
+        "proprio_time": 5.492159525571892,
+        "memory": 1.9859966873839214,
+        "dino": 1.5576551285456868
+      },
+      "action_mae": {
+        "proprio_time": 0.03215622117390787,
+        "oracle_target_delta": 0.03558438842086515,
+        "native_target_delta": 0.03603992452550849,
+        "dino_target_delta": 0.039395339177586565
+      },
+      "first_action_mae": {
+        "proprio_time": 0.04333794241876573,
+        "oracle_target_delta": 0.04673126917531495,
+        "native_target_delta": 0.048592787427847596,
+        "dino_target_delta": 0.05111260577774226
+      }
+    },
+    {
+      "task": "0",
+      "episode": 129,
+      "frame": 35,
+      "location_px": {
+        "proprio_time": 5.97701109129187,
+        "memory": 3.021082945982869,
+        "dino": 0.7800849418397316
+      },
+      "action_mae": {
+        "proprio_time": 0.09767553703845448,
+        "oracle_target_delta": 0.10581420707455087,
+        "native_target_delta": 0.10468457699938195,
+        "dino_target_delta": 0.1095663157316803
+      },
+      "first_action_mae": {
+        "proprio_time": 0.08509466570528564,
+        "oracle_target_delta": 0.09095449710060455,
+        "native_target_delta": 0.09202207183627613,
+        "dino_target_delta": 0.09407275249236602
+      }
+    },
+    {
+      "task": "0",
+      "episode": 257,
+      "frame": 71,
+      "location_px": {
+        "proprio_time": 1.2083801474843658,
+        "memory": 1.6710460289636817,
+        "dino": 1.4016713923167523
+      },
+      "action_mae": {
+        "proprio_time": 0.07545714189434773,
+        "oracle_target_delta": 0.07896510685228408,
+        "native_target_delta": 0.07467953371680824,
+        "dino_target_delta": 0.07622580176128706
+      },
+      "first_action_mae": {
+        "proprio_time": 0.10302564182513634,
+        "oracle_target_delta": 0.10447505141284047,
+        "native_target_delta": 0.10250604433809656,
+        "dino_target_delta": 0.10350599962120106
+      }
+    },
+    {
+      "task": "0",
+      "episode": 264,
+      "frame": 33,
+      "location_px": {
+        "proprio_time": 5.028984827349367,
+        "memory": 1.33501654860425,
+        "dino": 0.7799307715400375
+      },
+      "action_mae": {
+        "proprio_time": 0.10412887676102604,
+        "oracle_target_delta": 0.10072026249229966,
+        "native_target_delta": 0.09321989131948118,
+        "dino_target_delta": 0.09572307172050049
+      },
+      "first_action_mae": {
+        "proprio_time": 0.09868532758547931,
+        "oracle_target_delta": 0.09652986933394814,
+        "native_target_delta": 0.08834189105999551,
+        "dino_target_delta": 0.09140759957351607
+      }
+    },
+    {
+      "task": "0",
+      "episode": 346,
+      "frame": 32,
+      "location_px": {
+        "proprio_time": 3.238354711467532,
+        "memory": 0.954884715422932,
+        "dino": 1.6297747774208071
+      },
+      "action_mae": {
+        "proprio_time": 0.028449195566449984,
+        "oracle_target_delta": 0.03151228467090323,
+        "native_target_delta": 0.0317008451083157,
+        "dino_target_delta": 0.03434165344644181
+      },
+      "first_action_mae": {
+        "proprio_time": 0.020985645797311436,
+        "oracle_target_delta": 0.017060994394547502,
+        "native_target_delta": 0.016847902322490057,
+        "dino_target_delta": 0.012521174310291474
+      }
+    },
+    {
+      "task": "0",
+      "episode": 362,
+      "frame": 40,
+      "location_px": {
+        "proprio_time": 5.014079470123361,
+        "memory": 1.4673439153110275,
+        "dino": 2.162788159722506
+      },
+      "action_mae": {
+        "proprio_time": 0.08856518007278631,
+        "oracle_target_delta": 0.08540829883515211,
+        "native_target_delta": 0.0792805031727945,
+        "dino_target_delta": 0.08176441311403458
+      },
+      "first_action_mae": {
+        "proprio_time": 0.10353172151802113,
+        "oracle_target_delta": 0.10143823651554275,
+        "native_target_delta": 0.0952408498444076,
+        "dino_target_delta": 0.09802748088572986
+      }
+    },
+    {
+      "task": "2",
+      "episode": 84,
+      "frame": 81,
+      "location_px": {
+        "proprio_time": 10.482906801441132,
+        "memory": 8.302429521254968,
+        "dino": 3.9691263033687694
+      },
+      "action_mae": {
+        "proprio_time": 0.08489441182226222,
+        "oracle_target_delta": 0.07152538377011575,
+        "native_target_delta": 0.07919967562550258,
+        "dino_target_delta": 0.07244959787131271
+      },
+      "first_action_mae": {
+        "proprio_time": 0.09477732065189413,
+        "oracle_target_delta": 0.08382254390641335,
+        "native_target_delta": 0.08870878521014386,
+        "dino_target_delta": 0.08844580585205919
+      }
+    },
+    {
+      "task": "2",
+      "episode": 140,
+      "frame": 86,
+      "location_px": {
+        "proprio_time": 9.554717685200048,
+        "memory": 14.239979644828523,
+        "dino": 15.669045313026567
+      },
+      "action_mae": {
+        "proprio_time": 0.12385276420206721,
+        "oracle_target_delta": 0.1330559156448995,
+        "native_target_delta": 0.1250708130297681,
+        "dino_target_delta": 0.1252197998889436
+      },
+      "first_action_mae": {
+        "proprio_time": 0.15322449638511929,
+        "oracle_target_delta": 0.16801302160432585,
+        "native_target_delta": 0.1551800954876057,
+        "dino_target_delta": 0.1599356740586313
+      }
+    },
+    {
+      "task": "2",
+      "episode": 142,
+      "frame": 86,
+      "location_px": {
+        "proprio_time": 5.0994192560748575,
+        "memory": 4.6903592108859655,
+        "dino": 2.683198104801524
+      },
+      "action_mae": {
+        "proprio_time": 0.10732960500826834,
+        "oracle_target_delta": 0.08951677289192694,
+        "native_target_delta": 0.10419107783169547,
+        "dino_target_delta": 0.1009009322637449
+      },
+      "first_action_mae": {
+        "proprio_time": 0.0811545452896573,
+        "oracle_target_delta": 0.06460115851660488,
+        "native_target_delta": 0.07893563756870729,
+        "dino_target_delta": 0.07818860516052811
+      }
+    },
+    {
+      "task": "2",
+      "episode": 226,
+      "frame": 73,
+      "location_px": {
+        "proprio_time": 4.209197853467659,
+        "memory": 1.395827059265628,
+        "dino": 1.672646162119723
+      },
+      "action_mae": {
+        "proprio_time": 0.02869591582332635,
+        "oracle_target_delta": 0.027348254760445775,
+        "native_target_delta": 0.029017119058448126,
+        "dino_target_delta": 0.027796574895102743
+      },
+      "first_action_mae": {
+        "proprio_time": 0.011714306079266027,
+        "oracle_target_delta": 0.012561704483953532,
+        "native_target_delta": 0.022323581553693198,
+        "dino_target_delta": 0.015041715863421679
+      }
+    },
+    {
+      "task": "2",
+      "episode": 339,
+      "frame": 80,
+      "location_px": {
+        "proprio_time": 4.880994901083331,
+        "memory": 3.5207092141930802,
+        "dino": 1.0433725159466547
+      },
+      "action_mae": {
+        "proprio_time": 0.06515763445613404,
+        "oracle_target_delta": 0.06573318156699114,
+        "native_target_delta": 0.06373175877832672,
+        "dino_target_delta": 0.0644746754253681
+      },
+      "first_action_mae": {
+        "proprio_time": 0.04922632689112973,
+        "oracle_target_delta": 0.05068770485793809,
+        "native_target_delta": 0.05084606163911973,
+        "dino_target_delta": 0.04893559349338547
+      }
+    },
+    {
+      "task": "2",
+      "episode": 342,
+      "frame": 156,
+      "location_px": {
+        "proprio_time": 13.30890664332235,
+        "memory": 4.927645963894758,
+        "dino": 7.0694377944246645
+      },
+      "action_mae": {
+        "proprio_time": 0.0518434584116767,
+        "oracle_target_delta": 0.033954233330794725,
+        "native_target_delta": 0.03587118070769372,
+        "dino_target_delta": 0.04124282785257452
+      },
+      "first_action_mae": {
+        "proprio_time": 0.0409255162740219,
+        "oracle_target_delta": 0.045676563657868464,
+        "native_target_delta": 0.045272303370708984,
+        "dino_target_delta": 0.03955734383690925
+      }
+    },
+    {
+      "task": "4",
+      "episode": 41,
+      "frame": 25,
+      "location_px": {
+        "proprio_time": 6.914019303973314,
+        "memory": 5.0055258645972245,
+        "dino": 2.5867546880131123
+      },
+      "action_mae": {
+        "proprio_time": 0.13741187118759512,
+        "oracle_target_delta": 0.1283183945640979,
+        "native_target_delta": 0.12587728197004733,
+        "dino_target_delta": 0.12857408580033852
+      },
+      "first_action_mae": {
+        "proprio_time": 0.11553800425037318,
+        "oracle_target_delta": 0.11388685612199602,
+        "native_target_delta": 0.10932699218897851,
+        "dino_target_delta": 0.11211547116956476
+      }
+    },
+    {
+      "task": "4",
+      "episode": 74,
+      "frame": 44,
+      "location_px": {
+        "proprio_time": 15.3343307271157,
+        "memory": 3.5194571455692465,
+        "dino": 2.7266532152366416
+      },
+      "action_mae": {
+        "proprio_time": 0.14916184705159455,
+        "oracle_target_delta": 0.12214494851403562,
+        "native_target_delta": 0.11849575727224103,
+        "dino_target_delta": 0.12079295177906708
+      },
+      "first_action_mae": {
+        "proprio_time": 0.12883118045433564,
+        "oracle_target_delta": 0.10388830824538124,
+        "native_target_delta": 0.09856123596282147,
+        "dino_target_delta": 0.10433092160456796
+      }
+    },
+    {
+      "task": "4",
+      "episode": 98,
+      "frame": 73,
+      "location_px": {
+        "proprio_time": 3.5236807850215675,
+        "memory": 4.543805844849452,
+        "dino": 2.992803207176552
+      },
+      "action_mae": {
+        "proprio_time": 0.08782451479776403,
+        "oracle_target_delta": 0.06819996907392872,
+        "native_target_delta": 0.09040276319490266,
+        "dino_target_delta": 0.0836044694481438
+      },
+      "first_action_mae": {
+        "proprio_time": 0.055580506722802854,
+        "oracle_target_delta": 0.04124044760018814,
+        "native_target_delta": 0.05770257199585458,
+        "dino_target_delta": 0.0520678248989202
+      }
+    },
+    {
+      "task": "4",
+      "episode": 196,
+      "frame": 49,
+      "location_px": {
+        "proprio_time": 12.476583239479417,
+        "memory": 9.117051893868695,
+        "dino": 2.0475887472307917
+      },
+      "action_mae": {
+        "proprio_time": 0.11166993621288868,
+        "oracle_target_delta": 0.0967066165611707,
+        "native_target_delta": 0.10509954311423482,
+        "dino_target_delta": 0.09336780781222764
+      },
+      "first_action_mae": {
+        "proprio_time": 0.12197683145007578,
+        "oracle_target_delta": 0.10809723809536087,
+        "native_target_delta": 0.11619761267298462,
+        "dino_target_delta": 0.10388845671802581
+      }
+    },
+    {
+      "task": "4",
+      "episode": 222,
+      "frame": 33,
+      "location_px": {
+        "proprio_time": 6.426241751209736,
+        "memory": 2.0326582858127162,
+        "dino": 3.299009504835315
+      },
+      "action_mae": {
+        "proprio_time": 0.09256467617310832,
+        "oracle_target_delta": 0.0849218221784059,
+        "native_target_delta": 0.08554919862909399,
+        "dino_target_delta": 0.09096746526416945
+      },
+      "first_action_mae": {
+        "proprio_time": 0.08672873285630754,
+        "oracle_target_delta": 0.08195556291615101,
+        "native_target_delta": 0.0838688143845978,
+        "dino_target_delta": 0.08569974843731791
+      }
+    },
+    {
+      "task": "4",
+      "episode": 223,
+      "frame": 31,
+      "location_px": {
+        "proprio_time": 8.122092586974812,
+        "memory": 4.4496709781160515,
+        "dino": 0.7841356080108141
+      },
+      "action_mae": {
+        "proprio_time": 0.11098409466509211,
+        "oracle_target_delta": 0.12051927860899712,
+        "native_target_delta": 0.11642119310842702,
+        "dino_target_delta": 0.12044598119979592
+      },
+      "first_action_mae": {
+        "proprio_time": 0.08463685719219279,
+        "oracle_target_delta": 0.10027244563433435,
+        "native_target_delta": 0.09720455125450404,
+        "dino_target_delta": 0.09899110661426734
+      }
+    },
+    {
+      "task": "4",
+      "episode": 266,
+      "frame": 35,
+      "location_px": {
+        "proprio_time": 5.75843401179003,
+        "memory": 2.935478282642658,
+        "dino": 2.7947078831253007
+      },
+      "action_mae": {
+        "proprio_time": 0.07252584976755896,
+        "oracle_target_delta": 0.07310937987077266,
+        "native_target_delta": 0.06973662132532081,
+        "dino_target_delta": 0.07313975044130899
+      },
+      "first_action_mae": {
+        "proprio_time": 0.09680960083218777,
+        "oracle_target_delta": 0.11547927032355444,
+        "native_target_delta": 0.11378306514896079,
+        "dino_target_delta": 0.10181657044279964
+      }
+    },
+    {
+      "task": "4",
+      "episode": 297,
+      "frame": 32,
+      "location_px": {
+        "proprio_time": 6.764913646594233,
+        "memory": 7.590361741882015,
+        "dino": 4.872796630903111
+      },
+      "action_mae": {
+        "proprio_time": 0.15373931488208523,
+        "oracle_target_delta": 0.1562730454707724,
+        "native_target_delta": 0.1457965753183107,
+        "dino_target_delta": 0.15784591401398787
+      },
+      "first_action_mae": {
+        "proprio_time": 0.12642435898818613,
+        "oracle_target_delta": 0.12634035171687744,
+        "native_target_delta": 0.1163965494917359,
+        "dino_target_delta": 0.13066272839596185
+      }
+    },
+    {
+      "task": "6",
+      "episode": 10,
+      "frame": 88,
+      "location_px": {
+        "proprio_time": 5.542382430156306,
+        "memory": 6.120138920180301,
+        "dino": 3.2383721216627688
+      },
+      "action_mae": {
+        "proprio_time": 0.09497579941752404,
+        "oracle_target_delta": 0.09495509236992335,
+        "native_target_delta": 0.09413467117408338,
+        "dino_target_delta": 0.09633314698000477
+      },
+      "first_action_mae": {
+        "proprio_time": 0.08959064864752793,
+        "oracle_target_delta": 0.08651726508849893,
+        "native_target_delta": 0.08441927799461141,
+        "dino_target_delta": 0.08402454795830888
+      }
+    },
+    {
+      "task": "6",
+      "episode": 54,
+      "frame": 97,
+      "location_px": {
+        "proprio_time": 7.495546270021069,
+        "memory": 6.638206725645563,
+        "dino": 5.813970031946101
+      },
+      "action_mae": {
+        "proprio_time": 0.05489531750642678,
+        "oracle_target_delta": 0.0490590656682439,
+        "native_target_delta": 0.056620553265232965,
+        "dino_target_delta": 0.05456895866102377
+      },
+      "first_action_mae": {
+        "proprio_time": 0.046253417902956284,
+        "oracle_target_delta": 0.0452938237094462,
+        "native_target_delta": 0.04836251893084053,
+        "dino_target_delta": 0.048794991997003635
+      }
+    },
+    {
+      "task": "6",
+      "episode": 115,
+      "frame": 94,
+      "location_px": {
+        "proprio_time": 9.264023132830191,
+        "memory": 6.499074119834631,
+        "dino": 7.948528131116946
+      },
+      "action_mae": {
+        "proprio_time": 0.09507323516295772,
+        "oracle_target_delta": 0.09401212277556581,
+        "native_target_delta": 0.09578103626086772,
+        "dino_target_delta": 0.09760497246721116
+      },
+      "first_action_mae": {
+        "proprio_time": 0.12903757678548577,
+        "oracle_target_delta": 0.12711532715953464,
+        "native_target_delta": 0.13010947949108165,
+        "dino_target_delta": 0.1310530433924988
+      }
+    },
+    {
+      "task": "6",
+      "episode": 314,
+      "frame": 93,
+      "location_px": {
+        "proprio_time": 3.8572216757764783,
+        "memory": 1.9406312931659109,
+        "dino": 2.833311414004267
+      },
+      "action_mae": {
+        "proprio_time": 0.1058359044412019,
+        "oracle_target_delta": 0.10078221285005412,
+        "native_target_delta": 0.10771156586462016,
+        "dino_target_delta": 0.1062061063058729
+      },
+      "first_action_mae": {
+        "proprio_time": 0.13904236136585996,
+        "oracle_target_delta": 0.13562168138257516,
+        "native_target_delta": 0.14014124690309374,
+        "dino_target_delta": 0.13919942885006995
+      }
+    },
+    {
+      "task": "6",
+      "episode": 376,
+      "frame": 115,
+      "location_px": {
+        "proprio_time": 13.465863332729988,
+        "memory": 12.078961222619808,
+        "dino": 5.3562776502874465
+      },
+      "action_mae": {
+        "proprio_time": 0.04615466427993676,
+        "oracle_target_delta": 0.05364269488593468,
+        "native_target_delta": 0.047515077138726665,
+        "dino_target_delta": 0.053373185606249575
+      },
+      "first_action_mae": {
+        "proprio_time": 0.055493866347739305,
+        "oracle_target_delta": 0.06606659526133403,
+        "native_target_delta": 0.057199645746791934,
+        "dino_target_delta": 0.0661229697311612
+      }
+    },
+    {
+      "task": "8",
+      "episode": 14,
+      "frame": 80,
+      "location_px": {
+        "proprio_time": 8.503422009391862,
+        "memory": 2.1582935904311618,
+        "dino": 2.495823004933161
+      },
+      "action_mae": {
+        "proprio_time": 0.04318938914087286,
+        "oracle_target_delta": 0.039191214559775416,
+        "native_target_delta": 0.04296094769767093,
+        "dino_target_delta": 0.04066745022720931
+      },
+      "first_action_mae": {
+        "proprio_time": 0.040223733897306775,
+        "oracle_target_delta": 0.03627354305855838,
+        "native_target_delta": 0.03924995453907494,
+        "dino_target_delta": 0.03793156934614203
+      }
+    },
+    {
+      "task": "8",
+      "episode": 177,
+      "frame": 76,
+      "location_px": {
+        "proprio_time": 3.9482020457366978,
+        "memory": 1.9642128422283391,
+        "dino": 2.0381617638901046
+      },
+      "action_mae": {
+        "proprio_time": 0.08805822511860423,
+        "oracle_target_delta": 0.0933027334977346,
+        "native_target_delta": 0.08625649735030483,
+        "dino_target_delta": 0.09038914096413932
+      },
+      "first_action_mae": {
+        "proprio_time": 0.09295352370799821,
+        "oracle_target_delta": 0.09559184861288768,
+        "native_target_delta": 0.090222695082808,
+        "dino_target_delta": 0.0919716180679974
+      }
+    },
+    {
+      "task": "8",
+      "episode": 189,
+      "frame": 72,
+      "location_px": {
+        "proprio_time": 5.165069036860066,
+        "memory": 2.41077898279177,
+        "dino": 0.9546568518653059
+      },
+      "action_mae": {
+        "proprio_time": 0.020818814222893816,
+        "oracle_target_delta": 0.030138416072493415,
+        "native_target_delta": 0.02020896805756594,
+        "dino_target_delta": 0.02499420057956035
+      },
+      "first_action_mae": {
+        "proprio_time": 0.009522700632695466,
+        "oracle_target_delta": 0.018877107109165573,
+        "native_target_delta": 0.011422764519212631,
+        "dino_target_delta": 0.014088405711936786
+      }
+    },
+    {
+      "task": "8",
+      "episode": 192,
+      "frame": 71,
+      "location_px": {
+        "proprio_time": 8.250874624404315,
+        "memory": 4.814253614521909,
+        "dino": 2.7364198416245413
+      },
+      "action_mae": {
+        "proprio_time": 0.09223593099049228,
+        "oracle_target_delta": 0.09181794804888636,
+        "native_target_delta": 0.09443566975747131,
+        "dino_target_delta": 0.09297539663383443
+      },
+      "first_action_mae": {
+        "proprio_time": 0.1020094723730266,
+        "oracle_target_delta": 0.10325019848840948,
+        "native_target_delta": 0.10549696895366605,
+        "dino_target_delta": 0.10433196489149775
+      }
+    },
+    {
+      "task": "8",
+      "episode": 274,
+      "frame": 73,
+      "location_px": {
+        "proprio_time": 6.739765642036276,
+        "memory": 1.500697308306407,
+        "dino": 1.6208153034209534
+      },
+      "action_mae": {
+        "proprio_time": 0.058059917554504924,
+        "oracle_target_delta": 0.059827980614709536,
+        "native_target_delta": 0.05432633804280681,
+        "dino_target_delta": 0.05845759001240334
+      },
+      "first_action_mae": {
+        "proprio_time": 0.05001423578300779,
+        "oracle_target_delta": 0.04961221728933383,
+        "native_target_delta": 0.0438083260569997,
+        "dino_target_delta": 0.04601184694722257
+      }
+    },
+    {
+      "task": "8",
+      "episode": 371,
+      "frame": 73,
+      "location_px": {
+        "proprio_time": 3.9493952251390114,
+        "memory": 0.39801765685761203,
+        "dino": 3.129733388155549
+      },
+      "action_mae": {
+        "proprio_time": 0.11592647411211832,
+        "oracle_target_delta": 0.11736156035402369,
+        "native_target_delta": 0.11302551188706565,
+        "dino_target_delta": 0.11010114524806834
+      },
+      "first_action_mae": {
+        "proprio_time": 0.1350124807176115,
+        "oracle_target_delta": 0.1371221949667675,
+        "native_target_delta": 0.13243860342240873,
+        "dino_target_delta": 0.12944943186813954
+      }
+    },
+    {
+      "task": "1",
+      "episode": 19,
+      "frame": 41,
+      "location_px": {
+        "proprio_time": 1.142330879293784,
+        "memory": 1.0313946436094659,
+        "dino": 2.588867074006102
+      },
+      "action_mae": {
+        "proprio_time": 0.04848521540756399,
+        "oracle_target_delta": 0.04902040284489138,
+        "native_target_delta": 0.04861714089150321,
+        "dino_target_delta": 0.04848005927654025
+      },
+      "first_action_mae": {
+        "proprio_time": 0.0680769201418312,
+        "oracle_target_delta": 0.06777316911164162,
+        "native_target_delta": 0.06748770389261795,
+        "dino_target_delta": 0.06898406384788085
+      }
+    },
+    {
+      "task": "1",
+      "episode": 62,
+      "frame": 44,
+      "location_px": {
+        "proprio_time": 6.087587128549641,
+        "memory": 5.0692317078522695,
+        "dino": 4.2432546378242515
+      },
+      "action_mae": {
+        "proprio_time": 0.06356761866126827,
+        "oracle_target_delta": 0.06418772873105708,
+        "native_target_delta": 0.06392262439270442,
+        "dino_target_delta": 0.0653713926961133
+      },
+      "first_action_mae": {
+        "proprio_time": 0.06022969422337893,
+        "oracle_target_delta": 0.06808354906810626,
+        "native_target_delta": 0.06111021749697241,
+        "dino_target_delta": 0.06833317142868985
+      }
+    },
+    {
+      "task": "1",
+      "episode": 152,
+      "frame": 39,
+      "location_px": {
+        "proprio_time": 8.344912285895756,
+        "memory": 3.8913344242791448,
+        "dino": 2.1557754000089875
+      },
+      "action_mae": {
+        "proprio_time": 0.12988914667022092,
+        "oracle_target_delta": 0.1292607525258745,
+        "native_target_delta": 0.1311034398305084,
+        "dino_target_delta": 0.13118497649353894
+      },
+      "first_action_mae": {
+        "proprio_time": 0.11664183887834968,
+        "oracle_target_delta": 0.1186950612066698,
+        "native_target_delta": 0.12036193394998514,
+        "dino_target_delta": 0.12245393693013303
+      }
+    },
+    {
+      "task": "1",
+      "episode": 210,
+      "frame": 30,
+      "location_px": {
+        "proprio_time": 1.026163913415768,
+        "memory": 0.3419388744626895,
+        "dino": 2.3912346061301952
+      },
+      "action_mae": {
+        "proprio_time": 0.038781099467080506,
+        "oracle_target_delta": 0.0370684882166508,
+        "native_target_delta": 0.037989034588751476,
+        "dino_target_delta": 0.039109914148998635
+      },
+      "first_action_mae": {
+        "proprio_time": 0.03509599366522797,
+        "oracle_target_delta": 0.035690137719502406,
+        "native_target_delta": 0.034968747104934056,
+        "dino_target_delta": 0.03484777434841747
+      }
+    },
+    {
+      "task": "1",
+      "episode": 252,
+      "frame": 49,
+      "location_px": {
+        "proprio_time": 10.87687773892034,
+        "memory": 9.824338769785163,
+        "dino": 3.9227387504771447
+      },
+      "action_mae": {
+        "proprio_time": 0.11446448956737727,
+        "oracle_target_delta": 0.11064115884034718,
+        "native_target_delta": 0.11455717158052443,
+        "dino_target_delta": 0.11507586900424405
+      },
+      "first_action_mae": {
+        "proprio_time": 0.13842368777388422,
+        "oracle_target_delta": 0.14023916492698318,
+        "native_target_delta": 0.13759514764914169,
+        "dino_target_delta": 0.14262485771585973
+      }
+    },
+    {
+      "task": "1",
+      "episode": 355,
+      "frame": 49,
+      "location_px": {
+        "proprio_time": 2.1808325880552366,
+        "memory": 1.9599281257072325,
+        "dino": 1.4195434209410924
+      },
+      "action_mae": {
+        "proprio_time": 0.09525802322752032,
+        "oracle_target_delta": 0.09777256788512954,
+        "native_target_delta": 0.09629920209565691,
+        "dino_target_delta": 0.09888233701991571
+      },
+      "first_action_mae": {
+        "proprio_time": 0.09176909807457094,
+        "oracle_target_delta": 0.09435264318327756,
+        "native_target_delta": 0.09253114164148984,
+        "dino_target_delta": 0.0937403561039441
+      }
+    },
+    {
+      "task": "1",
+      "episode": 369,
+      "frame": 32,
+      "location_px": {
+        "proprio_time": 2.8669928893011134,
+        "memory": 2.6175803658445567,
+        "dino": 1.1660598422637165
+      },
+      "action_mae": {
+        "proprio_time": 0.05235389121681897,
+        "oracle_target_delta": 0.04904861137561973,
+        "native_target_delta": 0.05247975739526342,
+        "dino_target_delta": 0.04923891120133636
+      },
+      "first_action_mae": {
+        "proprio_time": 0.04567346812241255,
+        "oracle_target_delta": 0.04185058137992618,
+        "native_target_delta": 0.04633614573773572,
+        "dino_target_delta": 0.04275292157110403
+      }
+    },
+    {
+      "task": "3",
+      "episode": 48,
+      "frame": 207,
+      "location_px": {
+        "proprio_time": 14.252717419041398,
+        "memory": 9.227815230246131,
+        "dino": 8.730844361325914
+      },
+      "action_mae": {
+        "proprio_time": 0.2262041603672473,
+        "oracle_target_delta": 0.19641288791954326,
+        "native_target_delta": 0.21661570843225805,
+        "dino_target_delta": 0.21052510307156033
+      },
+      "first_action_mae": {
+        "proprio_time": 0.2519392063220842,
+        "oracle_target_delta": 0.22573024313676324,
+        "native_target_delta": 0.24228815483380198,
+        "dino_target_delta": 0.23775066420254942
+      }
+    },
+    {
+      "task": "3",
+      "episode": 72,
+      "frame": 196,
+      "location_px": {
+        "proprio_time": 13.221580049797861,
+        "memory": 7.11240345868436,
+        "dino": 8.213368406138079
+      },
+      "action_mae": {
+        "proprio_time": 0.09944803267298041,
+        "oracle_target_delta": 0.06634285140053851,
+        "native_target_delta": 0.09495185640468824,
+        "dino_target_delta": 0.09336635562512215
+      },
+      "first_action_mae": {
+        "proprio_time": 0.08874016102571902,
+        "oracle_target_delta": 0.07029719229929517,
+        "native_target_delta": 0.08526387617540034,
+        "dino_target_delta": 0.08384451044107477
+      }
+    },
+    {
+      "task": "3",
+      "episode": 87,
+      "frame": 195,
+      "location_px": {
+        "proprio_time": 10.485937611331286,
+        "memory": 4.092597954887088,
+        "dino": 3.8941969689224245
+      },
+      "action_mae": {
+        "proprio_time": 0.04594001083741243,
+        "oracle_target_delta": 0.050914856065843304,
+        "native_target_delta": 0.049790075446129727,
+        "dino_target_delta": 0.04217594415964538
+      },
+      "first_action_mae": {
+        "proprio_time": 0.07023907126463476,
+        "oracle_target_delta": 0.07561774104890519,
+        "native_target_delta": 0.07532005214678626,
+        "dino_target_delta": 0.06528173542979014
+      }
+    },
+    {
+      "task": "3",
+      "episode": 93,
+      "frame": 162,
+      "location_px": {
+        "proprio_time": 9.743688429273744,
+        "memory": 1.5449097773550995,
+        "dino": 2.3311213519294247
+      },
+      "action_mae": {
+        "proprio_time": 0.11772622822194805,
+        "oracle_target_delta": 0.12420122417579284,
+        "native_target_delta": 0.11738129531844287,
+        "dino_target_delta": 0.10913725581640421
+      },
+      "first_action_mae": {
+        "proprio_time": 0.10799669373474634,
+        "oracle_target_delta": 0.10882533369346427,
+        "native_target_delta": 0.10664638847530233,
+        "dino_target_delta": 0.0980800132801745
+      }
+    },
+    {
+      "task": "3",
+      "episode": 184,
+      "frame": 160,
+      "location_px": {
+        "proprio_time": 3.888190344974326,
+        "memory": 5.072837462701903,
+        "dino": 1.8202915710567271
+      },
+      "action_mae": {
+        "proprio_time": 0.06830221011589631,
+        "oracle_target_delta": 0.06629269786740644,
+        "native_target_delta": 0.06718965814487193,
+        "dino_target_delta": 0.06552535095586519
+      },
+      "first_action_mae": {
+        "proprio_time": 0.07904170755902605,
+        "oracle_target_delta": 0.07799901689826955,
+        "native_target_delta": 0.07703009250968791,
+        "dino_target_delta": 0.07674465613385252
+      }
+    },
+    {
+      "task": "3",
+      "episode": 203,
+      "frame": 167,
+      "location_px": {
+        "proprio_time": 10.963347742040344,
+        "memory": 5.095655148512183,
+        "dino": 3.3098852400648324
+      },
+      "action_mae": {
+        "proprio_time": 0.11229562329792629,
+        "oracle_target_delta": 0.11944261602970123,
+        "native_target_delta": 0.11738900845327123,
+        "dino_target_delta": 0.12087973770986099
+      },
+      "first_action_mae": {
+        "proprio_time": 0.12673987473707807,
+        "oracle_target_delta": 0.13145019140009648,
+        "native_target_delta": 0.1294439879989431,
+        "dino_target_delta": 0.13153608128207742
+      }
+    },
+    {
+      "task": "3",
+      "episode": 345,
+      "frame": 199,
+      "location_px": {
+        "proprio_time": 7.031032657799126,
+        "memory": 2.4575330874640366,
+        "dino": 5.107558745048247
+      },
+      "action_mae": {
+        "proprio_time": 0.09907804375939129,
+        "oracle_target_delta": 0.09496756494455931,
+        "native_target_delta": 0.0917833946487913,
+        "dino_target_delta": 0.09697357935882221
+      },
+      "first_action_mae": {
+        "proprio_time": 0.1013891875621788,
+        "oracle_target_delta": 0.09564671187095665,
+        "native_target_delta": 0.09362019259703365,
+        "dino_target_delta": 0.10019273775163758
+      }
+    },
+    {
+      "task": "3",
+      "episode": 351,
+      "frame": 188,
+      "location_px": {
+        "proprio_time": 6.053659303256344,
+        "memory": 2.7497013857893453,
+        "dino": 2.8794493124557565
+      },
+      "action_mae": {
+        "proprio_time": 0.04857738639419686,
+        "oracle_target_delta": 0.0549487198970978,
+        "native_target_delta": 0.051190029830452455,
+        "dino_target_delta": 0.04897032334951253
+      },
+      "first_action_mae": {
+        "proprio_time": 0.06127851248925514,
+        "oracle_target_delta": 0.06816452100605587,
+        "native_target_delta": 0.06345156564921782,
+        "dino_target_delta": 0.06047546680379202
+      }
+    },
+    {
+      "task": "5",
+      "episode": 132,
+      "frame": 47,
+      "location_px": {
+        "proprio_time": 7.946101339014149,
+        "memory": 6.295494410117026,
+        "dino": 6.237463122577903
+      },
+      "action_mae": {
+        "proprio_time": 0.04424142462232694,
+        "oracle_target_delta": 0.04481290170287531,
+        "native_target_delta": 0.041361316383353726,
+        "dino_target_delta": 0.04206817022173329
+      },
+      "first_action_mae": {
+        "proprio_time": 0.06700044996419431,
+        "oracle_target_delta": 0.058089663155551176,
+        "native_target_delta": 0.05429095719670474,
+        "dino_target_delta": 0.06195113468873311
+      }
+    },
+    {
+      "task": "5",
+      "episode": 234,
+      "frame": 36,
+      "location_px": {
+        "proprio_time": 5.423087105476823,
+        "memory": 3.9566244385197087,
+        "dino": 4.802803989117009
+      },
+      "action_mae": {
+        "proprio_time": 0.10215984433697367,
+        "oracle_target_delta": 0.1056289921908734,
+        "native_target_delta": 0.10120070499499262,
+        "dino_target_delta": 0.10109727724306646
+      },
+      "first_action_mae": {
+        "proprio_time": 0.09089515505493061,
+        "oracle_target_delta": 0.0868113309810385,
+        "native_target_delta": 0.09108301035620976,
+        "dino_target_delta": 0.09077566191709809
+      }
+    },
+    {
+      "task": "5",
+      "episode": 340,
+      "frame": 30,
+      "location_px": {
+        "proprio_time": 10.277063889629167,
+        "memory": 2.2723213948919163,
+        "dino": 4.940305122867511
+      },
+      "action_mae": {
+        "proprio_time": 0.1965904463518775,
+        "oracle_target_delta": 0.18362186147381845,
+        "native_target_delta": 0.16228289585129269,
+        "dino_target_delta": 0.17642928483009712
+      },
+      "first_action_mae": {
+        "proprio_time": 0.1629781237700168,
+        "oracle_target_delta": 0.15174808377050703,
+        "native_target_delta": 0.13291436068092569,
+        "dino_target_delta": 0.14715085953043222
+      }
+    },
+    {
+      "task": "5",
+      "episode": 350,
+      "frame": 62,
+      "location_px": {
+        "proprio_time": 16.668732033051537,
+        "memory": 7.645349155258161,
+        "dino": 6.336076752238231
+      },
+      "action_mae": {
+        "proprio_time": 0.11845734590764752,
+        "oracle_target_delta": 0.10021423787169902,
+        "native_target_delta": 0.09756507738727586,
+        "dino_target_delta": 0.10401459421486385
+      },
+      "first_action_mae": {
+        "proprio_time": 0.09590655978391265,
+        "oracle_target_delta": 0.08019398469443176,
+        "native_target_delta": 0.0742822796926426,
+        "dino_target_delta": 0.08037567544701692
+      }
+    },
+    {
+      "task": "5",
+      "episode": 363,
+      "frame": 40,
+      "location_px": {
+        "proprio_time": 8.685499981365577,
+        "memory": 6.46365534316236,
+        "dino": 4.3046871149850015
+      },
+      "action_mae": {
+        "proprio_time": 0.1328773802322325,
+        "oracle_target_delta": 0.11608643366863979,
+        "native_target_delta": 0.11966366357803715,
+        "dino_target_delta": 0.1128461856943243
+      },
+      "first_action_mae": {
+        "proprio_time": 0.12252813289954807,
+        "oracle_target_delta": 0.10484817504655192,
+        "native_target_delta": 0.10772937962476692,
+        "dino_target_delta": 0.10059220186048257
+      }
+    },
+    {
+      "task": "7",
+      "episode": 17,
+      "frame": 41,
+      "location_px": {
+        "proprio_time": 5.627541392100581,
+        "memory": 3.3489459586511017,
+        "dino": 2.4286021341182438
+      },
+      "action_mae": {
+        "proprio_time": 0.10456332713017628,
+        "oracle_target_delta": 0.10662337724839699,
+        "native_target_delta": 0.10396595804522996,
+        "dino_target_delta": 0.11157682169329412
+      },
+      "first_action_mae": {
+        "proprio_time": 0.11086226626725197,
+        "oracle_target_delta": 0.1141562524611871,
+        "native_target_delta": 0.11161435953955419,
+        "dino_target_delta": 0.11683795741515231
+      }
+    },
+    {
+      "task": "7",
+      "episode": 42,
+      "frame": 41,
+      "location_px": {
+        "proprio_time": 4.950306546426933,
+        "memory": 4.387072209243937,
+        "dino": 2.935063923010991
+      },
+      "action_mae": {
+        "proprio_time": 0.11405792782495898,
+        "oracle_target_delta": 0.11522426977518213,
+        "native_target_delta": 0.11352457058565364,
+        "dino_target_delta": 0.11963359993589014
+      },
+      "first_action_mae": {
+        "proprio_time": 0.10516202134301116,
+        "oracle_target_delta": 0.11030175201128334,
+        "native_target_delta": 0.10572473223833484,
+        "dino_target_delta": 0.11120094534700382
+      }
+    },
+    {
+      "task": "7",
+      "episode": 128,
+      "frame": 44,
+      "location_px": {
+        "proprio_time": 4.32599080733769,
+        "memory": 1.548407467783763,
+        "dino": 1.2128437292922976
+      },
+      "action_mae": {
+        "proprio_time": 0.05712046789550096,
+        "oracle_target_delta": 0.05729554589229594,
+        "native_target_delta": 0.058022933159172126,
+        "dino_target_delta": 0.056613153528002676
+      },
+      "first_action_mae": {
+        "proprio_time": 0.046127567764251746,
+        "oracle_target_delta": 0.047855862082406116,
+        "native_target_delta": 0.05906231581685628,
+        "dino_target_delta": 0.05666423069729697
+      }
+    },
+    {
+      "task": "7",
+      "episode": 201,
+      "frame": 51,
+      "location_px": {
+        "proprio_time": 7.222517520910936,
+        "memory": 2.6832749068626756,
+        "dino": 1.071599192388758
+      },
+      "action_mae": {
+        "proprio_time": 0.05846328136389972,
+        "oracle_target_delta": 0.048386266342657254,
+        "native_target_delta": 0.05301896997852946,
+        "dino_target_delta": 0.05067991218673968
+      },
+      "first_action_mae": {
+        "proprio_time": 0.03526073153331585,
+        "oracle_target_delta": 0.028364992812128804,
+        "native_target_delta": 0.03394025700574919,
+        "dino_target_delta": 0.03178365484977529
+      }
+    },
+    {
+      "task": "7",
+      "episode": 215,
+      "frame": 42,
+      "location_px": {
+        "proprio_time": 10.787377712035893,
+        "memory": 6.315641591586169,
+        "dino": 5.475956074948471
+      },
+      "action_mae": {
+        "proprio_time": 0.11704585149387448,
+        "oracle_target_delta": 0.0871602623349495,
+        "native_target_delta": 0.0897426366875133,
+        "dino_target_delta": 0.0981387712977187
+      },
+      "first_action_mae": {
+        "proprio_time": 0.10944230942556328,
+        "oracle_target_delta": 0.08720051251791143,
+        "native_target_delta": 0.08754411217216607,
+        "dino_target_delta": 0.09400395439135815
+      }
+    },
+    {
+      "task": "7",
+      "episode": 305,
+      "frame": 49,
+      "location_px": {
+        "proprio_time": 4.011065470495683,
+        "memory": 2.9150703318034985,
+        "dino": 2.8305055410551625
+      },
+      "action_mae": {
+        "proprio_time": 0.11452408472215155,
+        "oracle_target_delta": 0.11613518032337171,
+        "native_target_delta": 0.11691058204000641,
+        "dino_target_delta": 0.11316646561872663
+      },
+      "first_action_mae": {
+        "proprio_time": 0.11326360405583247,
+        "oracle_target_delta": 0.11831654522883206,
+        "native_target_delta": 0.1161987860281123,
+        "dino_target_delta": 0.11326640739485577
+      }
+    },
+    {
+      "task": "7",
+      "episode": 320,
+      "frame": 33,
+      "location_px": {
+        "proprio_time": 4.90036909749909,
+        "memory": 2.9689328675152393,
+        "dino": 3.807471698020469
+      },
+      "action_mae": {
+        "proprio_time": 0.05629093189116854,
+        "oracle_target_delta": 0.06005793328454013,
+        "native_target_delta": 0.05923226082992416,
+        "dino_target_delta": 0.06725427989858335
+      },
+      "first_action_mae": {
+        "proprio_time": 0.05004345968634328,
+        "oracle_target_delta": 0.05519256847320322,
+        "native_target_delta": 0.05211819137624402,
+        "dino_target_delta": 0.06978571603220972
+      }
+    },
+    {
+      "task": "7",
+      "episode": 328,
+      "frame": 51,
+      "location_px": {
+        "proprio_time": 6.2867730628244205,
+        "memory": 1.6499285066672134,
+        "dino": 0.9631799803711052
+      },
+      "action_mae": {
+        "proprio_time": 0.03637026626183763,
+        "oracle_target_delta": 0.05032361487973868,
+        "native_target_delta": 0.04598488342100334,
+        "dino_target_delta": 0.04796335314413514
+      },
+      "first_action_mae": {
+        "proprio_time": 0.0418480617174854,
+        "oracle_target_delta": 0.05231750254895279,
+        "native_target_delta": 0.049672055695402895,
+        "dino_target_delta": 0.050934271424231924
+      }
+    },
+    {
+      "task": "7",
+      "episode": 347,
+      "frame": 31,
+      "location_px": {
+        "proprio_time": 6.330169413228003,
+        "memory": 2.703112803431012,
+        "dino": 1.6314554670900898
+      },
+      "action_mae": {
+        "proprio_time": 0.14006375413996186,
+        "oracle_target_delta": 0.1335518624848528,
+        "native_target_delta": 0.13257791272118782,
+        "dino_target_delta": 0.13384623440215734
+      },
+      "first_action_mae": {
+        "proprio_time": 0.13682043006954409,
+        "oracle_target_delta": 0.12689621361176426,
+        "native_target_delta": 0.12732328723039285,
+        "dino_target_delta": 0.126927689817701
+      }
+    },
+    {
+      "task": "9",
+      "episode": 27,
+      "frame": 49,
+      "location_px": {
+        "proprio_time": 2.753321915175994,
+        "memory": 0.6547431302642588,
+        "dino": 3.7553696177958162
+      },
+      "action_mae": {
+        "proprio_time": 0.035765300480379826,
+        "oracle_target_delta": 0.033658781835857327,
+        "native_target_delta": 0.03431409189101708,
+        "dino_target_delta": 0.03578761931279312
+      },
+      "first_action_mae": {
+        "proprio_time": 0.031300190201454636,
+        "oracle_target_delta": 0.030273075713796508,
+        "native_target_delta": 0.029919116852913628,
+        "dino_target_delta": 0.03037945939990253
+      }
+    },
+    {
+      "task": "9",
+      "episode": 55,
+      "frame": 58,
+      "location_px": {
+        "proprio_time": 3.7024228968061235,
+        "memory": 4.181816203442873,
+        "dino": 2.4205535419409254
+      },
+      "action_mae": {
+        "proprio_time": 0.05587095467883827,
+        "oracle_target_delta": 0.04796887930274757,
+        "native_target_delta": 0.056716030460206186,
+        "dino_target_delta": 0.05363039049534418
+      },
+      "first_action_mae": {
+        "proprio_time": 0.0583462396746351,
+        "oracle_target_delta": 0.05116064105014062,
+        "native_target_delta": 0.05908598918713429,
+        "dino_target_delta": 0.05700597291585093
+      }
+    },
+    {
+      "task": "9",
+      "episode": 64,
+      "frame": 62,
+      "location_px": {
+        "proprio_time": 3.6425939765028144,
+        "memory": 5.376783034019634,
+        "dino": 3.334017970792923
+      },
+      "action_mae": {
+        "proprio_time": 0.033082055103311664,
+        "oracle_target_delta": 0.036385097281508676,
+        "native_target_delta": 0.031149871248631986,
+        "dino_target_delta": 0.033735015787491336
+      },
+      "first_action_mae": {
+        "proprio_time": 0.04961908427566162,
+        "oracle_target_delta": 0.05051922986606882,
+        "native_target_delta": 0.047732857381458715,
+        "dino_target_delta": 0.049934628029542044
+      }
+    },
+    {
+      "task": "9",
+      "episode": 141,
+      "frame": 36,
+      "location_px": {
+        "proprio_time": 5.555582946940108,
+        "memory": 2.6303161956995385,
+        "dino": 1.198352695951909
+      },
+      "action_mae": {
+        "proprio_time": 0.058100976544940314,
+        "oracle_target_delta": 0.05787370760537099,
+        "native_target_delta": 0.05716260466609324,
+        "dino_target_delta": 0.058191558983549184
+      },
+      "first_action_mae": {
+        "proprio_time": 0.04405598519207132,
+        "oracle_target_delta": 0.04443840791368064,
+        "native_target_delta": 0.043472079341807524,
+        "dino_target_delta": 0.042042575604631906
+      }
+    },
+    {
+      "task": "9",
+      "episode": 154,
+      "frame": 64,
+      "location_px": {
+        "proprio_time": 3.662886737745777,
+        "memory": 1.209727581298698,
+        "dino": 2.4235004724670537
+      },
+      "action_mae": {
+        "proprio_time": 0.07319521779623382,
+        "oracle_target_delta": 0.07253592813371533,
+        "native_target_delta": 0.06637220189872818,
+        "dino_target_delta": 0.07303464150004393
+      },
+      "first_action_mae": {
+        "proprio_time": 0.0715186255971869,
+        "oracle_target_delta": 0.07226085862298734,
+        "native_target_delta": 0.06620610286969868,
+        "dino_target_delta": 0.0722556089812728
+      }
+    },
+    {
+      "task": "9",
+      "episode": 290,
+      "frame": 39,
+      "location_px": {
+        "proprio_time": 4.899998055515136,
+        "memory": 5.509345217427743,
+        "dino": 6.278810577972542
+      },
+      "action_mae": {
+        "proprio_time": 0.13242791526501088,
+        "oracle_target_delta": 0.13540061222613345,
+        "native_target_delta": 0.13509068490708567,
+        "dino_target_delta": 0.13185967977562338
+      },
+      "first_action_mae": {
+        "proprio_time": 0.15384200881832033,
+        "oracle_target_delta": 0.1537249607180252,
+        "native_target_delta": 0.15605618472551655,
+        "dino_target_delta": 0.15547776004743752
+      }
+    },
+    {
+      "task": "9",
+      "episode": 348,
+      "frame": 60,
+      "location_px": {
+        "proprio_time": 6.091234751117329,
+        "memory": 5.015847575320029,
+        "dino": 0.6744638859550586
+      },
+      "action_mae": {
+        "proprio_time": 0.047182766022274135,
+        "oracle_target_delta": 0.03988976848581298,
+        "native_target_delta": 0.042955158751738214,
+        "dino_target_delta": 0.039833355234656316
+      },
+      "first_action_mae": {
+        "proprio_time": 0.05347940441910901,
+        "oracle_target_delta": 0.04890774742489243,
+        "native_target_delta": 0.05173331919287139,
+        "dino_target_delta": 0.05150003963287386
+      }
+    },
+    {
+      "task": "9",
+      "episode": 374,
+      "frame": 66,
+      "location_px": {
+        "proprio_time": 9.447357648843214,
+        "memory": 5.662995869759695,
+        "dino": 3.8868647002645154
+      },
+      "action_mae": {
+        "proprio_time": 0.12967415806338053,
+        "oracle_target_delta": 0.12400422818415284,
+        "native_target_delta": 0.12583653831343855,
+        "dino_target_delta": 0.1253716231278832
+      },
+      "first_action_mae": {
+        "proprio_time": 0.12378928415852049,
+        "oracle_target_delta": 0.1257981693430589,
+        "native_target_delta": 0.12206269549216131,
+        "dino_target_delta": 0.12436012329288597
+      }
+    }
+  ]
+}

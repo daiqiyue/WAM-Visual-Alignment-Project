@@ -1,0 +1,92 @@
+{
+  "utc": "2026-11-21T14:19:21.260932+00:00",
+  "job": "7219751",
+  "status": "verified_updates",
+  "original_clean_only": true,
+  "matched_initial_windows": 142,
+  "matched_initial_ordinary_updates": 3,
+  "verified_updates": 5000,
+  "auxiliary_updates": 1250,
+  "updates_prefix_sha256": "6ca07a0a96228fdb3581416a0c5f1e7c6a816fe66e28049dcf24ec5e08c05b53",
+  "coefficient": 0.01705808838213812,
+  "calibrated_gradient_ratio_median": 0.029911792116381355,
+  "calibrated_gradient_ratio_p95": 0.3,
+  "first_auxiliary": {
+    "step": 10004,
+    "key": "episode240:frame216",
+    "action": 0.0003785070148296654,
+    "video": 0.0869840681552887,
+    "depth": 0.016682324931025505,
+    "weighted_depth_gradient": 0.00017385597077928093,
+    "direct_wrist_tiles": 6,
+    "clip": 0.016979128122329712
+  },
+  "initial_grip_surface_error_metres": 0.040273048063769815,
+  "metrics": {
+    "against_start": {
+      "mae": {
+        "episodes": 71,
+        "initial": 0.01205062703092849,
+        "current": 0.012049968366393939,
+        "relative_change_percent": -0.005465811304761203,
+        "paired_delta_95": [
+          -5.4808570433085907e-05,
+          5.768859291450126e-05
+        ]
+      },
+      "first_four": {
+        "episodes": 71,
+        "initial": 0.012054461746881313,
+        "current": 0.012027097887083822,
+        "relative_change_percent": -0.2270019215463548,
+        "paired_delta_95": [
+          -0.00010496138845535657,
+          5.0993443466655024e-05
+        ]
+      }
+    },
+    "grip_surface": {
+      "episodes": 62,
+      "initial": 0.040273048063769815,
+      "current": 0.040216920180900194,
+      "relative_change_percent": -0.1393683507162069,
+      "paired_delta_95": [
+        -0.00011021474639945132,
+        -6.747370811956587e-06
+      ]
+    },
+    "against_equal_budget_native": {
+      "mae": {
+        "episodes": 71,
+        "initial": 0.01206100864554925,
+        "current": 0.012049968366393939,
+        "relative_change_percent": -0.09153694752871422,
+        "paired_delta_95": [
+          -5.127701881295714e-05,
+          2.9842517725514508e-05
+        ]
+      },
+      "first_four": {
+        "episodes": 71,
+        "initial": 0.012053789378097663,
+        "current": 0.012027097887083822,
+        "relative_change_percent": -0.2214365140836172,
+        "paired_delta_95": [
+          -7.687745443129908e-05,
+          2.202249196043205e-05
+        ]
+      }
+    }
+  },
+  "sources": {
+    "/path/to/Conv_AI/alignment/v237_grip_relative_surface/production/plan.json": "4cd06db39f58db911e57a60b0250d0831c5d57a3af6b20ad16b01ff63b16a4e3",
+    "/path/to/Conv_AI/alignment/v237_grip_relative_surface/production/GPU_7219751/validation_10000.json": "9f5e89e28efe06ed41d52bfe2288f6ba680106c48e74868a0a40e32ec019ed76",
+    "/path/to/Conv_AI/alignment/v237_grip_relative_surface/production/GPU_7219751/calibration.json": "6412aed2066055467be8dfe9fd42393ba1d1c492278b384c0b653f1786dafd43",
+    "/path/to/Conv_AI/alignment/v237_grip_relative_surface/verified_readout.json": "7132da1a2336fc44df3cd8123f37885f2e670be7ce0507580a72e59dc07cc2a5",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/initial.json": "8278e011f7c45dc6251d404ecdaf4878a94082833de7629350b3b6a7d738036c",
+    "/path/to/Conv_AI/alignment/v237_grip_relative_surface/production/GPU_7219751/validation_15000.json": "45f4b0f3707703abddd4f4e2caf70c51aa01c57c2dc8266a18540c3d7a697ace",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/validation_15000.json": "d36748df897baf9ba97c21c8c416eed5bf600dc7b770312be085296aab43e5e3",
+    "/path/to/Conv_AI/alignment/v237_grip_relative_surface/production/GPU_7219751/completed.json": "ea25f3131ee2f001ed35a02debf55f08f9b368ad1d6cf229cf1d5092e9f193a3"
+  },
+  "closedloop_scored": false
+}

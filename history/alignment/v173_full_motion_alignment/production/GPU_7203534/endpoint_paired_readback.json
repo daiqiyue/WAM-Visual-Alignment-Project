@@ -1,0 +1,49 @@
+{
+  "utc": "2026-11-21T00:10:57.743405+00:00",
+  "slurm_job": "7203534",
+  "sources_sha256": {
+    "/path/to/Conv_AI/alignment/v173_full_motion_alignment/production/GPU_7203534/validation_matched_native_10000.json": "e08b03da9be0f0bee15ad974ac68369d905cfbb9931b6d04315ad110e483cbc0",
+    "/path/to/Conv_AI/alignment/v173_full_motion_alignment/production/GPU_7203534/validation_10000.json": "4798a18505ffb795409feb46b56244cffa4e12e1db279911577a364a5b242c67",
+    "/path/to/Conv_AI/alignment/v173_full_motion_alignment/production/GPU_7203534/updates.jsonl": "83f7e6803380729611c065256064567d4ce07b9173c11b0e5d4e94d2c844af29",
+    "/path/to/Conv_AI/alignment/v173_full_motion_alignment/production/plan.json": "f305f50bf7bf449340f78fd07664e2a96c029c5ebd4f395bcc0bed1a8180dd62"
+  },
+  "scope": "matched 10000 native control and 10000 new alignment on identical offline clean windows",
+  "heldout_action_windows": 142,
+  "heldout_motion_windows": 876,
+  "actual_updates": 5000,
+  "closed_loop_scores_in_this_report": 0,
+  "statistics": {
+    "motion": {
+      "still": {
+        "episodes": 64,
+        "matched": 0.0069975957852869445,
+        "aligned": 0.007247404523922649,
+        "difference": 0.0002498087386357043,
+        "episode95_m": [
+          0.00019812236485309556,
+          0.0003042156269381246
+        ]
+      },
+      "moving": {
+        "episodes": 54,
+        "matched": 0.024291728153892543,
+        "aligned": 0.02379275331329281,
+        "difference": -0.000498974840599731,
+        "episode95_m": [
+          -0.000662189408060147,
+          -0.00033453033384895
+        ]
+      }
+    },
+    "action": {
+      "action_mae": {
+        "matched": 0.012030090354921344,
+        "aligned": 0.01201219227047612
+      },
+      "first_four": {
+        "matched": 0.01202710255483267,
+        "aligned": 0.012017002284925533
+      }
+    }
+  }
+}

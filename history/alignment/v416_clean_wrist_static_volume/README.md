@@ -1,0 +1,9 @@
+# Static wrist background beyond the tabletop
+
+This screen tests whether registered original clean wrist footage can provide a wider color reference than the existing table-plane atlas. Freeze the task, pose, wrist calibration and measured camera-depth convention. Back-project clean patch centers, omit conservative dilated labeled foreground, bin in 3.5 cm world voxels and retain colors observed in at least five different clean training episodes. The color is the cross-episode median after a fixed stability check.
+
+The held test uses original clean validation episodes excluded from fitting. It projects each atlas point into the actual wrist pose and compares the nearest point in each of 196 cells with measured held depth and color. It reports depth agreement, task-foreground overlap and color error for the table height band and separately for other surfaces. Depth and foreground labels enter validation as measurement references. Deployment would still need to identify real occlusion. The check runs zero policy steps and uses no Plus inputs.
+
+The projection round-trip and occlusion-ordering fixtures passed on CPU. The original data fit is `7244920`. [Submission](submission.txt) · [Implementation](atlas.py)
+
+The fit completed on 1,134 wrist frames from 276 original training episodes. All 246 independent validation frames were checked. The volume projected to a median 55.61% of the 196 wrist cells and verified 43.62% as depth-matched unlabeled background. The verified non-table median was 0.00%, with any such support in 90/246 frames. Projected non-table cells overlapped labeled foreground in 24/246 frames. The earlier tabletop reference had median verified coverage 54.59%. The representation offers little extra support beyond the table on these held observations. No online image edits or rollout were scheduled. [Per-frame audit and artifact hash](verified.json)

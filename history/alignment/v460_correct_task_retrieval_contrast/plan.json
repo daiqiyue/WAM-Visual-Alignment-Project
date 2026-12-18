@@ -1,0 +1,90 @@
+{
+  "transfer": "bcb4eb4427585641618d794b50beb8a7dfce8de552db54a6c133a53bfcbdfd4e",
+  "common_background_failures": {
+    "plus_t02_c1_v0_i07": "no_contact",
+    "plus_t03_c1_v1_i07": "first_object_moved",
+    "plus_t03_c1_v1_i08": "contact_without_bilateral",
+    "plus_t04_c1_v0_i07": "bilateral_without_move",
+    "plus_t04_c1_v0_i08": "no_contact",
+    "plus_t04_c1_v1_i07": "no_contact",
+    "plus_t04_c1_v1_i08": "contact_without_bilateral",
+    "plus_t05_c1_v1_i07": "no_contact",
+    "plus_t05_c1_v1_i08": "no_contact",
+    "plus_t06_c1_v0_i07": "first_object_moved",
+    "plus_t06_c1_v0_i08": "first_object_moved",
+    "plus_t06_c1_v1_i07": "no_contact",
+    "plus_t06_c1_v1_i08": "no_contact",
+    "plus_t07_c1_v1_i07": "first_object_moved",
+    "plus_t07_c1_v1_i08": "first_object_moved",
+    "plus_t08_c1_v0_i07": "contact_without_bilateral",
+    "plus_t08_c1_v0_i08": "bilateral_without_move",
+    "plus_t08_c1_v1_i07": "contact_without_bilateral",
+    "plus_t08_c1_v1_i08": "contact_without_bilateral",
+    "plus_t09_c1_v0_i07": "no_contact",
+    "plus_t09_c1_v0_i08": "no_contact",
+    "plus_t09_c1_v1_i07": "no_contact",
+    "plus_t09_c1_v1_i08": "contact_without_bilateral"
+  },
+  "clean_partition": {
+    "0": {
+      "calibration": 257,
+      "independent": 362
+    },
+    "1": {
+      "calibration": 19,
+      "independent": 152
+    },
+    "2": {
+      "calibration": 226,
+      "independent": 84
+    },
+    "3": {
+      "calibration": 48,
+      "independent": 87
+    },
+    "4": {
+      "calibration": 98,
+      "independent": 222
+    },
+    "5": {
+      "calibration": 363,
+      "independent": 92
+    },
+    "6": {
+      "calibration": 115,
+      "independent": 54
+    },
+    "7": {
+      "calibration": 328,
+      "independent": 128
+    },
+    "8": {
+      "calibration": 192,
+      "independent": 304
+    },
+    "9": {
+      "calibration": 154,
+      "independent": 55
+    }
+  },
+  "old_clean_calibrated_threshold": 0.8387631177902222,
+  "sources": {
+    "/path/to/Conv_AI/alignment/v460_correct_task_retrieval_contrast/probe.py": "5fb9b8785f9a214a864d7cdd47ffa0d438940a98655faff0cbde50598a14e0ff",
+    "/path/to/Conv_AI/alignment/v441_retrieval_control_contrast/analyze.py": "404d194b495da81f04ac32535d761fea250ff3998b3725610c3a31c7c850c975",
+    "/path/to/Conv_AI/alignment/v459_instruction_matched_patch_retrieval/plan.json": "8b316b5688cc0cb27d7fd9c94228eca95e2a5e57c185717b78adf05cd88e7363",
+    "/path/to/Conv_AI/alignment/v440_clean_patch_memory_retrieval/verified.json": "8ab0a17071421af41695ce9df8231252d5cd9342198a6ec339c81841e8584ae3",
+    "/path/to/Conv_AI/alignment/v445_archived_policy_coverage/completed.json": "5a0787e02fa60d9e1da5eb0d448910691139b7850ee1f0a3431f342baab51296",
+    "/path/to/Conv_AI/alignment/v441_retrieval_control_contrast/completed.json": "e8c35356f639f0e444b8fcda7aa47d4c058f93f315569320b5dcae996f0e17ae",
+    "/path/to/Conv_AI/alignment/v441_retrieval_control_contrast/plan.json": "2aa16b256497201969149fcd2cb2fef5c0137dab12f5ab1b7e3d83320b5489a8",
+    "/path/to/Conv_AI/alignment/v251_pregrasp_action_causality/GPU_7222482/completed.json": "e3406248f61b1cec14b54ab8087a02f34d2fe1610bea17bb0a7a317357ea94ec"
+  },
+  "updates": 0,
+  "plus_fit_inputs": 0,
+  "new_rollouts": 0,
+  "design": "Keep the v441 decomposition and phase trigger on the corrected-task v459 outputs. Add the locked v445 common failures as a descriptive subgroup.",
+  "metrics": "Original clean held and paired background translation/rotation RMS, phase coverage, physical bounds, native gripper disagreement; keep both original leads.",
+  "phase_trigger": "Original clean DINO cutoff plus native action chunk predicts three consecutive closed commands after an open first command. Native gripper unchanged.",
+  "intervention": "Native pose plus half the matched-minus-shifted pose, or full matched/shifted pose at the same trigger. Compare to shared change and original native.",
+  "no_outcome_based_selection": true,
+  "identity": "771e68bba68527b1a6178df205770d6d1eb26befabb312c338efb7a6b2fb80ae"
+}

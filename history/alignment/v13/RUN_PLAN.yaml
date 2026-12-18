@@ -1,0 +1,127 @@
+state: CPU_preparation_GPU_not_authorized
+parent: v12_fixed1000_completed60_valid
+independent_initialization: C0
+only_change: alignment_coefficient
+coefficient: 0.00015734272222998343
+updates: {smoke: 16, full: 1000}
+new_rollouts_maximum: 30
+validation_steps: [0, 500, 1000]
+checkpoint_selection: fixed1000_before_training
+GPU_caps_seconds: {smoke: 600, training: 3300, evaluation: 2400}
+GPU_failure_scheduler_reserve_seconds: 900
+requested_new_GPU_budget_seconds: 7200
+previous_cohort_actual_GPU_seconds: 17944
+formal_and_reserved_cases: not_run
+
+CPU_orchestration:
+  state: completed_reference_replay_not_new_policy
+  job: 6871975
+  actual_CPU_seconds: 4
+  actual_GPU_seconds: 0
+  source_count: 141
+  actual_reference_trials_reaudited: 60
+  unique_start_pairs: 30
+  synthetic_corruption_tests_rejected: 6
+  GPU_budget_reply: pending_no_approval_assumed
+  entry: orchestration/CPU_findings.md
+
+external_GPU_budget_dependency:
+  state: blocked_pending_explicit_answer
+  consecutive_goal_turn_observations: 3
+  actual_main_GPU_seconds: 17944
+  locked_cohort_cap_seconds: 18000
+  requested_additional_GPU_seconds: 7200
+  CPU_preparation: completed
+  actual_new_GPU_work: NOT_RUN
+  audit: alignment/v13/orchestration/evidence/budget_blocked_audit.json
+
+resumed_goal_resource_audit:
+  goal_state: active_user_resumed
+  consecutive_resumed_turns_with_budget_dependency: 1
+  new_budget_answer: pending
+  new_GPU_jobs: 0
+  audit: alignment/v13/orchestration/evidence/resumed_budget_audit_01.json
+
+user_resource_policy_removed_GPU_hour_cap:
+  state: authorized_execution
+  user_GPU_hour_limit: null
+  constraints: actual_PACE_ICE_Slurm_and_filesystem_permissions
+  old7200_seconds: operational_plan_only_not_user_limit
+  no_repeat_budget_question: true
+  GPU_smoke_job: 6886738
+  dependent_CPU_job: 6886739
+  initial_job_state: PENDING_not_completed
+  evidence: alignment/v13/evidence/resource_policy_update.json
+
+v13_actual_smoke_and_full_dispatch:
+  smoke6886738: COMPLETED_527_GPU_seconds
+  CPU6886739: COMPLETED_17_seconds
+  exact_restore_and_inference: passed
+  full1000_GPU: 6886968
+  full_CPU_admission: 6886969
+  automatic_evaluation_submitter: 6886982
+  automatic_dependency: afterok6886969
+  new_success_rate: unavailable
+  user_GPU_hour_limit: null
+
+v13_live_controlled_execution:
+  actual_full_GPU: 6886968
+  exact16_update_prefix: passed
+  automatic_candidate_evaluation: 6886982_afterok6886969
+  AugOnly_reference_CPU687_no_retrain: 6887065_completed4_seconds
+  AugOnly_reference_GPU: 6887073
+  AugOnly_reference_report_CPU: 6887074
+  candidate_new_rollouts: 30
+  separate_null_reference_new_rollouts: 30
+  reused_old_rollouts: 60
+  combined_unique_rows_if_complete: 120
+  new_control_scores: unavailable
+
+v13_extended_evidence_scope:
+  candidate_training_job: 6886968
+  null_reference_job: 6887073
+  combined_dispatch_CPU: 6887167
+  combined_report_scope: 120_unique_rows_60_new_60_reused
+  model_pair_probe6887283: COMPLETED18_GPU_seconds
+  native_fidelity_probe6887379: COMPLETED25_GPU_seconds
+  pair_probe_new_training_or_rollouts: 0
+  source_pair_training_admission: false
+  user_GPU_hour_limit: null
+
+v13_latest_execution_20261108:
+  full1000: completed
+  training_GPU_job: 6886968
+  training_allocated_GPU_seconds: 2116
+  CPU_admission: passed_6886969
+  candidate30_GPU: running_6887480
+  candidate30_report_CPU: 6887481
+  combined120_report_CPU: 6887487
+  augmentation_only_reference: completed30_6887073
+  reference_clean: 9_of_10
+  reference_OOD: 9_of_20
+  candidate_success_rate: unavailable_pending_complete_evaluation
+  user_GPU_hour_cap: null
+  loss_plot_evidence: monitoring/training_completed.json
+  background_first_task_CPU: completed_6887549
+  background_first_task_train_validation: 33_and_8_preserved
+  paired_data_policy_training: not_run
+
+v13_completed_actual_20261108:
+  state: completed_training_and_four_policy120_valid_records
+  new_valid_rollouts: 60
+  reused_old_rollouts: 60
+  unique_records: 120
+  unique_candidate_starts: 30
+  training_updates: 1000
+  calibrated_clean: 9_of_10
+  calibrated_OOD: 10_of_20
+  augmentation_only_clean: 9_of_10
+  augmentation_only_OOD: 9_of_20
+  calibrated_OOD_difference_pp: 5
+  descriptive_task_interval_pp: [-10, 20]
+  main_incremental_GPU_seconds: 5488
+  large_robustness_gain: not_shown
+  user_GPU_hour_cap: null
+  continuation_or_weight_sweep: not_planned
+  report: alignment/v13/completed_findings.md
+  background_data_route: qualification_only_no_new_policy_training

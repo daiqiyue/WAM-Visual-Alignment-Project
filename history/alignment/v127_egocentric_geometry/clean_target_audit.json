@@ -1,0 +1,105 @@
+{
+  "utc": "2026-11-20T10:46:24.956323+00:00",
+  "status": "verified_clean_geometry_targets",
+  "cpu_job": "7190693",
+  "split_sha256": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+  "metadata_sha256": "e5643c4e72e65f133ce0b1a5b9d9aaa5b2f065ed7f0f00ebbc231bde61af96d5",
+  "source_sha256": "7045028ce3f03869d9d1e467b08216b7a63e7d1808377ddfd5fd438251a49cc9",
+  "clean_only": true,
+  "target": "actual XYZ change in the current end-effector frame, offsets 2/4/6/8",
+  "nominal_horizon_frames": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "coordinate_order": [
+    "x",
+    "y",
+    "z",
+    "axis_angle1",
+    "axis_angle2",
+    "axis_angle3",
+    "gripper",
+    "gripper"
+  ],
+  "train_episodes": 308,
+  "validation_episodes": 71,
+  "train_windows": 5000,
+  "train_distinct_windows": 4880,
+  "validation_windows": 142,
+  "normalization_RMS_train_only": [
+    [
+      0.007014695323079915,
+      0.008163812057078243,
+      0.009289536412454244
+    ],
+    [
+      0.014018773973957455,
+      0.016310768232517217,
+      0.01849254982860179
+    ],
+    [
+      0.020901546064099944,
+      0.024374353754593188,
+      0.027539839062200217
+    ],
+    [
+      0.02764803186886763,
+      0.03233301508108485,
+      0.03637712813510386
+    ]
+  ],
+  "train": {
+    "valid_counts": [
+      4962,
+      4914,
+      4877,
+      4834
+    ],
+    "mean_magnitude_by_horizon": [
+      0.012355830581954101,
+      0.024741306700840394,
+      0.037029476764140035,
+      0.04922802269730037
+    ],
+    "zero_motion_normalized_MSE": 0.9999999999999953,
+    "past_velocity_normalized_MSE": 0.14237097694645257,
+    "zero_motion_by_horizon": [
+      0.999999999999995,
+      0.9999999999999956,
+      0.9999999999999956,
+      0.9999999999999954
+    ]
+  },
+  "validation": {
+    "valid_counts": [
+      142,
+      142,
+      142,
+      142
+    ],
+    "mean_magnitude_by_horizon": [
+      0.011866809616626148,
+      0.0241861041163055,
+      0.036877521326844125,
+      0.04991842659426407
+    ],
+    "zero_motion_normalized_MSE": 1.0050070249043912,
+    "past_velocity_normalized_MSE": 0.1969630336109316,
+    "zero_motion_by_horizon": [
+      0.9492907305092234,
+      0.9842641080136241,
+      1.0239420323879873,
+      1.0625312287067301
+    ]
+  },
+  "tests": {
+    "local_axes_verified": true,
+    "terminal_targets_masked": true,
+    "world_rigid_transform_invariance": true
+  },
+  "Plus_data_read": false,
+  "RGB_read": false,
+  "identity_sha256": "2ff63f79d7741b411ebc482528bd29d5b7f2f9d9ec18b982b8aaece65083c8d2"
+}

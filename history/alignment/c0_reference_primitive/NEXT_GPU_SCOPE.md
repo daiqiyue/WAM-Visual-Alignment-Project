@@ -1,0 +1,26 @@
+# 更新：此处计划的真实NoGrad参考验收已完成，请勿重复执行
+
+GPU7286476已完成80/80；主记录在gpu_check/GPU_7286476/independently_verified.json，raw shape7元数据不使用。下一工作为[新训练资格实现](../policy_reference_alignment/NEXT_EXECUTION.md)，该资格/主训练尚未开始。下面保留原计划作为历史。
+
+# 下一项真实GPU工作：固定参考前向验收（尚未实现/运行）
+
+前置已实际满足：native_kv_weight_followup的5000更新、140条评测、CPU7286116报告全部完成。报告SHA087e34faeefaa5bf3e2ad364d57a6d03eda5a088d565749ba0bfd4166553b9cb；高/低65/120、匹配66/120、共同起点72/120。整体目标仍未达成。参考原语CPU7285875通过，真实模型资格未运行。此文件是后续实现范围，不是已锁训练计划或已运行结果。
+
+只做一个真实C0-shadow测试，不重复原始checkpoint基础恢复审计：
+
+1. 独立目录/源码，先检查旧完整报告和原语SHA。GPU仅授权ece、ice-gpu/coc-ice或coe-gpu/coe-ice的H100分配，保留原8CPU/96G和GPU_ENV；不动历史hold7238640/7241684。
+2. 复用native_kv_weight_followup.training.restore在共同v18410k恢复全部参数/AdamW。创建nn.Module wrapper，其注册child为runtime.model；forward调用原action_conditioning_pass(current,100000+index)、memories和原action_and_alignment(target=None)，action_seed(index)沿原500000+index。捕获native.action_decoder一次输出的最后动作horizon，勿重新定义动作协议。
+3. primitive在该共同初始化捕获所有336个FP32训练张量（8160256元素），共享固定base。创建后依次加载native15k/low0.00115k/high0.0115k的已有checkpoint；teacher snapshot必须始终保持共同10k，不能在每个endpoint重建。checkpoint计划参照旧gradient_diagnosis.py的points布局。
+4. 使用已锁p.auxiliary_validation_indices的20个clean验证窗口（10个episode），各point的普通FM须与已有validation_by_window.csv中相同index/step/arm精确复现。先存共同C0普通velocity的内存参考；加载其他point后，functional-shadow输出须逐元素匹配共同C0，并且不改当前student的参数对象、指纹、buffers、policy RNG和清空后的_memories/routing。不要因失败放宽阈值。
+5. 比较各student相对C0的velocity MSE/MAE，仅作为固定状态诊断；不称闭环收益。前后检查Python/NumPy/Torch/CUDA RNG；传毒化future_rgb/变动future_valid但保持action/noise输入，确认新参考不访问真实未来RGB。FM训练x_t中的示范动作属于原训练协议，不错误声称它不存在。
+6. 只记录日志/标量/哈希，不缓存大hidden states、不写新Shared模型资产；可用现有v92 load/oldcheckpoint_effect.load核验各point实际SHA/fingerprint。此轮不必运行teacherVJEPA编码，不构造/执行新的optimizer step，不产生scored rollout。记录真实显存、额外forward耗时及分配GPU秒；失败保存明确错误。
+
+来源：当前validation_by_window.csv在native_kv_weight_followup/learning_review/CPU_7273788；低权重/匹配在native_kv_alignment_followup/learning_review/CPU_7262994。四个receipt见native_kv_weight_followup/segmented_plan.json的initialization/matched_native_endpoint及两分支training_verified.json。原velocity hook的已验证做法见v126_future_noise_consistency/qualify.py；核心loss必须复用当前v508_paired_visual_training_path.losses.action_and_alignment。
+
+若真实参考能成立，再按证据决定是否锁一个行为约束+当前K/V对齐的2x2开发实验。候选思路是固定共同初始化的action-velocity参考，而不是v123的梯度投影、v126的当前策略噪声一致性、v72的视觉读出或任何遮挡/外观增强。尚未锁新增loss系数、提交训练或声称novelty/收益；须有零参考权重原生更新前缀、真实16更新/梯度/完整AdamW冷恢复、无未来泄漏、teacher移除推理等正式资格。所有训练只clean LIBERO10，独立共同初始化。
+
+新两组若准入，现有四组共同数据/5k顺序/噪声/层/动作头/LR保留；对照要包含参考约束本身，不能把恢复起点行为的收益都归因于视觉alignment。不是从头训练完整action head；完整新head充分对比仍未完成，旧v6的真实5k/四任务0成功与codec证据要保留，不声称从未训练过。
+
+资源：只读capacity CPU7286215正在测真实全Shared。暂以1GB新总资产+512MB其他预留做可行性观察，不是实际预留/准入；之后每次保存仍强制400GB持锁检查。可按两组资格/中途/终点6份约90MB状态、共用256MB评测预算及原子写入预留估算，但必须实际复核，不靠删除旧资产/降精度/额外冻结来通过。
+
+更新：capacity7286215已COMPLETED111秒，观测398327228928B；加1GB新资产假设+512MB其他预留=399839228928B。没有实际预留/训练/GPU准入，不把此快照当永久容量保证。

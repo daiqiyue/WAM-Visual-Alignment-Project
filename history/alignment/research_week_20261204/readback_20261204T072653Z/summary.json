@@ -1,0 +1,63 @@
+{
+  "utc": "2026-12-04T07:26:54.961160+00:00",
+  "status": "completed_CPU_readback",
+  "sources": {
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/training_plans/mean_none.json": "a5f00da06c06657414467999187cadddcc14fcdca8ac87f1e47e671daa33de0a",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/progress_readback/mean_none_boundary10000_20261204T063915Z/summary.json": "efc6f200e6b8cd0f4141376a170919aaf3b66b2311afc511ae2624dea44d5175",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/training_plans/mean_task.json": "52465567c032cfcffffeae027db5e87461223d1c708c4632e01c3464135dc53e",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/progress_readback/mean_task_boundary5000_20261204T072021Z/summary.json": "12a1c55d966c200d61b5c32521804af1408ac81f9735ec5b753828ce5e747218",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/training_plans/mean_teacher.json": "8cc4f0d27b40820ce480226dc03be45abf1fc00e00fb7ca0fc08546f15b0f89b",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/progress_readback/mean_teacher_boundary5000_20261204T072629Z/summary.json": "ee36fa9d387548835a314c9411831680aef881898fcce09c74ce290733a8a949"
+  },
+  "methods": [
+    {
+      "arm": "mean_none",
+      "label": "No new alignment",
+      "actual_saved_new_updates": 10000,
+      "unique_train_windows": 10000,
+      "actual_train_episodes": 308,
+      "actual_video_updates": 9701,
+      "latest_validation_offset": 10000,
+      "validation_action_FM": 0.0030336257613027915,
+      "validation_six_arm_MAE": 0.01204515916978948,
+      "new_clean_success_rate": null,
+      "new_Plus_success_rate": null
+    },
+    {
+      "arm": "mean_task",
+      "label": "Task-mean control",
+      "actual_saved_new_updates": 5000,
+      "unique_train_windows": 5000,
+      "actual_train_episodes": 308,
+      "actual_video_updates": 4846,
+      "latest_validation_offset": 5000,
+      "validation_action_FM": 0.003052278882459062,
+      "validation_six_arm_MAE": 0.012041294314463222,
+      "new_clean_success_rate": null,
+      "new_Plus_success_rate": null
+    },
+    {
+      "arm": "mean_teacher",
+      "label": "V-JEPA2 mean alignment",
+      "actual_saved_new_updates": 5000,
+      "unique_train_windows": 5000,
+      "actual_train_episodes": 308,
+      "actual_video_updates": 4846,
+      "latest_validation_offset": 5000,
+      "validation_action_FM": 0.0030354284157715805,
+      "validation_six_arm_MAE": 0.012046621982553404,
+      "new_clean_success_rate": null,
+      "new_Plus_success_rate": null
+    }
+  ],
+  "matched_validation_offsets": [
+    0,
+    16,
+    1000,
+    2000,
+    5000
+  ],
+  "no_new_closedloop_results": true,
+  "no_configuration_or_checkpoint_selected": true,
+  "inference": "Offline validation measures fit on clean data. Direct, paired rollouts measure task completion under perturbations."
+}

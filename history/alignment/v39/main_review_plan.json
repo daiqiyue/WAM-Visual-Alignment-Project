@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-15T13:01:11.768255+00:00",
+  "training_plan_sha256": "714735f258432d50764e495a5b7c7127937126c3f1c4200b29a09f732c260018",
+  "arms": [
+    "semantic_control",
+    "semantic_theia"
+  ],
+  "qualification_gate": "GPU smoke16 andsmallfit512 forbotharms and CPU7082234 completed0 with full proof",
+  "main_initialization": "fresh commonC0 and new native actor, no qualification warmstart",
+  "main_updates_per_arm": 5000,
+  "review_metrics": [
+    "all three actually measured142-window validationpoints0/2500/5000",
+    "both raw5000-point action training curves",
+    "Theia-only auxiliary cosine validation",
+    "all71 paired episode means",
+    "parameter/optimizer/RNG and original sampler restore",
+    "full clean training episode/window coverage",
+    "actual scheduler costs"
+  ],
+  "selection": "fixed clean validation; no Plus success selection",
+  "later_steps": [
+    10000,
+    15000,
+    20000
+  ],
+  "later_rule": "agent review required before extension; no20k convergence claim",
+  "shared_storage_cap_bytes": 400000000000,
+  "main_total_growth_reserve_bytes": 24000000000,
+  "sources": {
+    "alignment/v39/verify_main.py": "499bb154df7b25067174fca32e30dacd8958141f37027967c427a02ba65f4b29",
+    "alignment/v39/verify_main.sbatch": "49e724c306ebdadc3e47a3324c14da76562a2631f692be2ffa93af49a51b5330",
+    "alignment/v39/review_main.py": "95242e396f4125c10de344123dc0d15665300926f63554248180b0a90ae1e081",
+    "alignment/v39/review_main.sbatch": "9bf74f620c869c6afadd49a435cf72b513ef6cdca6fc645c6736263bb792358f",
+    "alignment/v39/experiment_plan.json": "4d9a43d46e644b4ecf0b80aaa3a24c76d347d7dae5dd3e6f0f818a6c7ad2ada0",
+    "alignment/v33/common.py": "c423e49f16c14e593ed9ef92d436cdec470a9731a76bf839b11a50f1de227b9c",
+    "alignment/v34/safe_storage.py": "a6af02cd4e6e70c29c8e693decc1d4c1811191c9f1c06d6b31d64f5baa56a0aa",
+    "alignment/v34/verify_training.py": "3e478f8984170d6966fc5ed77c5ddb1b0e62a8a0848324484acafea64f2641bf"
+  },
+  "identity_sha256": "5da3aac00c2d1f28f9d1f0e8753796212d25d3792f4de146ec2cdc56702b7fb2"
+}

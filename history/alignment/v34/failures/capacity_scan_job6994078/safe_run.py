@@ -1,0 +1,33 @@
+"""Install the capacity-check repair before importing an execution entry point."""
+import importlib
+import json
+import os
+from pathlib import Path
+import shutil
+import sys
+from . import common
+from .safe_storage import storage_check
+
+MODULES = {'train', 'recover_train', 'evaluate', 'advance', 'analyze_training',
+           'analyze_evaluation', 'verify_training', 'accounting'}
+
+
+def main():
+    module = sys.argv.pop(1)
+    assert module in MODULES
+    common.storage_check = storage_check
+    if os.environ.get('SLURM_JOB_ID'):
+        directory = common.BASE / 'infrastructure_executions' / os.environ['SLURM_JOB_ID']
+        directory.mkdir(parents=True, exist_ok=False)
+        sources = [Path(__file__), Path(__file__).with_name('safe_storage.py')]
+        for source in sources:
+            shutil.copyfile(source, directory / source.name)
+        common.write(directory / 'execution.json', dict(utc=common.now(), module=module,
+            argv=sys.argv[1:], sources={str(source): common.sha(source) for source in sources},
+            repair='retry complete du after disappearing atomic temporary files',
+            training_plan_sha256=common.load_plan('training_plan.json')['identity_sha256']))
+    importlib.import_module('v34.' + module).main()
+
+
+if __name__ == '__main__':
+    main()

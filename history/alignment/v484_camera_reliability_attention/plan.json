@@ -1,0 +1,80 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v484_camera_reliability_attention/study.py": "bb9dbdc3539c97ca19e84b1b15d14ac36bf6eabe68d4df53408ca8debc0f5085",
+    "/path/to/Conv_AI/alignment/v484_camera_reliability_attention/GPU.sbatch": "c3fa68a049f080db2147562b7c75f217b3ad056400505335fe80ad300c58528b",
+    "/path/to/Conv_AI/alignment/v484_camera_reliability_attention/CPU.sbatch": "03ff5adea29a71e77805e9d5e2ce0fe826ca1d1c8bfa8372fbe0089bd761c032",
+    "/path/to/Conv_AI/alignment/v483_clean_edge_restoration/calibration.json": "da96d37c6d3865e5f92257f1b3f7efc5659779fd311fc6940f58e166fd6ef07a",
+    "/path/to/Conv_AI/alignment/v483_clean_edge_restoration/plan.json": "0101902eab6082a01d35dd89b9e6d7ecdd4dcc43b79fda08428ac808fb148169",
+    "/path/to/Conv_AI/alignment/v483_clean_edge_restoration/probe.py": "ddb420412f8f358c3791f10493b58278150d56a0e3aeec99c1d92945dc89b0e8",
+    "/path/to/Conv_AI/alignment/v483_clean_edge_restoration/verified_pixels.json": "6f8a661aabaf6fc5ac593ad57b0a5455783e35582242dae0f440f9e9494f84b3",
+    "/path/to/Conv_AI/alignment/v482_motion_compensated_sensor/plan.json": "2b40798206733cd151d2eff16f66af1ed93da53fee126fdff9019d4987de1790",
+    "/path/to/Conv_AI/alignment/v482_motion_compensated_sensor/study.py": "3ecc543a6a51e3d63cd81735bf81fcd94d6eecaf2789a2fbb545b8a31901f474",
+    "/path/to/Conv_AI/alignment/v394_future_noise_symmetry/GPU_7242002/completed.json": "e7a39a365a88a985b0b71be49f533b9c1626c320a9a9292cbbd1246f3c2d3456",
+    "/path/to/Conv_AI/alignment/v395_causal_sensor_history/verified.json": "0d64a074af4dbb0aef2911d449967aad6f38f85050e1075747699fd41e5a0c2c",
+    "/path/to/Conv_AI/alignment/v273_wrist_region_action_causality/diagnose.py": "371e7f57b4b3b1348242d1736d6080373894bac0aefed475e35a62ca3d4fdb83",
+    "/path/to/Conv_AI/alignment/v263_wrist_mass_preserving/attention.py": "837ab686631f406d5e7c2d5a961d18fa876b1d84c3bc5dbbd2544e27d1c0509c"
+  },
+  "arms": [
+    "native",
+    "less_external",
+    "less_wrist"
+  ],
+  "cohorts": {
+    "0": [
+      "plus_t00_c2_v0_i07",
+      "plus_t00_c2_v1_i07",
+      "plus_t01_c2_v0_i07",
+      "plus_t01_c2_v1_i07",
+      "plus_t02_c2_v0_i07",
+      "plus_t02_c2_v1_i07",
+      "plus_t03_c2_v0_i07",
+      "plus_t03_c2_v1_i07",
+      "plus_t04_c2_v0_i07",
+      "plus_t04_c2_v1_i07",
+      "plus_t05_c2_v0_i07",
+      "plus_t05_c2_v1_i07",
+      "plus_t06_c2_v0_i07",
+      "plus_t06_c2_v1_i07",
+      "plus_t07_c2_v0_i07",
+      "plus_t07_c2_v1_i07",
+      "plus_t08_c2_v0_i07",
+      "plus_t08_c2_v1_i07",
+      "plus_t09_c2_v0_i07",
+      "plus_t09_c2_v1_i07"
+    ],
+    "1": [
+      "plus_t00_c2_v0_i08",
+      "plus_t00_c2_v1_i08",
+      "plus_t01_c2_v0_i08",
+      "plus_t01_c2_v1_i08",
+      "plus_t02_c2_v0_i08",
+      "plus_t02_c2_v1_i08",
+      "plus_t03_c2_v0_i08",
+      "plus_t03_c2_v1_i08",
+      "plus_t04_c2_v0_i08",
+      "plus_t04_c2_v1_i08",
+      "plus_t05_c2_v0_i08",
+      "plus_t05_c2_v1_i08",
+      "plus_t06_c2_v0_i08",
+      "plus_t06_c2_v1_i08",
+      "plus_t07_c2_v0_i08",
+      "plus_t07_c2_v1_i08",
+      "plus_t08_c2_v0_i08",
+      "plus_t08_c2_v1_i08",
+      "plus_t09_c2_v0_i08",
+      "plus_t09_c2_v1_i08"
+    ]
+  },
+  "steps": [
+    16,
+    24,
+    32
+  ],
+  "gate": "First-four sensor XYZ RMS must improve >=5% against native and be better than the opposite-camera control; clean first-four MAE must not grow >3%, with no extra sensor gripper errors.",
+  "policy": "Only the exterior camera robust edge score and current instruction are used. At most halve the affected current camera read odds. Reassign mass only within both current cameras; keep future masses and original RGB.",
+  "opposite_control": "Use the same gain to discount the wrist, with exactly the same current-slot budget.",
+  "optimizer_updates": 0,
+  "scored_rollouts": 0,
+  "plus_fit_inputs": 0,
+  "identity_sha256": "337a9a9493a78dedde6945984d02c2174aa67ff4542850caa4ba5465722be642"
+}

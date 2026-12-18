@@ -1,0 +1,144 @@
+{
+  "utc": "2026-12-04T09:37:26.461865+00:00",
+  "arms": {
+    "mean_none": {
+      "offset": 16000,
+      "recent_committed_segment": {
+        "path": "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_none/GPU_7296283_attempt_8/completed.json",
+        "sha256": "4bee2ecdca253a036b484e8639c205af887f88e52455da17acea3cffdd89822b"
+      },
+      "clean_episodes": 308,
+      "rolling_checkpoint_at_readback": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/teacher_mean_alignment/training/mean_none/recovery_latest.pt.gz",
+        "bytes": 90809277,
+        "sha256": "afb6640628fa76034550a75a2ac46bd56f1dab78414649f0b180aadec0c52d8b",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98849749,
+        "uncompressed_sha256": "c39d3236fdc47162ef0e27f20a6d1aa52da4b74300293f8c4c99191d98e83d0e",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false,
+        "role": "rolling internal full recovery lease; replaced atomically at next boundary"
+      },
+      "cold_next_retained_update": null,
+      "matched_9000_segment": {
+        "path": "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_none/GPU_7296283_attempt_4/completed.json",
+        "sha256": "fa8873806cab7855c59058348e4ff03adda0e59f1df67c29b9dc301b3782a539"
+      },
+      "shared_allocation": {
+        "allocated_Shared_bytes": 398572347392,
+        "own_bytes": 484588032,
+        "own_reservation": 1300000000,
+        "other_reserved_bytes": 512000000,
+        "projected_bytes": 399899759360,
+        "hard_cap": 400000000000
+      }
+    },
+    "mean_task": {
+      "offset": 9000,
+      "recent_committed_segment": {
+        "path": "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_task/GPU_7296337_attempt_4/completed.json",
+        "sha256": "90de9a70e71755baff4218f45de8d3eb720203215556b88f4e4fd976aac3a692"
+      },
+      "clean_episodes": 308,
+      "rolling_checkpoint_at_readback": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/teacher_mean_alignment/training/mean_task/recovery_latest.pt.gz",
+        "bytes": 90778921,
+        "sha256": "0dd972e51ab761b3110026400efb9ac362187b30955676d660a04ba137d25cb6",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98651797,
+        "uncompressed_sha256": "51ea427608eb608e02bed0aa186e5bcd87854e08d8416eb179135fe2ff459f77",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false,
+        "role": "rolling internal full recovery lease; replaced atomically at next boundary"
+      },
+      "cold_next_retained_update": {
+        "proof": {
+          "step": 19001,
+          "full_state_and_loss_record_exact": true
+        },
+        "source": "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_task/GPU_7296337_attempt_5/cold_next_update_verified.json",
+        "source_sha256": "6bb37129f86ee4b837aa1744fd55b4815ec2834bade783788db8e706e78e4da1",
+        "first_retained_record": {
+          "step": 19001,
+          "key": "episode301:frame25",
+          "action": 0.007745636161416769,
+          "video": 0.0047194864600896835,
+          "reference_loss": 5.813558891532011e-05,
+          "reference_weight": 1.0,
+          "gradient_norm": 0.028708718717098236,
+          "mode": "task_mean",
+          "mean_loss": 0.8109879493713379,
+          "mean_weight": 0.0009132105546016616
+        }
+      },
+      "matched_9000_segment": {
+        "path": "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_task/GPU_7296337_attempt_4/completed.json",
+        "sha256": "90de9a70e71755baff4218f45de8d3eb720203215556b88f4e4fd976aac3a692"
+      },
+      "shared_allocation": {
+        "allocated_Shared_bytes": 398572449280,
+        "own_bytes": 484689920,
+        "own_reservation": 1300000000,
+        "other_reserved_bytes": 512000000,
+        "projected_bytes": 399899759360,
+        "hard_cap": 400000000000
+      }
+    },
+    "mean_teacher": {
+      "offset": 9000,
+      "recent_committed_segment": {
+        "path": "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_teacher/GPU_7296340_attempt_4/completed.json",
+        "sha256": "eb42ed5078d29ba8329f23fff2cc83701d18a76b8ae331ad5bc9a8653d3acae6"
+      },
+      "clean_episodes": 308,
+      "rolling_checkpoint_at_readback": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/teacher_mean_alignment/training/mean_teacher/recovery_latest.pt.gz",
+        "bytes": 90785154,
+        "sha256": "e72bd4bb4fd63baabe8e285ed5db5842b5f90a9fc7ca7469df7d2dc1c940c15a",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98651797,
+        "uncompressed_sha256": "1c6b396854599ce4d49333aee60756e33307a0b13ca0dd844d32e26c48d9b1d1",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false,
+        "role": "rolling internal full recovery lease; replaced atomically at next boundary"
+      },
+      "cold_next_retained_update": {
+        "proof": {
+          "step": 19001,
+          "full_state_and_loss_record_exact": true
+        },
+        "source": "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_teacher/GPU_7296340_attempt_5/cold_next_update_verified.json",
+        "source_sha256": "6bb37129f86ee4b837aa1744fd55b4815ec2834bade783788db8e706e78e4da1",
+        "first_retained_record": {
+          "step": 19001,
+          "key": "episode301:frame25",
+          "action": 0.007697418797761202,
+          "video": 0.004738555755466223,
+          "reference_loss": 6.149044202174991e-05,
+          "reference_weight": 1.0,
+          "gradient_norm": 0.02805453911423683,
+          "mode": "teacher_mean",
+          "mean_loss": 0.5063897371292114,
+          "mean_weight": 0.0009132105546016616
+        }
+      },
+      "matched_9000_segment": {
+        "path": "/path/to/Conv_AI/alignment/teacher_mean_alignment/training/mean_teacher/GPU_7296340_attempt_4/completed.json",
+        "sha256": "eb42ed5078d29ba8329f23fff2cc83701d18a76b8ae331ad5bc9a8653d3acae6"
+      },
+      "shared_allocation": {
+        "allocated_Shared_bytes": 398572392448,
+        "own_bytes": 484633088,
+        "own_reservation": 1300000000,
+        "other_reserved_bytes": 512000000,
+        "projected_bytes": 399899759360,
+        "hard_cap": 400000000000
+      }
+    }
+  },
+  "preceding_7000_sha256": "6b1ee8f36d4ef5f51812f663f92b362daa656c3cdaa21baf868a8a3733157153",
+  "updates_7001_to_9000_unique": 2000,
+  "ordered_keys_sha256": "ed2e2699280cf85ffb26f7519b8dae3f6e2f7f358bd4daaa23910c69a7476b95",
+  "video_updates_in_segment": 1936,
+  "new_closedloop_success_rates": null
+}

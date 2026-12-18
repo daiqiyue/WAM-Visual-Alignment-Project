@@ -1,0 +1,24 @@
+{
+  "state": "posthoc_CPU_derivation_fixed_before_new_memory_energy_values",
+  "created_UTC": "2026-11-10T12:39:42.182545+00:00",
+  "gradient_plan_sha256": "d2181758865322be61788ee851b74ae9658fe14ebead7598d44dd15be44667e9",
+  "derivation": "Within each model/window/formula concatenate eight gradients, sum squared norms/dots, verify four time-view regions partition full gradient. Future energy=sumfuture squarednorm/sumall squarednorm. Nominalweight=future multiplier mass/allmass.",
+  "aggregation": "One observation per window after concatenating depth;10 windows per training augmentation branch, median. Allmodels/all3formulas/all5regions retained.",
+  "limitations": "后验CPU派生分析，不是原始预注册主指标或新GPU测量。这里是八份actor memory输入拼接空间的梯度平方范数，不是共享F17／参数更新占比、未来信息量、在线敏感度或控制收益；8层不是8个独立示范。参照仅0.5增强动作FM，视频FM来自不同前向，不能混称同一memory梯度。不同公式在同一固定模型上的计算是反事实局部目标，尚未训练的v23不在历史表。当前v23训练／checkpoint／评测不改。",
+  "new_GPU_jobs": 0,
+  "new_rollouts": 0,
+  "formal_or_reserved": false,
+  "goal_achieved": false,
+  "sources": {
+    "alignment/v23/diagnostics/gradient_contract/memory_energy/run.py": "0611283a569a0e316fefcd5865413ff8ef99ed9db5d80eea32485ca70f4686ff",
+    "alignment/v23/diagnostics/gradient_contract/memory_energy/run.sbatch": "a2012d3b228c3259b48774b6091e5d15dbbf2fccf62a7e058e72dbf52aeb3cb5",
+    "alignment/v23/diagnostics/gradient_contract/plan.json": "746a1a03cabeb1c931723dc4994f5be0bd54bd844f025f08ef734db5a7728d20",
+    "alignment/v23/diagnostics/gradient_contract/outputs/historical/attempt0/admission.json": "b2fae3f852d8c29fedd6c54c0a9b24dc0b16e1e6cb5c83b3a8e86226d01ae7d4",
+    "alignment/v23/diagnostics/gradient_contract/outputs/historical/attempt0/memory_gradients.csv": "2986022b6e21765d8a6d7cb9f358de80b7f4d79bba000d5cbda00e4c11ac6ba3",
+    "alignment/v23/diagnostics/gradient_contract/outputs/historical/attempt0/C0/rows.jsonl": "abd0b80de2f525fb304f915363bea58f4cd20b8d16172ac0041d1797bd0072ea",
+    "alignment/v23/diagnostics/gradient_contract/outputs/historical/attempt0/v21_aug/rows.jsonl": "f8830f885bedf2301e0d605c227dcda8b2c76fab191607a3b50b667d35b1138b",
+    "alignment/v23/diagnostics/gradient_contract/outputs/historical/attempt0/v21_uniform/rows.jsonl": "97a50184d98660e3e70d87b35e8f5db2969d3443eb9d8c4d2d7cd15303ef1b4b",
+    "alignment/v23/diagnostics/gradient_contract/outputs/historical/attempt0/v22_global/rows.jsonl": "86af131ef272b79f9bc98e72c03f931a4341da2d4c177689838e3dd575bca83d"
+  },
+  "identity_sha256": "1f24637e13f90cda91bd624f7151ab99d4cbada17e3aab8e8641e41659d35b0e"
+}

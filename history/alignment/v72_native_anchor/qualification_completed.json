@@ -1,0 +1,406 @@
+{
+  "status": "completed",
+  "utc": "2026-11-18T06:52:28.620395+00:00",
+  "GPU_job": "7154487",
+  "plan_sha256": "1acb8c7ed989c0439e7e5193de72ada9458202d3fb1b4ad63a24096cf7b81bb2",
+  "arms": {
+    "none": {
+      "status": "completed",
+      "arm": "none",
+      "retained_optimizer_updates": 16,
+      "verification_lookahead_updates_executed": 2,
+      "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v72_native_anchor/qualification_attempt0/none/latest.pt",
+      "checkpoint_sha256": "6b4aa60d5b750dabe8850fa7ca869301ec77ae5caf5aea04194124d42801d6ef",
+      "native_C0_parity": {
+        "passed": true,
+        "native_memory_all_eight_exact": true,
+        "normalized_actions_bitexact": true,
+        "native_routes_and_sampler": true,
+        "representation_shape": [
+          1,
+          784,
+          2048
+        ]
+      },
+      "restoration": {
+        "passed": true,
+        "all_trainable_tensors": 336,
+        "parameters_optimizer_RNG_nextupdate_exact": true
+      },
+      "deployment": {
+        "passed": true,
+        "teacher_and_frozen_readout_removed_actions_exact": true,
+        "physical_shape": [
+          8,
+          7
+        ],
+        "routes_four_steps": true
+      },
+      "initial_trainables_sha256": "b53083b21814b2b3a504a596c36c5958207950f99907f60b1c7c59442b0c7cd0",
+      "frozen_readout_unchanged": true,
+      "validation_before": 0.00172580071084667,
+      "validation_after": 0.0017466131757828407,
+      "teacher_cost": null,
+      "coverage": {
+        "split": "train",
+        "unique_episodes": 17,
+        "unique_windows": 17,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      }
+    },
+    "current": {
+      "status": "completed",
+      "arm": "current",
+      "retained_optimizer_updates": 16,
+      "verification_lookahead_updates_executed": 2,
+      "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v72_native_anchor/qualification_attempt0/current/latest.pt",
+      "checkpoint_sha256": "c82285ec899261422ba8df61184b461e310a25e6236a2b83a49bb651cf8907ae",
+      "native_C0_parity": {
+        "passed": true,
+        "native_memory_all_eight_exact": true,
+        "normalized_actions_bitexact": true,
+        "native_routes_and_sampler": true,
+        "representation_shape": [
+          1,
+          784,
+          2048
+        ]
+      },
+      "restoration": {
+        "passed": true,
+        "all_trainable_tensors": 336,
+        "parameters_optimizer_RNG_nextupdate_exact": true
+      },
+      "deployment": {
+        "passed": true,
+        "teacher_and_frozen_readout_removed_actions_exact": true,
+        "physical_shape": [
+          8,
+          7
+        ],
+        "routes_four_steps": true
+      },
+      "initial_trainables_sha256": "b53083b21814b2b3a504a596c36c5958207950f99907f60b1c7c59442b0c7cd0",
+      "frozen_readout_unchanged": true,
+      "validation_before": 0.00172580071084667,
+      "validation_after": 0.0017583055028808302,
+      "teacher_cost": {
+        "actual_encoded_clips": 666,
+        "encoding_seconds": 6.604170168284327,
+        "cache_hits": 21,
+        "cache_misses": 37,
+        "cache_entries": 37,
+        "cache_max_entries": 64,
+        "feature_disk_writes": 0,
+        "all_parameters_frozen": true,
+        "preprocessing": "official deterministic resize292/center_crop256/normalization; exactlyfour suppliedframes; no sampling/augmentation",
+        "loss_only": true,
+        "real_future_in_policy_input": false
+      },
+      "coverage": {
+        "split": "train",
+        "unique_episodes": 17,
+        "unique_windows": 17,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      }
+    },
+    "future": {
+      "status": "completed",
+      "arm": "future",
+      "retained_optimizer_updates": 16,
+      "verification_lookahead_updates_executed": 2,
+      "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v72_native_anchor/qualification_attempt0/future/latest.pt",
+      "checkpoint_sha256": "42cf053c637e4dbdf218ba5632774753e7af3e17851e9913b609fcb6837b8549",
+      "native_C0_parity": {
+        "passed": true,
+        "native_memory_all_eight_exact": true,
+        "normalized_actions_bitexact": true,
+        "native_routes_and_sampler": true,
+        "representation_shape": [
+          1,
+          784,
+          2048
+        ]
+      },
+      "restoration": {
+        "passed": true,
+        "all_trainable_tensors": 336,
+        "parameters_optimizer_RNG_nextupdate_exact": true
+      },
+      "deployment": {
+        "passed": true,
+        "teacher_and_frozen_readout_removed_actions_exact": true,
+        "physical_shape": [
+          8,
+          7
+        ],
+        "routes_four_steps": true
+      },
+      "initial_trainables_sha256": "b53083b21814b2b3a504a596c36c5958207950f99907f60b1c7c59442b0c7cd0",
+      "frozen_readout_unchanged": true,
+      "validation_before": 0.00172580071084667,
+      "validation_after": 0.001748376629257109,
+      "teacher_cost": {
+        "actual_encoded_clips": 666,
+        "encoding_seconds": 7.346354121342301,
+        "cache_hits": 21,
+        "cache_misses": 37,
+        "cache_entries": 37,
+        "cache_max_entries": 64,
+        "feature_disk_writes": 0,
+        "all_parameters_frozen": true,
+        "preprocessing": "official deterministic resize292/center_crop256/normalization; exactlyfour suppliedframes; no sampling/augmentation",
+        "loss_only": true,
+        "real_future_in_policy_input": false
+      },
+      "coverage": {
+        "split": "train",
+        "unique_episodes": 17,
+        "unique_windows": 17,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      }
+    }
+  },
+  "common_initial_trainables_sha256": "b53083b21814b2b3a504a596c36c5958207950f99907f60b1c7c59442b0c7cd0",
+  "alignment_weight": 0.016274772851950413,
+  "new_rollouts": 0,
+  "elapsed_seconds": 783.805627820082,
+  "main_training": "not automatically launched; independent C0 after qualification review"
+}

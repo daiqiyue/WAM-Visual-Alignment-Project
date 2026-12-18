@@ -1,0 +1,86 @@
+{
+  "utc": "2026-11-22T03:29:02.025754+00:00",
+  "plan": "be50917f2d81a3c7872b0b95ac208a23bb013f1cf6af2c1ab4ffc692b4bf5625",
+  "job": "7233971",
+  "steps": 750,
+  "held_episodes": 71,
+  "held_windows": 142,
+  "projected_updates": 456,
+  "comparisons": {
+    "native": {
+      "mae": {
+        "candidate": 0.011954443954396448,
+        "reference": 0.011985418956673228,
+        "delta95": [
+          -0.00011624372072702098,
+          5.6188050092513563e-05
+        ]
+      },
+      "first_four": {
+        "candidate": 0.011913743873867108,
+        "reference": 0.011995526769493888,
+        "delta95": [
+          -0.00019066213441443124,
+          2.5793909292122597e-05
+        ]
+      },
+      "spatial": {
+        "candidate": 0.378812485597503,
+        "reference": 0.42899704567143615,
+        "delta95": [
+          -0.05247115478654143,
+          -0.047907461666725056
+        ]
+      }
+    },
+    "cap": {
+      "mae": {
+        "candidate": 0.011954443954396448,
+        "reference": 0.011927027398390539,
+        "delta95": [
+          -3.4806261526325767e-06,
+          5.734219277160593e-05
+        ]
+      },
+      "first_four": {
+        "candidate": 0.011913743873867108,
+        "reference": 0.011874589893305313,
+        "delta95": [
+          -3.706771394504495e-06,
+          8.088796492242481e-05
+        ]
+      },
+      "spatial": {
+        "candidate": 0.378812485597503,
+        "reference": 0.3787054180259436,
+        "delta95": [
+          -2.257001756782263e-05,
+          0.0002360919359284387
+        ]
+      }
+    }
+  },
+  "admit_direct_development": true,
+  "clean_only_admission": true,
+  "checkpoint": {
+    "step": 10750,
+    "receipt": {
+      "path": "/path/to/Conv_AI/alignment/v345_action_projection_trial/GPU_7233971/checkpoint_10750.pt.gz",
+      "bytes": 90698134,
+      "sha256": "cce9debdd7a2e97b35341ca2414f19f95c0310802b58723f38bad0bf3f0f0e05",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98400085,
+      "uncompressed_sha256": "8afdf72d050742cd1fa97480b301aa9cf1ae4e5075f3e269f85c255a25c0c197",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    },
+    "fingerprint": "07c0dd27bac07d8d54c024090f6ee3abbc78e40cfd1efd3f5ce13f4fbb64889b",
+    "full_restore_exact": true
+  },
+  "no_rollouts": true,
+  "sources": {
+    "/path/to/Conv_AI/alignment/v345_action_projection_trial/GPU_7233971/completed.json": "2e42601ea1e4af633b7b293f89f60b74717727b3c9023199abd4e598783faf1a",
+    "/path/to/Conv_AI/alignment/v345_action_projection_trial/GPU_7233971/updates.jsonl": "73b2efa862968f5469bbc2550220a97cd0a78751d96717c25f6f6f0708b9fc98",
+    "/path/to/Conv_AI/alignment/v345_action_projection_trial/GPU_7233971/validation_10750.json": "5a1f269f69c56a0a1ec4b83b0d48f1ecd4eeded6b43ea42de04c2d7a9ff16b39"
+  }
+}

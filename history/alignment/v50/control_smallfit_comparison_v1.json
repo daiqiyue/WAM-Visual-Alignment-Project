@@ -1,0 +1,44 @@
+{
+  "status": "completed_existing_logs_CPU_only",
+  "utc": "2026-11-16T04:09:01.059730+00:00",
+  "scope": "Post-hoc qualification clean-action damage context; all three saved points, no checkpoint selection; same4 trainwindows and20 heldoutwindows",
+  "rows": [
+    {
+      "step": 0,
+      "Theia_action_FM": 0.0018944912939332426,
+      "DINOv3_action_FM": 0.0018944912939332426,
+      "DINOv3_relative_percent": 0.0
+    },
+    {
+      "step": 256,
+      "Theia_action_FM": 0.0020676812899182552,
+      "DINOv3_action_FM": 0.002051462094823364,
+      "DINOv3_relative_percent": -0.7844146568416477
+    },
+    {
+      "step": 512,
+      "Theia_action_FM": 0.0021204114527790807,
+      "DINOv3_action_FM": 0.002135395031655207,
+      "DINOv3_relative_percent": 0.7066354436299882
+    }
+  ],
+  "sources_sha256": {
+    "/path/to/Conv_AI/alignment/v45/zero_smallfit512_verified.json": "6b5041010aa46ce96288118daf187633b8110a2af24ba63df746f4507b4d1cd9",
+    "/path/to/Conv_AI/alignment/v50/dinov3_smallfit512_verified.json": "80f5c7be6d393342e5a9a89b753c1ac6c1178a05781322d7aace93c45efb37ab",
+    "/path/to/Conv_AI/alignment/v45/outputs/zero_smallfit512_attempt0/warm_theia/seed0/validation_00000.json": "560ccc671a243e3455ed10ae3c30d45bda40ab3c8cf9edb201df03001404d7f6",
+    "/path/to/Conv_AI/alignment/v50/outputs/dinov3_smallfit512_attempt0/warm_theia/seed0/validation_00000.json": "99265ca72487b811183b9fa57466428c45b23dc1d8d065076ec681a992bb40ae",
+    "/path/to/Conv_AI/alignment/v45/outputs/zero_smallfit512_attempt0/warm_theia/seed0/validation_00256.json": "9cd33e746eb34e5bb04cbd6555def9c4b8d1a24d880608b0e13ed819feb525c6",
+    "/path/to/Conv_AI/alignment/v50/outputs/dinov3_smallfit512_attempt0/warm_theia/seed0/validation_00256.json": "f5ad6d9632ba735f0abc7368b115e5700f55091e685727c28e808fc672d95669",
+    "/path/to/Conv_AI/alignment/v45/outputs/zero_smallfit512_attempt0/warm_theia/seed0/validation_00512.json": "9d58ecd086273759c3b8828f9524de80b1f1af4ff9b403a764d235f208c694d6",
+    "/path/to/Conv_AI/alignment/v50/outputs/dinov3_smallfit512_attempt0/warm_theia/seed0/validation_00512.json": "e7d5a716f52d384d00b1c74870708ecea02fd8ac56b59aee66d73bd5734b3470",
+    "/path/to/Conv_AI/alignment/v45/outputs/zero_smallfit512_attempt0/warm_theia/seed0/protocol.json": "0eb609970574b4283228944b92a8afd026913c4afdd002de0d1ba09510a9c355",
+    "/path/to/Conv_AI/alignment/v50/outputs/dinov3_smallfit512_attempt0/warm_theia/seed0/protocol.json": "734236b46565c5ca2d5e877ac0079b92119e0baa1efcba7e6df452036df1045d"
+  },
+  "same_initial_native_action_FM": true,
+  "control_teacher_cache_prefix16_bitwise_verified": true,
+  "new_GPU_compute": 0,
+  "new_training": 0,
+  "new_rollouts": 0,
+  "limitations": "No paired512 no-alignment control. Theia and DINO losses are not ranked; matching first16 does not claim all512 trajectories identical. Four-window overfit check is not a main-training or OOD gain.",
+  "identity_sha256": "34d7425fdd277c7eebb385ac170d204e9eb89ea9b927476627d0c7fcdebc4a67"
+}

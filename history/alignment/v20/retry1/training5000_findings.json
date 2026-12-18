@@ -1,0 +1,122 @@
+{
+  "status": "completed_actual5000_training_CPU_admitted_curves_inspected_control_running",
+  "checked_UTC": "2026-11-10T03:36:38.190810+00:00",
+  "training_plan_sha256": "536566325bd171a79acd33fc444a8fa86df00fd2c7e783d18e01ae2c4adf4b13",
+  "GPU_job": "6911229",
+  "allocated_full_training_GPU_seconds": 10120,
+  "CPU_job": "6911230",
+  "allocated_CPU_admission_seconds": 90,
+  "model": {
+    "phase": "full",
+    "steps": 5000,
+    "checkpoint": "/path/to/Conv_AI/alignment/v20/retry1/outputs/fixed_C0_5000_attempt0/native_official_memory/seed0/step_05000_locked.pt",
+    "checkpoint_sha256": "0c4e8730341ef08290d425744fe6c7dfba316561eba5e17236d61e90098354bb",
+    "trainable_tensors": 336,
+    "finite_optimizer": true,
+    "locked_equals_actual_recovery_all_fields": true,
+    "exact_restore_all_parameters_and_losses": true,
+    "native_repeat_inference": true,
+    "coverage_counts": {
+      "unique_episodes": 308,
+      "unique_windows": 1987
+    },
+    "fixed_target_gradient_actual_video_and_readers": true,
+    "no_added_online_teacher_or_projector": true,
+    "fixed_C0_reference_stable_at_all_milestones": true,
+    "initial_eval_reference_vs_student_train_max_abs": 0.0
+  },
+  "shared_checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v20/retry1/outputs/fixed_C0_5000_attempt0/native_official_memory/seed0/step_05000_locked.pt",
+  "common_validation_windows": 20,
+  "common_validation_episodes": 10,
+  "common_metrics": [
+    {
+      "metric": "mean_action_loss",
+      "label": "Clean action FM",
+      "moving_Memory": 0.024522216839250176,
+      "fixed_C0_Memory": 0.024578369641676544,
+      "fixed_vs_moving_percent": 0.2289874638759848
+    },
+    {
+      "metric": "mean_photometric_action_loss",
+      "label": "Photometric action FM",
+      "moving_Memory": 0.053976887138560414,
+      "fixed_C0_Memory": 0.05462340014055371,
+      "fixed_vs_moving_percent": 1.1977589599297955
+    },
+    {
+      "metric": "mean_official_optical_action_loss",
+      "label": "Official optical action FM",
+      "moving_Memory": 0.043596982350572945,
+      "fixed_C0_Memory": 0.044485818361863494,
+      "fixed_vs_moving_percent": 2.03875581145323
+    },
+    {
+      "metric": "mean_background_action_loss",
+      "label": "Background action FM",
+      "moving_Memory": 0.260099129891023,
+      "fixed_C0_Memory": 0.26729430435225365,
+      "fixed_vs_moving_percent": 2.766320081211071
+    },
+    {
+      "metric": "mean_video_loss",
+      "label": "Video FM",
+      "moving_Memory": 0.12197308978065849,
+      "fixed_C0_Memory": 0.12193906116299331,
+      "fixed_vs_moving_percent": -0.027898463281017527
+    },
+    {
+      "metric": "mean_alignment_loss",
+      "label": "OWN-clean memory relative MSE",
+      "moving_Memory": 0.05714531550183892,
+      "fixed_C0_Memory": 0.06800930770114064,
+      "fixed_vs_moving_percent": 19.011168463934936
+    }
+  ],
+  "fixed_C0_optical_memory_error": 0.07981609432026744,
+  "fixed_C0_relative_initial_percent": -17.77011575809314,
+  "fixed_C0_relative3500_percent": -2.032823056205224,
+  "moving_Memory_fixed_C0_optical_error": 0.08216644467320293,
+  "fixed_C0_vs_moving_fixed_reference_percent": -2.8604746892523236,
+  "original20_vs142": "separate cohorts; candidate142 not_run at report time",
+  "coverage": [
+    {
+      "setting": "Moving clean target",
+      "optimizer_updates": 5000,
+      "episodes": 308,
+      "unique_windows": 1987,
+      "clipped_norm_gt1": 813,
+      "video_updates": 4878
+    },
+    {
+      "setting": "Fixed C0 target",
+      "optimizer_updates": 5000,
+      "episodes": 308,
+      "unique_windows": 1987,
+      "clipped_norm_gt1": 809,
+      "video_updates": 4878
+    }
+  ],
+  "learning_curve_CPU": "6911393_COMPLETED22sec",
+  "AI_curve_images_actually_viewed": 2,
+  "human_reviews": 0,
+  "full_training_GPU_cost_scope": "AllocatedGPU10120 includes health/staging/init/updates/validation/checkpoint/recovery. Diagnostic16/failed326/cache1001/offline/eval costs separate.",
+  "completed_model_cohort_GPU_seconds_so_far": 11386,
+  "completed_native_validation_data_GPU_seconds": 1001,
+  "completed_offline_model_validation_GPU_seconds": 541,
+  "completed_whole_round_GPU_seconds_so_far": 12928,
+  "closedloop_GPU_jobs": [
+    "6914966",
+    "6914967",
+    "6914968",
+    "6914969"
+  ],
+  "closedloop_CPU": "6914970",
+  "candidate142_GPU": "6914975",
+  "candidate142_CPU": "6914976",
+  "paired142_comparison_CPU": "6915020_after_dependency_recovery",
+  "new_valid_admitted_rollouts": 0,
+  "new_success_rate": null,
+  "goal_achieved": false,
+  "training_sufficiency": "Validation fixed-C0 error still improves modestly from3500to5000; no proven plateau. Common action/video curves nearly overlap. No automatic longer training or positive robustness conclusion before actual control evidence.",
+  "figures": "/path/to/shared/assets/cosmos_visual_alignment/figures/v20_fixed_C0_target/learning5000_CPU_6911393"
+}

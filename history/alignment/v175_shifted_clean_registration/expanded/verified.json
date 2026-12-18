@@ -1,0 +1,366 @@
+{
+  "utc": "2026-11-20T22:32:38.948793+00:00",
+  "job": "7203874",
+  "coverage": {
+    "train": {
+      "pairs": 148,
+      "positive_episodes": 120,
+      "within_episode": 80,
+      "tasks": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "median": {
+        "eef_m": 0.010321323014017409,
+        "orientation_rad": 0.0528540129923259,
+        "aperture_m": 0.002588566392660141,
+        "object_m": 0.004672778914328729,
+        "external_px": 1.4681893832882424,
+        "wrist_px": 5.615566894779067,
+        "episode_phase": 0.017260159195643054,
+        "previous_eef_delta_m": 0.014127922993053547
+      },
+      "eligible_pairs": 722
+    },
+    "validation": {
+      "pairs": 26,
+      "positive_episodes": 23,
+      "within_episode": 19,
+      "tasks": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "median": {
+        "eef_m": 0.01056852015944661,
+        "orientation_rad": 0.021803940512517064,
+        "aperture_m": 0.0024630231782794,
+        "object_m": 0.0017604006689523177,
+        "external_px": 1.1559322944234727,
+        "wrist_px": 6.024876824417387,
+        "episode_phase": 0.016985214569058757,
+        "previous_eef_delta_m": 0.01455482604446386
+      },
+      "eligible_pairs": 56
+    }
+  },
+  "scores": {
+    "all": {
+      "pairs": 26,
+      "models": {
+        "geometry": {
+          "correct": 23.0,
+          "accuracy": 0.8846153846153846,
+          "brier": 0.09825412747524558
+        },
+        "geometry_current_h17": {
+          "correct": 24.0,
+          "accuracy": 0.9230769230769231,
+          "brier": 0.1169669847074672
+        },
+        "geometry_current_reader": {
+          "correct": 24.0,
+          "accuracy": 0.9230769230769231,
+          "brier": 0.11696847526883718
+        },
+        "reader_visual_only": {
+          "correct": 16.0,
+          "accuracy": 0.6153846153846154,
+          "brier": 0.27475490138651776
+        },
+        "reader_site_swap": {
+          "correct": 22.0,
+          "accuracy": 0.8461538461538461,
+          "brier": 0.14768779610310404
+        }
+      }
+    },
+    "same_episode": {
+      "pairs": 19,
+      "models": {
+        "geometry": {
+          "correct": 18.0,
+          "accuracy": 0.9473684210526315,
+          "brier": 0.06411185973408806
+        },
+        "geometry_current_h17": {
+          "correct": 19.0,
+          "accuracy": 1.0,
+          "brier": 0.059115787736685584
+        },
+        "geometry_current_reader": {
+          "correct": 19.0,
+          "accuracy": 1.0,
+          "brier": 0.05911626742343472
+        },
+        "reader_visual_only": {
+          "correct": 13.0,
+          "accuracy": 0.6842105263157895,
+          "brier": 0.20733117904880796
+        },
+        "reader_site_swap": {
+          "correct": 16.0,
+          "accuracy": 0.8421052631578947,
+          "brier": 0.13565911261180563
+        }
+      }
+    },
+    "0": {
+      "pairs": 2,
+      "models": {
+        "geometry": {
+          "correct": 1.0,
+          "accuracy": 0.5,
+          "brier": 0.30289629227208603
+        },
+        "geometry_current_h17": {
+          "correct": 2.0,
+          "accuracy": 1.0,
+          "brier": 0.025880003139238866
+        },
+        "geometry_current_reader": {
+          "correct": 2.0,
+          "accuracy": 1.0,
+          "brier": 0.025869485860220042
+        },
+        "reader_visual_only": {
+          "correct": 2.0,
+          "accuracy": 1.0,
+          "brier": 0.11596340132868839
+        },
+        "reader_site_swap": {
+          "correct": 1.0,
+          "accuracy": 0.5,
+          "brier": 0.4562314384137578
+        }
+      }
+    },
+    "1": {
+      "pairs": 3,
+      "models": {
+        "geometry": {
+          "correct": 3.0,
+          "accuracy": 1.0,
+          "brier": 0.040162650794154243
+        },
+        "geometry_current_h17": {
+          "correct": 3.0,
+          "accuracy": 1.0,
+          "brier": 0.15419250941543378
+        },
+        "geometry_current_reader": {
+          "correct": 3.0,
+          "accuracy": 1.0,
+          "brier": 0.1541874512531637
+        },
+        "reader_visual_only": {
+          "correct": 0.0,
+          "accuracy": 0.0,
+          "brier": 0.5006409453592862
+        },
+        "reader_site_swap": {
+          "correct": 3.0,
+          "accuracy": 1.0,
+          "brier": 0.016367149459478408
+        }
+      }
+    },
+    "2": {
+      "pairs": 1,
+      "models": {
+        "geometry": {
+          "correct": 1.0,
+          "accuracy": 1.0,
+          "brier": 0.08266383016413897
+        },
+        "geometry_current_h17": {
+          "correct": 1.0,
+          "accuracy": 1.0,
+          "brier": 0.057852315331648724
+        },
+        "geometry_current_reader": {
+          "correct": 1.0,
+          "accuracy": 1.0,
+          "brier": 0.057828489610572284
+        },
+        "reader_visual_only": {
+          "correct": 1.0,
+          "accuracy": 1.0,
+          "brier": 0.1474752149147973
+        },
+        "reader_site_swap": {
+          "correct": 1.0,
+          "accuracy": 1.0,
+          "brier": 0.22690532393272672
+        }
+      }
+    },
+    "4": {
+      "pairs": 10,
+      "models": {
+        "geometry": {
+          "correct": 10.0,
+          "accuracy": 1.0,
+          "brier": 0.015038106292806776
+        },
+        "geometry_current_h17": {
+          "correct": 10.0,
+          "accuracy": 1.0,
+          "brier": 0.030802160270529035
+        },
+        "geometry_current_reader": {
+          "correct": 10.0,
+          "accuracy": 1.0,
+          "brier": 0.030799421287615227
+        },
+        "reader_visual_only": {
+          "correct": 7.0,
+          "accuracy": 0.7,
+          "brier": 0.2056213976572504
+        },
+        "reader_site_swap": {
+          "correct": 10.0,
+          "accuracy": 1.0,
+          "brier": 0.049379642308006684
+        }
+      }
+    },
+    "5": {
+      "pairs": 2,
+      "models": {
+        "geometry": {
+          "correct": 2.0,
+          "accuracy": 1.0,
+          "brier": 0.0415003833033588
+        },
+        "geometry_current_h17": {
+          "correct": 2.0,
+          "accuracy": 1.0,
+          "brier": 0.030894659157706585
+        },
+        "geometry_current_reader": {
+          "correct": 2.0,
+          "accuracy": 1.0,
+          "brier": 0.030898734972831535
+        },
+        "reader_visual_only": {
+          "correct": 2.0,
+          "accuracy": 1.0,
+          "brier": 0.10824282903334788
+        },
+        "reader_site_swap": {
+          "correct": 2.0,
+          "accuracy": 1.0,
+          "brier": 0.13203621525422565
+        }
+      }
+    },
+    "6": {
+      "pairs": 5,
+      "models": {
+        "geometry": {
+          "correct": 4.0,
+          "accuracy": 0.8,
+          "brier": 0.1686899551700377
+        },
+        "geometry_current_h17": {
+          "correct": 5.0,
+          "accuracy": 1.0,
+          "brier": 0.0833182245723294
+        },
+        "geometry_current_reader": {
+          "correct": 5.0,
+          "accuracy": 1.0,
+          "brier": 0.08332142170134244
+        },
+        "reader_visual_only": {
+          "correct": 4.0,
+          "accuracy": 0.8,
+          "brier": 0.1436802715550177
+        },
+        "reader_site_swap": {
+          "correct": 2.0,
+          "accuracy": 0.4,
+          "brier": 0.34185152491656756
+        }
+      }
+    },
+    "7": {
+      "pairs": 2,
+      "models": {
+        "geometry": {
+          "correct": 2.0,
+          "accuracy": 1.0,
+          "brier": 0.09136258726356832
+        },
+        "geometry_current_h17": {
+          "correct": 1.0,
+          "accuracy": 0.5,
+          "brier": 0.4173433287087588
+        },
+        "geometry_current_reader": {
+          "correct": 1.0,
+          "accuracy": 0.5,
+          "brier": 0.4173854399164162
+        },
+        "reader_visual_only": {
+          "correct": 0.0,
+          "accuracy": 0.0,
+          "brier": 0.7150986651129876
+        },
+        "reader_site_swap": {
+          "correct": 2.0,
+          "accuracy": 1.0,
+          "brier": 0.05693305543869795
+        }
+      }
+    },
+    "9": {
+      "pairs": 1,
+      "models": {
+        "geometry": {
+          "correct": 0.0,
+          "accuracy": 0.0,
+          "brier": 0.48610616735350065
+        },
+        "geometry_current_h17": {
+          "correct": 0.0,
+          "accuracy": 0.0,
+          "brier": 0.8478630512378517
+        },
+        "geometry_current_reader": {
+          "correct": 0.0,
+          "accuracy": 0.0,
+          "brier": 0.8478808707379031
+        },
+        "reader_visual_only": {
+          "correct": 0.0,
+          "accuracy": 0.0,
+          "brier": 0.8410042597591656
+        },
+        "reader_site_swap": {
+          "correct": 1.0,
+          "accuracy": 1.0,
+          "brier": 0.07042046049327544
+        }
+      }
+    }
+  },
+  "policy_updates": 0,
+  "new_rollouts": 0,
+  "originally_clean": true,
+  "source_sha256": "59e0304178e6506c37a688b3140452baffdf46c452366089fe0898fa7672a3a0",
+  "scope": "matched clean diagnostics; repeated demonstrations possible; no causal or OOD conclusion"
+}

@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v441_retrieval_control_contrast/completed.json": "e8c35356f639f0e444b8fcda7aa47d4c058f93f315569320b5dcae996f0e17ae",
+    "/path/to/Conv_AI/alignment/v440_clean_patch_memory_retrieval/verified.json": "8ab0a17071421af41695ce9df8231252d5cd9342198a6ec339c81841e8584ae3",
+    "/path/to/Conv_AI/alignment/v441_retrieval_control_contrast/phase_gate.py": "7452be213975d58bd66f0470ab5c9c6edcc853d3a5046591a97825629da585f9"
+  },
+  "condition": "DINOv3 similarity is below the previously locked clean cutoff AND a sustained close is pending in the native plan",
+  "substitution": "Use original matched patch pose conditional on both signals. Keep native gripper and use complete native chunk otherwise.",
+  "fixed_control": "Use position-shifted patch pose at the same trigger positions. Rotation, translation, coverage and task split are reported for every group.",
+  "action_reference": "The same published 40+40 dev states and 20 clean held examples as v440. This is a post-v441 development hypothesis with a locked computation, not independent replication.",
+  "fit": false,
+  "updates": 0,
+  "new_rollouts": 0
+}

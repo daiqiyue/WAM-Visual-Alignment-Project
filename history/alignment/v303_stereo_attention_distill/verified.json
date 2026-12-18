@@ -1,0 +1,67 @@
+{
+  "utc": "2026-11-21T22:06:14.060675+00:00",
+  "jobs": {
+    "0": "7230334",
+    "1": "7230332"
+  },
+  "plan": "b125d8725cb8d84b139ff2f0d2089d1f313ad88a1bde40abdd49c439bc89782f",
+  "actual_updates_each": 512,
+  "metrics": {
+    "action": {
+      "mae": {
+        "matched": 0.01198605793338879,
+        "candidate": 0.01199743737181197,
+        "delta95": [
+          -2.2410034824629082e-05,
+          4.389980013215556e-05
+        ],
+        "episodes": 71
+      },
+      "first_four": {
+        "matched": 0.01198983733969803,
+        "candidate": 0.01201562448349391,
+        "delta95": [
+          -2.0002761538790354e-05,
+          7.132794124399743e-05
+        ],
+        "episodes": 71
+      }
+    },
+    "alignment": {
+      "kl": {
+        "matched": 2.1879775996009507,
+        "candidate": 2.186328682634566,
+        "delta95": [
+          -0.0019430357548925804,
+          -0.0013533902664979052
+        ],
+        "episodes": 24
+      }
+    }
+  },
+  "independent_clean_fit_and_validation": true,
+  "qualification_passed": true,
+  "new_rollouts": 0,
+  "receipts": {
+    "matched_native": {
+      "path": "/path/to/Conv_AI/alignment/v303_stereo_attention_distill/GPU_7230334_matched_native/checkpoint_10512.pt.gz",
+      "bytes": 90772975,
+      "sha256": "19e1f09ae7f3727e4217b8d559e8e7a4e84babd0786c4d93ba7914b7f6f3314b",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98393877,
+      "uncompressed_sha256": "640eaa60775499c4c5f2cb5b1a83c85943df11b0c8f74e02a590d5a04f47db34",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    },
+    "stereo_distillation": {
+      "path": "/path/to/Conv_AI/alignment/v303_stereo_attention_distill/GPU_7230332_stereo_distillation/checkpoint_10512.pt.gz",
+      "bytes": 90772472,
+      "sha256": "bb2e812a13835f7410a6ec1a3b5ccf3bb8d801cdc73c431c6e941ef874bf347a",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98397397,
+      "uncompressed_sha256": "ff65f4eb5e60cad84f892b88010a1014fe00faa0e8b4d2acf0df349c90b728be",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    }
+  }
+}

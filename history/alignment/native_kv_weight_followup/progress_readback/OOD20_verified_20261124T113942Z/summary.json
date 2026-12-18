@@ -1,0 +1,201 @@
+{
+  "utc": "2026-11-24T11:39:42.072557+00:00",
+  "status": "clean20_and_first_OOD20_verified_next_OOD_shard_running",
+  "counts": {
+    "Clean": {
+      "weight_01": {
+        "successes": 19,
+        "cases": 20
+      },
+      "weight_001": {
+        "successes": 20,
+        "cases": 20
+      },
+      "matched_native": {
+        "successes": 20,
+        "cases": 20
+      },
+      "common_10k": {
+        "successes": 20,
+        "cases": 20
+      }
+    },
+    "OOD_first20": {
+      "weight_01": {
+        "successes": 16,
+        "cases": 20
+      },
+      "weight_001": {
+        "successes": 17,
+        "cases": 20
+      },
+      "matched_native": {
+        "successes": 17,
+        "cases": 20
+      },
+      "common_10k": {
+        "successes": 18,
+        "cases": 20
+      }
+    }
+  },
+  "paired": {
+    "Clean": {
+      "matched_native": {
+        "wins": [],
+        "losses": [
+          "clean_t05_i08"
+        ]
+      },
+      "weight_001": {
+        "wins": [],
+        "losses": [
+          "clean_t05_i08"
+        ]
+      },
+      "common_10k": {
+        "wins": [],
+        "losses": [
+          "clean_t05_i08"
+        ]
+      }
+    },
+    "OOD_first20": {
+      "matched_native": {
+        "wins": [],
+        "losses": [
+          "plus_t01_c1_v0_i07"
+        ]
+      },
+      "weight_001": {
+        "wins": [],
+        "losses": [
+          "plus_t01_c1_v0_i07"
+        ]
+      },
+      "common_10k": {
+        "wins": [],
+        "losses": [
+          "plus_t01_c1_v0_i07",
+          "plus_t01_c1_v0_i08"
+        ]
+      }
+    }
+  },
+  "completed_new_cases": 40,
+  "fixed_total_cases": 140,
+  "verified_OOD_cases": 20,
+  "remaining_OOD_cases": 100,
+  "completed_OOD_cases": [
+    "plus_t00_c0_v0_i07",
+    "plus_t00_c0_v0_i08",
+    "plus_t00_c0_v1_i07",
+    "plus_t00_c0_v1_i08",
+    "plus_t00_c1_v0_i07",
+    "plus_t00_c1_v0_i08",
+    "plus_t00_c1_v1_i07",
+    "plus_t00_c1_v1_i08",
+    "plus_t00_c2_v0_i07",
+    "plus_t00_c2_v0_i08",
+    "plus_t00_c2_v1_i07",
+    "plus_t00_c2_v1_i08",
+    "plus_t01_c0_v0_i07",
+    "plus_t01_c0_v0_i08",
+    "plus_t01_c0_v1_i07",
+    "plus_t01_c0_v1_i08",
+    "plus_t01_c1_v0_i07",
+    "plus_t01_c1_v0_i08",
+    "plus_t01_c1_v1_i07",
+    "plus_t01_c1_v1_i08"
+  ],
+  "first_OOD_category_counts": {
+    "Light Conditions": 8,
+    "Background Textures": 8,
+    "Sensor Noise": 4
+  },
+  "checkpoint": {
+    "path": "/path/to/shared/assets/cosmos_visual_alignment/native_kv_weight_followup/training/checkpoint_15000.pt.gz",
+    "bytes": 91007425,
+    "sha256": "ce65a58eda7216223ea9ac2eb0504f7f89c7dc4112a3bca05311748d19ed85c5",
+    "format": "gzip_of_original_torch_serialization",
+    "uncompressed_bytes": 98526677,
+    "uncompressed_sha256": "dfe2c62e4863a096e9e6f2dfeae09834b4c40c23f78f14d6ef47337fbc2ab193",
+    "exact_training_resume_available": true,
+    "tensor_or_optimizer_precision_changed": false
+  },
+  "protocol": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+  "evaluation_plan": "92e29a277cfd46f0d11ae9fa0aca98f55e211e214b9f7fcd08bf0469967c3884",
+  "next_OOD_GPU_job": "7282034",
+  "next_actual_allocation": {
+    "JobId": "7282034",
+    "JobName": "cosmos-kv-weight-development",
+    "MCS_label": "N/A",
+    "Priority": "583339",
+    "Nice": "0",
+    "QOS": "coe-ice",
+    "JobState": "RUNNING",
+    "Reason": "None",
+    "Dependency": "(null)",
+    "Requeue": "0",
+    "Restarts": "0",
+    "BatchFlag": "1",
+    "Reboot": "0",
+    "ExitCode": "0:0",
+    "RunTime": "00:02:07",
+    "TimeLimit": "00:40:00",
+    "TimeMin": "N/A",
+    "SubmitTime": "2026-11-24T06:37:33",
+    "EligibleTime": "2026-11-24T06:37:33",
+    "AccrueTime": "Unknown",
+    "StartTime": "2026-11-24T06:37:36",
+    "EndTime": "2026-11-24T07:17:36",
+    "Deadline": "N/A",
+    "PreemptEligibleTime": "2026-11-24T07:07:36",
+    "PreemptTime": "None",
+    "SuspendTime": "None",
+    "SecsPreSuspend": "0",
+    "LastSchedEval": "2026-11-24T06:37:36",
+    "Scheduler": "Main",
+    "NumNodes": "1",
+    "NumCPUs": "8",
+    "NumTasks": "1",
+    "CPUs/Task": "8",
+    "ReqB:S:C:T": "0:0:*:*",
+    "ReqTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+    "AllocTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+    "Socks/Node": "*",
+    "NtasksPerN:B:S:C": "0:0:*:*",
+    "CoreSpec": "*",
+    "MinCPUsNode": "8",
+    "MinMemoryNode": "96G",
+    "MinTmpDiskNode": "0",
+    "Features": "platinum8462y+",
+    "DelayBoot": "00:00:00",
+    "OverSubscribe": "NO",
+    "Exclusive": "NO",
+    "Contiguous": "0",
+    "Licenses": "(null)",
+    "LicensesAlloc": "(null)",
+    "SubmitLine": "sbatch",
+    "--partition": "coe-gpu",
+    "--qos": "coe-ice",
+    "TresPerNode": "gres/gpu:h100:1",
+    "TresPerTask": "cpu=8"
+  },
+  "sources": {
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/verified_shard0.json": "fe7a69bc39ea6d3d21d132aa85f0fe36831e698266320a1e1ff2d19656a77b83",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/verified_shard1.json": "67fc392ab1776fb51568a5e7200b8be47056ba49b1c830a354131a3b8dc6a3a7",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development/verified_shard0.json": "12d76d86f495616f4940d7acdd1c12f7ca9f9de5204f99448319b28a3618b112",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development/verified_shard1.json": "45ee4675ff4bfd380e52ff64d06069c7687df4ca90a50d193c11e351be399f1f",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/development/matched_native/verified_shard0.json": "f548f9ab10aa33d25ea490bcd7ca666ace84752ddd38f0f932bddfcc357efddb",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/development/matched_native/verified_shard1.json": "7cd56dd2347240a0fedef42fc36093e873fc9e101ab51ff07c65e241e5b8e7d6",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_paired_10k_clean20_plus120.json": "d9207cc13111f3da9db675a586c73242ec049546932df0e66371cebc3a0cc3b7",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/plan.json": "f3ba948a5c8c4aef80fc175b39a00e2f541a263c2d40f0877ebd177ce576196d",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development_contract.json": "f95e3d62f0754fc4246a92aa9114580a3d9c9465a1aa44a13546aaf4525bfe31"
+  },
+  "scope": "single training seed, first20 of locked exposed120 LIBERO10/Long visual OOD development cases; not fullOOD benchmark or unseen final",
+  "teacher_alignment_or_action_architecture_changes": false,
+  "additional_training_started": false,
+  "science_source_hashes_unchanged": 83,
+  "decision": "Complete all100 remaining locked OOD cases; do not select cases/checkpoints or rerun policy failures"
+}

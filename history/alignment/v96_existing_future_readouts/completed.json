@@ -1,0 +1,80 @@
+{
+  "status": "completed_CPU_all_saved_full_validation_readout_comparison",
+  "utc": "2026-11-19T05:18:55.911908+00:00",
+  "CPU_job": "7167247",
+  "plan_sha256": "0a24f8ea623f6eee1eafa096c4509c9a7a7c98df780eef483fba12f1e0d1d699",
+  "validation_source_sha256": {
+    "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/none/GPU_7164001/validation_full_00000.json": "af4641a7d6ec2f1a5831a64f6a7e1d5151650abfece2ac4d8195050a0f918b20",
+    "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/none/GPU_7164001/validation_full_01000.json": "eeb9db3cb37aece897f322258bb922fb398e3a40e0f403da0b4b8c9b4b1e858e",
+    "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/none/GPU_7164001/validation_full_05000.json": "475d3258d8bcc9b1d5cee43eca17ca933b0ab215328627697f6d18b944ec5d26",
+    "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/current/GPU_7164002/validation_full_00000.json": "da0b0869701727998d6280f7328820a593ee6650b33c9385bf0dc1e7f0e53f9a",
+    "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/current/GPU_7164002/validation_full_01000.json": "311004628ef091b8f59fd95231d33b2eb4e92d60f8aa31499c3069bf1407125f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/current/GPU_7164002/validation_full_05000.json": "0fb4dee6b174219085b320a26d6900d32b79a450f929c146095c1d52ca7095b6",
+    "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/future/GPU_7164003/validation_full_00000.json": "cd1fe12c2c97245ca440b41bcdbbf1c16104915fd7c7d0a4f11a042a7f1b1ec3",
+    "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/future/GPU_7164003/validation_full_01000.json": "20a0a91b516143a35efb5773173f9434c060e5b4069c0d2d28b2a5b8dcf3e17f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v93_parallel_predictive_main/future/GPU_7164003/validation_full_05000.json": "b7f54ed7f7cfc1f8220d1548a821971ccb37ceb11fcd20d699d6dff708d1b7dd"
+  },
+  "raw_valid_group_camera_rows": 5112,
+  "full_windows_per_file": 142,
+  "independent_validation_episodes": 71,
+  "maximum_teacher_reference_difference": 0.0,
+  "contrasts5000": [
+    {
+      "horizon": "near",
+      "camera": "external",
+      "current_supervised_head_future_MSE": 0.6878780269287001,
+      "future_supervised_head_future_MSE": 0.663200640762356,
+      "future_over_current_MSE": 0.9641253460638567,
+      "current_supervised_head_future_cosine": 0.6191314643537494,
+      "future_supervised_head_future_cosine": 0.6193276559802848,
+      "repeat_actual_current_teacher_MSE": 0.30164859118595927,
+      "repeat_actual_current_teacher_cosine": 0.8509032344314414,
+      "future_delta_MSE_over_zero_change": 1.0239906086403878
+    },
+    {
+      "horizon": "near",
+      "camera": "wrist",
+      "current_supervised_head_future_MSE": 0.6144216505574508,
+      "future_supervised_head_future_MSE": 0.5971174613690712,
+      "future_over_current_MSE": 0.9718366220124569,
+      "current_supervised_head_future_cosine": 0.597508300358141,
+      "future_supervised_head_future_cosine": 0.6006205436629308,
+      "repeat_actual_current_teacher_MSE": 0.4381765444094027,
+      "repeat_actual_current_teacher_cosine": 0.7716731395519955,
+      "future_delta_MSE_over_zero_change": 1.0101588848450769
+    },
+    {
+      "horizon": "far",
+      "camera": "external",
+      "current_supervised_head_future_MSE": 0.6754694870660003,
+      "future_supervised_head_future_MSE": 0.6534646478757052,
+      "future_over_current_MSE": 0.9674228967974908,
+      "current_supervised_head_future_cosine": 0.6172353562334894,
+      "future_supervised_head_future_cosine": 0.6210512502092711,
+      "repeat_actual_current_teacher_MSE": 0.4419419217697332,
+      "repeat_actual_current_teacher_cosine": 0.7826415527034813,
+      "future_delta_MSE_over_zero_change": 1.0195203928743042
+    },
+    {
+      "horizon": "far",
+      "camera": "wrist",
+      "current_supervised_head_future_MSE": 0.6342276334762573,
+      "future_supervised_head_future_MSE": 0.6117937659293833,
+      "future_over_current_MSE": 0.9646280509351003,
+      "current_supervised_head_future_cosine": 0.5869648809164343,
+      "future_supervised_head_future_cosine": 0.5937837664510163,
+      "repeat_actual_current_teacher_MSE": 0.7537045438944454,
+      "repeat_actual_current_teacher_cosine": 0.6177411289282249,
+      "future_delta_MSE_over_zero_change": 1.0003699960130048
+    }
+  ],
+  "new_training_updates": 0,
+  "new_GPU_forwards": 0,
+  "new_rollouts": 0,
+  "delta_cosine": "unavailable; not reconstructed from aggregate loss",
+  "actual_loss": "SmoothL1(beta1)+1-cosine, absolute+second target, traininglambda0.1; diagnostic MSE is not training loss",
+  "second_head_interpretation": "future head is trained on delta; current second head on current target; none heads untrained",
+  "repeated_current_reference": "Frozen actual current teacher uses4-frame historical clip and extra encoder cost; student sees current RGB only. Reference is diagnostic, not a matched-input/compute policy.",
+  "no_checkpoint_selection": true,
+  "no_control_benefit_claim": true
+}

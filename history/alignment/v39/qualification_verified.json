@@ -1,0 +1,59 @@
+{
+  "status": "completed",
+  "utc": "2026-11-15T13:12:02.008086+00:00",
+  "plan_sha256": "714735f258432d50764e495a5b7c7127937126c3f1c4200b29a09f732c260018",
+  "both_small_fits_improved": true,
+  "all_parameters_optimizer_RNG_exact": true,
+  "same_initial_actor_and_projector": true,
+  "native_inference_without_label_teacher": true,
+  "action_and_alignment_reach_real_memory": true,
+  "four_runs": [
+    {
+      "arm": "semantic_control",
+      "stage": "smoke16",
+      "steps": 16,
+      "checkpoint_sha256": "c3b77371d9186388db02b0f2656a691010d8d7259d515a966689cd04b6310e70",
+      "exact_restore": true,
+      "native_sampler": true,
+      "fitting": false
+    },
+    {
+      "arm": "semantic_theia",
+      "stage": "smoke16",
+      "steps": 16,
+      "checkpoint_sha256": "7c44c2c3553d100976e556c87e61ea74d4e21695510acaeff3dbed3ac0e7a8e2",
+      "exact_restore": true,
+      "native_sampler": true,
+      "fitting": false
+    },
+    {
+      "arm": "semantic_control",
+      "stage": "smallfit512",
+      "steps": 512,
+      "checkpoint_sha256": "49ade6c610e75d44e6a30833e71cf171c0f722ac106f45abbc1471bc1fc37c12",
+      "exact_restore": true,
+      "native_sampler": true,
+      "fitting": {
+        "initial": 1.3215209543704987,
+        "final": 0.08566684275865555,
+        "improved": true
+      }
+    },
+    {
+      "arm": "semantic_theia",
+      "stage": "smallfit512",
+      "steps": 512,
+      "checkpoint_sha256": "b647b62b00cd1d7b3ae34aaec727243b31771faeddad6cf44ed39fbe9212cfb5",
+      "exact_restore": true,
+      "native_sampler": true,
+      "fitting": {
+        "initial": 1.3215209543704987,
+        "final": 0.10751032829284668,
+        "improved": true
+      }
+    }
+  ],
+  "new_rollouts": 0,
+  "new_main_updates": 1056,
+  "restore_probe_updates": 8
+}

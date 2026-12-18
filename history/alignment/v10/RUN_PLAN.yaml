@@ -1,0 +1,126 @@
+stage: Theia_native_memory_layer_comparison
+state: completed40_verified_no_incremental_OOD_gain
+decision: DECISION.md
+parent_completed_report: ../v9/completed_findings.md
+goal_achieved: false
+changed_factor: auxiliary_teacher_source_layer_8_to_17_only
+teacher: same_frozen_Theia_as_v7
+initialization: independent_original_C0_not_any_trained_arm
+C0_prior: libero_all
+posttraining_data: LIBERO_10_only
+matching_recipe: v7_unaugmented_full_data2000
+matching_references: [v7_warm_baseline2000, v7_warm_theia_H8_2000]
+comparison_to_v9_augmented_recipe: descriptive_only_not_matching_control
+unchanged_RGB_offsets: [0, 2]
+unchanged_camera_order: [external, wrist]
+unchanged_teacher_tokens: 784
+unchanged_action_architecture: native_warm_DiT_rank8_LoRA_eight_depth_reader
+unchanged_LR: 0.00001
+unchanged_alignment_weight: 0.1
+unchanged_sampler: native4_Euler_horizon8
+planned_seed: 0
+CPU_check_job: 6866086
+CPU_check_state: completed202CPU_seconds
+GPU_smoke: completed_6866335_602_GPU_seconds
+GPU_smoke_requirements:
+  old_H8_prefix_replay: first16_against_saved_v7
+  new_H17_committed_updates: 16
+  native_C0_memory_action_parity: required
+  teacher_loss_only_no_future_input: required
+  video_reader_action_gradient_checks: required
+  exact_restore_native_sampling: required
+  measured_cost_and_VRAM: required
+planned_pilot_updates: 2000
+planned_validation_steps: [0, 1000, 2000]
+training: completed_6866481_2588_GPU_seconds_exact_restore
+trained_checkpoint: outputs/H17_full2000_attempt0/warm_theia/seed0/step_02000_locked.pt
+checkpoint_status: full2000_completed_CPU_verified
+planned_dev_cases_per_model: {clean: 10, OOD: 30}
+max_new_dev_rollouts: 40
+evaluation: completed_6867130_1695_GPU_seconds_fixed40
+new_formal_or_heldout: not_run
+resources:
+  no_login_GPU: true
+  GPU_count: 1
+  proposed_GPU_type: H100_80GB_subject_to_current_Slurm_permissions
+  proposed_cohort_cap_GPU_seconds: 18000
+  proposed_max_GPU_seconds: {smoke: 900, training: 7200, evaluation: 3600}
+  GPU_jobs_submitted: 3
+  admission: actual_CPU_GPU_correctness_and_measured_cost_required
+  previous_v9_actual_GPU_seconds: 11589
+  previous_v8_actual_GPU_seconds: 25505
+  previous_costs_not_reset: true
+storage:
+  code_and_logs: personal_scratch
+  new_assets_checkpoints: authorized_team_shared_storage
+  preserve_historical_results: true
+  public_upload: false
+
+execution_update:
+  smoke_actual_GPU_seconds: 602
+  full_training_job: 6866481
+  CPU_gate_job: 6866515
+  CPU_gate_dependency: afterany_6866481
+  full_training_estimated_GPU_seconds: 3877.8685
+  evaluation_estimated_GPU_seconds: 2945.25
+  new_policy_rollouts_completed: 0
+
+measured1000:
+  validation_action_FM: 0.0018635701810126193
+  validation_Theia_1minuscos: 0.6260781347751617
+  same_validation_windows: 20
+  same_validation_episodes: 10
+  new_control_success_rate: null
+  report: paired1000_findings.md
+  CPU_control_preflight: completed6866658_8seconds
+  CPU_plot_preflight: completed6866740_12seconds
+  CPU_measured1000_curve: completed6866862_5seconds
+
+completed2000:
+  training_actual_GPU_seconds: 2588
+  validation_action_FM: 0.0019445994694251567
+  validation_Theia_1minuscos: 0.5234113857150078
+  evaluation_job: 6867130
+  CPU_summary_job: 6867131
+  CPU_success_plot_job: 6867159
+  evaluation_source_files: 93
+  new_complete_success_rate: null
+  report: training2000_findings.md
+
+latest_live_evaluation_snapshot:
+  job: 6867130
+  completed_trials: 4
+  planned_trials: 40
+  state: running_not_complete
+  complete_success_rate: null
+
+clean_complete:
+  successes: 10
+  trials: 10
+  paired_clean_starts_verified: 20
+  audit_CPU_job: 6867319
+  no_alignment_baseline: 10of10
+  old_H8_reference: 9of10
+  report: clean_completed_findings.md
+raw_data_capability:
+  scope: one_original_raw_HDF5_demo_metadata_only
+  transferred_HDF5_header_bytes: 898596
+  state_shape: [272, 47]
+  episode_frame_join: not_verified
+  clean_rerender: not_run
+  new_GPU_jobs: 0
+  report: data_audit/findings.md
+
+final_completed:
+  valid_new_rollouts: 40
+  reused_reference_rollouts: 80
+  paired_starts_verified: 80
+  clean: 10of10
+  OOD: 16of30
+  light: 8of10
+  background: 4of10
+  sensor: 4of10
+  all30_OOD_labels_equal_H8: true
+  total_actual_GPU_seconds: 4885
+  report: completed_findings.md
+  goal_achieved: false

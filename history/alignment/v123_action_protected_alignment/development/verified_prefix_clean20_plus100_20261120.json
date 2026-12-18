@@ -1,0 +1,1664 @@
+{
+  "utc": "2026-11-20T15:29:29.303019+00:00",
+  "scope": "First 100 from fixed exposed Plus list and paired clean20. Final Plus shard not included.",
+  "metrics": {
+    "Clean": {
+      "cases": 20,
+      "successes": {
+        "none": 20,
+        "norm_only": 19,
+        "action_protected": 20
+      },
+      "contrasts": {
+        "norm_only vs none": {
+          "gains": [],
+          "losses": [
+            "clean_t02_i08"
+          ]
+        },
+        "action_protected vs none": {
+          "gains": [],
+          "losses": []
+        },
+        "action_protected vs norm_only": {
+          "gains": [
+            "clean_t02_i08"
+          ],
+          "losses": []
+        }
+      }
+    },
+    "OOD": {
+      "cases": 100,
+      "successes": {
+        "none": 63,
+        "norm_only": 60,
+        "action_protected": 65
+      },
+      "contrasts": {
+        "norm_only vs none": {
+          "gains": [
+            "plus_t01_c2_v0_i08",
+            "plus_t02_c1_v1_i08",
+            "plus_t05_c1_v0_i07",
+            "plus_t06_c0_v0_i07",
+            "plus_t06_c0_v1_i07"
+          ],
+          "losses": [
+            "plus_t01_c1_v0_i08",
+            "plus_t01_c1_v1_i08",
+            "plus_t02_c2_v0_i08",
+            "plus_t03_c0_v0_i07",
+            "plus_t03_c0_v0_i08",
+            "plus_t05_c0_v0_i07",
+            "plus_t05_c2_v1_i08",
+            "plus_t07_c2_v1_i08"
+          ]
+        },
+        "action_protected vs none": {
+          "gains": [
+            "plus_t01_c2_v0_i07",
+            "plus_t02_c1_v1_i07",
+            "plus_t02_c1_v1_i08",
+            "plus_t02_c2_v0_i07",
+            "plus_t02_c2_v1_i07",
+            "plus_t05_c1_v0_i07",
+            "plus_t06_c0_v0_i07",
+            "plus_t06_c0_v1_i07"
+          ],
+          "losses": [
+            "plus_t00_c2_v1_i07",
+            "plus_t01_c1_v1_i08",
+            "plus_t03_c0_v0_i07",
+            "plus_t03_c0_v0_i08",
+            "plus_t05_c0_v0_i07",
+            "plus_t05_c2_v1_i07"
+          ]
+        },
+        "action_protected vs norm_only": {
+          "gains": [
+            "plus_t01_c1_v0_i08",
+            "plus_t01_c2_v0_i07",
+            "plus_t02_c1_v1_i07",
+            "plus_t02_c2_v0_i07",
+            "plus_t02_c2_v0_i08",
+            "plus_t02_c2_v1_i07",
+            "plus_t05_c2_v1_i08",
+            "plus_t07_c2_v1_i08"
+          ],
+          "losses": [
+            "plus_t00_c2_v1_i07",
+            "plus_t01_c2_v0_i08",
+            "plus_t05_c2_v1_i07"
+          ]
+        }
+      }
+    },
+    "Light Conditions": {
+      "cases": 36,
+      "successes": {
+        "none": 31,
+        "norm_only": 30,
+        "action_protected": 30
+      },
+      "contrasts": {
+        "norm_only vs none": {
+          "gains": [
+            "plus_t06_c0_v0_i07",
+            "plus_t06_c0_v1_i07"
+          ],
+          "losses": [
+            "plus_t03_c0_v0_i07",
+            "plus_t03_c0_v0_i08",
+            "plus_t05_c0_v0_i07"
+          ]
+        },
+        "action_protected vs none": {
+          "gains": [
+            "plus_t06_c0_v0_i07",
+            "plus_t06_c0_v1_i07"
+          ],
+          "losses": [
+            "plus_t03_c0_v0_i07",
+            "plus_t03_c0_v0_i08",
+            "plus_t05_c0_v0_i07"
+          ]
+        },
+        "action_protected vs norm_only": {
+          "gains": [],
+          "losses": []
+        }
+      }
+    },
+    "Background Textures": {
+      "cases": 32,
+      "successes": {
+        "none": 12,
+        "norm_only": 12,
+        "action_protected": 14
+      },
+      "contrasts": {
+        "norm_only vs none": {
+          "gains": [
+            "plus_t02_c1_v1_i08",
+            "plus_t05_c1_v0_i07"
+          ],
+          "losses": [
+            "plus_t01_c1_v0_i08",
+            "plus_t01_c1_v1_i08"
+          ]
+        },
+        "action_protected vs none": {
+          "gains": [
+            "plus_t02_c1_v1_i07",
+            "plus_t02_c1_v1_i08",
+            "plus_t05_c1_v0_i07"
+          ],
+          "losses": [
+            "plus_t01_c1_v1_i08"
+          ]
+        },
+        "action_protected vs norm_only": {
+          "gains": [
+            "plus_t01_c1_v0_i08",
+            "plus_t02_c1_v1_i07"
+          ],
+          "losses": []
+        }
+      }
+    },
+    "Sensor Noise": {
+      "cases": 32,
+      "successes": {
+        "none": 20,
+        "norm_only": 18,
+        "action_protected": 21
+      },
+      "contrasts": {
+        "norm_only vs none": {
+          "gains": [
+            "plus_t01_c2_v0_i08"
+          ],
+          "losses": [
+            "plus_t02_c2_v0_i08",
+            "plus_t05_c2_v1_i08",
+            "plus_t07_c2_v1_i08"
+          ]
+        },
+        "action_protected vs none": {
+          "gains": [
+            "plus_t01_c2_v0_i07",
+            "plus_t02_c2_v0_i07",
+            "plus_t02_c2_v1_i07"
+          ],
+          "losses": [
+            "plus_t00_c2_v1_i07",
+            "plus_t05_c2_v1_i07"
+          ]
+        },
+        "action_protected vs norm_only": {
+          "gains": [
+            "plus_t01_c2_v0_i07",
+            "plus_t02_c2_v0_i07",
+            "plus_t02_c2_v0_i08",
+            "plus_t02_c2_v1_i07",
+            "plus_t05_c2_v1_i08",
+            "plus_t07_c2_v1_i08"
+          ],
+          "losses": [
+            "plus_t00_c2_v1_i07",
+            "plus_t01_c2_v0_i08",
+            "plus_t05_c2_v1_i07"
+          ]
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "case_id": "clean_t00_i07",
+      "task_index": 0,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t00_i08",
+      "task_index": 0,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t01_i07",
+      "task_index": 1,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t01_i08",
+      "task_index": 1,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t02_i07",
+      "task_index": 2,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t02_i08",
+      "task_index": 2,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 0,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t03_i07",
+      "task_index": 3,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t03_i08",
+      "task_index": 3,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t04_i07",
+      "task_index": 4,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t04_i08",
+      "task_index": 4,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t05_i07",
+      "task_index": 5,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t05_i08",
+      "task_index": 5,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t06_i07",
+      "task_index": 6,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t06_i08",
+      "task_index": 6,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t07_i07",
+      "task_index": 7,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t07_i08",
+      "task_index": 7,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t08_i07",
+      "task_index": 8,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t08_i08",
+      "task_index": 8,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t09_i07",
+      "task_index": 9,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "clean_t09_i08",
+      "task_index": 9,
+      "category": "Clean",
+      "suite": "clean",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "clean",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t00_c0_v0_i07",
+      "task_index": 0,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_10",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t00_c0_v0_i08",
+      "task_index": 0,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_10",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t00_c0_v1_i07",
+      "task_index": 0,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_15",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t00_c0_v1_i08",
+      "task_index": 0,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_15",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t00_c1_v0_i07",
+      "task_index": 0,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_tb_19",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t00_c1_v0_i08",
+      "task_index": 0,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_tb_19",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t00_c1_v1_i07",
+      "task_index": 0,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_tb_1",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t00_c1_v1_i08",
+      "task_index": 0,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_tb_1",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t00_c2_v0_i07",
+      "task_index": 0,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_14",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t00_c2_v0_i08",
+      "task_index": 0,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_14",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t00_c2_v1_i07",
+      "task_index": 0,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_11",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t00_c2_v1_i08",
+      "task_index": 0,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_11",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t01_c0_v0_i07",
+      "task_index": 1,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_light_8",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t01_c0_v0_i08",
+      "task_index": 1,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_light_8",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t01_c0_v1_i07",
+      "task_index": 1,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_light_6",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t01_c0_v1_i08",
+      "task_index": 1,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_light_6",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i07",
+      "task_index": 1,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_table_25",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i08",
+      "task_index": 1,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_table_25",
+      "none": 1,
+      "norm_only": 0,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t01_c1_v1_i07",
+      "task_index": 1,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_table_26",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t01_c1_v1_i08",
+      "task_index": 1,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_table_26",
+      "none": 1,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t01_c2_v0_i07",
+      "task_index": 1,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_48",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t01_c2_v0_i08",
+      "task_index": 1,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_48",
+      "none": 0,
+      "norm_only": 1,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t01_c2_v1_i07",
+      "task_index": 1,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_8",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t01_c2_v1_i08",
+      "task_index": 1,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_8",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t02_c0_v0_i07",
+      "task_index": 2,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_5",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t02_c0_v0_i08",
+      "task_index": 2,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_5",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t02_c0_v1_i07",
+      "task_index": 2,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_35",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t02_c0_v1_i08",
+      "task_index": 2,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_35",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t02_c1_v0_i07",
+      "task_index": 2,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_tb_12",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t02_c1_v0_i08",
+      "task_index": 2,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_tb_12",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t02_c1_v1_i07",
+      "task_index": 2,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_table_13",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t02_c1_v1_i08",
+      "task_index": 2,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_table_13",
+      "none": 0,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t02_c2_v0_i07",
+      "task_index": 2,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_39",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t02_c2_v0_i08",
+      "task_index": 2,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_39",
+      "none": 1,
+      "norm_only": 0,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i07",
+      "task_index": 2,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_20",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i08",
+      "task_index": 2,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_20",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i07",
+      "task_index": 3,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_31",
+      "none": 1,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i08",
+      "task_index": 3,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_31",
+      "none": 1,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t03_c0_v1_i07",
+      "task_index": 3,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_41",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t03_c0_v1_i08",
+      "task_index": 3,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_41",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t03_c1_v0_i07",
+      "task_index": 3,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_tb_2",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t03_c1_v0_i08",
+      "task_index": 3,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_tb_2",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t03_c1_v1_i07",
+      "task_index": 3,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_table_2",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t03_c1_v1_i08",
+      "task_index": 3,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_table_2",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t03_c2_v0_i07",
+      "task_index": 3,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_0_noise_33",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t03_c2_v0_i08",
+      "task_index": 3,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_0_noise_33",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t03_c2_v1_i07",
+      "task_index": 3,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_0_noise_38",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t03_c2_v1_i08",
+      "task_index": 3,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_0_noise_38",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t04_c0_v0_i07",
+      "task_index": 4,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_16",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t04_c0_v0_i08",
+      "task_index": 4,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_16",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t04_c0_v1_i07",
+      "task_index": 4,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_11",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t04_c0_v1_i08",
+      "task_index": 4,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_11",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t04_c1_v0_i07",
+      "task_index": 4,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_28",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t04_c1_v0_i08",
+      "task_index": 4,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_28",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t04_c1_v1_i07",
+      "task_index": 4,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_1",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t04_c1_v1_i08",
+      "task_index": 4,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_1",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t04_c2_v0_i07",
+      "task_index": 4,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_2",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t04_c2_v0_i08",
+      "task_index": 4,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_2",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t04_c2_v1_i07",
+      "task_index": 4,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_33",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t04_c2_v1_i08",
+      "task_index": 4,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_33",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t05_c0_v0_i07",
+      "task_index": 5,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_11",
+      "none": 1,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t05_c0_v0_i08",
+      "task_index": 5,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_11",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t05_c0_v1_i07",
+      "task_index": 5,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_2",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t05_c0_v1_i08",
+      "task_index": 5,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_2",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t05_c1_v0_i07",
+      "task_index": 5,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_tb_12",
+      "none": 0,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t05_c1_v0_i08",
+      "task_index": 5,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_tb_12",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t05_c1_v1_i07",
+      "task_index": 5,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_table_1",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t05_c1_v1_i08",
+      "task_index": 5,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_table_1",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t05_c2_v0_i07",
+      "task_index": 5,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_34",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t05_c2_v0_i08",
+      "task_index": 5,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_34",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t05_c2_v1_i07",
+      "task_index": 5,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_39",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t05_c2_v1_i08",
+      "task_index": 5,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_39",
+      "none": 1,
+      "norm_only": 0,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t06_c0_v0_i07",
+      "task_index": 6,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_16",
+      "none": 0,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t06_c0_v0_i08",
+      "task_index": 6,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_16",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t06_c0_v1_i07",
+      "task_index": 6,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_14",
+      "none": 0,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t06_c0_v1_i08",
+      "task_index": 6,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_14",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t06_c1_v0_i07",
+      "task_index": 6,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_tb_15",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t06_c1_v0_i08",
+      "task_index": 6,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_tb_15",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t06_c1_v1_i07",
+      "task_index": 6,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_tb_19",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t06_c1_v1_i08",
+      "task_index": 6,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_tb_19",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t06_c2_v0_i07",
+      "task_index": 6,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_23",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t06_c2_v0_i08",
+      "task_index": 6,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_23",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t06_c2_v1_i07",
+      "task_index": 6,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_20",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t06_c2_v1_i08",
+      "task_index": 6,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_20",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t07_c0_v0_i07",
+      "task_index": 7,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_light_15",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t07_c0_v0_i08",
+      "task_index": 7,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_light_15",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t07_c0_v1_i07",
+      "task_index": 7,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_light_11",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t07_c0_v1_i08",
+      "task_index": 7,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_light_11",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t07_c1_v0_i07",
+      "task_index": 7,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_4",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t07_c1_v0_i08",
+      "task_index": 7,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_4",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t07_c1_v1_i07",
+      "task_index": 7,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_1",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t07_c1_v1_i08",
+      "task_index": 7,
+      "category": "Background Textures",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_1",
+      "none": 0,
+      "norm_only": 0,
+      "action_protected": 0
+    },
+    {
+      "case_id": "plus_t07_c2_v0_i07",
+      "task_index": 7,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_0_noise_41",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t07_c2_v0_i08",
+      "task_index": 7,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_0_noise_41",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t07_c2_v1_i07",
+      "task_index": 7,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_0_noise_11",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t07_c2_v1_i08",
+      "task_index": 7,
+      "category": "Sensor Noise",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_0_noise_11",
+      "none": 1,
+      "norm_only": 0,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t08_c0_v0_i07",
+      "task_index": 8,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_18",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t08_c0_v0_i08",
+      "task_index": 8,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_18",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t08_c0_v1_i07",
+      "task_index": 8,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 7,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_20",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    },
+    {
+      "case_id": "plus_t08_c0_v1_i08",
+      "task_index": 8,
+      "category": "Light Conditions",
+      "suite": "plus",
+      "init_state_id": 8,
+      "policy_seed": 7,
+      "perturbation": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_20",
+      "none": 1,
+      "norm_only": 1,
+      "action_protected": 1
+    }
+  ],
+  "sources": {
+    "alignment/v123_action_protected_alignment/development/verified_prefix_clean20_plus80_20261120.json": "3b9ad4acf2800d90bfe04395e15d789aa9d000fa56ba9c1977791a6eafc29556",
+    "alignment/v123_action_protected_alignment/development/norm_only/verified_shard5.json": "034fec34c354300cf8dc47c9d4d0108dca2d0af80c6b48535bfc29221e3e8f30",
+    "alignment/v123_action_protected_alignment/development/action_protected/verified_shard5.json": "21f0e8e690484fbd60151f0f06bc53fbf231b4791b43f82293aaf81a2b5d893f"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "state": "frozen_identical_resume_after_two_terminal_renderer_failures",
+  "created_UTC": "2026-11-10T07:26:11.100373+00:00",
+  "training_plan_sha256": "5810b394a6831ac24f8a63febe1bda6891bf065b2c9239e5be529b7cd1bd5def",
+  "original_policy_source_sha256": "ac1f874ff32173e4483e33f221e2286d47b44e1745b5f1473b15598e1f9f102f",
+  "selection": "Only original terminal infrastructure-error slots; keep every completed outcome regardless of success",
+  "slots": [
+    {
+      "mode": "native_official_aug",
+      "shard": 3,
+      "original_GPU": "6920460",
+      "original_failure": {
+        "job": "6920460",
+        "state": "FAILED",
+        "allocated_GPU_seconds": 739,
+        "exit_code": "1:0",
+        "node": "compute-node"
+      },
+      "original_status_snapshot": "/path/to/Conv_AI/alignment/v21/evaluation/recovery1/archive/native_official_aug_shard3/status.json",
+      "original_root_error": "Renderer died/pipe EOF; cleanup BrokenPipe masked EOF. No child traceback or exit signal stored; root cause unproven.",
+      "case_ids": [
+        "clean_case003",
+        "clean_case007",
+        "plus_case001",
+        "plus_case005",
+        "plus_case009",
+        "plus_case013",
+        "plus_case017",
+        "plus_case021",
+        "plus_case025",
+        "plus_case029"
+      ],
+      "preserved_case_ids": [
+        "clean_case003"
+      ],
+      "preserved_outcomes": [
+        {
+          "case_id": "clean_case003",
+          "success": true,
+          "steps": 195,
+          "termination_reason": "simulator_success"
+        }
+      ],
+      "preserved_artifacts": [
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/clean/clean_case003/metadata.json",
+          "sha256": "551ee4534835e57d5276c0060d03f3210a29b028f982c19cb35257121379e879"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/clean/clean_case003/reset.json",
+          "sha256": "fee9f4992618fce995198e542435f577c6a78781916abf690b454952fe737495"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/clean/clean_case003/first_input.json",
+          "sha256": "9d5b3a62e223dd9bf72d4cea5510b3a5889d297a2dadad3d36f1b5bb0bf0474c"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/clean/clean_case003/initial_sim_state.npy",
+          "sha256": "96b14566697ca643d9ee6ae613646cc3b3da205b1ecfd4424384e954b81e2383"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/clean/clean_case003/actions.npy",
+          "sha256": "f1cb654cd50492824f7e1362f5495bee470bdb33c5d68cbced04f40abaf6e011"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/clean/clean_case003/action_trace.jsonl",
+          "sha256": "446d19aeff469788c523e1c5f0c3fac9dbbb7c1e856c545784e236783e445e76"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_aug/seed0/shard03/clean/clean_case003/simulator_rollout.mp4",
+          "sha256": "5b4c9dd928b441456488822a6f49425bf9ca6609ab39cd07827b551842075831"
+        }
+      ],
+      "incomplete_cases": [
+        {
+          "case_id": "clean_case007",
+          "trace_snapshot": "/path/to/Conv_AI/alignment/v21/evaluation/recovery1/archive/native_official_aug_shard3/clean_case007/action_trace.jsonl",
+          "first_input_snapshot": "/path/to/Conv_AI/alignment/v21/evaluation/recovery1/archive/native_official_aug_shard3/clean_case007/first_input.json",
+          "state_snapshot": "/path/to/Conv_AI/alignment/v21/evaluation/recovery1/archive/native_official_aug_shard3/clean_case007/initial_sim_state.npy"
+        }
+      ],
+      "planned_new_valid_trials": 9
+    },
+    {
+      "mode": "native_official_memory",
+      "shard": 0,
+      "original_GPU": "6920461",
+      "original_failure": {
+        "job": "6920461",
+        "state": "FAILED",
+        "allocated_GPU_seconds": 1254,
+        "exit_code": "1:0",
+        "node": "compute-node"
+      },
+      "original_status_snapshot": "/path/to/Conv_AI/alignment/v21/evaluation/recovery1/archive/native_official_memory_shard0/status.json",
+      "original_root_error": "Renderer died/pipe EOF; cleanup BrokenPipe masked EOF. No child traceback or exit signal stored; root cause unproven.",
+      "case_ids": [
+        "clean_case000",
+        "clean_case004",
+        "clean_case008",
+        "plus_case002",
+        "plus_case006",
+        "plus_case010",
+        "plus_case014",
+        "plus_case018",
+        "plus_case022",
+        "plus_case026"
+      ],
+      "preserved_case_ids": [
+        "clean_case000"
+      ],
+      "preserved_outcomes": [
+        {
+          "case_id": "clean_case000",
+          "success": true,
+          "steps": 267,
+          "termination_reason": "simulator_success"
+        }
+      ],
+      "preserved_artifacts": [
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case000/metadata.json",
+          "sha256": "867f2478ebb829b042bdd5fecd32dabf80cf3a31d417b8c4b4c7dc289c9a1fa5"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case000/reset.json",
+          "sha256": "fee9f4992618fce995198e542435f577c6a78781916abf690b454952fe737495"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case000/first_input.json",
+          "sha256": "7c548f59441e4983a6851eea10d227dee9c427d172469e7cfbab100bbceb9ff9"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case000/initial_sim_state.npy",
+          "sha256": "1e4da87c21104438e3e14a6bd3955184b81f7a48d6ad780701ba96cf8dbe2a91"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case000/actions.npy",
+          "sha256": "dc44c623599ced3c5f4de9b5e78fec72886f36c926192b370e32b7e890bbde8a"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case000/action_trace.jsonl",
+          "sha256": "867a82534ccc70237405c2d1582f6564147759e8b36bc15873f6e197c8bb3de7"
+        },
+        {
+          "path": "/path/to/Conv_AI/alignment/v21/outputs/sharded_eval5000_attempt0/native_official_memory/seed0/shard00/clean/clean_case000/simulator_rollout.mp4",
+          "sha256": "d6e80148bb793d762c070d4139ce80f9ad805678238154f57898ba2029e6658d"
+        }
+      ],
+      "incomplete_cases": [
+        {
+          "case_id": "clean_case004",
+          "trace_snapshot": "/path/to/Conv_AI/alignment/v21/evaluation/recovery1/archive/native_official_memory_shard0/clean_case004/action_trace.jsonl",
+          "first_input_snapshot": "/path/to/Conv_AI/alignment/v21/evaluation/recovery1/archive/native_official_memory_shard0/clean_case004/first_input.json",
+          "state_snapshot": "/path/to/Conv_AI/alignment/v21/evaluation/recovery1/archive/native_official_memory_shard0/clean_case004/initial_sim_state.npy"
+        }
+      ],
+      "planned_new_valid_trials": 9
+    }
+  ],
+  "preserved_valid_outcomes": 2,
+  "incomplete_attempts": 2,
+  "planned_new_valid_trials": 18,
+  "original_valid_total": 62,
+  "final_valid_total_required": 80,
+  "maximum_recovery_attempts_per_slot": 1,
+  "policy_checkpoint_cases_sampler_horizon_teacher_head_LR_and_RNG_change": false,
+  "resource_only_changes": "Alternative healthy H100 nodes; same oneGPU8CPU96G45min. Enable faulthandler and exception-only child-exit log.",
+  "failure_cause": "Unknown renderer termination; no evidence yet that a GPU mapping/model/action error caused it. Do not claim a proven hardware fix.",
+  "accounting": "Include original739/1254 failed GPU seconds once plus both resumed segments. Latency scopes separate; no pooled median from medians.",
+  "formal_or_reserved": false,
+  "goal_achieved": false,
+  "sources": {
+    "alignment/v21/evaluation/recovery1/common.py": "39472031fb131af5aa8f60a683aab6e26a6565002b36bfef2ea8d96848698f6d",
+    "alignment/v21/evaluation/recovery1/submit.py": "998df38236b92243409a21740b8fda7b6b192e6ed5a1a5cb97405ebf40eae61d",
+    "alignment/v21/evaluation/recovery1/report.py": "08daebbf3c3f20f6e7536274f4aaec22e63dceeaa625e690a4b2632c8252decb",
+    "alignment/v21/evaluation/recovery1/prepare.py": "147317b44f48900075de90ef94fb8afd09b79a99e86125b719ade02f6c50241c",
+    "alignment/v21/evaluation/recovery1/launch.py": "15ad3ba54cab62bcebed578802871bad3f800e362e6cf72b13be63b0cd643388",
+    "alignment/v21/evaluation/recovery1/report.sbatch": "a05dd1ccdfdc5d96baf014def7775b69ac97a03ab2ab93dbd1eef16f6e309482",
+    "alignment/v21/evaluation/recovery1/preflight.sbatch": "d9f6b91358cabbaff40fb2fa3e05feef5c2fbd906cc01fe9c7286ebc8403375f",
+    "alignment/v21/evaluation/recovery1/retry.sbatch": "484cb22cf883e2e6e87e4b81d8f30d19147adbb6acde625591f965796172bbed",
+    "alignment/v21/evaluation/recovery1/submit.sbatch": "b6c7ea90dcaeca0cbb6f17475102440d732ba10381d3ab88ac32ff73a5d89625",
+    "alignment/v21/evaluation/recovery1/archive/native_official_memory_shard0/status.json": "eb7762ace947305574b09fff7d17126d41dd2d6e8da44b79dc3138c7fe72cda7",
+    "alignment/v21/evaluation/recovery1/archive/native_official_memory_shard0/control-6920461.log": "9080ef337e61aa40d942d65638846244beaae74d8f0e5ed216028f0daf40e0f0",
+    "alignment/v21/evaluation/recovery1/archive/native_official_memory_shard0/checkpoint_restore_exact.json": "2a930497132bc921481bbae282cea3f5514ac009bb9f7d1866fb3e7a8aa3ab03",
+    "alignment/v21/evaluation/recovery1/archive/native_official_memory_shard0/clean_case004/initial_sim_state.npy": "e463673b04b343674409bb535469bf55000e1fd48eea8d6a4d0de6eb0e25f2a5",
+    "alignment/v21/evaluation/recovery1/archive/native_official_memory_shard0/clean_case004/action_trace.jsonl": "b1ab3cc20a6aebd4ff76842775e664adcddf9aebd0114abdc0d7b5b2a0bd85d3",
+    "alignment/v21/evaluation/recovery1/archive/native_official_memory_shard0/clean_case004/first_input.json": "ed39915a165f6d878d9b1590b557ba58d322b168fc352418bc959a295f674e52",
+    "alignment/v21/evaluation/recovery1/archive/native_official_memory_shard0/clean_case004/reset.json": "fee9f4992618fce995198e542435f577c6a78781916abf690b454952fe737495",
+    "alignment/v21/evaluation/recovery1/archive/native_official_aug_shard3/control-6920460.log": "5f6813c2bd74afd1f12ef7ff4da60e6ef127a171d30b235ee0eb446dc78b944a",
+    "alignment/v21/evaluation/recovery1/archive/native_official_aug_shard3/status.json": "3a34839bf234288be199d1ed7890e57a6215d139833f747cb138f7b2b4702e85",
+    "alignment/v21/evaluation/recovery1/archive/native_official_aug_shard3/checkpoint_restore_exact.json": "2a930497132bc921481bbae282cea3f5514ac009bb9f7d1866fb3e7a8aa3ab03",
+    "alignment/v21/evaluation/recovery1/archive/native_official_aug_shard3/clean_case007/initial_sim_state.npy": "b34d263d8dcbf86e8361b1cda6588ed32a4774ba5778bc834108aaf7d3342769",
+    "alignment/v21/evaluation/recovery1/archive/native_official_aug_shard3/clean_case007/action_trace.jsonl": "bab171951c19fcf6b83dd9b37aad1515923058f05e6b73d53ef489ebba5d9661",
+    "alignment/v21/evaluation/recovery1/archive/native_official_aug_shard3/clean_case007/first_input.json": "6b2f890fb032f2b1fcd9430848cae1013cc5565462591da113b1a5c792457895",
+    "alignment/v21/evaluation/recovery1/archive/native_official_aug_shard3/clean_case007/reset.json": "fee9f4992618fce995198e542435f577c6a78781916abf690b454952fe737495",
+    "alignment/v21/evaluation/source_plan.json": "a8ef820c34163f42a3c96479314a31dda7868154972c30296f050464e8340915",
+    "alignment/v21/evaluation/binding.json": "2e3d85e10c7d932e8375f2edb94afc2a7437b22a116b039ac2195abd8a8985ac",
+    "alignment/v21/evaluation/jobs.json": "ed5c1a926ebf9574b7e90abd4c57998625d391c34877354fc7410cfdc8dd03a4",
+    "alignment/v21/evaluation/post_analysis_revision1/plan.json": "930498e8766557bacec065bd68580179974e20a83ef4593b683373d21f802bc6",
+    "alignment/v21/evaluation/post_analysis_revision1/CPU_qualification.json": "d4414e9496a5e244fc062372753bf77a3bca2232017aedbbd274e8e21c917773"
+  },
+  "identity_sha256": "a4bd215c48cd6b31bc2d71fd93f376fc45d6cb72ef48b761db713df58f3fb42f"
+}

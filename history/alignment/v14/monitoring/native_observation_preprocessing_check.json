@@ -1,0 +1,32 @@
+{
+  "status": "completed_targeted_static_preprocessing_comparison",
+  "checked_UTC": "2026-11-09T05:54:03.697314+00:00",
+  "motivation": "New C0 native-render validation loss exceeds old LeRobot-domain loss; check simple trainer/policy preprocessing mismatch without new model execution",
+  "scope": "Static code plus existing actual-native renderer contracts, not a newly rendered pixel comparison",
+  "camera_order": [
+    "agentview_image",
+    "robot0_eye_in_hand_image"
+  ],
+  "cache_RGB_orientation": "both axes reversed exactly once, stored contiguous",
+  "policy_RGB_orientation": "both axes reversed exactly once, stored contiguous",
+  "Windows_current_extra_flip": false,
+  "proprio": "eef_pos + quat2axisangle(native eef_quat) + gripper_qpos, float32",
+  "CurrentObservation_dataclass_applies_no_extra_transform": true,
+  "static_RGB_and_proprio_construction_match": true,
+  "old_LeRobot_correspondence_now_verified": false,
+  "reason_for_old_new_C0_loss_difference_isolated": false,
+  "new_GPU_measurements": 0,
+  "new_rollouts": 0,
+  "changed_model_source": false,
+  "source_sha256": {
+    "alignment/v14/render_cache.py": "52cfb433b36922ccc9fd8e2f3851ec2b945a1882de63b9e705aeddf7935304a5",
+    "alignment/v14/data.py": "36b3ef209fadc53cc61e81c77b5d2ca76c0fd857eb0047986790e1902208ec0f",
+    "alignment/scripts/evaluate_plus.py": "d01f9e6437ac58549809f9ceaa1af450708bf525720888ac98cf21826d350086",
+    "phase1/scripts/run_diagnostic.py": "c24dad09bd14268a12974cbde14b789536a9fae97d6fceda1d5d6b01256a33eb",
+    "phase1/wrappers/models.py": "3fb5ea4c91d1148d14d3478f8a0f663c39c024386c8b4d59ac4e02e3831dd4a5"
+  },
+  "old_new_validation_virtual_indices_equal": true,
+  "old_new_initial_validation_sample_order_equal": true,
+  "validation_action_and_future_noise_seed_static_rule": "900 + original virtual index in both v12 and v14 validators",
+  "same_action_noise_numerical_old_new_replay_performed": false
+}

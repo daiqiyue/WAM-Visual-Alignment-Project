@@ -1,0 +1,60 @@
+{
+  "utc": "2026-11-21T10:54:22.508355+00:00",
+  "status": "7216065|COMPLETED|0:0",
+  "exact_matched_window_sequence": true,
+  "step": 15000,
+  "new_updates": 5000,
+  "checkpoint": {
+    "path": "/path/to/Conv_AI/alignment/v223_all_reader_surface/production/GPU_7216065/checkpoint_15000.pt.gz",
+    "bytes": 91019887,
+    "sha256": "5867338df0e221cc026b28df5b65b2d3c31624dc7ff4af0458b16c4dd17715e4",
+    "format": "gzip_of_original_torch_serialization",
+    "uncompressed_bytes": 98544149,
+    "uncompressed_sha256": "db136ce38078f150b7b90f9a2849b8a1c0183d17e2f11e7958db6769563bf951",
+    "exact_training_resume_available": true,
+    "tensor_or_optimizer_precision_changed": false
+  },
+  "original_clean_validation": true,
+  "controls_verified": true,
+  "closedloop": false,
+  "metrics": {
+    "mae": {
+      "native": 0.012061008645549248,
+      "all_reader": 0.012076964015527816,
+      "change_percent": 0.13228885284364278,
+      "episode_delta_95": [
+        -1.4523034069540654e-05,
+        4.645299420996996e-05
+      ]
+    },
+    "first_four": {
+      "native": 0.012053789378097663,
+      "all_reader": 0.012072803546720188,
+      "change_percent": 0.1577443244285881,
+      "episode_delta_95": [
+        -2.7110014794538627e-05,
+        6.52440365195109e-05
+      ]
+    },
+    "surface_versus_initial": {
+      "held_surface_mse": {
+        "initial": 0.00036094779352424666,
+        "current": 0.0003647376333617558,
+        "change_percent": 1.0499689721069183
+      },
+      "held_control_mse": {
+        "initial": 0.010717794015818072,
+        "current": 0.010632505874127673,
+        "change_percent": -0.7957620902633855
+      }
+    }
+  },
+  "source_sha256": {
+    "/path/to/Conv_AI/alignment/v223_all_reader_surface/production/GPU_7216065/completed.json": "99e10d7485628ffbb42b7b93698d06f8240131b775d363081d6e176b789d418e",
+    "/path/to/Conv_AI/alignment/v223_all_reader_surface/production/GPU_7216065/updates.jsonl": "9094a6b908f49b919d328b1162ceedf1de349312d12cb0241c5eca2ced7350be",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/updates.jsonl": "526b984cf678a0dc5c71df629f6f602b133bd82fc201975696f1800b2205241c",
+    "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/validation_15000.json": "d36748df897baf9ba97c21c8c416eed5bf600dc7b770312be085296aab43e5e3",
+    "/path/to/Conv_AI/alignment/v223_all_reader_surface/production/GPU_7216065/validation_15000.json": "def88bc3184c8c450e0394426bd4aa85faaa49f5ce4226a0d27c5f002d425d1d",
+    "/path/to/Conv_AI/alignment/v223_all_reader_surface/production/GPU_7216065/validation_10000.json": "316b743b35a4a0c704c3e0bb082db7aa3d37d51a28e5f063c1c4d5d1a616ca1f"
+  }
+}

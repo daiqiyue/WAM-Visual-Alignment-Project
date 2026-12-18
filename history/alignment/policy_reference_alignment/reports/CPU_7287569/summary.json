@@ -1,0 +1,282 @@
+{
+  "status": "completed",
+  "cpu_job": "7287569",
+  "new_rollouts": 280,
+  "reused_rollouts": 280,
+  "metrics": [
+    {
+      "arm": "contact_native_15k",
+      "label": "Continuation control",
+      "group": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "success_rate": 1.0
+    },
+    {
+      "arm": "kv_weight_stronger",
+      "label": "+ K/V alignment",
+      "group": "Clean",
+      "successes": 19,
+      "trials": 20,
+      "success_rate": 0.95
+    },
+    {
+      "arm": "reference_control",
+      "label": "+ Fixed reference",
+      "group": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "success_rate": 1.0
+    },
+    {
+      "arm": "reference_and_KV",
+      "label": "+ Reference + K/V",
+      "group": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "success_rate": 1.0
+    },
+    {
+      "arm": "contact_native_15k",
+      "label": "Continuation control",
+      "group": "OOD",
+      "successes": 66,
+      "trials": 120,
+      "success_rate": 0.55
+    },
+    {
+      "arm": "kv_weight_stronger",
+      "label": "+ K/V alignment",
+      "group": "OOD",
+      "successes": 65,
+      "trials": 120,
+      "success_rate": 0.5416666666666666
+    },
+    {
+      "arm": "reference_control",
+      "label": "+ Fixed reference",
+      "group": "OOD",
+      "successes": 67,
+      "trials": 120,
+      "success_rate": 0.5583333333333333
+    },
+    {
+      "arm": "reference_and_KV",
+      "label": "+ Reference + K/V",
+      "group": "OOD",
+      "successes": 64,
+      "trials": 120,
+      "success_rate": 0.5333333333333333
+    },
+    {
+      "arm": "contact_native_15k",
+      "label": "Continuation control",
+      "group": "Light Conditions",
+      "successes": 34,
+      "trials": 40,
+      "success_rate": 0.85
+    },
+    {
+      "arm": "kv_weight_stronger",
+      "label": "+ K/V alignment",
+      "group": "Light Conditions",
+      "successes": 36,
+      "trials": 40,
+      "success_rate": 0.9
+    },
+    {
+      "arm": "reference_control",
+      "label": "+ Fixed reference",
+      "group": "Light Conditions",
+      "successes": 34,
+      "trials": 40,
+      "success_rate": 0.85
+    },
+    {
+      "arm": "reference_and_KV",
+      "label": "+ Reference + K/V",
+      "group": "Light Conditions",
+      "successes": 34,
+      "trials": 40,
+      "success_rate": 0.85
+    },
+    {
+      "arm": "contact_native_15k",
+      "label": "Continuation control",
+      "group": "Background Textures",
+      "successes": 12,
+      "trials": 40,
+      "success_rate": 0.3
+    },
+    {
+      "arm": "kv_weight_stronger",
+      "label": "+ K/V alignment",
+      "group": "Background Textures",
+      "successes": 10,
+      "trials": 40,
+      "success_rate": 0.25
+    },
+    {
+      "arm": "reference_control",
+      "label": "+ Fixed reference",
+      "group": "Background Textures",
+      "successes": 13,
+      "trials": 40,
+      "success_rate": 0.325
+    },
+    {
+      "arm": "reference_and_KV",
+      "label": "+ Reference + K/V",
+      "group": "Background Textures",
+      "successes": 10,
+      "trials": 40,
+      "success_rate": 0.25
+    },
+    {
+      "arm": "contact_native_15k",
+      "label": "Continuation control",
+      "group": "Sensor Noise",
+      "successes": 20,
+      "trials": 40,
+      "success_rate": 0.5
+    },
+    {
+      "arm": "kv_weight_stronger",
+      "label": "+ K/V alignment",
+      "group": "Sensor Noise",
+      "successes": 19,
+      "trials": 40,
+      "success_rate": 0.475
+    },
+    {
+      "arm": "reference_control",
+      "label": "+ Fixed reference",
+      "group": "Sensor Noise",
+      "successes": 20,
+      "trials": 40,
+      "success_rate": 0.5
+    },
+    {
+      "arm": "reference_and_KV",
+      "label": "+ Reference + K/V",
+      "group": "Sensor Noise",
+      "successes": 20,
+      "trials": 40,
+      "success_rate": 0.5
+    }
+  ],
+  "anchored_alignment_contrasts": {
+    "Clean": {
+      "arm": "reference_and_KV",
+      "reference_arm": "reference_control",
+      "cases": 20,
+      "wins": [],
+      "losses": [],
+      "net_percentage_points": 0.0,
+      "task_cluster_95pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "OOD": {
+      "arm": "reference_and_KV",
+      "reference_arm": "reference_control",
+      "cases": 120,
+      "wins": [
+        "plus_t03_c0_v1_i08",
+        "plus_t05_c0_v1_i07",
+        "plus_t05_c2_v0_i07",
+        "plus_t05_c2_v1_i07",
+        "plus_t08_c2_v1_i07"
+      ],
+      "losses": [
+        "plus_t01_c2_v0_i08",
+        "plus_t02_c1_v1_i08",
+        "plus_t03_c1_v0_i07",
+        "plus_t05_c0_v0_i07",
+        "plus_t05_c1_v0_i07",
+        "plus_t05_c2_v1_i08",
+        "plus_t08_c2_v1_i08",
+        "plus_t09_c0_v1_i08"
+      ],
+      "net_percentage_points": -2.5,
+      "task_cluster_95pp": [
+        -5.0,
+        0.0
+      ]
+    },
+    "Light Conditions": {
+      "arm": "reference_and_KV",
+      "reference_arm": "reference_control",
+      "cases": 40,
+      "wins": [
+        "plus_t03_c0_v1_i08",
+        "plus_t05_c0_v1_i07"
+      ],
+      "losses": [
+        "plus_t05_c0_v0_i07",
+        "plus_t09_c0_v1_i08"
+      ],
+      "net_percentage_points": 0.0,
+      "task_cluster_95pp": [
+        -7.5,
+        7.5
+      ]
+    },
+    "Background Textures": {
+      "arm": "reference_and_KV",
+      "reference_arm": "reference_control",
+      "cases": 40,
+      "wins": [],
+      "losses": [
+        "plus_t02_c1_v1_i08",
+        "plus_t03_c1_v0_i07",
+        "plus_t05_c1_v0_i07"
+      ],
+      "net_percentage_points": -7.5,
+      "task_cluster_95pp": [
+        -15.0,
+        0.0
+      ]
+    },
+    "Sensor Noise": {
+      "arm": "reference_and_KV",
+      "reference_arm": "reference_control",
+      "cases": 40,
+      "wins": [
+        "plus_t05_c2_v0_i07",
+        "plus_t05_c2_v1_i07",
+        "plus_t08_c2_v1_i07"
+      ],
+      "losses": [
+        "plus_t01_c2_v0_i08",
+        "plus_t05_c2_v1_i08",
+        "plus_t08_c2_v1_i08"
+      ],
+      "net_percentage_points": 0.0,
+      "task_cluster_95pp": [
+        -7.5,
+        7.5
+      ]
+    }
+  },
+  "inputs": {
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/report.py": "80c2718eb68a6f23ad2e3cbc59910b1228c92bb5e4eba32bd64718d30b4e66d8",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/baseline_lineage/summary.json": "d0fd943492148cc352379669f0322edb54eb1f654d44a891033a579645ebe17a",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/REPORT_SOURCE_LOCK.json": "66ba1d9ac64b83d74b06104f0a43d1a7d4af83b1b0a77bab2354007f604cc564",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_control/development/summary.json": "fed51cbf81325c3b146570640f1bc231414077b29029b9928abc04a95dc7caa0",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_and_KV/development/summary.json": "2aca758356468e4c4ea007372676f7264de1f4c6ed0b5af48e187743df5a4aa2",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/development/summary.json": "0a2c5e3ffd90d4e8d4be9240430a5473d76967e2fc84e28088db60c1d45ccc86",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_10000.json": "79f631d66a4a85656e2059d9c532b102ddc0162b02e156bbd98d154d0a13ce25",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_10016.json": "eb4d3fa8f26bd96dfc99942d8eeb618ff99112c3dd7a564fecef5184f0720fb2",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_11000.json": "10f4a5982e5165d37bc388fed656bfb25fc2ec84ee58273f62a3a0f72a090566",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_0/validation_12500.json": "21c04f8855e86facb611f366b61532cadeb9d4585a23056e56d584ceb2e3ca11",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_control/GPU_7287300_attempt_1/validation_15000.json": "b787986a4592c0a72e103b6721d8d6038e79ae4f5f6daf312138271b3b883084",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_10000.json": "79f631d66a4a85656e2059d9c532b102ddc0162b02e156bbd98d154d0a13ce25",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_10016.json": "5c4576f1fdb55f91c7afb9d84ee9b95c307379cf94e3fe38df79eeb46d313d72",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_11000.json": "a11ce5d806cd4b693d2611c412360adf53d79fe4aa7bbcea9378469087bd453e",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_0/validation_12500.json": "bf54975c341aa5492f1c3cfa7262d319391c20526b899c55cf365c321e9a26c1",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training/reference_and_KV/GPU_7287301_attempt_1/validation_15000.json": "5abebd38618c7faa8d058c854c5767ccfa7a11b25820f26d8f904601ba3a73b1"
+  },
+  "scope": "One training seed, previously exposed development subset, not unseen/full LIBERO-Plus."
+}

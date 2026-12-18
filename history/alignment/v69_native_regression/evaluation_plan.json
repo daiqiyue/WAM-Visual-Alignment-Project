@@ -1,0 +1,338 @@
+{
+  "created_utc": "2026-11-18T04:22:31.280797+00:00",
+  "purpose": "zero-update nativeH17 memory restoration clean regression before further alignment training",
+  "model": {
+    "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v67_arps/outputs/none_main20000_attempt0/latest.pt",
+    "sha256": "908b2c731b1b68abd603928c18a9304c05d3736213ab5580c557f7b47ae89184",
+    "step": 20000,
+    "arm": "native_restore"
+  },
+  "cases": [
+    {
+      "case_id": "clean_t00_i07",
+      "suite": "clean",
+      "task_index": 0,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t00_i08",
+      "suite": "clean",
+      "task_index": 0,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 8
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t01_i07",
+      "suite": "clean",
+      "task_index": 1,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t01_i08",
+      "suite": "clean",
+      "task_index": 1,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 8
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t02_i07",
+      "suite": "clean",
+      "task_index": 2,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t02_i08",
+      "suite": "clean",
+      "task_index": 2,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+        "policy_seed": 7,
+        "init_state_id": 8
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t03_i07",
+      "suite": "clean",
+      "task_index": 3,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t03_i08",
+      "suite": "clean",
+      "task_index": 3,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 8
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t04_i07",
+      "suite": "clean",
+      "task_index": 4,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t04_i08",
+      "suite": "clean",
+      "task_index": 4,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+        "policy_seed": 7,
+        "init_state_id": 8
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t05_i07",
+      "suite": "clean",
+      "task_index": 5,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t05_i08",
+      "suite": "clean",
+      "task_index": 5,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+        "policy_seed": 7,
+        "init_state_id": 8
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t06_i07",
+      "suite": "clean",
+      "task_index": 6,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t06_i08",
+      "suite": "clean",
+      "task_index": 6,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+        "policy_seed": 7,
+        "init_state_id": 8
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t07_i07",
+      "suite": "clean",
+      "task_index": 7,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t07_i08",
+      "suite": "clean",
+      "task_index": 7,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+        "policy_seed": 7,
+        "init_state_id": 8
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t08_i07",
+      "suite": "clean",
+      "task_index": 8,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t08_i08",
+      "suite": "clean",
+      "task_index": 8,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+        "policy_seed": 7,
+        "init_state_id": 8
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t09_i07",
+      "suite": "clean",
+      "task_index": 9,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 7
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    },
+    {
+      "case_id": "clean_t09_i08",
+      "suite": "clean",
+      "task_index": 9,
+      "category": "Clean",
+      "spec": {
+        "base_task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+        "policy_seed": 7,
+        "init_state_id": 8
+      },
+      "exposure": "new initialization index by recorded protocols; not assumed unseen to training/C0"
+    }
+  ],
+  "selection": "all20 previously exposed clean development cases from v67, no outcome selection",
+  "shards": 4,
+  "cases_per_shard": 5,
+  "policy_seed": 7,
+  "checkpoint_step": 20000,
+  "new_training_updates": 0,
+  "max_new_rollouts": 20,
+  "no_OOD_evaluation": true,
+  "no_new_teacher": true,
+  "no_augmentation": true,
+  "changes": "only learned32 memory -> nativeH17 current+future784; retain trained video/actionLoRA and all other protocols",
+  "evaluation_scope": "diagnostic clean development; not v3 final or benchmark submission",
+  "original_v67_plan_sha256": "b75e901db00f76ef44dd8f9123f2a944f5e5ae6172f5a04161bacbc6d511a9f0",
+  "v68_audit_sha256": "6d433ab7e8e0a189694fc59f4e0cfb009fd0685ef7350b64e81f66fc42b30507",
+  "shared_cap_bytes": 400000000000,
+  "additional_asset_reservation_bytes": 500000000,
+  "actual_success_or_step_limit_is_final": true,
+  "infrastructure_failures_separate": true,
+  "sources": {
+    "alignment/v67_arps/verify.py": "91241d4fbe3b62cf9b23aba311390cac7583e5754157e860bf2af1948237e291",
+    "alignment/v67_arps/calibrate.py": "55f2018fad602ed4c7fda4b3001308ff4695e63e2c9dc18de8ba6ee2cda297dc",
+    "alignment/v67_arps/common.py": "284cc31c0d8b51784c5e381976d835b2115407ab482f88bfcc2534ff1f391f48",
+    "alignment/v67_arps/prepare_stats.py": "1ba4cc21fde9c3b38fa0f24e5323f7021ddca68d7c0ecf4cf4185d6639dfc4e5",
+    "alignment/v67_arps/utils.py": "30b332e1473506b2d3325e214a0053271e2cdc4661ad40fa564954bf9bc7a6e0",
+    "alignment/v67_arps/runtime.py": "54d4cb24b2fd5caf0ed72df277d50d160516da101ae95c518fdec47dabefa56e",
+    "alignment/v67_arps/train.py": "2edc2722e329d3bd2f4ca300edcac1c387439aeee2e257d746c3b03c2d979bc2",
+    "alignment/v67_arps/fetch_teacher.py": "b04d223269bfc264ca361ed4a84ab1f9e96f14893cc494d6e18fcd7323e3ac08",
+    "alignment/v67_arps/qualify.py": "635853f52f898f0efa655ff3e5fe91b29b8866ec3ae42549908a5ea06968bd74",
+    "alignment/v67_arps/teacher.py": "fdb4b53a8b8d29a73ca10558133de4dfe8c282b37e0c423585c3371d2624636d",
+    "alignment/v67_arps/update.py": "201f28fd17f5c70e0798f02412caf7a0a04e5d3237f6211e3029c372379fb17d",
+    "alignment/v67_arps/gpu_probe.py": "d1a80ef88e5adb571dc287852777b4e71506805f86adf7848155f770b50f47e3",
+    "alignment/v67_arps/qualify.sbatch": "8c9b37b91a6efc1874612c71354af257782667305d7925b996d0ef98f3631b1f",
+    "alignment/v67_arps/verify.sbatch": "fc407b74056cc83bf3206e3fb1d043a5e2062fa21dd63cabaf0f413914d8fefa",
+    "alignment/v67_arps/calibrate.sbatch": "90b690dc6c0e95c9051c4a5ccf8d9bf428f3e12ea9f2a3aa887b30cd74678a0a",
+    "alignment/v67_arps/stats.sbatch": "22e0509359e02e87b9c4e2f78cff85d7d3329725a954049425d5ed83979f7e93",
+    "alignment/v67_arps/train.sbatch": "7dba653b5ffcb3ae7b745eb1d98c1de3dcd4761d39568576e18e37e378a113c1",
+    "alignment/v67_arps/fetch_teacher.sbatch": "06c58029968ab0f818d8ee24a21cef76891393a3cc5b0ffb5377abf4b9b4de15",
+    "alignment/v67_arps/stats_completed.json": "3e6bab2bd80f25564a67268194b2366efd301b6cc747217c6b33d67c5bd9295d",
+    "alignment/v67_arps/teacher_assets_completed.json": "944d1c3d09e449529f119e34ebfd86f7e5501373bc1afb16e82b4a2069df4a81",
+    "alignment/v67_arps/resource_reservation.json": "40d65db51a30ecccad4bff75c62472365e8553ae1bf590beeb32b343ee010510",
+    "alignment/v66_arps/state.py": "2be0c25946d71374ea4da8a5d3b77979008ded950a6022b26de80802aac502aa",
+    "alignment/v66_arps/losses.py": "884279d919a1be8878aa63aaa8ebf6b1c88bc096631753ddec3200080f0b31c3",
+    "alignment/v66_arps/controls.py": "222215a32675c73bd0030c5b4f953adbc118e821d1ebe34a751414550eba8d7b",
+    "alignment/v66_arps/temporal.py": "11a5dfa94d932c2abbfcb56447634465d33bfcc0a868adefa787e568c4626609",
+    "alignment/v66_arps/teacher_fields.py": "3d7b3bcf3bedc7bd4a84128a7a48010c34e36c7b406df771cc65a1d39f3c756a",
+    "alignment/v66_arps/completion_verified.json": "ead2a5fb40c39bd6d3eb25b9a7b22901971d1d2abf37da3f9427c1a42fc682af",
+    "dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "alignment/configs/C0.json": "5076c9244ad3ed7099887363adc9abbe04aec19cd77cb2a7cebbcc71878bbce6",
+    "alignment/v3/runtime.py": "7146242bd9e8e6efde04935f3b5551cc47abc5225c4ba4608073d6693e8211ab",
+    "alignment/src/runtime.py": "baaa74996c6c2c02f14557903f80e13f67fd3e2da5ade40dc245582456ad464c",
+    "alignment/v6/data.py": "44b5e13900a0756f5809733b8fb1aaa0559fb447788bdb4ec782ee5f96b38c08",
+    "alignment/v6/checkpoint.py": "6285c3a9bcc558e8e5cd0c1f6b72b0182dbd119e33eaa338240029e5f3df122e",
+    "alignment/v6/storage.py": "4263cff3af6f574701477ea7e15c6fa21fde9ab4c1dca46d9ce0644bc9ba9c46",
+    "phase1/wrappers/models.py": "3fb5ea4c91d1148d14d3478f8a0f663c39c024386c8b4d59ac4e02e3831dd4a5",
+    "phase1/vendor/DiT4DiT/DiT4DiT/model/modules/action_model/ActionDiT.py": "052c2fa7cb35fdcad26eff2f0c28df3ee1d3627c65eb229f9c0d6f23c02800b8",
+    "phase1/vendor/DiT4DiT/DiT4DiT/model/modules/action_model/flow_matching_head/cross_attention_dit.py": "8ac2ab966e09aecaf888ca0e021ed1d8652e02cd84613dbcfba641e0da25570f",
+    "alignment/v67_arps/evaluate.py": "53ad95a9f4bc6b4cc563bb043b4c6d94f9cd3327cbb4812638b4d0e3e2cee0a5",
+    "alignment/v67_arps/pipeline.py": "8ebad50563418fc810b34cd9852eb75f432440cb07b81b5a561f4208fa378214",
+    "alignment/v67_arps/analyze_evaluation.py": "8bf0ecaafc7f91bd7eb41199fa773aee84d9c061b14eafce236ccba73f4806ed",
+    "alignment/v67_arps/prepare_evaluation.py": "1106b3b2410f0056c089af1ae675fee1f85ea2f0ac4a2ebb029843e5265e90fd",
+    "alignment/v67_arps/inference.py": "ad0762896af80a18e77e03f26941ab9db585364255ea52c48f6a50b4079fa992",
+    "alignment/v67_arps/evaluate.sbatch": "76a40efc6a36ecee2d64162369cc299bf7cf2fc921bd4b0fdaabe9be2fa9e705",
+    "alignment/v67_arps/pipeline.sbatch": "4ecfd6b0bfcff6946bb6ad8e4261b6c464bc9c774b45a2f385f00af96b96e555",
+    "alignment/v67_arps/experiment_plan.json": "e09ee41dc0fe06b649a09ceaebed6fc5ea3df8717b6132fd8fc937fac2877b9c",
+    "alignment/v3/evaluate.py": "b2227f073b10b6b59bac77e36504c743c08acc4121b81953cfeb28cc6e53d3ef",
+    "alignment/v3/formal_render.py": "77b5def725b0d4532a481c49e5310f3b20ac32ac96d7a461450ce06e97103b1a",
+    "alignment/v33/evaluate.py": "2496dab8f4593af096123c49b44a6aee9a3b4c431ca0d93993d3422df44a9f3f",
+    "alignment/v34/evaluate.py": "a45f5c300aa5cbc562e277666ad3a4444e032172368990e7f1f30a50654b304c",
+    "alignment/v34/evaluate_repair.py": "1386ae813d19f84e9fb78f0f37be6f9759410972f7c13ccf20a7b17ae4decfb4",
+    "alignment/v34/evaluation_claim.py": "131ba87ab417b8726d0d143b3883a56ebeafe567e2b7567e532da3cbea52038e",
+    "alignment/v7/evaluate.py": "274f93e6609fefe3b7ce2edb756819aa9de6c4e29a1318421b68effbd6d99c82",
+    "alignment/v45/evaluation_plan.json": "d3e41a7771f42f925aaa9d2e6370ca2742a36be6fae598c8d689bb226b09f860",
+    "alignment/v44/reference_pairs.json": "e5c2381906070976839ea702d9cdd7be0526c7dac2c6feba0a16629d443e4f56",
+    "alignment/scripts/isolated_render.py": "72855cfd84c7fae435ffb536fe1738146603d28a8a5a159303b08e7f392ecd10",
+    "alignment/v67_arps/none_20000_verified.json": "dbde63a2fb38b411a44ca5f6b9b66a7f68cf94fb2eb4c55a8334abe3c15c93d3",
+    "alignment/v67_arps/current_20000_verified.json": "8897512129f02f0edcf3adb8369b439ae781335ce078244861f2695fb438960b",
+    "alignment/v67_arps/future_20000_verified.json": "10232c412852f5c99464a585b7235e8a48b21be8752eb37acf1c2310635fd197",
+    "alignment/v69_native_regression/common.py": "02ca9d8e2508126c169772eb50ee0619bc93d04abaf683949367c1a06687697b",
+    "alignment/v69_native_regression/evaluate.py": "c779f4c979a7883bc3da393b2db95ea6ca24a0da8852a47c2b6dfe5ba6ab654a",
+    "alignment/v69_native_regression/analyze.py": "3c7573c7eee3aabe41db150f4f106af89966aa93b97540802a50dc0eaf55f354",
+    "alignment/v69_native_regression/__init__.py": "f7d562a3f25159533e112ee662793bdc8d5eb50ac37b4b31479095cf49f928a2",
+    "alignment/v69_native_regression/inference.py": "9e9de66a67af810d099b67008656633518da98e73fbb6219e6fdb5f5b71ccca1",
+    "alignment/v69_native_regression/prepare.py": "0861a6e52709568b8df8ba2c4fb64f072e8c0cab3bab70fc26bd2f9ef5009142"
+  },
+  "excluded_GPU_nodes": "compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node",
+  "identity_sha256": "51cf47d712029bcc25f7c05856e879f655b02f1ec1699c12e5b8ca30838bf9ac"
+}

@@ -1,0 +1,513 @@
+{
+  "status": "completed_four_policy_matched_development_audit",
+  "checked_UTC": "2026-11-09T03:48:40.721831+00:00",
+  "all_checkpoints_step": 1000,
+  "actual_new_candidate_trials": 30,
+  "actual_new_null_reference_trials": 30,
+  "reused_old_trials": 60,
+  "unique_model_case_trials": 120,
+  "paired_comparisons": 90,
+  "unique_candidate_starts": 30,
+  "summary": [
+    {
+      "model": "augmentation_only",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "augmentation_only",
+      "group": "OOD",
+      "successes": 9,
+      "trials": 20,
+      "rate": 0.45
+    },
+    {
+      "model": "augmentation_only",
+      "group": "Light",
+      "successes": 5,
+      "trials": 7,
+      "rate": 0.7142857142857143
+    },
+    {
+      "model": "augmentation_only",
+      "group": "Background",
+      "successes": 2,
+      "trials": 6,
+      "rate": 0.3333333333333333
+    },
+    {
+      "model": "augmentation_only",
+      "group": "Sensor",
+      "successes": 2,
+      "trials": 7,
+      "rate": 0.2857142857142857
+    },
+    {
+      "model": "memory_consistency",
+      "group": "Clean",
+      "successes": 8,
+      "trials": 10,
+      "rate": 0.8
+    },
+    {
+      "model": "memory_consistency",
+      "group": "OOD",
+      "successes": 10,
+      "trials": 20,
+      "rate": 0.5
+    },
+    {
+      "model": "memory_consistency",
+      "group": "Light",
+      "successes": 5,
+      "trials": 7,
+      "rate": 0.7142857142857143
+    },
+    {
+      "model": "memory_consistency",
+      "group": "Background",
+      "successes": 3,
+      "trials": 6,
+      "rate": 0.5
+    },
+    {
+      "model": "memory_consistency",
+      "group": "Sensor",
+      "successes": 2,
+      "trials": 7,
+      "rate": 0.2857142857142857
+    },
+    {
+      "model": "action_readout_consistency",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "model": "action_readout_consistency",
+      "group": "OOD",
+      "successes": 11,
+      "trials": 20,
+      "rate": 0.55
+    },
+    {
+      "model": "action_readout_consistency",
+      "group": "Light",
+      "successes": 5,
+      "trials": 7,
+      "rate": 0.7142857142857143
+    },
+    {
+      "model": "action_readout_consistency",
+      "group": "Background",
+      "successes": 4,
+      "trials": 6,
+      "rate": 0.6666666666666666
+    },
+    {
+      "model": "action_readout_consistency",
+      "group": "Sensor",
+      "successes": 2,
+      "trials": 7,
+      "rate": 0.2857142857142857
+    },
+    {
+      "model": "calibrated_readout",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "calibrated_readout",
+      "group": "OOD",
+      "successes": 10,
+      "trials": 20,
+      "rate": 0.5
+    },
+    {
+      "model": "calibrated_readout",
+      "group": "Light",
+      "successes": 6,
+      "trials": 7,
+      "rate": 0.8571428571428571
+    },
+    {
+      "model": "calibrated_readout",
+      "group": "Background",
+      "successes": 2,
+      "trials": 6,
+      "rate": 0.3333333333333333
+    },
+    {
+      "model": "calibrated_readout",
+      "group": "Sensor",
+      "successes": 2,
+      "trials": 7,
+      "rate": 0.2857142857142857
+    }
+  ],
+  "comparisons": [
+    {
+      "control": "augmentation_only",
+      "group": "Clean",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "augmentation_only",
+      "group": "OOD",
+      "cases": 20,
+      "task_clusters": 10,
+      "difference_pp": 5.0,
+      "descriptive_task_percentile95_pp": [
+        -10.0,
+        20.0
+      ],
+      "gains": [
+        "plus_case016",
+        "plus_case018"
+      ],
+      "losses": [
+        "plus_case007"
+      ]
+    },
+    {
+      "control": "augmentation_only",
+      "group": "Light",
+      "cases": 7,
+      "task_clusters": 7,
+      "difference_pp": 14.285714285714285,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        42.857142857142854
+      ],
+      "gains": [
+        "plus_case018"
+      ],
+      "losses": []
+    },
+    {
+      "control": "augmentation_only",
+      "group": "Background",
+      "cases": 6,
+      "task_clusters": 6,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        -50.0,
+        50.0
+      ],
+      "gains": [
+        "plus_case016"
+      ],
+      "losses": [
+        "plus_case007"
+      ]
+    },
+    {
+      "control": "augmentation_only",
+      "group": "Sensor",
+      "cases": 7,
+      "task_clusters": 7,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "memory_consistency",
+      "group": "Clean",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": 10.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        30.0
+      ],
+      "gains": [
+        "clean_case008"
+      ],
+      "losses": []
+    },
+    {
+      "control": "memory_consistency",
+      "group": "OOD",
+      "cases": 20,
+      "task_clusters": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        -15.0,
+        15.0
+      ],
+      "gains": [
+        "plus_case018"
+      ],
+      "losses": [
+        "plus_case013"
+      ]
+    },
+    {
+      "control": "memory_consistency",
+      "group": "Light",
+      "cases": 7,
+      "task_clusters": 7,
+      "difference_pp": 14.285714285714285,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        42.857142857142854
+      ],
+      "gains": [
+        "plus_case018"
+      ],
+      "losses": []
+    },
+    {
+      "control": "memory_consistency",
+      "group": "Background",
+      "cases": 6,
+      "task_clusters": 6,
+      "difference_pp": -16.666666666666664,
+      "descriptive_task_percentile95_pp": [
+        -50.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "plus_case013"
+      ]
+    },
+    {
+      "control": "memory_consistency",
+      "group": "Sensor",
+      "cases": 7,
+      "task_clusters": 7,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "action_readout_consistency",
+      "group": "Clean",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "clean_case009"
+      ]
+    },
+    {
+      "control": "action_readout_consistency",
+      "group": "OOD",
+      "cases": 20,
+      "task_clusters": 10,
+      "difference_pp": -5.0,
+      "descriptive_task_percentile95_pp": [
+        -20.0,
+        10.0
+      ],
+      "gains": [
+        "plus_case018"
+      ],
+      "losses": [
+        "plus_case007",
+        "plus_case025"
+      ]
+    },
+    {
+      "control": "action_readout_consistency",
+      "group": "Light",
+      "cases": 7,
+      "task_clusters": 7,
+      "difference_pp": 14.285714285714285,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        42.857142857142854
+      ],
+      "gains": [
+        "plus_case018"
+      ],
+      "losses": []
+    },
+    {
+      "control": "action_readout_consistency",
+      "group": "Background",
+      "cases": 6,
+      "task_clusters": 6,
+      "difference_pp": -33.33333333333333,
+      "descriptive_task_percentile95_pp": [
+        -66.66666666666666,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "plus_case007",
+        "plus_case025"
+      ]
+    },
+    {
+      "control": "action_readout_consistency",
+      "group": "Sensor",
+      "cases": 7,
+      "task_clusters": 7,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    }
+  ],
+  "no_duplicated_metadata": true,
+  "candidate_cohort_GPU_seconds": 4085,
+  "additional_null_reference_GPU_seconds": 1403,
+  "combined_incremental_GPU_seconds": 5488,
+  "historical_cohort_GPU_seconds": 17944,
+  "scope": "one seed, exposed development subset, not complete LIBERO-Plus; no training-seed/unseen-perturbation uncertainty in task intervals",
+  "formal_or_reserved": false,
+  "human_reviews": 0,
+  "metadata_sha256": {
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case000/metadata.json": "cc003c8367e42e71ebb2613ce5022c33cc2ada41f0937655f935ea7c3a80fec9",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case001/metadata.json": "95172142c4f4900b5578411f3450a76ffc941e481522b5bde79ae46879f55c02",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case002/metadata.json": "795bd70cfb0f5726192300a0df895cff77f63170cbe9dc9c60648f89ac995ca6",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case003/metadata.json": "7933622485e6e1c5e3a0c90fb5108e30437747143e56814347d058a0cf424b7b",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case004/metadata.json": "d7feca9e857165d327b48da8894c106ebc4e13fe8224ebb406f31fec9339c0ba",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case005/metadata.json": "4337124a92f9d585f968ea3f891d05cef93b56f751352848000f8e44b5e222d2",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case006/metadata.json": "0a781a0e81bb4b07d8245156f9692d8425a6f0efb8a8fc34d4c14e6b8e5852be",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case007/metadata.json": "5c494a76bd199bedb4cc8a015f432e7666a0c1a74504aa46c4c7a3c77ece5de2",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case008/metadata.json": "9026b75e7ef47c7f44485d3365bc82f550de437fbac5298600d4c3d0703636eb",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/clean/clean_case009/metadata.json": "17b2cf9d1c9ab9394b17381463e5be5daa956e0c44bc4fae5ec66eb03240e646",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case000/metadata.json": "5ab8c67e271686214fd995371fce872a5fd702dbfcac3ea4dcd0717463520a41",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case002/metadata.json": "30b8d18f796ebd5b1fe74dad88fa39d18e787c6aaf48e4a7ab3de2ba59f5c00c",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case004/metadata.json": "550325a9ca3ec70f9d12f51537f934eaef821340a700997769ed4f26dab6f5c7",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case005/metadata.json": "9987d0f115b3b576f8348e6d335d8bada3521586c61ff6e325a57d7446849c05",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case006/metadata.json": "42522441170dfb9144c9dfab998a3147f3267ef0bdb936601837e211c48b9205",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case007/metadata.json": "1c1f976eca25b9c21d12fe5479401ef395e2b0b819d22f55e96067a5c1c7f3d5",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case009/metadata.json": "f567fce74b40b398b40d61b67884d1d3ef14b8efbdfa67d869bd27e693544c2b",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case011/metadata.json": "feeb642203efcb22a132dcba5fa7d85fbc82d84e74861fe78b4ebd9db845d6b9",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case013/metadata.json": "feea7175a849f1061196afce704ab0c8a1f21c98f4cfcb1b1c20737d16491bd4",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case014/metadata.json": "06f4fd1462e4254f768fc5c2e46e451e85ca785eb047ce5177fc17487d355c39",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case015/metadata.json": "698bf0f1c9f55731351805eb8a5a87d035068b972f8ea1bd5c9aad67877b2f69",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case016/metadata.json": "da82a1d2ce5d831ef10a24030a2f6c1ad0c2b7bdded0a011efac14d11d6d197a",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case018/metadata.json": "8935f4687113e62db3663b7efb4e31f0d02c1b9aedd364578815e8ba3547769a",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case020/metadata.json": "7f7c04371ad47403202301ce722ebb61c69b31385bb5cbbddc5708185eeeaced",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case022/metadata.json": "0cfc1dac92cdc57f423e2b4cffd4bf3f61e664a67861857d5039749177c5ac85",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case023/metadata.json": "f273f54af35e5e5e622c910bf22c06b0deba498915d261f985fb38498c5844cb",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case024/metadata.json": "fe3823870f89a8108c6d89fc40e35a8d711e906b0853ffe8e9a1a3e2f8ffa039",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case025/metadata.json": "23f4a4afd5ffba5691f0f0b749c8850dc25eea8b7dd3fdfc9865d9a2e57e8777",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case027/metadata.json": "4e3374f63ae4db71a7bccb0f6adb2d2a7b8cbc83c2f417ee1592544c2fb7c4ca",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/memory_consistency/seed0/plus/plus_case029/metadata.json": "42fc88da0cfb0b978f88a1a67dcf8833a92020902b317be4aabc87dba13257c7",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case000/metadata.json": "5f05bab66ed1ef755a43df9f1275b4c95d8621c1cac730155f239b34d9ad604f",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case001/metadata.json": "898cd900ce2f713351f48939757ab69bc11d2f71ddfb0294e357835e5f32b17e",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case002/metadata.json": "dfd74da777c9c78276fba17c4ce36165282a12450ad03ade93ae685922f9595a",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case003/metadata.json": "61a4a5ff2608706ddd9e0ed0583ad655723882d64d6e8dea30df7ac345917307",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case004/metadata.json": "ad85790f629cd05d43ae5a73d6f36ecfb34f1643c408a34163d5e0b160419b90",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case005/metadata.json": "07f15f4e8670feabc33c5aa902c5eecd68c792784097822d4483d7d5e3647407",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case006/metadata.json": "fe8fedd49884cd72fd3e92b4f5e86200597ecc31f08cccc477d278ccdcbf6fcb",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case007/metadata.json": "a4b82794fa21cd54304a97187a994aede71c0a6473554b5dba8493981fa052e1",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case008/metadata.json": "28dd4a24a3f25b42c60852ce6db6c4947c8b28c18febf785ac31f00e1e462aae",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/clean/clean_case009/metadata.json": "17848727db453129993854c4e7a989632bfb4cd1db0196584ac7a212b7110c4d",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case000/metadata.json": "2938788372372cfac26d3cbd8cbdeff078b133e638ba5123d3f6b9f4fad42b4d",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case002/metadata.json": "d729e0b6810312c51d7450f155c351d9d5ddc08a97bd8e1a03fbb239d5a8641a",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case004/metadata.json": "237576098a4c508ab3e550494c28baa7212f5cc49d2e3bc2b08141f8cfef90e7",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case005/metadata.json": "585a606a5f050a8e1412bc70895ecb0396faaa84b77bec9204b0f45fd6149199",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case006/metadata.json": "0645ae1d6b8a5e39f0bbdb7521bef9adef66fd602324d03df62010fe1f4b0302",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case007/metadata.json": "f0742d01e30f429b55928210879110e6f936a7e9672a67630c76e27069320b5b",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case009/metadata.json": "85a7349efc981d9f587068206132d7943a9d1785cae6262eb736ef7a4ad72a00",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case011/metadata.json": "b496fb37d41380eed63040c791ca40529ec68b4bd8c276a387466b838d8ee5b7",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case013/metadata.json": "52cdbcd82b19354a6b76b30a8ba7abf9c511f42ddbd441c358dac75fd95927fa",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case014/metadata.json": "0f95e9d274e7e476539d97c1aadfafa93ad6bf9c68fd819abd8c39be6bcf7302",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case015/metadata.json": "20b0d021215d7627f3e30fbceabebb8689d773233ea3dccf0a63332b4840eaa7",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case016/metadata.json": "a4e62521091415f579a8ac8c8fa474e1368df3a5c8933555ee07f61aa8dcde3f",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case018/metadata.json": "8b36fcfb77730dd3700b67cab92d54355c639676a2d13dfe2f3b85a4afd1978f",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case020/metadata.json": "bc8f1cfd5c539becc54b22f3249e0f40d8dbac3d02ea5c8844033b8e779993f7",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case022/metadata.json": "6a7e46addb245c1dded32dc37831e064460146e0fbe9f17af46cfca03a39bb55",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case023/metadata.json": "36b1319322b0fe89eb56833a8bf57ce5963758df8c1d5a40f22ac41395c1edb6",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case024/metadata.json": "26e9ba2c638a9705260ec79724a9fff7e4bffb1f78281c538ea5042a856701b6",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case025/metadata.json": "b1271b3eb323ced9a53b145e0f57d98af1260a9b4af9a1e5eee2f004150ebc3f",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case027/metadata.json": "c9f4795e7f43cdc96594d937fa7602456f1e53df970002935b72311922eef32f",
+    "alignment/v12/budget1000/outputs/matched1000_attempt0/action_readout_consistency/seed0/plus/plus_case029/metadata.json": "a1187799bf901230d990dd5a8075160142aea21791b4588ae929a193e49ad9c5",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/clean/clean_case000/metadata.json": "373e147a42cbe76d626aaa375cb556a81907479e3e588ae05bc9615653e03d1d",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/clean/clean_case001/metadata.json": "93f1dea30f90c42962e199df25052f27be81d18af4971829d0670cfa5541aabd",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/clean/clean_case002/metadata.json": "a07ee4ad5bae1ed06b720e798bd7a2239591966841f611165afd55bd8e5caaf3",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/clean/clean_case003/metadata.json": "ada9d799f98f19b23069c6ebcf2e8a74f1fe77310f72a9f5150bf41f3951b73d",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/clean/clean_case004/metadata.json": "8d1f51bef82434786c7de9b3e51ede4958586b0d345f981182dc3a671236e525",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/clean/clean_case005/metadata.json": "5372a11e7c75624c6688bd0bbc3b1d08b9e08cf3f94cea80ab0d20c5a2c16067",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/clean/clean_case006/metadata.json": "1843c7f460790b9dca00d68688b766b2b54d1566419196a4532213cd3b9d06b9",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/clean/clean_case007/metadata.json": "5c26abfa648cc92941fe937471105e7a60f5aa6aaf28e71da03b2aad9377797f",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/clean/clean_case008/metadata.json": "a25df9c416aa7fc543f9eb4a59b8ab64be256af6cc668bbd806066d076944b5d",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/clean/clean_case009/metadata.json": "709a5ba1b4666071de67028a4a898a8c02064025d479c21e3d4aee2ce352a891",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case000/metadata.json": "65dc581b02dcc703785cb1e7fd13c276df7bd5a3f5cd35f4e654085cc70ab170",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case002/metadata.json": "30d6edbd3440825b6ad002343652b2c78eb9be9b74168af4af58fce725179f6a",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case004/metadata.json": "98cdea198b0a207ef9d90603ef853e96e9a14aca344b0649bf07b985ca129738",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case005/metadata.json": "f2aa3865f1f4c684b2c492c9e8865f42ed2959b4a86c576b7e1835d03294bb3e",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case006/metadata.json": "cf2628efc399698e5053208f3674aba361251347fe98f40cea1c1bcfc9232c9a",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case007/metadata.json": "818c3aa0798e3d69490361dfaf83f6aa55fbdae65fa86340e3502d30202177e2",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case009/metadata.json": "4109cef1042132f5b894c2ea67f80e9ddb788b6f20958df5ef8e29aada746e87",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case011/metadata.json": "c8ddd1ae7b1c480ab1515ac256e9c7887dc5e5e8bc3892a3cb1a2b46f6f2f214",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case013/metadata.json": "6f8deffbcae705fed74e7bef507c00d35c29485c45d9ef200e73dfcba52f4275",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case014/metadata.json": "617b367c80c059d7caecaa2e7170ba57d4f9fdc8732ed4c805a24c0f22cbfc9b",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case015/metadata.json": "7ccb9404ae231c25ce43cc80c5d36e48a5b1a42936648121d09eb388dc9341df",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case016/metadata.json": "f83aeaa5a1d0c82cdf32c9f13ab0adb076857a6df98c57b715b61961f33a29f7",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case018/metadata.json": "a22ac50ac03ed69c8eaa6566266bf383048eb7195f5889ec88fa671d85b0c36b",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case020/metadata.json": "0041cf9b11c72175c1621d142902a5e64dcdcef966bb743bd941330a26f2576e",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case022/metadata.json": "84e3b7f4e75fda997caad8df3c90fb5dde9987cbbd01c8ebf68f8785826a1dc3",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case023/metadata.json": "16643c3398a34d158a5160985e423ad390e9b6f4787e0f6606f58550c4fb2476",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case024/metadata.json": "72be3de135031ebd1a7022236937affdde284c65cfa5e1e68635ac82410ec40b",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case025/metadata.json": "afefb010a2221c328c35491f01fc86fbb840593fc18b4fe06457e59f45d27ab9",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case027/metadata.json": "45efc6685c43504c8dbb7160026cdcc51101d50ac3887f4208fbcfdbbab80e9d",
+    "alignment/v13/augmentation_reference/outputs/reference1000_attempt0/augmentation_only/seed0/plus/plus_case029/metadata.json": "075472d8a7981ce7e807f91eefbbdbc38d88ad9e58f72d20b32e08f62fdb14c6",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/clean/clean_case000/metadata.json": "e2c67133befffc074f8f51bb56eddf54b4160ffa804694b1a3091bac8a11c0b8",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/clean/clean_case001/metadata.json": "1449c4e7f14d1a87cbf83245ce59ba7c0ea4a65b461c63b9f99722be9de8892b",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/clean/clean_case002/metadata.json": "087ea35f73a68864ff7619cba0693f5674190926bdbef8dcc34c940e71ac24bc",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/clean/clean_case003/metadata.json": "a8de03cbbf4d32b201a15a50802c8dd2d59c3820930c9499ddf05ea645292687",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/clean/clean_case004/metadata.json": "b255772eaa6d1bded959589764fe82f3802c4c0d515f6dc1efef4839291aa258",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/clean/clean_case005/metadata.json": "8c0c9bae90e682e58b327d9b4c6035ce9eae4205a0b33c9378a88b719cd7e6d8",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/clean/clean_case006/metadata.json": "05edc5cf9ed2ff8117de54b09e5c87b891aa2d23155195718e74bf0116b03d77",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/clean/clean_case007/metadata.json": "a5a7b75c3831c21941690150c79b6bf57a7f103e6bf93e3cd6983e281e3ed754",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/clean/clean_case008/metadata.json": "d91419a03108a54b3ba206a45cd3f559db61d49464f9b894de86e77c5f62c85d",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/clean/clean_case009/metadata.json": "59c3e0e0bdd40a8ce15afc75006a795269c732d5a378d0f91c1faa68329653af",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case000/metadata.json": "e2c48a529f3f70008fc7226dc88afd229592ed553aa95e18940581ff602f0760",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case002/metadata.json": "3bbca8fa5ac3916bdb956a061b732315e44bfc63ebecf9f795086b21171ce3f1",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case004/metadata.json": "6b8d7c3afc42140b1da3bae0e0b06cf7bec121e86c28794ff4e1155b7e905412",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case005/metadata.json": "b52d259aea832f1fad7e9f33bccdc9a88c70eae58de75b76c8934e535482d27b",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case006/metadata.json": "f9998214f2f4888644baca76c63f818be2dff256f5b3152d50f1e91b3fcc10b5",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case007/metadata.json": "e728741b35a808a8a9c00876a423902ba316842d2dd43004b031f2b92f2bc483",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case009/metadata.json": "ffc66f90a18433d234ca7173a3cb24d2ba976ae0c6220d05acc80dc2fd8ccb32",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case011/metadata.json": "f7633f1e1e109c5c0395503f14f91901fd446ee19485d85f084f3f0949ac5417",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case013/metadata.json": "905d59206e1026913bcd1067a8fed6836a7633b18ffefadd320e2c4131e6c162",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case014/metadata.json": "1003ede78b64be1c218657324bcfc712699f89007cdd940f23e074f61919a587",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case015/metadata.json": "4c14e727934f7fdd36546a8a6faee59380a194e64b7d943e8acadf678ea06dbb",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case016/metadata.json": "2f5e18e9e88d369f2e3b82adc026c392701988f1f22d0ad78da9e58e6962bf85",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case018/metadata.json": "1f180b6ed997bdf2b843c9c2af5c1366382e45c9695a4455a4fba03ff04b1462",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case020/metadata.json": "282e6ecbe332202b817a427c6b7fa28208eaf8fe18902a7d2bad3a9e93e322ff",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case022/metadata.json": "c8ea1a468567b5f374c8624ddfcc25094b95e393e798743ee3d8386db6e4a9f8",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case023/metadata.json": "5be55d81c3cdee80d9fc1251dfd21b6a82cf470645f0c437689e5b6b812b74f8",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case024/metadata.json": "a38f9875917a2ad942c26e569e1cf84feac5f063719a713464832949be0379f1",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case025/metadata.json": "0730616be409ab4fb3ef0d101d4a047161f424a3ff0f5d0a51638f83d880d813",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case027/metadata.json": "49dfd3764c21cba7a905eeb177d0fd221f25a29b5718ac8306f524cc395e2c28",
+    "alignment/v13/outputs/control1000_attempt0/action_readout_consistency/seed0/plus/plus_case029/metadata.json": "d18510c933847a8b4fb28662df1e113766ca07cfec32181d98b2cdba90c9519f"
+  }
+}

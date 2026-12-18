@@ -1,0 +1,76 @@
+{
+  "utc": "2026-11-20T22:53:07.901885+00:00",
+  "protocol": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+  "records": {
+    "detached": {
+      "clean_t02_i08": {
+        "case": {
+          "case_id": "clean_t02_i08",
+          "suite": "clean",
+          "task_index": 2,
+          "category": "Clean",
+          "spec": {
+            "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+            "policy_seed": 7,
+            "init_state_id": 8
+          },
+          "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+          "variant_previously_exposed": true,
+          "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/clean_t02_i08.json",
+          "canonical_reference_sha256": "14a75b2aa383926d29399e87f3292c8b1196ad81800694bc8bad41f2a6d74bff"
+        },
+        "actions": "/path/to/shared/assets/cosmos_visual_alignment/v159_carried_region_alignment/detached/evaluation/rollouts/clean/clean_t02_i08/actions.npy",
+        "actions_sha256": "7f54770d519d61ce80c017000a2ac8c6743bc5a39a5ce12cc73801d471fee074",
+        "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v159_carried_region_alignment/detached/evaluation/rollouts/clean/clean_t02_i08/metadata.json",
+        "metadata_sha256": "ea6fe0ad8681331cf5e287f13c98db4e7f8087de10709f33c5e9b9c3c5625467",
+        "steps": 520,
+        "success": false,
+        "termination": "520_step_limit"
+      }
+    },
+    "aligned": {
+      "clean_t02_i08": {
+        "case": {
+          "case_id": "clean_t02_i08",
+          "suite": "clean",
+          "task_index": 2,
+          "category": "Clean",
+          "spec": {
+            "base_task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+            "policy_seed": 7,
+            "init_state_id": 8
+          },
+          "exposure": "previously exposed development, including completedCSA140; never unseenfinal",
+          "variant_previously_exposed": true,
+          "canonical_start_reference": "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/clean_t02_i08.json",
+          "canonical_reference_sha256": "14a75b2aa383926d29399e87f3292c8b1196ad81800694bc8bad41f2a6d74bff"
+        },
+        "actions": "/path/to/shared/assets/cosmos_visual_alignment/v159_carried_region_alignment/aligned/evaluation/rollouts/clean/clean_t02_i08/actions.npy",
+        "actions_sha256": "593d52c8d25a511df53bc2315ef0c5f6cb5a2d7cf8f53a8e03e0eb677aa4936b",
+        "metadata": "/path/to/shared/assets/cosmos_visual_alignment/v159_carried_region_alignment/aligned/evaluation/rollouts/clean/clean_t02_i08/metadata.json",
+        "metadata_sha256": "0349880746a91f6609c3c714325070eea46e1422c37af8cab346f8bd0c6b85f2",
+        "steps": 232,
+        "success": true,
+        "termination": "simulator_success"
+      }
+    }
+  },
+  "paired_clean": {
+    "clean_t02_i08": "clean_t02_i08"
+  },
+  "selected_scope": "sole change in the fixed 20 clean cases",
+  "existing_rollouts_only": true,
+  "policy_inference": false,
+  "movement_threshold_metres": 0.02,
+  "sources": {
+    "/path/to/Conv_AI/alignment/v181_grasp_clean_paired_replay/replay.py": "b3734e5d11d728415f3418c09542c46a47c68db292e8a30f665aaee653c3c766",
+    "/path/to/Conv_AI/alignment/v159_carried_region_alignment/development/clean_full_paired_readback.json": "85731f58c796ecbcba8be6d5ba3a36d2e66c5a0134d52ae11b0c07e7198276c2",
+    "/path/to/Conv_AI/alignment/v121_adapter_interpolation/evaluation/manifest.json": "49a5a35fb5ac972fe59353d4c5468afb635fdf4f69ac0e4d4780928c28bd49e5",
+    "/path/to/Conv_AI/alignment/v160_control_change_replay/replay_pairs.py": "f19d5d31560fd2131209df3a27f910fd33b98ad40f0564fdf147761072354bdb",
+    "/path/to/Conv_AI/alignment/v149_background_contact_replay/replay.py": "3cda5082c2c00c7b4838094d6c15f2d0c9eb3ec5777472e308379acd1e6f6a7e",
+    "/path/to/Conv_AI/alignment/v181_grasp_clean_paired_replay/REPLAY_GPU.sbatch": "d78993bf6f7c2551fc890a169866dda1c3df2391538840dd20f86818878a585c",
+    "/path/to/Conv_AI/alignment/v159_carried_region_alignment/development/detached/verified_shard0.json": "4ce9ce5738cc0ff105972821cd14a84d19f6ecf60f09cd4a9ca620d00fbcebce",
+    "/path/to/Conv_AI/alignment/v159_carried_region_alignment/development/aligned/verified_shard0.json": "22a43c235b42d241db91409c2f08cea40fb3725672596bc5865a71a748b688e9"
+  },
+  "identity_sha256": "23487fee6fd3c824c27784598c61896d747735cd1bf748d1f730725d3435697f"
+}

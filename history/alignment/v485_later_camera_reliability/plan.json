@@ -1,0 +1,75 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v485_later_camera_reliability/study.py": "33af08e28678d3d710c298da960d1e5f328374360a7356e8c705790fef49c647",
+    "/path/to/Conv_AI/alignment/v485_later_camera_reliability/GPU.sbatch": "a8857eab250a3cdfde221cf81b20f2010c6ffe40cae4c56b6a415a925f5abddf",
+    "/path/to/Conv_AI/alignment/v485_later_camera_reliability/CPU.sbatch": "ca0f50c6d8745af1e5fb64dfd83306df8ace7085185443019cfe539aa4e6105f",
+    "/path/to/Conv_AI/alignment/v484_camera_reliability_attention/verified.json": "7e3792a4870d7db5bc48d54e7256883b1f1530a5a75b3f0aa04ff651eaa4ce75",
+    "/path/to/Conv_AI/alignment/v484_camera_reliability_attention/plan.json": "9dc037c2a52d725b16375d93d1f72647649b41cd472b34250f607c857d69e685",
+    "/path/to/Conv_AI/alignment/v484_camera_reliability_attention/study.py": "bb9dbdc3539c97ca19e84b1b15d14ac36bf6eabe68d4df53408ca8debc0f5085",
+    "/path/to/Conv_AI/alignment/v395_causal_sensor_history/plan.json": "f073509f3a156f27ec164f4fda6538c68a709450dd7f9b4cdf0c22d9f4c6913d",
+    "/path/to/Conv_AI/alignment/v395_causal_sensor_history/probe.py": "2769239c2ef8095358b1c18d45f584e7da4f1b97c5f81bec601dc4a98b49c780",
+    "/path/to/Conv_AI/alignment/v483_clean_edge_restoration/calibration.json": "da96d37c6d3865e5f92257f1b3f7efc5659779fd311fc6940f58e166fd6ef07a"
+  },
+  "cohorts": [
+    [
+      "plus_t00_c2_v0_i07",
+      "plus_t01_c2_v0_i07",
+      "plus_t02_c2_v0_i07",
+      "plus_t03_c2_v0_i07",
+      "plus_t04_c2_v0_i07",
+      "plus_t05_c2_v0_i07",
+      "plus_t06_c2_v0_i07",
+      "plus_t07_c2_v0_i07",
+      "plus_t08_c2_v0_i07",
+      "plus_t09_c2_v0_i07"
+    ],
+    [
+      "plus_t00_c2_v0_i08",
+      "plus_t01_c2_v0_i08",
+      "plus_t02_c2_v0_i08",
+      "plus_t03_c2_v0_i08",
+      "plus_t04_c2_v0_i08",
+      "plus_t05_c2_v0_i08",
+      "plus_t06_c2_v0_i08",
+      "plus_t07_c2_v0_i08",
+      "plus_t08_c2_v0_i08",
+      "plus_t09_c2_v0_i08"
+    ],
+    [
+      "plus_t00_c2_v1_i07",
+      "plus_t01_c2_v1_i07",
+      "plus_t02_c2_v1_i07",
+      "plus_t03_c2_v1_i07",
+      "plus_t04_c2_v1_i07",
+      "plus_t05_c2_v1_i07",
+      "plus_t06_c2_v1_i07",
+      "plus_t07_c2_v1_i07",
+      "plus_t08_c2_v1_i07",
+      "plus_t09_c2_v1_i07"
+    ],
+    [
+      "plus_t00_c2_v1_i08",
+      "plus_t01_c2_v1_i08",
+      "plus_t02_c2_v1_i08",
+      "plus_t03_c2_v1_i08",
+      "plus_t04_c2_v1_i08",
+      "plus_t05_c2_v1_i08",
+      "plus_t06_c2_v1_i08",
+      "plus_t07_c2_v1_i08",
+      "plus_t08_c2_v1_i08",
+      "plus_t09_c2_v1_i08"
+    ]
+  ],
+  "steps": [
+    64,
+    128
+  ],
+  "candidate": "Unchanged v484 checkpoint, gains, controls, and clean-only edge bank. No tuning between stage tests.",
+  "primary": "First-four physical XYZ RMS relative to same-state raw reference, both fixed late replans, cases equally weighted.",
+  "gate": "Late average XYZ improves >=5% versus native, no step has increased mean XYZ, no extra late gripper errors, and better than opposite-camera control.",
+  "scope": "Stage transfer on the same 40 exposed sensor trajectories. No generalization claim from these cases.",
+  "optimizer_updates": 0,
+  "new_scored_rollouts": 0,
+  "plus_fit_inputs": 0,
+  "identity_sha256": "efb1c4c8d02ef5c08f2f003b6287edff3facba15b1a1ad0fadfae5faa5bcac52"
+}

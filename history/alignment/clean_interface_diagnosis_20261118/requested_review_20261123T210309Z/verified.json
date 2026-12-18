@@ -1,0 +1,61 @@
+{
+  "checked_at_utc": "2026-11-23T21:03:09.835822+00:00",
+  "scope": "Read-only existing code and completed clean evaluation evidence; no new training or rollout.",
+  "source_sha256_verified": {
+    "v100_native_relation_evaluation/full_results/rollouts.csv": "83aee0edb136e4b8d0b80092dd95fb201ede6d7e49e8a1a9b9a213af9217b0a1",
+    "v112_fresh_head_evaluation/clean_results/rollouts.csv": "09a40c4174d33875e763a3a41e90f73874d5246d209e4de2cece6819e6313771",
+    "v34/baseline_20000_rollouts.csv": "a462a23befb604c724c731c9eb6e4510904c6ccd890ca41e6bf6650f6a90d41f",
+    "v67_arps/results/rollouts.csv": "340c6f151c3c85e5262fc426c6d3d476ee47b0cb21f73d8f577e396bd76c225e",
+    "v68_interface_audit/validation_and_training_comparison.json": "e9daa28c514883bc78a4eac1a20bfa1909a9a33019c506fcda50d440b7061adb",
+    "v69_native_regression/paired_clean_results.csv": "97673cccce34698a026e9f4a9b77631637d579ecca21ba497bd6d21f4b40219d"
+  },
+  "completed_existing_rollouts_rechecked": 100,
+  "action_trace_chunks_and_seed_protocol_rechecked": 4404,
+  "settings": {
+    "warm784_20k": {
+      "successes": 20,
+      "trials": 20
+    },
+    "learned32_none": {
+      "successes": 5,
+      "trials": 20
+    },
+    "learned32_current": {
+      "successes": 12,
+      "trials": 20
+    },
+    "learned32_future": {
+      "successes": 10,
+      "trials": 20
+    },
+    "restored784_same_checkpoint": {
+      "successes": 20,
+      "trials": 20
+    }
+  },
+  "same_checkpoint_gains": [
+    "clean_t00_i07",
+    "clean_t00_i08",
+    "clean_t02_i07",
+    "clean_t02_i08",
+    "clean_t03_i08",
+    "clean_t04_i07",
+    "clean_t04_i08",
+    "clean_t06_i07",
+    "clean_t06_i08",
+    "clean_t07_i07",
+    "clean_t07_i08",
+    "clean_t08_i07",
+    "clean_t08_i08",
+    "clean_t09_i07",
+    "clean_t09_i08"
+  ],
+  "same_checkpoint_losses": [],
+  "training_jobs_confirmed_held": {
+    "7238640": "JobId=7238640 JobName=cosmos-clean-static-feature-train UserId=researcher GroupId=group MCS_label=N/A Priority=0 Nice=0 Account=ece QOS=coc-ice JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=04:30:00 TimeMin=03:10:00 SubmitTime=2026-11-22T03:30:10 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-22T03:48:56 Scheduler=Main Partition=ice-gpu AllocNode:Sid=login-node:3936262 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=8 MinMemoryNode=96G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/path/to/Conv_AI/alignment/v370_clean_static_feature_alignment/GPU.sbatch SubmitLine=sbatch --parsable --dependency=afterok:7238632 --kill-on-invalid-dep=yes alignment/v370_clean_static_feature_alignment/GPU.sbatch full 7238632 WorkDir=/path/to/Conv_AI StdErr= StdIn=/dev/null StdOut=/path/to/Conv_AI/alignment/v370_clean_static_feature_alignment/train-7238640.log KillOnInvalidDependent=Yes TresPerNode=gres/gpu:h100:1 TresPerTask=cpu=8",
+    "7241684": "JobId=7241684 JobName=cosmos-geometric-video-links-dispatch UserId=researcher GroupId=group MCS_label=N/A Priority=0 Nice=0 Account=ece QOS=coc-ice JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=05:00:00 TimeMin=N/A SubmitTime=2026-11-22T11:35:46 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-22T11:35:46 Scheduler=Main Partition=ice-cpu AllocNode:Sid=login-node:3988146 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=2,mem=10G,node=1,billing=2 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=2 MinMemoryNode=10G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/path/to/Conv_AI/alignment/v392_geometry_video_links/DEVELOPMENT_CPU.sbatch SubmitLine=sbatch --parsable --dependency=afterok:7241683 alignment/v392_geometry_video_links/DEVELOPMENT_CPU.sbatch 7241682 WorkDir=/path/to/Conv_AI StdErr= StdIn=/dev/null StdOut=/path/to/Conv_AI/alignment/v392_geometry_video_links/development-7241684.log TresPerTask=cpu=2"
+  },
+  "new_optimizer_updates": 0,
+  "new_rollouts": 0,
+  "new_submitted_jobs": 0
+}

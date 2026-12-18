@@ -1,0 +1,162 @@
+{
+  "utc": "2026-11-21T03:20:14.783384+00:00",
+  "job": "7209712",
+  "plan": "966995041ea0587a3fe8858ce4b61d6ffe83b4475033035cb864193162fed69c",
+  "coverage": {
+    "train": {
+      "pairs": 1631,
+      "episodes": 272,
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "cameras": {
+        "0": 843,
+        "1": 788
+      },
+      "other_object_decoys": 707
+    },
+    "validation": {
+      "pairs": 363,
+      "episodes": 60,
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "cameras": {
+        "0": 183,
+        "1": 180
+      },
+      "other_object_decoys": 151
+    }
+  },
+  "training_targets_only": true,
+  "original_clean_only": true,
+  "primary": {
+    "wins": {
+      "geometry": 0.9344047619047618,
+      "geometry_and_visual": 0.9599603174603175,
+      "shifted": 0.5649007936507936,
+      "cosine": 0.9288690476190476
+    },
+    "paired_against_combined": {
+      "geometry": {
+        "difference": 0.025555555555555554,
+        "episode95": [
+          0.0003958333333333366,
+          0.05388888888888889
+        ]
+      },
+      "shifted": {
+        "difference": 0.39505952380952375,
+        "episode95": [
+          0.31775496031746026,
+          0.4732738095238095
+        ]
+      }
+    }
+  },
+  "by_camera": {
+    "0": {
+      "wins": {
+        "geometry": 0.9768518518518519,
+        "geometry_and_visual": 0.9290123456790123,
+        "shifted": 0.6003086419753086,
+        "cosine": 0.8657407407407407
+      },
+      "paired_against_combined": {
+        "geometry": {
+          "difference": -0.04783950617283951,
+          "episode95": [
+            -0.08024691358024692,
+            -0.02006172839506173
+          ]
+        },
+        "shifted": {
+          "difference": 0.3287037037037037,
+          "episode95": [
+            0.2222222222222222,
+            0.4320987654320988
+          ]
+        }
+      }
+    },
+    "1": {
+      "wins": {
+        "geometry": 0.8807471264367815,
+        "geometry_and_visual": 0.9827586206896551,
+        "shifted": 0.5704022988505746,
+        "cosine": 0.9741379310344828
+      },
+      "paired_against_combined": {
+        "geometry": {
+          "difference": 0.10201149425287356,
+          "episode95": [
+            0.05025143678160924,
+            0.16379310344827586
+          ]
+        },
+        "shifted": {
+          "difference": 0.4123563218390805,
+          "episode95": [
+            0.3218390804597701,
+            0.5014367816091955
+          ]
+        }
+      }
+    }
+  },
+  "other_object": {
+    "cases": 151,
+    "episodes": 39,
+    "scores": {
+      "wins": {
+        "geometry": 1.0,
+        "geometry_and_visual": 1.0,
+        "shifted": 0.9467643467643467,
+        "cosine": 0.8537851037851039
+      },
+      "paired_against_combined": {
+        "geometry": {
+          "difference": 0.0,
+          "episode95": [
+            0.0,
+            0.0
+          ]
+        },
+        "shifted": {
+          "difference": 0.05323565323565323,
+          "episode95": [
+            0.017948717948717947,
+            0.09554334554334555
+          ]
+        }
+      }
+    }
+  },
+  "qualify_temporal_alignment": false,
+  "sources": {
+    "/path/to/Conv_AI/alignment/v209_temporal_foreground_correspondence/GPU_7209718_train/completed.json": "ed0edcf1e5cfb678634daedc367bb7805c0980ffa8fce9efa0c3c9016b95b502",
+    "/path/to/Conv_AI/alignment/v209_temporal_foreground_correspondence/GPU_7209718_train/descriptors.npz": "16b2ce60020127c81b6d9a339bf3f0d57114f4e36736fde4780d786f1e1fe929",
+    "/path/to/Conv_AI/alignment/v209_temporal_foreground_correspondence/GPU_7209712_validation/completed.json": "6596cf0ea2f6e6fa28be9d5e57742bb8ec68063a40877c42ff4f15e6cd1d07d3",
+    "/path/to/Conv_AI/alignment/v209_temporal_foreground_correspondence/GPU_7209712_validation/descriptors.npz": "548d2426747a043f325e09a5e74b3d43528b36511d47c1cf34a58de9af8e2490"
+  },
+  "new_rollouts": 0,
+  "policy_updates": 0
+}

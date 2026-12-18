@@ -1,0 +1,1 @@
+后处理已有clean simulator_rollout.mp4、actions.npy和metadata.json；不调用policy或teacher。两个模型均为原20k锁定checkpoint，P保留，教师不在线使用。只在相同起点和随机数规则上配对；之后轨迹自然分歧，不把后续动作差异当成同状态干预。图像查看之前不声称视觉机制结论。

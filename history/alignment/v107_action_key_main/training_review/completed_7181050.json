@@ -1,0 +1,142 @@
+{
+  "utc": "2026-11-20T00:30:26.646176+00:00",
+  "status": "completed_actual_valid_execution_learning_snapshot_not_completed_training",
+  "CPU_job": "7181050",
+  "plan_sha256": "43bd63556be7c8bfc6d7ab1edbe411f15098160fdb114ad1912255fc4472fe88",
+  "source_analysis_sha256": "62e4382b2af3c553bc0c941a04af1ada838f36da1a9182c6dc53bf8dcb4dd82c",
+  "jobs_snapshot_sha256": "b86eacbffde45b60f6b437508d7161df447df3eb836bbbe766b6576ad2efea0e",
+  "valid_handles": {
+    "none": {
+      "slurm_handle": "7177286",
+      "raw_job": "7177286"
+    },
+    "current": {
+      "slurm_handle": "7178525",
+      "raw_job": "7178525"
+    },
+    "future": {
+      "slurm_handle": "7178610",
+      "raw_job": "7178610"
+    }
+  },
+  "queue_snapshot": [
+    "7178610|RUNNING|2:23:34|compute-node",
+    "7178525|RUNNING|2:27:33|compute-node",
+    "7177286|RUNNING|3:30:15|compute-node"
+  ],
+  "raw_accounting": "7177286|7177286|RUNNING|0:0|12615\n7178525|7178525|RUNNING|0:0|8853\n7178610|7178610|RUNNING|0:0|8614\n",
+  "coverage": {
+    "none": {
+      "raw_job": "7177286",
+      "logged_main_updates": 9980,
+      "total_updates_with_qualified16": 9996,
+      "qualified16_loaded": true,
+      "distinct_training_windows_with_prefix": 9449,
+      "training_episodes_with_prefix": 308
+    },
+    "current": {
+      "raw_job": "7178525",
+      "logged_main_updates": 5828,
+      "total_updates_with_qualified16": 5844,
+      "qualified16_loaded": true,
+      "distinct_training_windows_with_prefix": 5659,
+      "training_episodes_with_prefix": 308
+    },
+    "future": {
+      "raw_job": "7178610",
+      "logged_main_updates": 5668,
+      "total_updates_with_qualified16": 5684,
+      "qualified16_loaded": true,
+      "distinct_training_windows_with_prefix": 5511,
+      "training_episodes_with_prefix": 308
+    }
+  },
+  "matched20_points": 25,
+  "full142_points": 9,
+  "sources": [
+    {
+      "arm": "none",
+      "source": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/none/GPU_7177286",
+      "read_complete_prefix_sha256": "cbeddfe2143d1c2839b800fb3c08fca76c425c7958b0e759cd5a6076c6629198",
+      "bytes_in_snapshot": 4142782,
+      "file_can_grow_after_snapshot": true
+    },
+    {
+      "arm": "current",
+      "source": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/current/GPU_7178525",
+      "read_complete_prefix_sha256": "e7b516587935834bb9f52e213e8326fa1aeb48fdd709fb91f53a9c4d3f34fdd3",
+      "bytes_in_snapshot": 2599438,
+      "file_can_grow_after_snapshot": true
+    },
+    {
+      "arm": "future",
+      "source": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/future/GPU_7178610",
+      "read_complete_prefix_sha256": "faa9761659bcc5b0160ba154873eddfcfe48ae486644420466b52846c4287f08",
+      "bytes_in_snapshot": 2528376,
+      "file_can_grow_after_snapshot": true
+    }
+  ],
+  "output": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/learning_snapshots/CPU_7181050",
+  "figures": [
+    "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/learning_snapshots/CPU_7181050/training.png",
+    "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/learning_snapshots/CPU_7181050/validation20.png"
+  ],
+  "replay": [
+    {
+      "arm": "current",
+      "compared_updates": 2892,
+      "first_step": 17,
+      "last_step": 2908,
+      "exact_all_checked_fields": true,
+      "difference_count": 0,
+      "differences": [],
+      "original_source": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/current/GPU_7177160/updates.jsonl",
+      "original_sha256": "69933b09af6de8c6b704a913a79705fee169f5fe1c246836b887455a6ed965f1",
+      "fields": [
+        "step",
+        "sample",
+        "action_loss",
+        "auxiliary_KL",
+        "video_loss",
+        "gradient_norm",
+        "weight",
+        "diagnostics"
+      ],
+      "excludes": "Wall time, memory use and teacher cache/encoding counters; not a parameter-by-parameter optimizer/state comparison"
+    },
+    {
+      "arm": "future",
+      "compared_updates": 1980,
+      "first_step": 17,
+      "last_step": 1996,
+      "exact_all_checked_fields": true,
+      "difference_count": 0,
+      "differences": [],
+      "original_source": "/path/to/shared/assets/cosmos_visual_alignment/v107_action_key_main/future/GPU_7176963/updates.jsonl",
+      "original_sha256": "42d115b5e0fa6799f10d80c60beb7f859ceef282052cb95b1c34ccd1cad9e9d2",
+      "fields": [
+        "step",
+        "sample",
+        "action_loss",
+        "auxiliary_KL",
+        "video_loss",
+        "gradient_norm",
+        "weight",
+        "diagnostics"
+      ],
+      "excludes": "Wall time, memory use and teacher cache/encoding counters; not a parameter-by-parameter optimizer/state comparison"
+    }
+  ],
+  "capacity": {
+    "utc": "2026-11-20T00:30:11.017855+00:00",
+    "used_bytes": 396621832704,
+    "anticipated_bytes": 3198055360,
+    "cap_bytes": 400000000000,
+    "passed": true,
+    "implementation": "safe_storage atomic-rename retry"
+  },
+  "updates_executed_by_this_analysis": 0,
+  "new_rollouts": 0,
+  "aborted_updates_in_valid_curves": false,
+  "scope": "Complete actual rows only; same20windows from full142 or direct20, no interpolation; all8readers/bothviews retained. Auxiliarytargets differ. Maskedzero is not perfect fit. Rawpoints kept; 100availablelossrecords means for display only. No convergence or control-success claim."
+}

@@ -1,0 +1,46 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/grasp_alignment_coverage_CPU_7599373/verified.json": "3fbed6d163734dbdc8d34f8cfb1042249dd74cb63b44c4d665cd7909bcc4d6c7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/grasp_alignment_validation_CPU_7599474/verified.json": "e1de37fd102172a8ba1c311e1c3e0424e7f3c9c7e42e10790881643c68abed9c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/grasp_opening_baseline.py": "c5132bda6e5c4609b7eccc2664ec0669a58952a6ebeccf66cbb1da4f704891bd"
+  },
+  "threshold_mm": 3.5887900972510676,
+  "training": {
+    "held": {
+      "frames": 533,
+      "independent_episodes": 308,
+      "correct_frames": 533,
+      "rate": 1.0
+    },
+    "unheld": {
+      "frames": 167,
+      "independent_episodes": 124,
+      "correct_frames": 9,
+      "rate": 0.07258064516129036
+    },
+    "balanced_accuracy": 0.5362903225806451
+  },
+  "validation": {
+    "held": {
+      "frames": 118,
+      "independent_episodes": 70,
+      "correct_frames": 118,
+      "rate": 1.0
+    },
+    "unheld": {
+      "frames": 35,
+      "independent_episodes": 27,
+      "correct_frames": 1,
+      "rate": 0.03703703703703704
+    },
+    "balanced_accuracy": 0.5185185185185185
+  },
+  "validation_uninterrupted_close_negatives": {
+    "frames": 1,
+    "episodes": 1,
+    "predicted_unheld": 0
+  },
+  "plus_training_inputs": 0,
+  "scored_rollouts": 0,
+  "metric": "Train-only aperture threshold maximizing class-balanced correctness with equal episode weight per class"
+}

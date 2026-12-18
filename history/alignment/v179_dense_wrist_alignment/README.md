@@ -1,0 +1,7 @@
+# Full-grid clean wrist localization loss
+
+The full-grid frozen diagnostic improved the geometry-only baseline from 214/466 to 284/466 within one token. This candidate uses the fitted appearance with a clean-only geometric spatial prior as logits over all 196 current wrist cells. The current externally queried patch is detached. The supervised wrist centre is encoded as a soft target on native grid neighbours. These positions supervise the loss only. The action DiT still reads its original complete memory.
+
+CPU tests verified edge targets and wrist-only direct gradient. CPU `7204184` froze six original clean gradient examples, one per task with qualified paired-object data, and completed. H100 `7204185` is running to reproduce the clean-train mapping and check true gradients to video LoRA. CPU `7204186` independently verifies the results. No policy updates, new rollouts or team-asset writes have been made by this experiment. [Jobs](submission.json)
+
+GPU `7204185` completed in 401 allocated seconds and independent CPU `7204186` checked all six gradient contracts. All six video LoRA gradient norms were nonzero, with range 0.06687–0.09779. Direct auxiliary gradient was confined to current wrist tokens. The retained geometry fit uses 75 input features, and the actual scale for the auxiliary loss is 0.0002210463. Policy weights and rollout counts remained unchanged. This qualified the v180 training admission. [Verified receipt](verified.json) · [Training dependency](../v180_dense_wrist_policy/scheduler_submission.json)

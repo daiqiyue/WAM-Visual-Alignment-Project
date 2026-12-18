@@ -1,0 +1,639 @@
+latest_active_research_week_20261204:
+  goal_status: active
+  target_one_week_UTC: '2026-12-11T06:14:32+00:00'
+  evidence_of_top_conference_result: not_established
+  original_GPU_jobs:
+  - '7296283'
+  - '7296337'
+  - '7296340'
+  GPU_status_at_readback: see actual_gpu_and_dependency_queue_at_readback
+  allocation_time_each: 02:00:00
+  saved_new_updates:
+    mean_none: 20000
+    mean_task: 20000
+    mean_teacher: 20000
+  total_new_update_budget_each: 20000
+  latest_allocation_cold_next_update: see per-arm next_cold_proofs in research_week_20261204/STATUS.json
+  matching_validation_offsets:
+  - 0
+  - 16
+  - 1000
+  - 2000
+  - 5000
+  - 10000
+  - 15000
+  - 20000
+  new_closedloop_results:
+    mean_none:
+      clean:
+        successes: 19
+        trials: 20
+        protocol_sha256: 3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407
+      OOD:
+        successes: 68
+        trials: 120
+        protocol_sha256: 3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407
+    mean_task:
+      clean: {successes: 20, trials: 20}
+      OOD: {successes: 63, trials: 120}
+    mean_teacher:
+      clean: {successes: 20, trials: 20}
+      OOD: {successes: 70, trials: 120}
+  resource_observer_CPU: '7530292'
+  cleared_regenerable_bytecode_bytes: 279752704
+  deleted_old_results_or_models: false
+  changed_frozen_scientific_sources: false
+  Shared_bytes_at_preflight: 398511777280
+  Shared_projected_with_reserves: 399899759360
+  Shared_hard_cap_bytes: 400000000000
+  current_original_development_rollouts_planned: 420
+  extended_heldout_candidate_policy_evaluation: conditional_not_run_7_previously_scored_environment_names_no_confirmed_identical_initialization_in_scoped_sources
+  existing_locked_candidate_manifest_sha256: fe44e2bc80f3ad13a694c3ce0fcf8df43b7cfceaf574b69b9867341c41a149b8
+  research_manifest: alignment/research_week_20261204/research_manifest.json
+  updated_utc: '2026-12-04T18:03:20.801506+00:00'
+  training_target_new_updates_each: 20000
+  actual_gpu_and_dependency_queue_at_readback:
+  - "7547438|RUNNING|7:50|compute-node|(null)"
+  - "7296343|PENDING|0:00|(Dependency)|afterok:7540765(unfulfilled),afterok:7540766(unfulfilled)"
+  - "7540766|RUNNING|0:41|compute-node|(null)"
+  - "7540765|RUNNING|1:08:08|compute-node|(null)"
+  matched_validation_offsets:
+  - 0
+  - 16
+  - 1000
+  - 2000
+  - 5000
+  - 10000
+  - 15000
+  - 20000
+  fixed_clean_plus_development_trials_planned: 420
+  matched_step5000_receipt: alignment/research_week_20261204/verified_matched_5000.json
+  exposure_audit_CPU: '7530907'
+  paired_uncertainty_CPU_after_verified_report: '7531273'
+  trained_transport_GPU_7531525: alignment/research_week_20261204/transport_GPU_7531525/verified.json
+  transport_environment_steps: 128
+  transport_scored_rollouts: 0
+  matched_step7000_source: alignment/research_week_20261204/verified_matched_7000.json
+  candidate_init_followup: alignment/research_week_20261204/legacy_starts_CPU_7531931/summary.json
+  deployment_metrics_after_report: '7531749'
+  clean_only_parameter_gradient_job: '7532462'
+  clean_validation_representation_gradient_job: '7532415'
+  intermediate_baseline_validation_offset: 15000
+  full_20k_report_followup_common_failure: '7532666'
+  matched_step9000_source: alignment/research_week_20261204/verified_matched_9000.json
+  all_three_cold_after_16000_9000_9000: alignment/research_week_20261204/cold_after_16000_9000.json
+  matched_midpoint_analysis_job: '7533016'
+  matched_midpoint_cpu_status: COMPLETED_0_0
+  matched_midpoint_source: alignment/research_week_20261204/matched_midpoint_CPU_7533016/completed.json
+  trained_image_matching_source: alignment/research_week_20261204/image_specificity_GPU_7534443/completed.json
+  trained_image_matching_h100_seconds: 289
+  allocation_costs_through_10000: alignment/research_week_20261204/matched_10000_costs/costs.json
+  conditional_on_full_report_clean_gap_job: '7534785'
+  historical_clean_gap: alignment/research_week_20261204/clean_gap_historical_CPU_7534766/summary.json
+  first_final_trained_policy: mean_none
+  first_20k_clean_receipt: alignment/research_week_20261204/baseline_endpoint_20000/clean_verified.json
+  first_20k_OOD_job: '7537568'
+  development_controllers:
+    mean_none: '7540753'
+    mean_task: '7540765'
+    mean_teacher: '7540766'
+  verified_development_progress: /path/to/Conv_AI/alignment/research_week_20261204/verified_development/140_140_140.json
+  latest_ood_reset_recovery: alignment/research_week_20261204/reset_recovery_7540260/handoff.json
+  first_40_ood_failure_analysis: alignment/research_week_20261204/ood_failure_stages/CPU_7540607/findings.md
+  completed_ood_prefix:
+    mean_none: {successes: 68, trials: 120, planned: 120}
+    mean_task: {successes: 63, trials: 120, planned: 120, matched_successes: 68}
+    mean_teacher: {successes: 70, trials: 120, planned: 120, matched_successes: 68}
+  failed_prepolicy_H100_seconds: 988
+  latest_observed_new_optimizer_updates:
+    mean_none: 20000
+    mean_task: 20000
+    mean_teacher: 20000
+  validation_15000_all_arms: alignment/research_week_20261204/validation_progress/through_15000/findings.md
+  next_baseline_OOD_GPU: null
+  clean_action_information_probe:
+    report: alignment/research_week_20261204/clean_action_information/CPU_7541608/findings.md
+    plan: alignment/research_week_20261204/clean_action_information/plan.json
+    CPU_job: '7541608'
+    new_policy_updates: 0
+  cold_replay_at_18k_and_16k: alignment/research_week_20261204/cold_after_20000_18000_16000.json
+  all_verified_trials_and_videos: alignment/research_week_20261204/baseline_development_complete/CPU_7543213/cases.csv
+  baseline_comparison_CPU: '7543213'
+  spatial_information_clean_probe:
+    report: alignment/research_week_20261204/spatial_action_information/GPU_7543153/findings.md
+    receipt: alignment/research_week_20261204/spatial_action_information/GPU_7543153/receipt.json
+    GPU_H100_seconds: 582
+    finished_utc_observed: '2026-12-04T14:07:49.090041+00:00'
+  baseline_completed_development_report: alignment/research_week_20261204/baseline_development_complete/CPU_7543213/findings.md
+  baseline_development_gpu_cost:
+    successful_H100_seconds: 6459
+    failed_prepolicy_H100_seconds: 988
+    total_H100_hours: 2.068611111111111
+resource_recovery_snapshot_20261204:
+  goal_status: active
+  target_one_week_UTC: '2026-12-11T06:14:32+00:00'
+  evidence_of_top_conference_result: not_established
+  original_GPU_jobs:
+  - '7296283'
+  - '7296337'
+  - '7296340'
+  GPU_status_at_readback: actual_RUNNING_COE_H100_all_three
+  allocation_time_each: 02:00:00
+  saved_new_updates:
+    mean_none: 10000
+    mean_task: 4000
+    mean_teacher: 4000
+  total_new_update_budget_each: 20000
+  latest_allocation_cold_next_update: actual_GPU_and_CPU_verified_all_three
+  matching_validation_offsets:
+  - 0
+  - 16
+  - 1000
+  - 2000
+  new_closedloop_results: null
+  resource_observer_CPU: '7530292'
+  cleared_regenerable_bytecode_bytes: 279752704
+  deleted_old_results_or_models: false
+  changed_frozen_scientific_sources: false
+  Shared_bytes_at_preflight: 398511777280
+  Shared_projected_with_reserves: 399899759360
+  Shared_hard_cap_bytes: 400000000000
+  current_original_development_rollouts_planned: 420
+  extended_heldout_candidate_policy_evaluation: not_run_pending_updated_exposure_and_renderer_audit
+  existing_locked_candidate_manifest_sha256: fe44e2bc80f3ad13a694c3ce0fcf8df43b7cfceaf574b69b9867341c41a149b8
+  research_manifest: alignment/research_week_20261204/research_manifest.json
+latest_resource_block_audit_20261125t022959z:
+  status: resource_blocked_pending_external_scheduler_change
+  original_GPU_jobs:
+  - '7296283'
+  - '7296337'
+  - '7296340'
+  GPU_jobs_actual_state: pending_req_node_not_available
+  live_CPU_observer: '7299930'
+  completed_baseline_retained_updates: 2000
+  next_allocation_cold_restore: not_run
+  alignment_main_training: not_started
+  existing_background_dependencies_preserved: true
+  project_goal_achieved: false
+  evidence: alignment/teacher_mean_alignment/resource_readback/resource_block_audit_20261125T022959Z.json
+latest_committed_boundary_20261125t021902z:
+  status: completed_CPU_readback_actual_saved_boundary
+  arm: mean_none
+  original_GPU_job: '7296283'
+  retained_new_updates: 2000
+  actual_unique_clean_windows: 2000
+  actual_train_episodes: 308
+  actual_video_updates: 1939
+  actual_main_updates_excluding_qualification: 1984
+  discarded_main_probe_updates: 1
+  checkpoint_global_step: 12000
+  full_parameters_optimizer_RNG_saved: true
+  checkpoint_sha256: 270ab9f7da61f3e48bb20b9be28e0b88a9fa04684ed96e42971131632786a379
+  GPU_hot_restore_physical_action_exact: true
+  next_allocation_cold_next_update_status: not_run
+  boundary_behavior: original_job_self_requeue_after_saved_fixed_boundary
+  validation_offsets_measured:
+  - 0
+  - 16
+  - 1000
+  - 2000
+  validation_action_FM_at_2000: 0.0030533016370740576
+  validation_action_MAE_at_2000: 0.012040774074817314
+  actual_first_main_allocation_GPU_seconds: 3873
+  new_closedloop_rollouts_completed: 0
+  full_study_complete: false
+  evidence: alignment/teacher_mean_alignment/progress_readback/mean_none_boundary2000_20261125T021902Z/summary.json
+latest_controller_observer_20261125t020142z:
+  CPU_job: '7299930'
+  status: actual_running_controller_readback_verified
+  replaced_CPU_only: '7299320'
+  quota_source: max_live_controller_and_accounting_estimate
+  model_training_sources_changed: false
+  GPU_jobs_restarted_or_resubmitted: false
+  other_project_jobs_changed: false
+  fixed_budget_or_evaluation_changed: false
+  evidence: alignment/teacher_mean_alignment/resource_queue/controller_observer_active_verified.json
+latest_measured_prefix_20261125t015056z:
+  status: completed_CPU_readback_running_baseline_only
+  baseline_new_updates_measured: 1000
+  unique_windows: 1000
+  train_episodes_covered: 308
+  video_valid_updates: 971
+  independent_validation_windows: 142
+  independent_validation_episodes: 71
+  validation_offsets_measured:
+  - 0
+  - 16
+  - 1000
+  action_FM_at_1000: 0.0030661001049300234
+  action_MAE_at_1000: 0.01206534083949308
+  latest_saved_recovery_offset_at_readback: 16
+  matching_alignment_result_available: false
+  new_rollouts_completed: 0
+  training_source_hashes_verified: 145
+  evidence: progress_readback/baseline1000_20261125T015056Z/summary.json
+latest_measured_per_arm_wall_limits:
+  baseline_GPU: '7296283'
+  baseline_status: running
+  baseline_written_offset: 600
+  baseline_time_limit: 02:00:00
+  other_GPU_limits: 06:00:00
+  observed_median_baseline_update_seconds: 1.3297
+  actual_logged_timing_rows: 436
+  current_full_saved_offset: 16
+  next_save_offset: 2000
+  quota_observer: '7299320'
+  total_updates_data_algorithm_cases_and_boundaries: unchanged
+  new_rollouts: 0
+  entry: alignment/teacher_mean_alignment/STATUS.md
+latest_mean_actual_training_prefix:
+  baseline_GPU: '7296283'
+  status: running
+  retained_updates_written_including_qualification: 283
+  complete_main_update_records: 267
+  latest_saved_checkpoint_offset: 16
+  next_save_boundary_offset: 2000
+  common142_validation: completed_exact
+  other_GPUs:
+  - '7296337'
+  - '7296340'
+  other_status: pending_ICE
+  queue_observer: '7298672'
+  new_rollouts: 0
+  entry: alignment/teacher_mean_alignment/progress_readback/LATEST.json
+latest_mean_quota_observer_correction_7298672:
+  old_observer: '7298232'
+  old_observer_status: cancelled_records_preserved
+  new_observer: '7298672'
+  new_observer_status: running
+  baseline_GPU: '7296283'
+  baseline_status: running_H100_COE
+  baseline_common142_validation: completed_exact
+  other_GPUs:
+  - '7296337'
+  - '7296340'
+  other_GPU_status: pending_ICE
+  model_data_budget_cases_and_dependencies: unchanged
+  new_rollouts: 0
+  entry: alignment/teacher_mean_alignment/STATUS.md
+latest_queue_observer_7298232:
+  CPU_job: '7298232'
+  status: running
+  target_GPU_jobs:
+  - '7296283'
+  - '7296337'
+  - '7296340'
+  allowed_change: pending_owned_jobs_partition_and_QOS_only
+  GPU_resubmit_restart_or_requeue: false
+  other_project_jobs_changed: false
+  entry: resource_queue/README.md
+latest_resource_override_20261125t005103z:
+  jobs:
+  - '7296283'
+  - '7296337'
+  - '7296340'
+  time_limit: 06:00:00
+  actual_partition_max: '16:00:00'
+  requested_three_job_GPU_minutes: 1080
+  coc_max_GPU_run_minutes_per_user: 1920
+  reason: actual_task_and_teacher_median_about6_seconds_per_update
+  algorithm_data_budget_sources_changed: false
+  main_status_at_readback: pending_priority
+  evidence: resource_readback/20261125T004132Z/after.json
+latest_actual_admission_20261125t003640z:
+  qualification_GPU: '7297048'
+  qualification_GPU_status: completed_1114s
+  independent_CPU: '7297051'
+  independent_CPU_status: completed_131s
+  original_failed_GPU: '7295764'
+  original_failed_GPU_seconds: 1038
+  actual_optimizer_calls_including_failed: 94
+  retained_qualification_updates_total: 48
+  admission_CPU: '7296282'
+  admission_status: completed_184s
+  main_GPUs:
+  - '7296283'
+  - '7296337'
+  - '7296340'
+  main_status_at_readback: eligible_pending_resources
+  planned_new_updates_each_including_qualification: 20000
+  new_rollouts_completed: 0
+  actual_Shared_bytes: 398450793984
+  projected_with_reservations_bytes: 399899759360
+  hard_cap_bytes: 400000000000
+qualification_original_GPU: '7295764'
+qualification_original_status: failed_1038s_trace_check_order
+zero17: completed_exact_reused
+mean_none16: completed_saved_CPU_prefix_checked
+mean_task16: not_run
+mean_teacher16: not_run
+recovery_GPU: '7297048'
+recovery_CPU: '7297051'
+recovery_status: submitted_not_completed
+prepare_CPU: '7296282'
+prepare_dependency: afterok7297051
+long_training: not_run_not_admitted
+conditional_main_GPUs:
+- '7296283'
+- '7296337'
+- '7296340'
+conditional_final_CPUs:
+- '7296284'
+- '7296338'
+- '7296341'
+conditional_development_CPUs:
+- '7296336'
+- '7296339'
+- '7296342'
+conditional_report_CPU: '7296343'
+planned_updates_each: 20000
+planned_unique_clean_windows_each: 20000
+train_episodes: 308
+validation_episodes: 71
+planned_development_rollouts_each: 140
+new_development_rollouts_completed: 0
+all_Shared_hard_cap_bytes: 400000000000
+new_study_reservation_bytes: 1300000000
+other_reserved_bytes: 512000000
+recovery_20261204:
+  verified_final_training:
+  - mean_none
+  verified_clean_mean_none:
+    successes: 19
+    trials: 20
+  evaluation_controllers:
+    mean_none: '7538868'
+    mean_task: '7538578'
+    mean_teacher: '7538579'
+  report_after_all_three: '7296343'
+  infrastructure_failed_GPU_jobs:
+  - '7537568'
+  - '7538605'
+  infrastructure_GPU_seconds: 471
+  fixed_development_cases_per_arm: 140
+  verified_first_plus_shard_mean_none:
+    successes: 17
+    trials: 20
+    planned_plus: 120
+  next_plus_shard_mean_none_GPU: '7539582'
+  after_report_first_action_CPU: '7539560'
+  mean_none_verified_plus_through_shard2:
+    successes: 24
+    trials: 40
+    planned: 120
+  baseline_plus_shard3_GPU: '7540260'
+  verified_cold_boundaries:
+    mean_task: 16000
+    mean_teacher: 14000
+
+endpoint_stage_replay_20261204:
+  baseline:
+    CPU_job: '7544425'
+    status: completed
+    OOD_discordances: 12
+    recorded_action_trajectories: 24
+    added_policy_rollouts: 0
+  aligned:
+    CPU_job: '7544426'
+    after_success: ['7296343', '7544425']
+    status: planned
+    selection: all three-arm discordant OOD cases
+
+clean_task_endpoint_verified_20261204:
+  GPU: "7545353"
+  matched_same_start_cases: 20
+  gained_vs_no_mean: [clean_t08_i08]
+  lost_vs_no_mean: []
+  task_First_Plus_GPU: "7546150"
+  gripper_clean_CPU: "7545387"
+  archive_only_visual_drift_GPU_jobs: ["7545989", "7545992", "7545994"]
+
+task_first_plus_verified_20261204:
+  fixed_plus_prefix: 20
+  task_mean_successes: 16
+  no_mean_same_cases: 17
+  common_initialization_same_cases: 18
+  next_GPU: "7546769"
+  placement_observer: "7546722"
+  offline_baseline_drift_verified_GPU: "7546507"
+
+mean_vs_spatial_action_readback:
+  CPU_fixture: "7546956"
+  completed_H100: "7546957"
+  fixed_start_pairs: 120
+  added_rollouts: 0
+  independent_final_training_report_after_7296341: "7547028"
+
+terminal_clean_validation_20k:
+  all_three_independently_verified: true
+  report: alignment/research_week_20261204/validation_progress/final_CPU_7547028/findings.md
+  clean_windows: 142
+  validation_episodes: 71
+  verified_development_rows: 420
+  score_source: alignment/research_week_20261204/verified_development/140_140_140.json
+
+opening_teacher_target_measurement:
+  completed_report: alignment/research_week_20261204/teacher_start_stability/GPU_7547653/findings.md
+  paired_starts: 120
+  H100_seconds: 33
+  used_Plus_for_training: false
+  first_teacher_clean_GPU: "7547636"
+  comparison_after_all_three: "7547727"
+  stage_comparison_report: alignment/research_week_20261204/teacher_start_stability/stages_GPU_7547821/findings.md
+  first_clean_infrastructure_failure: "7547636"
+  first_clean_retry: "7547785"
+
+additional_clean_only_and_reporting_evidence:
+  clean_teacher_closedloop: alignment/research_week_20261204/clean_mean_teacher_vs_mean_none/findings.md
+  first_teacher_plus_gpu: "7548078"
+  orthogonal_readout_clean_only: alignment/research_week_20261204/clean_readout_geometry/CPU_7547980/findings.md
+  reporting_strata_before_candidate_scoring: alignment/research_week_20261204/heldout_reporting/findings.md
+  known_name_overlap_ood_candidates: 7
+  no_known_name_overlap_ood_candidates: 133
+  first_20_ood_report: alignment/research_week_20261204/verified_development/first_teacher_20_ood/findings.md
+  clean_conditional_action_readout: alignment/research_week_20261204/clean_readout_geometry/actions_CPU_7548201/findings.md
+
+clean_cross_view_validation:
+  clean_probe: alignment/research_week_20261204/clean_cross_view/CPU_7548408/findings.md
+  start_retrieval: alignment/research_week_20261204/clean_cross_view/starts_GPU_7548429/findings.md
+  baseline_opening_actions: alignment/research_week_20261204/clean_cross_view/mean_none_actions_CPU_7548486/findings.md
+  action_checks_after_completed_endpoints: ["7548487","7548488"]
+  new_policy_updates: 0
+
+clean_action_neighbor_diagnostic:
+  clean_cpu: "7548548"
+  clean_report: alignment/research_week_20261204/clean_action_neighbors/CPU_7548548/findings.md
+  archived_opening_gpu: "7548617"
+  failed_cuda_startup_gpu: "7548585"
+  plan: alignment/research_week_20261204/clean_action_neighbors/starts_plan.json
+  policy_updates: 0
+  archived_opening_report: alignment/research_week_20261204/clean_action_neighbors/starts_GPU_7548617/findings.md
+  archived_opening_status: completed
+
+background_grasp_mechanics_7548794:
+  controls: completed
+  controls_verified_trajectories: 120
+  teacher_replay_after_full_development: 7548767
+  report_after_teacher: 7549065
+  stereo_grasp_clean_and_background: completed
+  stereo_score: ../research_week_20261204/stereo_grasp/CPU_7548957/verified.json
+  task_endpoint_drift_readout_7545992: completed
+
+bounded_visual_metric_7549204:
+  offline_metric: completed
+  heldout_profile: completed
+  clean_full_policy_no_update_gradient_job: 7549282
+  control_pad_replay: completed
+  teacher_pad_replay_after_full_mechanics: 7549251
+  double_centered_anchor_check: completed_not_qualified
+  true_action_head_readout_3_eighths: 7549442
+
+local_grasp_likelihood_20261204:
+  clean_validation_job: "7549991"
+  background_transfer_job: "7550064"
+  clean_transfer_job: "7550065"
+  planning_record: alignment/research_week_20261204/local_grasp_likelihood/protocol.md
+  next_action_gate: image_teacher_qualifies_on_clean_validation_and_background
+
+local_grasp_action_7550205:
+  status: completed
+  clean_validation_episodes: 70
+  passed_action_criterion: false
+  triggered_rollouts: 0
+  independent_trajectory_jobs: [7550288, 7550287]
+  dependent_cpu_report: 7550417
+
+motion_direct_dec04:
+  training_domain: clean_LIBERO_10_only
+  offline_validation_episodes: 70
+  rollout_arms: [state_only, dino, dino_shuffled]
+  reference: archived_v184_exact_cases
+  planned_new_development_rollouts: 120
+  execution_jobs: [7550816, 7550817, 7550790, 7550791]
+  dependent_report: 7550833
+  status: completed
+  verified_new_rollouts: 120
+  physics_replays_verified: 160
+  expand_one_shot_correction: false
+
+observed_three_block_approach_dec04:
+  clean_stage_job: 7551412
+  timing_validation: passed
+  frozen_action_gpu: 7551467
+  archived_native_physics_cpu: 7551499
+  direct_rollouts_at_submission: 0
+
+three_stage_clean_refit_dec04:
+  clean_feature_jobs: [7551638, 7551639]
+  motion_fit_job: 7551659
+  registered_physics_cpu: 7551762
+  mapping_and_geometry_report_job: 7551802
+  matched_time_cpu: 7551898
+  direct_coefficient_cpu: 7551946
+  independent_validation_episodes: 70
+  validation_windows: 210
+  result: completed_no_clean_promotion
+  new_ood_rollouts: 0
+
+joint_packet_selection_dec04:
+  clean_extract: [7552141, 7552142]
+  fitted_readouts: 7552151
+  development: [7552172, 7552173, 7552174, 7552175]
+  audit: 7552185
+  native_video_tokens: 784
+  alternatives: 4
+  whole_native_action_chunk: [8, 7]
+  new_development_rollouts_planned: 120
+  new_development_rollouts_verified: 120
+  archived_native_rollouts_reused: 40
+  extension: not_run_condition_not_met
+  background_snapshot_gpu: 7552307
+  physics_failed: [7552374, 7552707]
+  physics_recovery_cpu: 7552737
+  physics_verified: 120
+  status: completed_not_promoted
+
+visual_flow_correction_dec04:
+  extract: [7552842, 7552843]
+  fit: 7552850
+  validation: [7552853, 7552855]
+  clean_qualified: true
+  development: [7553072, 7553073, 7553096, 7553097]
+  failed_before_first_action: [7553074, 7553075]
+  direction_diagnostics: [7552833, 7553063]
+  closedloop_audit: 7553293
+  physics_replay: 7553295
+  archive: 7553297
+  result: completed_not_promoted
+  new_verified_rollouts: 120
+  physics_replayed: 120
+  extension: not_run_condition_not_met
+
+final_wrist_alignment_dec04:
+  smoke_failed_before_cuda: 7553662
+  smoke_verified: 7553671
+  train: 7553663
+  clean_review: 7553726
+  direct: [7553730, 7553731, 7553732, 7553733]
+  audit: 7553734
+  archives: [7553735, 7553736]
+  registered_background: 7553769
+  fixed_action_updates_per_arm: 616
+  clean_training_episodes: 308
+  clean_validation_episodes: 70
+
+final_wrist_alignment_verified_dec04:
+  status: completed
+  recovered_direct: [7554189, 7554190, 7554191, 7554192]
+  audit: 7554200
+  physics: 7554326
+  residual_cross: 7554414
+  archived: 7553736
+  expansion: not_run_condition_not_met
+  evidence: ../research_week_20261204/final_wrist_alignment/round_completed.json
+
+temporal_recovery_and_future_change_dec04:
+  status: completed
+  privileged_rollouts: 120
+  verified_physical_replays: 160
+  clean_train_windows: 5171
+  validation_windows: 1179
+  deployable_development: not_run_condition_not_met
+  report: ../research_week_20261204/gate_visual_recovery/round_findings.md
+
+acquisition_release_dec04:
+  status: direct_completed_and_verified
+  clean_fitting_episodes: 228
+  clean_calibration_episodes: 80
+  new_direct_rollouts: 160
+  direct_development_cases: 40
+  history_reference_trajectories: 80
+  physical_replays_same_starts: 240
+  protected_test: not_run
+  direct_result: ../research_week_20261204/overdue_acquisition/results/verified.json
+  warm_qualification: ../research_week_20261204/object_relative_grasp/warm_7556340/verified.json
+
+initial_visual_grasp_dec04:
+  status: completed_verified_archived
+  clean_training_episodes: 308
+  clean_grasp_validation_episodes: 70
+  new_direct_trials: 120
+  reused_native_trials: 40
+  independent_physical_replays: 120
+  expanded_100_cases: not_run_gate_not_met
+  shared_bytes_after_archive: 398814728704
+  result: ../research_week_20261204/initial_visual_grasp/round_findings.md
+
+visual_placement_and_full_scene_dec04:
+  clean_training_episodes: 308
+  independent_clean_demo_starts: 70
+  placement_new_direct_rollouts: 120
+  placement_confirmed_native_vs_dino_ood: [18, 18]
+  placement_case_denominator_ood: 30
+  full_scene_visual_fit: completed
+  full_scene_matched_control_validation: completed
+  full_scene_ood: not_run_predeclared_clean_gate_not_met
+  protected_evaluation: not_run
+  shared_bytes_after_figure_archive: 398828934144
+  phase_diagnosis: ../research_week_20261204/after_grasp/findings.md
+  clean_result: ../research_week_20261204/scene_visual/clean_findings.md

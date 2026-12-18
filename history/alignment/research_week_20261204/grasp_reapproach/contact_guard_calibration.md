@@ -1,0 +1,5 @@
+# Clean-calibrated selective contact checks
+
+Retain the three frozen heads. Calibrate one global threshold per head with its held scores on the original clean training episodes. Use the minimum score within each episode, the lower 5% order statistic, and strict inequality for switching. Cap the threshold at 0.5. A training episode with several frames carries the same weight as a training episode with one frame.
+
+Apply these thresholds once to the original clean validation data and the locked exposed alarm panel. A candidate can enter direct control evaluation if it raises at most three held-episode alarms in clean validation and at most four held-case alarms in the exposed panel, detects at least five truly empty cases, and includes at least three truly empty cases on which the current policy failed. The selector in a direct policy would consume only the score and the clean-calibrated threshold. The simulator contact labels and previous outcomes apply only to this development admission check. No direct rollout, updates, or repeated threshold searches occur here.

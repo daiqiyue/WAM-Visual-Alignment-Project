@@ -1,0 +1,41 @@
+{
+  "verified_utc": "2026-11-24T17:20:36.278187+00:00",
+  "actual_CPU_job": "7288544",
+  "actual_sacct": "7288544|COMPLETED|0:0|466",
+  "summary_sha256": "975d96a78dbf8fd84f8429ebf9e200456f249119d296e67b4345fda65a83bb46",
+  "plan_sources_and_executed_source_verified": true,
+  "full2000_raw_rows_verified": true,
+  "same_video_FM_eligibility_pattern": true,
+  "actual": {
+    "reference_control": {
+      "raw_rows": 1000,
+      "video_FM_updates": 971,
+      "KV_supervised_updates": 0,
+      "validation_11000": {
+        "action_fm": 0.003065521556442984,
+        "action_mae": 0.012038830070934824,
+        "auxiliary": 2.393580508232117
+      }
+    },
+    "reference_and_KV": {
+      "raw_rows": 1000,
+      "video_FM_updates": 971,
+      "KV_supervised_updates": 1000,
+      "validation_11000": {
+        "action_fm": 0.003089271192615163,
+        "action_mae": 0.01207202812779734,
+        "auxiliary": 2.384265387058258
+      }
+    }
+  },
+  "aligned_vs_control_relative_percent": {
+    "action_fm": 0.7747339477115478,
+    "action_mae": 0.2757581647627516,
+    "auxiliary": -0.38917099892072926
+  },
+  "plots_visually_inspected": [
+    "training_losses.png",
+    "validation_losses.png"
+  ],
+  "scope": "One training seed, fixed clean validation only; no OOD/closedloop result. Full5000 remains running."
+}

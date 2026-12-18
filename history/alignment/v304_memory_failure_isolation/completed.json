@@ -1,0 +1,1610 @@
+{
+  "status": "completed",
+  "job": "7230646",
+  "utc": "2026-11-21T22:06:01.868305+00:00",
+  "lock_sha256": "3d85ad0cb6791f705708f735fe8609a9ccf5e3117f11a6fab420381473231c47",
+  "resources": {
+    "JobId": "7230646",
+    "JobName": "v304-frozen-memory",
+    "MCS_label": "N/A",
+    "Priority": "583339",
+    "Nice": "0",
+    "QOS": "coe-ice",
+    "JobState": "RUNNING",
+    "Reason": "None",
+    "Dependency": "(null)",
+    "Requeue": "0",
+    "Restarts": "0",
+    "BatchFlag": "1",
+    "Reboot": "0",
+    "ExitCode": "0:0",
+    "RunTime": "00:00:33",
+    "TimeLimit": "00:18:00",
+    "TimeMin": "N/A",
+    "SubmitTime": "2026-11-21T17:03:13",
+    "EligibleTime": "2026-11-21T17:03:13",
+    "AccrueTime": "Unknown",
+    "StartTime": "2026-11-21T17:03:14",
+    "EndTime": "2026-11-21T17:21:14",
+    "Deadline": "N/A",
+    "PreemptEligibleTime": "2026-11-21T17:33:14",
+    "PreemptTime": "None",
+    "SuspendTime": "None",
+    "SecsPreSuspend": "0",
+    "LastSchedEval": "2026-11-21T17:03:14",
+    "Scheduler": "Main",
+    "NumNodes": "1",
+    "NumCPUs": "4",
+    "NumTasks": "1",
+    "CPUs/Task": "4",
+    "ReqB:S:C:T": "0:0:*:*",
+    "ReqTRES": "cpu=4,mem=96G,node=1,billing=4,gres/gpu=1,gres/gpu:h100=1",
+    "AllocTRES": "cpu=4,mem=96G,node=1,billing=4,gres/gpu=1,gres/gpu:h100=1",
+    "Socks/Node": "*",
+    "NtasksPerN:B:S:C": "0:0:*:*",
+    "CoreSpec": "*",
+    "MinCPUsNode": "4",
+    "MinMemoryNode": "96G",
+    "MinTmpDiskNode": "0",
+    "Features": "platinum8462y+",
+    "DelayBoot": "00:00:00",
+    "OverSubscribe": "NO",
+    "Exclusive": "NO",
+    "Contiguous": "0",
+    "Licenses": "(null)",
+    "LicensesAlloc": "(null)",
+    "SubmitLine": "sbatch",
+    "--exclude": "compute-node,compute-node",
+    "TresPerNode": "gres/gpu:h100:1",
+    "TresPerTask": "cpu=4"
+  },
+  "anchored_reference_routes": 60,
+  "rows": [
+    {
+      "index": 0,
+      "route": "native_dense784",
+      "sample": "episode33:frame64",
+      "task_index": 0,
+      "FM_loss": 0.0018813806818798184,
+      "sampled_normalized_MSE": 0.00041913692257367074,
+      "memory_rms": 131.5489044189453,
+      "memory_tokens": 784
+    },
+    {
+      "index": 0,
+      "route": "native_pooled32",
+      "sample": "episode33:frame64",
+      "task_index": 0,
+      "FM_loss": 0.023098036646842957,
+      "sampled_normalized_MSE": 0.005049793515354395,
+      "memory_rms": 95.96309661865234,
+      "memory_tokens": 32
+    },
+    {
+      "index": 0,
+      "route": "learned32",
+      "sample": "episode33:frame64",
+      "task_index": 0,
+      "FM_loss": 0.04584690183401108,
+      "sampled_normalized_MSE": 0.006256632506847382,
+      "memory_rms": 2.366680860519409,
+      "memory_tokens": 32
+    },
+    {
+      "index": 0,
+      "route": "learned32_rms",
+      "sample": "episode33:frame64",
+      "task_index": 0,
+      "FM_loss": 1.2759132385253906,
+      "sampled_normalized_MSE": 0.8301992416381836,
+      "memory_rms": 131.54812622070312,
+      "memory_tokens": 32
+    },
+    {
+      "index": 0,
+      "route": "pooled32_rms",
+      "sample": "episode33:frame64",
+      "task_index": 0,
+      "FM_loss": 0.03666134551167488,
+      "sampled_normalized_MSE": 0.007843757048249245,
+      "memory_rms": 131.54054260253906,
+      "memory_tokens": 32
+    },
+    {
+      "index": 0,
+      "route": "repeat_current784_rms",
+      "sample": "episode33:frame64",
+      "task_index": 0,
+      "FM_loss": 0.012042025104165077,
+      "sampled_normalized_MSE": 0.0028710984624922276,
+      "memory_rms": 131.5375518798828,
+      "memory_tokens": 784
+    },
+    {
+      "index": 0,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode33:frame64",
+      "task_index": 0,
+      "FM_loss": 0.03707295283675194,
+      "sampled_normalized_MSE": 0.007930122315883636,
+      "memory_rms": 131.5198974609375,
+      "memory_tokens": 784
+    },
+    {
+      "index": 1,
+      "route": "native_dense784",
+      "sample": "episode33:frame193",
+      "task_index": 0,
+      "FM_loss": 0.005225279368460178,
+      "sampled_normalized_MSE": 0.0005914127104915679,
+      "memory_rms": 128.84371948242188,
+      "memory_tokens": 784
+    },
+    {
+      "index": 1,
+      "route": "native_pooled32",
+      "sample": "episode33:frame193",
+      "task_index": 0,
+      "FM_loss": 0.06639045476913452,
+      "sampled_normalized_MSE": 0.00710441917181015,
+      "memory_rms": 93.10198211669922,
+      "memory_tokens": 32
+    },
+    {
+      "index": 1,
+      "route": "learned32",
+      "sample": "episode33:frame193",
+      "task_index": 0,
+      "FM_loss": 0.060436852276325226,
+      "sampled_normalized_MSE": 0.006104468833655119,
+      "memory_rms": 2.4416751861572266,
+      "memory_tokens": 32
+    },
+    {
+      "index": 1,
+      "route": "learned32_rms",
+      "sample": "episode33:frame193",
+      "task_index": 0,
+      "FM_loss": 2.0292725563049316,
+      "sampled_normalized_MSE": 0.8007203340530396,
+      "memory_rms": 128.85208129882812,
+      "memory_tokens": 32
+    },
+    {
+      "index": 1,
+      "route": "pooled32_rms",
+      "sample": "episode33:frame193",
+      "task_index": 0,
+      "FM_loss": 0.09983287751674652,
+      "sampled_normalized_MSE": 0.011095556430518627,
+      "memory_rms": 128.8463897705078,
+      "memory_tokens": 32
+    },
+    {
+      "index": 1,
+      "route": "repeat_current784_rms",
+      "sample": "episode33:frame193",
+      "task_index": 0,
+      "FM_loss": 0.03880872577428818,
+      "sampled_normalized_MSE": 0.00451416103169322,
+      "memory_rms": 128.8713836669922,
+      "memory_tokens": 784
+    },
+    {
+      "index": 1,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode33:frame193",
+      "task_index": 0,
+      "FM_loss": 0.10048992931842804,
+      "sampled_normalized_MSE": 0.010999760590493679,
+      "memory_rms": 128.86141967773438,
+      "memory_tokens": 784
+    },
+    {
+      "index": 14,
+      "route": "native_dense784",
+      "sample": "episode19:frame62",
+      "task_index": 1,
+      "FM_loss": 0.002377256518229842,
+      "sampled_normalized_MSE": 0.0009447754127904773,
+      "memory_rms": 126.32038879394531,
+      "memory_tokens": 784
+    },
+    {
+      "index": 14,
+      "route": "native_pooled32",
+      "sample": "episode19:frame62",
+      "task_index": 1,
+      "FM_loss": 0.02823660708963871,
+      "sampled_normalized_MSE": 0.010735571384429932,
+      "memory_rms": 89.8250961303711,
+      "memory_tokens": 32
+    },
+    {
+      "index": 14,
+      "route": "learned32",
+      "sample": "episode19:frame62",
+      "task_index": 1,
+      "FM_loss": 0.012147689238190651,
+      "sampled_normalized_MSE": 0.005106967408210039,
+      "memory_rms": 2.495149612426758,
+      "memory_tokens": 32
+    },
+    {
+      "index": 14,
+      "route": "learned32_rms",
+      "sample": "episode19:frame62",
+      "task_index": 1,
+      "FM_loss": 0.7376528978347778,
+      "sampled_normalized_MSE": 0.43508180975914,
+      "memory_rms": 126.33104705810547,
+      "memory_tokens": 32
+    },
+    {
+      "index": 14,
+      "route": "pooled32_rms",
+      "sample": "episode19:frame62",
+      "task_index": 1,
+      "FM_loss": 0.04440907761454582,
+      "sampled_normalized_MSE": 0.015291501767933369,
+      "memory_rms": 126.37712097167969,
+      "memory_tokens": 32
+    },
+    {
+      "index": 14,
+      "route": "repeat_current784_rms",
+      "sample": "episode19:frame62",
+      "task_index": 1,
+      "FM_loss": 0.005628400482237339,
+      "sampled_normalized_MSE": 0.0018772464245557785,
+      "memory_rms": 126.29125213623047,
+      "memory_tokens": 784
+    },
+    {
+      "index": 14,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode19:frame62",
+      "task_index": 1,
+      "FM_loss": 0.04502858594059944,
+      "sampled_normalized_MSE": 0.0154714435338974,
+      "memory_rms": 126.3172607421875,
+      "memory_tokens": 784
+    },
+    {
+      "index": 15,
+      "route": "native_dense784",
+      "sample": "episode19:frame186",
+      "task_index": 1,
+      "FM_loss": 0.0007931440486572683,
+      "sampled_normalized_MSE": 0.0002970514469780028,
+      "memory_rms": 127.98069763183594,
+      "memory_tokens": 784
+    },
+    {
+      "index": 15,
+      "route": "native_pooled32",
+      "sample": "episode19:frame186",
+      "task_index": 1,
+      "FM_loss": 0.009533978998661041,
+      "sampled_normalized_MSE": 0.003746727015823126,
+      "memory_rms": 92.58745574951172,
+      "memory_tokens": 32
+    },
+    {
+      "index": 15,
+      "route": "learned32",
+      "sample": "episode19:frame186",
+      "task_index": 1,
+      "FM_loss": 0.022303303703665733,
+      "sampled_normalized_MSE": 0.010367617011070251,
+      "memory_rms": 2.3970835208892822,
+      "memory_tokens": 32
+    },
+    {
+      "index": 15,
+      "route": "learned32_rms",
+      "sample": "episode19:frame186",
+      "task_index": 1,
+      "FM_loss": 0.7230430245399475,
+      "sampled_normalized_MSE": 0.5835437774658203,
+      "memory_rms": 127.9937744140625,
+      "memory_tokens": 32
+    },
+    {
+      "index": 15,
+      "route": "pooled32_rms",
+      "sample": "episode19:frame186",
+      "task_index": 1,
+      "FM_loss": 0.008113146759569645,
+      "sampled_normalized_MSE": 0.0030295648612082005,
+      "memory_rms": 127.99201202392578,
+      "memory_tokens": 32
+    },
+    {
+      "index": 15,
+      "route": "repeat_current784_rms",
+      "sample": "episode19:frame186",
+      "task_index": 1,
+      "FM_loss": 0.004437122959643602,
+      "sampled_normalized_MSE": 0.0018638010369613767,
+      "memory_rms": 127.97423553466797,
+      "memory_tokens": 784
+    },
+    {
+      "index": 15,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode19:frame186",
+      "task_index": 1,
+      "FM_loss": 0.008354319259524345,
+      "sampled_normalized_MSE": 0.0031281113624572754,
+      "memory_rms": 127.94373321533203,
+      "memory_tokens": 784
+    },
+    {
+      "index": 28,
+      "route": "native_dense784",
+      "sample": "episode84:frame61",
+      "task_index": 2,
+      "FM_loss": 0.007283717393875122,
+      "sampled_normalized_MSE": 0.0003778215905185789,
+      "memory_rms": 126.7225112915039,
+      "memory_tokens": 784
+    },
+    {
+      "index": 28,
+      "route": "native_pooled32",
+      "sample": "episode84:frame61",
+      "task_index": 2,
+      "FM_loss": 0.1300031989812851,
+      "sampled_normalized_MSE": 0.00965447910130024,
+      "memory_rms": 92.22876739501953,
+      "memory_tokens": 32
+    },
+    {
+      "index": 28,
+      "route": "learned32",
+      "sample": "episode84:frame61",
+      "task_index": 2,
+      "FM_loss": 0.1561485081911087,
+      "sampled_normalized_MSE": 0.02248637191951275,
+      "memory_rms": 2.5519485473632812,
+      "memory_tokens": 32
+    },
+    {
+      "index": 28,
+      "route": "learned32_rms",
+      "sample": "episode84:frame61",
+      "task_index": 2,
+      "FM_loss": 1.088327407836914,
+      "sampled_normalized_MSE": 0.6274943351745605,
+      "memory_rms": 126.7236557006836,
+      "memory_tokens": 32
+    },
+    {
+      "index": 28,
+      "route": "pooled32_rms",
+      "sample": "episode84:frame61",
+      "task_index": 2,
+      "FM_loss": 0.10824611037969589,
+      "sampled_normalized_MSE": 0.007342019584029913,
+      "memory_rms": 126.76422119140625,
+      "memory_tokens": 32
+    },
+    {
+      "index": 28,
+      "route": "repeat_current784_rms",
+      "sample": "episode84:frame61",
+      "task_index": 2,
+      "FM_loss": 0.03584650531411171,
+      "sampled_normalized_MSE": 0.001836288720369339,
+      "memory_rms": 126.73692321777344,
+      "memory_tokens": 784
+    },
+    {
+      "index": 28,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode84:frame61",
+      "task_index": 2,
+      "FM_loss": 0.10891629010438919,
+      "sampled_normalized_MSE": 0.007369610946625471,
+      "memory_rms": 126.70181274414062,
+      "memory_tokens": 784
+    },
+    {
+      "index": 29,
+      "route": "native_dense784",
+      "sample": "episode84:frame184",
+      "task_index": 2,
+      "FM_loss": 0.012653440237045288,
+      "sampled_normalized_MSE": 0.0007048710831440985,
+      "memory_rms": 130.93313598632812,
+      "memory_tokens": 784
+    },
+    {
+      "index": 29,
+      "route": "native_pooled32",
+      "sample": "episode84:frame184",
+      "task_index": 2,
+      "FM_loss": 0.16729280352592468,
+      "sampled_normalized_MSE": 0.015188031829893589,
+      "memory_rms": 97.6785888671875,
+      "memory_tokens": 32
+    },
+    {
+      "index": 29,
+      "route": "learned32",
+      "sample": "episode84:frame184",
+      "task_index": 2,
+      "FM_loss": 0.10655698925256729,
+      "sampled_normalized_MSE": 0.011539421044290066,
+      "memory_rms": 2.5536491870880127,
+      "memory_tokens": 32
+    },
+    {
+      "index": 29,
+      "route": "learned32_rms",
+      "sample": "episode84:frame184",
+      "task_index": 2,
+      "FM_loss": 1.5441392660140991,
+      "sampled_normalized_MSE": 0.7513659596443176,
+      "memory_rms": 130.9423370361328,
+      "memory_tokens": 32
+    },
+    {
+      "index": 29,
+      "route": "pooled32_rms",
+      "sample": "episode84:frame184",
+      "task_index": 2,
+      "FM_loss": 0.13244077563285828,
+      "sampled_normalized_MSE": 0.015326608903706074,
+      "memory_rms": 130.94998168945312,
+      "memory_tokens": 32
+    },
+    {
+      "index": 29,
+      "route": "repeat_current784_rms",
+      "sample": "episode84:frame184",
+      "task_index": 2,
+      "FM_loss": 0.015516268089413643,
+      "sampled_normalized_MSE": 0.0009530158713459969,
+      "memory_rms": 130.9217529296875,
+      "memory_tokens": 784
+    },
+    {
+      "index": 29,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode84:frame184",
+      "task_index": 2,
+      "FM_loss": 0.13000831007957458,
+      "sampled_normalized_MSE": 0.014914552681148052,
+      "memory_rms": 130.94366455078125,
+      "memory_tokens": 784
+    },
+    {
+      "index": 40,
+      "route": "native_dense784",
+      "sample": "episode48:frame69",
+      "task_index": 3,
+      "FM_loss": 0.003257059957832098,
+      "sampled_normalized_MSE": 0.0006846769829280674,
+      "memory_rms": 129.15264892578125,
+      "memory_tokens": 784
+    },
+    {
+      "index": 40,
+      "route": "native_pooled32",
+      "sample": "episode48:frame69",
+      "task_index": 3,
+      "FM_loss": 0.018573326990008354,
+      "sampled_normalized_MSE": 0.004378305282443762,
+      "memory_rms": 95.91767120361328,
+      "memory_tokens": 32
+    },
+    {
+      "index": 40,
+      "route": "learned32",
+      "sample": "episode48:frame69",
+      "task_index": 3,
+      "FM_loss": 0.09267652034759521,
+      "sampled_normalized_MSE": 0.03888095170259476,
+      "memory_rms": 2.5269830226898193,
+      "memory_tokens": 32
+    },
+    {
+      "index": 40,
+      "route": "learned32_rms",
+      "sample": "episode48:frame69",
+      "task_index": 3,
+      "FM_loss": 0.6794503331184387,
+      "sampled_normalized_MSE": 0.37494489550590515,
+      "memory_rms": 129.16424560546875,
+      "memory_tokens": 32
+    },
+    {
+      "index": 40,
+      "route": "pooled32_rms",
+      "sample": "episode48:frame69",
+      "task_index": 3,
+      "FM_loss": 0.031931810081005096,
+      "sampled_normalized_MSE": 0.0068629528395831585,
+      "memory_rms": 129.12953186035156,
+      "memory_tokens": 32
+    },
+    {
+      "index": 40,
+      "route": "repeat_current784_rms",
+      "sample": "episode48:frame69",
+      "task_index": 3,
+      "FM_loss": 0.005443426314741373,
+      "sampled_normalized_MSE": 0.0011247843503952026,
+      "memory_rms": 129.15179443359375,
+      "memory_tokens": 784
+    },
+    {
+      "index": 40,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode48:frame69",
+      "task_index": 3,
+      "FM_loss": 0.03280961886048317,
+      "sampled_normalized_MSE": 0.007154395338147879,
+      "memory_rms": 129.15798950195312,
+      "memory_tokens": 784
+    },
+    {
+      "index": 41,
+      "route": "native_dense784",
+      "sample": "episode48:frame207",
+      "task_index": 3,
+      "FM_loss": 0.0021902290172874928,
+      "sampled_normalized_MSE": 0.0003815484815277159,
+      "memory_rms": 126.3171615600586,
+      "memory_tokens": 784
+    },
+    {
+      "index": 41,
+      "route": "native_pooled32",
+      "sample": "episode48:frame207",
+      "task_index": 3,
+      "FM_loss": 0.022170081734657288,
+      "sampled_normalized_MSE": 0.020664947107434273,
+      "memory_rms": 89.8101577758789,
+      "memory_tokens": 32
+    },
+    {
+      "index": 41,
+      "route": "learned32",
+      "sample": "episode48:frame207",
+      "task_index": 3,
+      "FM_loss": 0.03480512648820877,
+      "sampled_normalized_MSE": 0.00892848614603281,
+      "memory_rms": 2.560357093811035,
+      "memory_tokens": 32
+    },
+    {
+      "index": 41,
+      "route": "learned32_rms",
+      "sample": "episode48:frame207",
+      "task_index": 3,
+      "FM_loss": 0.8720093369483948,
+      "sampled_normalized_MSE": 0.6134442090988159,
+      "memory_rms": 126.31990051269531,
+      "memory_tokens": 32
+    },
+    {
+      "index": 41,
+      "route": "pooled32_rms",
+      "sample": "episode48:frame207",
+      "task_index": 3,
+      "FM_loss": 0.01033727079629898,
+      "sampled_normalized_MSE": 0.016235362738370895,
+      "memory_rms": 126.3479232788086,
+      "memory_tokens": 32
+    },
+    {
+      "index": 41,
+      "route": "repeat_current784_rms",
+      "sample": "episode48:frame207",
+      "task_index": 3,
+      "FM_loss": 0.0027400366961956024,
+      "sampled_normalized_MSE": 0.0004731363442260772,
+      "memory_rms": 126.28558349609375,
+      "memory_tokens": 784
+    },
+    {
+      "index": 41,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode48:frame207",
+      "task_index": 3,
+      "FM_loss": 0.009601232595741749,
+      "sampled_normalized_MSE": 0.014611144550144672,
+      "memory_rms": 126.33711242675781,
+      "memory_tokens": 784
+    },
+    {
+      "index": 56,
+      "route": "native_dense784",
+      "sample": "episode41:frame58",
+      "task_index": 4,
+      "FM_loss": 0.0014025922864675522,
+      "sampled_normalized_MSE": 0.00023825561220292002,
+      "memory_rms": 131.1120147705078,
+      "memory_tokens": 784
+    },
+    {
+      "index": 56,
+      "route": "native_pooled32",
+      "sample": "episode41:frame58",
+      "task_index": 4,
+      "FM_loss": 0.007753026206046343,
+      "sampled_normalized_MSE": 0.001710424548946321,
+      "memory_rms": 96.79804229736328,
+      "memory_tokens": 32
+    },
+    {
+      "index": 56,
+      "route": "learned32",
+      "sample": "episode41:frame58",
+      "task_index": 4,
+      "FM_loss": 0.014657841995358467,
+      "sampled_normalized_MSE": 0.0024308536667376757,
+      "memory_rms": 2.3594586849212646,
+      "memory_tokens": 32
+    },
+    {
+      "index": 56,
+      "route": "learned32_rms",
+      "sample": "episode41:frame58",
+      "task_index": 4,
+      "FM_loss": 0.7977784872055054,
+      "sampled_normalized_MSE": 0.5880128145217896,
+      "memory_rms": 131.10995483398438,
+      "memory_tokens": 32
+    },
+    {
+      "index": 56,
+      "route": "pooled32_rms",
+      "sample": "episode41:frame58",
+      "task_index": 4,
+      "FM_loss": 0.018683437258005142,
+      "sampled_normalized_MSE": 0.0044792694970965385,
+      "memory_rms": 131.14352416992188,
+      "memory_tokens": 32
+    },
+    {
+      "index": 56,
+      "route": "repeat_current784_rms",
+      "sample": "episode41:frame58",
+      "task_index": 4,
+      "FM_loss": 0.0044385334476828575,
+      "sampled_normalized_MSE": 0.0012183919316157699,
+      "memory_rms": 131.11534118652344,
+      "memory_tokens": 784
+    },
+    {
+      "index": 56,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode41:frame58",
+      "task_index": 4,
+      "FM_loss": 0.01898607797920704,
+      "sampled_normalized_MSE": 0.00463499641045928,
+      "memory_rms": 131.14666748046875,
+      "memory_tokens": 784
+    },
+    {
+      "index": 57,
+      "route": "native_dense784",
+      "sample": "episode41:frame176",
+      "task_index": 4,
+      "FM_loss": 0.0010903173824772239,
+      "sampled_normalized_MSE": 0.0003747176378965378,
+      "memory_rms": 127.6048583984375,
+      "memory_tokens": 784
+    },
+    {
+      "index": 57,
+      "route": "native_pooled32",
+      "sample": "episode41:frame176",
+      "task_index": 4,
+      "FM_loss": 0.01922592520713806,
+      "sampled_normalized_MSE": 0.009663947857916355,
+      "memory_rms": 91.72193145751953,
+      "memory_tokens": 32
+    },
+    {
+      "index": 57,
+      "route": "learned32",
+      "sample": "episode41:frame176",
+      "task_index": 4,
+      "FM_loss": 0.021398095414042473,
+      "sampled_normalized_MSE": 0.010695716366171837,
+      "memory_rms": 2.4135875701904297,
+      "memory_tokens": 32
+    },
+    {
+      "index": 57,
+      "route": "learned32_rms",
+      "sample": "episode41:frame176",
+      "task_index": 4,
+      "FM_loss": 0.8178479075431824,
+      "sampled_normalized_MSE": 0.8945456743240356,
+      "memory_rms": 127.61442565917969,
+      "memory_tokens": 32
+    },
+    {
+      "index": 57,
+      "route": "pooled32_rms",
+      "sample": "episode41:frame176",
+      "task_index": 4,
+      "FM_loss": 0.01572008803486824,
+      "sampled_normalized_MSE": 0.008332386612892151,
+      "memory_rms": 127.64213562011719,
+      "memory_tokens": 32
+    },
+    {
+      "index": 57,
+      "route": "repeat_current784_rms",
+      "sample": "episode41:frame176",
+      "task_index": 4,
+      "FM_loss": 0.0037490075919777155,
+      "sampled_normalized_MSE": 0.0015949556836858392,
+      "memory_rms": 127.63798522949219,
+      "memory_tokens": 784
+    },
+    {
+      "index": 57,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode41:frame176",
+      "task_index": 4,
+      "FM_loss": 0.016209019348025322,
+      "sampled_normalized_MSE": 0.008615129627287388,
+      "memory_rms": 127.65428924560547,
+      "memory_tokens": 784
+    },
+    {
+      "index": 72,
+      "route": "native_dense784",
+      "sample": "episode92:frame69",
+      "task_index": 5,
+      "FM_loss": 0.006691086106002331,
+      "sampled_normalized_MSE": 0.00033205587533302605,
+      "memory_rms": 130.9824981689453,
+      "memory_tokens": 784
+    },
+    {
+      "index": 72,
+      "route": "native_pooled32",
+      "sample": "episode92:frame69",
+      "task_index": 5,
+      "FM_loss": 0.08597884327173233,
+      "sampled_normalized_MSE": 0.004255422856658697,
+      "memory_rms": 94.92032623291016,
+      "memory_tokens": 32
+    },
+    {
+      "index": 72,
+      "route": "learned32",
+      "sample": "episode92:frame69",
+      "task_index": 5,
+      "FM_loss": 0.08100681751966476,
+      "sampled_normalized_MSE": 0.006918265484273434,
+      "memory_rms": 2.3617210388183594,
+      "memory_tokens": 32
+    },
+    {
+      "index": 72,
+      "route": "learned32_rms",
+      "sample": "episode92:frame69",
+      "task_index": 5,
+      "FM_loss": 2.8558764457702637,
+      "sampled_normalized_MSE": 0.618988037109375,
+      "memory_rms": 130.9862823486328,
+      "memory_tokens": 32
+    },
+    {
+      "index": 72,
+      "route": "pooled32_rms",
+      "sample": "episode92:frame69",
+      "task_index": 5,
+      "FM_loss": 0.12173845618963242,
+      "sampled_normalized_MSE": 0.006159464828670025,
+      "memory_rms": 130.98727416992188,
+      "memory_tokens": 32
+    },
+    {
+      "index": 72,
+      "route": "repeat_current784_rms",
+      "sample": "episode92:frame69",
+      "task_index": 5,
+      "FM_loss": 0.08966614305973053,
+      "sampled_normalized_MSE": 0.005491507705301046,
+      "memory_rms": 130.94891357421875,
+      "memory_tokens": 784
+    },
+    {
+      "index": 72,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode92:frame69",
+      "task_index": 5,
+      "FM_loss": 0.12635108828544617,
+      "sampled_normalized_MSE": 0.006483978126198053,
+      "memory_rms": 130.95419311523438,
+      "memory_tokens": 784
+    },
+    {
+      "index": 73,
+      "route": "native_dense784",
+      "sample": "episode92:frame209",
+      "task_index": 5,
+      "FM_loss": 0.0033622928895056248,
+      "sampled_normalized_MSE": 0.0004257338878232986,
+      "memory_rms": 127.45404815673828,
+      "memory_tokens": 784
+    },
+    {
+      "index": 73,
+      "route": "native_pooled32",
+      "sample": "episode92:frame209",
+      "task_index": 5,
+      "FM_loss": 0.17742134630680084,
+      "sampled_normalized_MSE": 0.020774124190211296,
+      "memory_rms": 90.01788330078125,
+      "memory_tokens": 32
+    },
+    {
+      "index": 73,
+      "route": "learned32",
+      "sample": "episode92:frame209",
+      "task_index": 5,
+      "FM_loss": 0.2423616647720337,
+      "sampled_normalized_MSE": 0.0557437464594841,
+      "memory_rms": 2.700615406036377,
+      "memory_tokens": 32
+    },
+    {
+      "index": 73,
+      "route": "learned32_rms",
+      "sample": "episode92:frame209",
+      "task_index": 5,
+      "FM_loss": 1.1501970291137695,
+      "sampled_normalized_MSE": 0.6012892723083496,
+      "memory_rms": 127.44703674316406,
+      "memory_tokens": 32
+    },
+    {
+      "index": 73,
+      "route": "pooled32_rms",
+      "sample": "episode92:frame209",
+      "task_index": 5,
+      "FM_loss": 0.13836432993412018,
+      "sampled_normalized_MSE": 0.01667405106127262,
+      "memory_rms": 127.48098754882812,
+      "memory_tokens": 32
+    },
+    {
+      "index": 73,
+      "route": "repeat_current784_rms",
+      "sample": "episode92:frame209",
+      "task_index": 5,
+      "FM_loss": 0.053970031440258026,
+      "sampled_normalized_MSE": 0.005800515413284302,
+      "memory_rms": 127.46775817871094,
+      "memory_tokens": 784
+    },
+    {
+      "index": 73,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode92:frame209",
+      "task_index": 5,
+      "FM_loss": 0.14064283668994904,
+      "sampled_normalized_MSE": 0.017017772421240807,
+      "memory_rms": 127.44647979736328,
+      "memory_tokens": 784
+    },
+    {
+      "index": 84,
+      "route": "native_dense784",
+      "sample": "episode10:frame95",
+      "task_index": 6,
+      "FM_loss": 0.002340080915018916,
+      "sampled_normalized_MSE": 0.0002463466371409595,
+      "memory_rms": 128.18801879882812,
+      "memory_tokens": 784
+    },
+    {
+      "index": 84,
+      "route": "native_pooled32",
+      "sample": "episode10:frame95",
+      "task_index": 6,
+      "FM_loss": 0.05581054836511612,
+      "sampled_normalized_MSE": 0.00673550134524703,
+      "memory_rms": 92.26261901855469,
+      "memory_tokens": 32
+    },
+    {
+      "index": 84,
+      "route": "learned32",
+      "sample": "episode10:frame95",
+      "task_index": 6,
+      "FM_loss": 0.01846049539744854,
+      "sampled_normalized_MSE": 0.0036427259910851717,
+      "memory_rms": 2.3889663219451904,
+      "memory_tokens": 32
+    },
+    {
+      "index": 84,
+      "route": "learned32_rms",
+      "sample": "episode10:frame95",
+      "task_index": 6,
+      "FM_loss": 1.0383113622665405,
+      "sampled_normalized_MSE": 0.4614649713039398,
+      "memory_rms": 128.1697998046875,
+      "memory_tokens": 32
+    },
+    {
+      "index": 84,
+      "route": "pooled32_rms",
+      "sample": "episode10:frame95",
+      "task_index": 6,
+      "FM_loss": 0.05161843076348305,
+      "sampled_normalized_MSE": 0.0067452979274094105,
+      "memory_rms": 128.1790008544922,
+      "memory_tokens": 32
+    },
+    {
+      "index": 84,
+      "route": "repeat_current784_rms",
+      "sample": "episode10:frame95",
+      "task_index": 6,
+      "FM_loss": 0.005543876439332962,
+      "sampled_normalized_MSE": 0.0006481484742835164,
+      "memory_rms": 128.1612548828125,
+      "memory_tokens": 784
+    },
+    {
+      "index": 84,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode10:frame95",
+      "task_index": 6,
+      "FM_loss": 0.04973757639527321,
+      "sampled_normalized_MSE": 0.0065559521317481995,
+      "memory_rms": 128.16920471191406,
+      "memory_tokens": 784
+    },
+    {
+      "index": 85,
+      "route": "native_dense784",
+      "sample": "episode10:frame286",
+      "task_index": 6,
+      "FM_loss": 0.0017138064140453935,
+      "sampled_normalized_MSE": 0.00048629360389895737,
+      "memory_rms": 126.91582489013672,
+      "memory_tokens": 784
+    },
+    {
+      "index": 85,
+      "route": "native_pooled32",
+      "sample": "episode10:frame286",
+      "task_index": 6,
+      "FM_loss": 0.10359787940979004,
+      "sampled_normalized_MSE": 0.09705448150634766,
+      "memory_rms": 90.24102783203125,
+      "memory_tokens": 32
+    },
+    {
+      "index": 85,
+      "route": "learned32",
+      "sample": "episode10:frame286",
+      "task_index": 6,
+      "FM_loss": 0.012684005312621593,
+      "sampled_normalized_MSE": 0.005974290426820517,
+      "memory_rms": 2.438011646270752,
+      "memory_tokens": 32
+    },
+    {
+      "index": 85,
+      "route": "learned32_rms",
+      "sample": "episode10:frame286",
+      "task_index": 6,
+      "FM_loss": 0.6922767758369446,
+      "sampled_normalized_MSE": 0.3868730366230011,
+      "memory_rms": 126.9073486328125,
+      "memory_tokens": 32
+    },
+    {
+      "index": 85,
+      "route": "pooled32_rms",
+      "sample": "episode10:frame286",
+      "task_index": 6,
+      "FM_loss": 0.019014133140444756,
+      "sampled_normalized_MSE": 0.010658021084964275,
+      "memory_rms": 126.8866958618164,
+      "memory_tokens": 32
+    },
+    {
+      "index": 85,
+      "route": "repeat_current784_rms",
+      "sample": "episode10:frame286",
+      "task_index": 6,
+      "FM_loss": 0.00520247220993042,
+      "sampled_normalized_MSE": 0.0015507800271734595,
+      "memory_rms": 126.90812683105469,
+      "memory_tokens": 784
+    },
+    {
+      "index": 85,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode10:frame286",
+      "task_index": 6,
+      "FM_loss": 0.01978163607418537,
+      "sampled_normalized_MSE": 0.012242136523127556,
+      "memory_rms": 126.9347152709961,
+      "memory_tokens": 784
+    },
+    {
+      "index": 94,
+      "route": "native_dense784",
+      "sample": "episode17:frame62",
+      "task_index": 7,
+      "FM_loss": 0.0014118285616859794,
+      "sampled_normalized_MSE": 0.0008028865559026599,
+      "memory_rms": 127.85272979736328,
+      "memory_tokens": 784
+    },
+    {
+      "index": 94,
+      "route": "native_pooled32",
+      "sample": "episode17:frame62",
+      "task_index": 7,
+      "FM_loss": 0.014841228723526001,
+      "sampled_normalized_MSE": 0.011436759494245052,
+      "memory_rms": 91.86962890625,
+      "memory_tokens": 32
+    },
+    {
+      "index": 94,
+      "route": "learned32",
+      "sample": "episode17:frame62",
+      "task_index": 7,
+      "FM_loss": 0.020589305087924004,
+      "sampled_normalized_MSE": 0.02477874979376793,
+      "memory_rms": 2.538616418838501,
+      "memory_tokens": 32
+    },
+    {
+      "index": 94,
+      "route": "learned32_rms",
+      "sample": "episode17:frame62",
+      "task_index": 7,
+      "FM_loss": 0.711020290851593,
+      "sampled_normalized_MSE": 0.5197054147720337,
+      "memory_rms": 127.8553695678711,
+      "memory_tokens": 32
+    },
+    {
+      "index": 94,
+      "route": "pooled32_rms",
+      "sample": "episode17:frame62",
+      "task_index": 7,
+      "FM_loss": 0.01482437551021576,
+      "sampled_normalized_MSE": 0.010743650607764721,
+      "memory_rms": 127.82453918457031,
+      "memory_tokens": 32
+    },
+    {
+      "index": 94,
+      "route": "repeat_current784_rms",
+      "sample": "episode17:frame62",
+      "task_index": 7,
+      "FM_loss": 0.01066554244607687,
+      "sampled_normalized_MSE": 0.007741086184978485,
+      "memory_rms": 127.8621597290039,
+      "memory_tokens": 784
+    },
+    {
+      "index": 94,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode17:frame62",
+      "task_index": 7,
+      "FM_loss": 0.01514674723148346,
+      "sampled_normalized_MSE": 0.011025731451809406,
+      "memory_rms": 127.83908081054688,
+      "memory_tokens": 784
+    },
+    {
+      "index": 95,
+      "route": "native_dense784",
+      "sample": "episode17:frame186",
+      "task_index": 7,
+      "FM_loss": 0.0009636314935050905,
+      "sampled_normalized_MSE": 0.0006233533495105803,
+      "memory_rms": 124.80670928955078,
+      "memory_tokens": 784
+    },
+    {
+      "index": 95,
+      "route": "native_pooled32",
+      "sample": "episode17:frame186",
+      "task_index": 7,
+      "FM_loss": 0.0577067993581295,
+      "sampled_normalized_MSE": 0.029664035886526108,
+      "memory_rms": 86.41326904296875,
+      "memory_tokens": 32
+    },
+    {
+      "index": 95,
+      "route": "learned32",
+      "sample": "episode17:frame186",
+      "task_index": 7,
+      "FM_loss": 0.05158272385597229,
+      "sampled_normalized_MSE": 0.023645738139748573,
+      "memory_rms": 2.5855512619018555,
+      "memory_tokens": 32
+    },
+    {
+      "index": 95,
+      "route": "learned32_rms",
+      "sample": "episode17:frame186",
+      "task_index": 7,
+      "FM_loss": 0.7678279876708984,
+      "sampled_normalized_MSE": 0.8864017128944397,
+      "memory_rms": 124.8104019165039,
+      "memory_tokens": 32
+    },
+    {
+      "index": 95,
+      "route": "pooled32_rms",
+      "sample": "episode17:frame186",
+      "task_index": 7,
+      "FM_loss": 0.07273828238248825,
+      "sampled_normalized_MSE": 0.03963017836213112,
+      "memory_rms": 124.83638000488281,
+      "memory_tokens": 32
+    },
+    {
+      "index": 95,
+      "route": "repeat_current784_rms",
+      "sample": "episode17:frame186",
+      "task_index": 7,
+      "FM_loss": 0.012659990228712559,
+      "sampled_normalized_MSE": 0.008027507923543453,
+      "memory_rms": 124.78343200683594,
+      "memory_tokens": 784
+    },
+    {
+      "index": 95,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode17:frame186",
+      "task_index": 7,
+      "FM_loss": 0.07268796861171722,
+      "sampled_normalized_MSE": 0.03975185379385948,
+      "memory_rms": 124.79644012451172,
+      "memory_tokens": 784
+    },
+    {
+      "index": 112,
+      "route": "native_dense784",
+      "sample": "episode14:frame64",
+      "task_index": 8,
+      "FM_loss": 0.001717046252451837,
+      "sampled_normalized_MSE": 0.00030633373535238206,
+      "memory_rms": 126.89331817626953,
+      "memory_tokens": 784
+    },
+    {
+      "index": 112,
+      "route": "native_pooled32",
+      "sample": "episode14:frame64",
+      "task_index": 8,
+      "FM_loss": 0.009940330870449543,
+      "sampled_normalized_MSE": 0.0018707233248278499,
+      "memory_rms": 92.59500122070312,
+      "memory_tokens": 32
+    },
+    {
+      "index": 112,
+      "route": "learned32",
+      "sample": "episode14:frame64",
+      "task_index": 8,
+      "FM_loss": 0.011151477694511414,
+      "sampled_normalized_MSE": 0.002935901051387191,
+      "memory_rms": 2.40309476852417,
+      "memory_tokens": 32
+    },
+    {
+      "index": 112,
+      "route": "learned32_rms",
+      "sample": "episode14:frame64",
+      "task_index": 8,
+      "FM_loss": 0.8089948296546936,
+      "sampled_normalized_MSE": 0.5922340750694275,
+      "memory_rms": 126.89643859863281,
+      "memory_tokens": 32
+    },
+    {
+      "index": 112,
+      "route": "pooled32_rms",
+      "sample": "episode14:frame64",
+      "task_index": 8,
+      "FM_loss": 0.007123141549527645,
+      "sampled_normalized_MSE": 0.001224030856974423,
+      "memory_rms": 126.88410949707031,
+      "memory_tokens": 32
+    },
+    {
+      "index": 112,
+      "route": "repeat_current784_rms",
+      "sample": "episode14:frame64",
+      "task_index": 8,
+      "FM_loss": 0.011539882980287075,
+      "sampled_normalized_MSE": 0.0023293665144592524,
+      "memory_rms": 126.87654876708984,
+      "memory_tokens": 784
+    },
+    {
+      "index": 112,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode14:frame64",
+      "task_index": 8,
+      "FM_loss": 0.007157851476222277,
+      "sampled_normalized_MSE": 0.0011958589311689138,
+      "memory_rms": 126.95893096923828,
+      "memory_tokens": 784
+    },
+    {
+      "index": 113,
+      "route": "native_dense784",
+      "sample": "episode14:frame192",
+      "task_index": 8,
+      "FM_loss": 0.0025856751017272472,
+      "sampled_normalized_MSE": 0.0008158258278854191,
+      "memory_rms": 126.52174377441406,
+      "memory_tokens": 784
+    },
+    {
+      "index": 113,
+      "route": "native_pooled32",
+      "sample": "episode14:frame192",
+      "task_index": 8,
+      "FM_loss": 0.023495962843298912,
+      "sampled_normalized_MSE": 0.008187668398022652,
+      "memory_rms": 90.93968200683594,
+      "memory_tokens": 32
+    },
+    {
+      "index": 113,
+      "route": "learned32",
+      "sample": "episode14:frame192",
+      "task_index": 8,
+      "FM_loss": 0.016371574252843857,
+      "sampled_normalized_MSE": 0.01270623691380024,
+      "memory_rms": 2.6088972091674805,
+      "memory_tokens": 32
+    },
+    {
+      "index": 113,
+      "route": "learned32_rms",
+      "sample": "episode14:frame192",
+      "task_index": 8,
+      "FM_loss": 0.929443359375,
+      "sampled_normalized_MSE": 0.8705563545227051,
+      "memory_rms": 126.52867889404297,
+      "memory_tokens": 32
+    },
+    {
+      "index": 113,
+      "route": "pooled32_rms",
+      "sample": "episode14:frame192",
+      "task_index": 8,
+      "FM_loss": 0.021878642961382866,
+      "sampled_normalized_MSE": 0.007409553974866867,
+      "memory_rms": 126.48524475097656,
+      "memory_tokens": 32
+    },
+    {
+      "index": 113,
+      "route": "repeat_current784_rms",
+      "sample": "episode14:frame192",
+      "task_index": 8,
+      "FM_loss": 0.01085477415472269,
+      "sampled_normalized_MSE": 0.0037788362242281437,
+      "memory_rms": 126.53209686279297,
+      "memory_tokens": 784
+    },
+    {
+      "index": 113,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode14:frame192",
+      "task_index": 8,
+      "FM_loss": 0.02149076946079731,
+      "sampled_normalized_MSE": 0.007285728584975004,
+      "memory_rms": 126.52415466308594,
+      "memory_tokens": 784
+    },
+    {
+      "index": 126,
+      "route": "native_dense784",
+      "sample": "episode27:frame58",
+      "task_index": 9,
+      "FM_loss": 0.003451510099694133,
+      "sampled_normalized_MSE": 0.0001446256210329011,
+      "memory_rms": 125.37925720214844,
+      "memory_tokens": 784
+    },
+    {
+      "index": 126,
+      "route": "native_pooled32",
+      "sample": "episode27:frame58",
+      "task_index": 9,
+      "FM_loss": 0.05025634542107582,
+      "sampled_normalized_MSE": 0.005847453605383635,
+      "memory_rms": 87.22526550292969,
+      "memory_tokens": 32
+    },
+    {
+      "index": 126,
+      "route": "learned32",
+      "sample": "episode27:frame58",
+      "task_index": 9,
+      "FM_loss": 0.05323287472128868,
+      "sampled_normalized_MSE": 0.005254756193608046,
+      "memory_rms": 2.444772720336914,
+      "memory_tokens": 32
+    },
+    {
+      "index": 126,
+      "route": "learned32_rms",
+      "sample": "episode27:frame58",
+      "task_index": 9,
+      "FM_loss": 1.7126833200454712,
+      "sampled_normalized_MSE": 0.5047414898872375,
+      "memory_rms": 125.37671661376953,
+      "memory_tokens": 32
+    },
+    {
+      "index": 126,
+      "route": "pooled32_rms",
+      "sample": "episode27:frame58",
+      "task_index": 9,
+      "FM_loss": 0.04809705168008804,
+      "sampled_normalized_MSE": 0.015858883038163185,
+      "memory_rms": 125.3703384399414,
+      "memory_tokens": 32
+    },
+    {
+      "index": 126,
+      "route": "repeat_current784_rms",
+      "sample": "episode27:frame58",
+      "task_index": 9,
+      "FM_loss": 0.020399076864123344,
+      "sampled_normalized_MSE": 0.0009671080624684691,
+      "memory_rms": 125.3597640991211,
+      "memory_tokens": 784
+    },
+    {
+      "index": 126,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode27:frame58",
+      "task_index": 9,
+      "FM_loss": 0.04533077031373978,
+      "sampled_normalized_MSE": 0.015046359039843082,
+      "memory_rms": 125.38178253173828,
+      "memory_tokens": 784
+    },
+    {
+      "index": 127,
+      "route": "native_dense784",
+      "sample": "episode27:frame174",
+      "task_index": 9,
+      "FM_loss": 0.0022694782819598913,
+      "sampled_normalized_MSE": 0.00013106483675073832,
+      "memory_rms": 126.66889190673828,
+      "memory_tokens": 784
+    },
+    {
+      "index": 127,
+      "route": "native_pooled32",
+      "sample": "episode27:frame174",
+      "task_index": 9,
+      "FM_loss": 0.10794912278652191,
+      "sampled_normalized_MSE": 0.010571586899459362,
+      "memory_rms": 88.99324035644531,
+      "memory_tokens": 32
+    },
+    {
+      "index": 127,
+      "route": "learned32",
+      "sample": "episode27:frame174",
+      "task_index": 9,
+      "FM_loss": 0.08513547480106354,
+      "sampled_normalized_MSE": 0.011073388159275055,
+      "memory_rms": 2.3937504291534424,
+      "memory_tokens": 32
+    },
+    {
+      "index": 127,
+      "route": "learned32_rms",
+      "sample": "episode27:frame174",
+      "task_index": 9,
+      "FM_loss": 1.5083483457565308,
+      "sampled_normalized_MSE": 0.5014434456825256,
+      "memory_rms": 126.66868591308594,
+      "memory_tokens": 32
+    },
+    {
+      "index": 127,
+      "route": "pooled32_rms",
+      "sample": "episode27:frame174",
+      "task_index": 9,
+      "FM_loss": 0.07239186018705368,
+      "sampled_normalized_MSE": 0.006851530633866787,
+      "memory_rms": 126.64644622802734,
+      "memory_tokens": 32
+    },
+    {
+      "index": 127,
+      "route": "repeat_current784_rms",
+      "sample": "episode27:frame174",
+      "task_index": 9,
+      "FM_loss": 0.022276198491454124,
+      "sampled_normalized_MSE": 0.0019328987691551447,
+      "memory_rms": 126.66239929199219,
+      "memory_tokens": 784
+    },
+    {
+      "index": 127,
+      "route": "pooled_spatial784_rms",
+      "sample": "episode27:frame174",
+      "task_index": 9,
+      "FM_loss": 0.07324228435754776,
+      "sampled_normalized_MSE": 0.006992387119680643,
+      "memory_rms": 126.6158447265625,
+      "memory_tokens": 784
+    }
+  ],
+  "summary": {
+    "native_dense784": {
+      "FM_loss": {
+        "mean": 0.003233042650390416,
+        "paired_reference": null,
+        "n_lower": null,
+        "mean_paired_delta": null
+      },
+      "sampled_normalized_MSE": {
+        "mean": 0.000466439390584128,
+        "paired_reference": null,
+        "n_lower": null,
+        "mean_paired_delta": null
+      },
+      "memory_rms": {
+        "mean": 127.90995407104492,
+        "paired_reference": null,
+        "n_lower": null,
+        "mean_paired_delta": null
+      }
+    },
+    "native_pooled32": {
+      "FM_loss": {
+        "mean": 0.058963792375288905,
+        "paired_reference": "native_dense784",
+        "n_lower": 0,
+        "mean_paired_delta": 0.055730749724898485
+      },
+      "sampled_normalized_MSE": {
+        "mean": 0.014214720216114075,
+        "paired_reference": "native_dense784",
+        "n_lower": 0,
+        "mean_paired_delta": 0.013748280825529946
+      },
+      "memory_rms": {
+        "mean": 92.05553665161133,
+        "paired_reference": "native_dense784",
+        "n_lower": 20,
+        "mean_paired_delta": -35.854417419433595
+      }
+    },
+    "learned32": {
+      "FM_loss": {
+        "mean": 0.0579777121078223,
+        "paired_reference": "native_dense784",
+        "n_lower": 0,
+        "mean_paired_delta": 0.05474466945743188
+      },
+      "sampled_normalized_MSE": {
+        "mean": 0.013773564260918646,
+        "paired_reference": "native_dense784",
+        "n_lower": 0,
+        "mean_paired_delta": 0.01330712487033452
+      },
+      "memory_rms": {
+        "mean": 2.476528525352478,
+        "paired_reference": "native_dense784",
+        "n_lower": 20,
+        "mean_paired_delta": -125.43342554569244
+      }
+    },
+    "learned32_rms": {
+      "FM_loss": {
+        "mean": 1.1370207101106644,
+        "paired_reference": "learned32",
+        "n_lower": 0,
+        "mean_paired_delta": 1.079042998002842
+      },
+      "sampled_normalized_MSE": {
+        "mean": 0.6221525430679321,
+        "paired_reference": "learned32",
+        "n_lower": 0,
+        "mean_paired_delta": 0.6083789788070135
+      },
+      "memory_rms": {
+        "mean": 127.91231536865234,
+        "paired_reference": "learned32",
+        "n_lower": 0,
+        "mean_paired_delta": 125.43578684329987
+      }
+    },
+    "pooled32_rms": {
+      "FM_loss": {
+        "mean": 0.05370823219418526,
+        "paired_reference": "native_pooled32",
+        "n_lower": 13,
+        "mean_paired_delta": -0.005255560181103647
+      },
+      "sampled_normalized_MSE": {
+        "mean": 0.01088968213298358,
+        "paired_reference": "native_pooled32",
+        "n_lower": 10,
+        "mean_paired_delta": -0.0033250380831304936
+      },
+      "memory_rms": {
+        "mean": 127.91571998596191,
+        "paired_reference": "native_pooled32",
+        "n_lower": 0,
+        "mean_paired_delta": 35.86018333435059
+      }
+    },
+    "repeat_current784_rms": {
+      "FM_loss": {
+        "mean": 0.018571402004454285,
+        "paired_reference": "native_dense784",
+        "n_lower": 0,
+        "mean_paired_delta": 0.015338359354063868
+      },
+      "sampled_normalized_MSE": {
+        "mean": 0.002829731757810805,
+        "paired_reference": "native_dense784",
+        "n_lower": 0,
+        "mean_paired_delta": 0.002363292367226677
+      },
+      "memory_rms": {
+        "mean": 127.90431289672851,
+        "paired_reference": "native_dense784",
+        "n_lower": 13,
+        "mean_paired_delta": -0.00564117431640625
+      }
+    },
+    "pooled_spatial784_rms": {
+      "FM_loss": {
+        "mean": 0.05395229326095432,
+        "paired_reference": "native_dense784",
+        "n_lower": 0,
+        "mean_paired_delta": 0.050719250610563905
+      },
+      "sampled_normalized_MSE": {
+        "mean": 0.010921351274009793,
+        "paired_reference": "native_dense784",
+        "n_lower": 0,
+        "mean_paired_delta": 0.010454911883425667
+      },
+      "memory_rms": {
+        "mean": 127.9102336883545,
+        "paired_reference": "native_dense784",
+        "n_lower": 10,
+        "mean_paired_delta": 0.0002796173095703125
+      }
+    }
+  },
+  "checkpoint_unchanged": true,
+  "new_updates": 0,
+  "new_rollouts": 0,
+  "new_checkpoints": 0
+}

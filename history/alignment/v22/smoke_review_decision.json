@@ -1,0 +1,32 @@
+{
+  "checked_UTC": "2026-11-10T08:47:55.043658+00:00",
+  "plan_sha256": "743d68da7af39e8b198032032a382892bca1b91b6b8005652498845ab660f4fa",
+  "AI_actual_artifact_review": true,
+  "human_reviews": 0,
+  "CPU_smoke_admission": "6923084",
+  "GPU_smoke": "6923083",
+  "GPU_seconds_once": 519,
+  "allow_fixed5000": true,
+  "decision": "Correctness gates passed; run exactly one fresh independent C0 fixed5000 with same locked loss formula, teacher/data/LR/head/lambda",
+  "uniform16_old336_optimizer_losses_actions_exact": true,
+  "weighted16_restore_finite_nonuniform_detached_weights": true,
+  "weight_group_means_16updates_eight_memories": {
+    "current_external": 1.4691698672249913,
+    "current_wrist": 1.678189464379102,
+    "future_latent_external": 0.3510993061354384,
+    "future_latent_wrist": 0.5015413687797263
+  },
+  "current_token_weight_mass_fraction": 0.7868398329010233,
+  "future_token_weight_mass_fraction": 0.21316016872879118,
+  "weighted_mean_update_seconds": 1.540867429197533,
+  "uniform_mean_update_seconds": 2.033823132820544,
+  "peak_torch_allocated_GiB": 6.625882625579834,
+  "performance_limit": "Same job sequential warm/cache conditions; weighted faster observed does not establish speedup or VJP overhead",
+  "validation16_limit": "Clean FM nearly identical; weighted background validation slightly worse than uniform.16steps does not establish convergence or control gain; no formula changes selected from these values",
+  "full_resource_request": "OneH1008CPU96G4hours, actual ece/coe-ice/coe-gpu, no user GPU-hour cap",
+  "estimate": "5000*1.541sec plus validation/staging roughly2.4GPUhours; planning estimate only, not actual cost",
+  "full_checkpoint_selection": "Fixed5000, never smoke weights or early best validation checkpoint",
+  "no_new_closed_loop_results": true,
+  "formal_or_reserved": false,
+  "goal_achieved": false
+}

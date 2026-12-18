@@ -1,0 +1,40 @@
+{
+  "utc": "2026-11-20T09:08:43.220509+00:00",
+  "status": "verified_matched_factor_actor_side_ablation",
+  "windows": 142,
+  "episode_count": 71,
+  "sources": {
+    "/path/to/Conv_AI/alignment/v121_adapter_interpolation/GPU_7189668/completed.json": "a06a7786036ae41249c70c76ae1608ded4c5e0a9fbc164e5a0473db3275e64b3",
+    "/path/to/Conv_AI/alignment/v122_effective_video_merge/GPU_7190137/completed.json": "68bbed484b2111b797c1ca4f891344cc3edf4efd5b0c91a5ad9bca50a1ed8887"
+  },
+  "comparisons": [
+    {
+      "alpha": 0.125,
+      "both_sides_factor_FM": 0.004311663346323283,
+      "actor_fixed_factor_FM": 0.004297436361117485,
+      "improved_windows": 85,
+      "same_windows": 0,
+      "worse_windows": 57
+    },
+    {
+      "alpha": 0.25,
+      "both_sides_factor_FM": 0.004371798312079168,
+      "actor_fixed_factor_FM": 0.004316684026185023,
+      "improved_windows": 88,
+      "same_windows": 0,
+      "worse_windows": 54
+    },
+    {
+      "alpha": 0.5,
+      "both_sides_factor_FM": 0.004608856875332184,
+      "actor_fixed_factor_FM": 0.004496948098010403,
+      "improved_windows": 89,
+      "same_windows": 0,
+      "worse_windows": 53
+    }
+  ],
+  "Plus_outcomes_used": false,
+  "new_rollouts": 0,
+  "scope": "All original video weights and interpolation coefficients matched. Difference is keeping native action LoRA and native residual bridge rather than mixing those factors. Offline action FM comparison only.",
+  "fixed_complete_GPU_source": true
+}

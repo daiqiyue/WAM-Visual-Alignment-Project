@@ -1,0 +1,53 @@
+{
+  "utc": "2026-11-21T20:50:34.967885+00:00",
+  "original_clean_only": true,
+  "data_plan": "371f8ea34bff2b982968e5b578412c86b3e4cc80d7c8ce15e0dada24c1ea9959",
+  "no_plus_fitting": true,
+  "no_physical_or_image_augmentation": true,
+  "split_unit": "original episode",
+  "heights_above_training_table_m": [
+    0.0,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.25
+  ],
+  "external_grid": 56,
+  "shifted_partner": [
+    5,
+    7
+  ],
+  "methods": [
+    "independent",
+    "overlap_only",
+    "joint_pose",
+    "joint_visual",
+    "shifted_partner"
+  ],
+  "models": [
+    "native",
+    "dinov2"
+  ],
+  "support": "both original registered views",
+  "primary": "episode-macro mean pixel error across the two original views",
+  "gate": "DINOv2 joint improves over independent and shifted partner at paired upper 95% below zero, >=20 episodes",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v293_cross_view_target_agreement/screen.py": "20b2535f56ff6016a5be2faa0d0e12042328b75bf8369425aba4e9d9e37ac388",
+    "/path/to/Conv_AI/alignment/v293_cross_view_target_agreement/CPU.sbatch": "eae184fafbec401bd360c569d56468b5b166bfaa79167d050eed6ce38ce4260b",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/plan.json": "7d7fdfec96f80941d6ed498f3269069beea005906f8c737596c5b18291aeb4a9",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/measure.py": "e855f33f52d3eeb99978d01e43823a64aaaaade728c58445c98b3db2070387eb",
+    "/path/to/Conv_AI/alignment/v233_wrist_geometry_transport/verified.json": "73318a320010a7289d5682b426725ce06503e00188b09c1ce6ad08122a300cd2",
+    "/path/to/Conv_AI/alignment/v142_projected_grasp/completed.json": "03dea1a98a820aacb66aa8caaef56f9182da2f5a60424a4674cfe0a486300d5d",
+    "/path/to/Conv_AI/alignment/v142_projected_grasp/dataset_pixel_axes.json": "0854fae60f455f3cb7206fa75e52b580ff0891e857373939ece40c7fc176757d",
+    "/path/to/Conv_AI/dataset_split_v3.json": "50fe1e55de277a61fad8afaa08177d3150b1c5fb6f76eb0214bd6b081ce206f0",
+    "/path/to/Conv_AI/alignment/v230_gravity_height_readout/screen.py": "91f08939e9179acf407b8040c006b03cf7392b948018f00b56f0d81e5fc308c3",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/verified_comparison.json": "ac7f98d883589511917bc59699f559bf3c4c6a561f98b5f5a896ec73518c0c87",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/comparison_GPU_7221536/completed.json": "40e2a11ed58938c6408a99d883a5517e6214266f9d3c9c5f688adadbf1412c28",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/comparison_GPU_7221536/train.npz": "b95bf9a2d7e1442088914ea88c6338aa26eac8c9ed5c17f410796d0b355ccd0d",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/comparison_GPU_7221536/validation.npz": "6528b306e1e7f5d849636b54506bb91d6aad3bab54a9f301d20ef9a1ebfd13cc"
+  },
+  "identity_sha256": "f3d1927594f98897ec00d615085cec297b5556561047874f91e2ff682f10a390"
+}

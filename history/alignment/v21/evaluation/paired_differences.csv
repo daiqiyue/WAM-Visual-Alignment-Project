@@ -1,0 +1,21 @@
+control,method,group,cases,difference_pp,descriptive_task_percentile2p5_pp,descriptive_task_percentile97p5_pp,gains,losses,net_positive_tasks,net_negative_tasks
+new_aug,new_memory,Clean,10,10.0,0.0,30.0,['clean_case008'],[],[8],[]
+new_aug,new_memory,OOD,30,-3.3333333333333335,-13.333333333333334,6.666666666666667,['plus_case025'],"['plus_case014', 'plus_case023']",[8],"[4, 7]"
+new_aug,new_memory,Light,10,0.0,0.0,0.0,[],[],[],[]
+new_aug,new_memory,Background,10,10.0,0.0,30.0,['plus_case025'],[],[8],[]
+new_aug,new_memory,Sensor,10,-20.0,-50.0,0.0,[],"['plus_case014', 'plus_case023']",[],"[4, 7]"
+old_aug,new_aug,Clean,10,-10.0,-30.0,0.0,[],['clean_case008'],[],[8]
+old_aug,new_aug,OOD,30,20.0,3.3333333333333335,36.666666666666664,"['plus_case002', 'plus_case013', 'plus_case014', 'plus_case018', 'plus_case020', 'plus_case023', 'plus_case026']",['plus_case025'],"[0, 4, 6, 7]",[]
+old_aug,new_aug,Light,10,10.0,0.0,30.0,['plus_case018'],[],[6],[]
+old_aug,new_aug,Background,10,0.0,-30.0,30.0,['plus_case013'],['plus_case025'],[4],[8]
+old_aug,new_aug,Sensor,10,50.0,20.0,80.0,"['plus_case002', 'plus_case014', 'plus_case020', 'plus_case023', 'plus_case026']",[],"[0, 4, 6, 7, 8]",[]
+old_memory,new_memory,Clean,10,10.0,0.0,30.0,['clean_case009'],[],[9],[]
+old_memory,new_memory,OOD,30,6.666666666666667,0.0,16.666666666666668,"['plus_case002', 'plus_case013']",[],"[0, 4]",[]
+old_memory,new_memory,Light,10,0.0,0.0,0.0,[],[],[],[]
+old_memory,new_memory,Background,10,10.0,0.0,30.0,['plus_case013'],[],[4],[]
+old_memory,new_memory,Sensor,10,10.0,0.0,30.0,['plus_case002'],[],[0],[]
+old_aug,old_memory,Clean,10,-10.0,-30.0,0.0,[],['clean_case009'],[],[9]
+old_aug,old_memory,OOD,30,10.0,0.0,26.666666666666668,"['plus_case018', 'plus_case020', 'plus_case026']",[],"[6, 8]",[]
+old_aug,old_memory,Light,10,10.0,0.0,30.0,['plus_case018'],[],[6],[]
+old_aug,old_memory,Background,10,0.0,0.0,0.0,[],[],[],[]
+old_aug,old_memory,Sensor,10,20.0,0.0,50.0,"['plus_case020', 'plus_case026']",[],"[6, 8]",[]

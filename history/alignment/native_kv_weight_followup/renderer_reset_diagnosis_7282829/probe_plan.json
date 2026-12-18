@@ -1,0 +1,53 @@
+{
+  "utc": "2026-11-24T12:41:52.629785+00:00",
+  "protocol_sha256": "3436cc3c2efc253ad6199806373d3c5ee2a935a330af3c90498bb557ec91c407",
+  "reason": "Two zero-policy canonical image mismatches, including a node with a prior passed allocation; preserve strict canonical gate and inspect process/scene variability",
+  "GPU_count": 1,
+  "time_limit_minutes": 20,
+  "conditions": [
+    {
+      "label": "a",
+      "Python_hash_seed": "inherited production environment",
+      "independent_process": true
+    },
+    {
+      "label": "b",
+      "Python_hash_seed": "inherited production environment",
+      "independent_process": true
+    },
+    {
+      "label": "c",
+      "Python_hash_seed": 0,
+      "independent_process": true
+    },
+    {
+      "label": "d",
+      "Python_hash_seed": 0,
+      "independent_process": true
+    }
+  ],
+  "same_GPU_for_all_four_processes": true,
+  "each_condition_calls_original_reset_probe_unmodified": true,
+  "maximum_saved_canonical_resets": 16,
+  "early_mismatch_stops_that_process_after_saving_actual_evidence": true,
+  "read_only_capture_after_observation_saved": [
+    "camera",
+    "light",
+    "materials",
+    "texture and mesh array hashes",
+    "scene XML if available",
+    "OpenGL metadata"
+  ],
+  "no_extra_render_or_RNG_sampling_by_capture": true,
+  "policy_models_loaded": 0,
+  "learned_policy_actions": 0,
+  "new_scored_rollouts": 0,
+  "optimizer_updates": 0,
+  "new_Shared_assets_bytes": 0,
+  "unchanged_scientific_sources": 83,
+  "sources": {
+    "probe.py": "021b9b27ddf22d4c09dff556b9f989a6e97d49bc29e8ebc0878cbf7f984e1603",
+    "PROBE_GPU.sbatch": "e8000d18947d28ad4f52c5730d693d7255b21ef869617b6d285df4e5798045d7"
+  },
+  "expected_output_metrics": "unavailable until actual GPU execution; do not fill missing resets or fields"
+}

@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-11-16T00:37:42.855714+00:00",
+  "completion": "alignment/v48/layout_v3/completed.json",
+  "completion_sha256": "47e3f8f3be9d5791339c8a799d06330056f3e6cce4111a1be1d98d6b6c3116d6",
+  "summary_sha256": "e2f44923531e7bfb536883a2788a7207ab00df9113cfe033a667b0bb2403b56d",
+  "source_pair_plan": "alignment/v48/layout_v3/plan.json",
+  "source_pair_plan_sha256": "072e32dad3b3c70b4acc344d24afea9d797e0e8078635343ee01a965fc8c1ef6",
+  "source_sha256": "019045903f61261e4822e830438641984df563c870c92864a4cae2119c1251ba",
+  "batch_source_sha256": "a78bfb8a9dd0487bc4360b5a82f44e49738a081d6dbc4dad8ba43a9dc563eb28",
+  "scope": "All thirty existing paired exposed-development RGB cases, two cameras and two times, all120rows without score-based selection",
+  "representations": [
+    "unchanged joint-log-median-centered depth",
+    "per2frame sequence common mean/populationstd standardized depth"
+  ],
+  "metrics": [
+    "exact MSE offset/contrast/structure decomposition",
+    "OOD error divided by own clean temporal change",
+    "dynamic error divided by own clean temporal change",
+    "repeat current MSE"
+  ],
+  "normalization": "Independent clean and OOD sequence statistics only; no paired affine fit; no separate per-frame temporal normalization",
+  "limitations": "Exploratory followup motivated by previously viewed depth correlations and plots. No real-depth groundtruth, training, policy success, new/unseen benchmark, or automatically admitted teacher. Cached OOD tensors diagnostic only, never training inputs/labels.",
+  "new_GPU_compute": 0,
+  "new_training_updates": 0,
+  "new_policy_rollouts": 0,
+  "identity_sha256": "9ee4375e2c8cae323dfd490a0ca1f9717022c8c78ddce4a32deea021b2fee7a2"
+}

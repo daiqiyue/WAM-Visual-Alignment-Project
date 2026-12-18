@@ -1,0 +1,26 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v443_retrieval_action_geometry/readback.py": "b527ecd7b2643d927b121f456d3b1abaa8bbbccc8dacb8305ecbe0a931c77c0b",
+    "/path/to/Conv_AI/alignment/v440_clean_patch_memory_retrieval/verified.json": "8ab0a17071421af41695ce9df8231252d5cd9342198a6ec339c81841e8584ae3",
+    "/path/to/Conv_AI/alignment/v251_pregrasp_action_causality/GPU_7222482/completed.json": "e3406248f61b1cec14b54ab8087a02f34d2fe1610bea17bb0a7a317357ea94ec"
+  },
+  "arms": [
+    "native",
+    "matched",
+    "common",
+    "norm_only",
+    "direction_only",
+    "fixed_damping"
+  ],
+  "thresholds": {
+    "undefined_direction": 1e-06,
+    "fixed_gain": 0.75
+  },
+  "comparisons": "Every independent clean archived window and both time points for every archived Plus background case.",
+  "targets": "Clean demonstrations for clean, archived native clean action at the same state for Plus.",
+  "match": "Copy the L2 magnitude or direction of the common retrieval action separately for each time and XYZ/rotation group. Preserve original gripper in each arm.",
+  "primary": "First four commands in XYZ and rotation. Report full eight for context.",
+  "new_updates": 0,
+  "new_rollouts": 0,
+  "plus_fit_inputs": 0
+}

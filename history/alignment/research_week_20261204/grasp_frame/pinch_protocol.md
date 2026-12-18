@@ -1,0 +1,7 @@
+# Clean contact-pair targets for visual alignment
+
+Build targets from the 308 original LIBERO-10 training episodes and the separate 71-episode clean development validation split. For each episode, use the first uniquely identified movable-object contact event from the verified raw timeline. Preserve the original command indexing and find the closing segment containing the event. Use the same packet-aligned approach frame as the object-frame controller. Validate current and contact snapshots against the recorded hand pose and gripper opening before reading geometry.
+
+For each finger, take the median of its object-frame contact centroid in the first three stable-contact states. Use those paired points as local coordinates, transported through the object's pose at the earlier observation. These describe the intended two-sided grasp in that observation. Record the angle between contact normals and point separation. Use recorded demonstration data only. The teacher's future contact, the actual object coordinates and the actual orientation are used solely to form training or offline reference labels.
+
+Audit split and task coverage. On clean validation, compare the contact pair to the original clean role-average pair applied in the correct body frame. This is a privileged geometric reference that measures variation left for a visual control readout. A later model must use only current observations and the selected training-donor role. No images, state, geometry or results from LIBERO-Plus enter these labels or any fitting.

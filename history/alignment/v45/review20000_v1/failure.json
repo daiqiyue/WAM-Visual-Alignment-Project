@@ -1,0 +1,5 @@
+{
+  "status": "failed_CPU_review_no_training_or_rollout_impact",
+  "utc": "2026-11-16T06:09:27.176645+00:00",
+  "error": "Traceback (most recent call last):\n  File \"/path/to/Conv_AI/alignment/v45/review20000_v1/analyze.py\", line 88, in <module>\n    try:main()\n  File \"/path/to/Conv_AI/alignment/v45/review20000_v1/analyze.py\", line 37, in main\n    values={arm:json.loads(path.read_text()) for arm,path in paths.items()}\n  File \"/path/to/Conv_AI/alignment/v45/review20000_v1/analyze.py\", line 37, in <dictcomp>\n    values={arm:json.loads(path.read_text()) for arm,path in paths.items()}\n  File \"/usr/local/pace-apps/manual/packages/anaconda3/2023.03/lib/python3.10/pathlib.py\", line 1134, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n  File \"/usr/local/pace-apps/manual/packages/anaconda3/2023.03/lib/python3.10/pathlib.py\", line 1119, in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\nFileNotFoundError: [Errno 2] No such file or directory: '/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v45/outputs/motion_full20000_attempt0/warm_theia/seed0/validation_20000.json'\n"
+}

@@ -1,0 +1,279 @@
+{
+  "status": "completed80_valid_exposed_development_rollouts",
+  "CPU_job": "6895901",
+  "checked_UTC": "2026-11-09T13:11:50.082136+00:00",
+  "training_plan_sha256": "1df3ce4522a35de21d9e11a3999a484122151cc3e9722bf58f83b45fbc346389",
+  "cases_sha256": "36850c8490151f9a324587cafbb3d5b7df17d6d3619f268045b39d79c3c0a179",
+  "new_valid_trials": 80,
+  "unique_initial_cases": 40,
+  "summary": [
+    {
+      "model": "native_official_aug",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "model": "native_official_aug",
+      "group": "OOD",
+      "successes": 18,
+      "trials": 30,
+      "rate": 0.6
+    },
+    {
+      "model": "native_official_aug",
+      "group": "Light",
+      "successes": 8,
+      "trials": 10,
+      "rate": 0.8
+    },
+    {
+      "model": "native_official_aug",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "model": "native_official_aug",
+      "group": "Sensor",
+      "successes": 4,
+      "trials": 10,
+      "rate": 0.4
+    },
+    {
+      "model": "native_official_memory",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_official_memory",
+      "group": "OOD",
+      "successes": 21,
+      "trials": 30,
+      "rate": 0.7
+    },
+    {
+      "model": "native_official_memory",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_official_memory",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "model": "native_official_memory",
+      "group": "Sensor",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    }
+  ],
+  "paired_differences": [
+    {
+      "control": "native_official_aug",
+      "method": "native_official_memory",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "clean_case009"
+      ]
+    },
+    {
+      "control": "native_official_aug",
+      "method": "native_official_memory",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": 10.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        23.333333333333332
+      ],
+      "gains": [
+        "plus_case018",
+        "plus_case020",
+        "plus_case026"
+      ],
+      "losses": []
+    },
+    {
+      "control": "native_official_aug",
+      "method": "native_official_memory",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": 10.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        30.0
+      ],
+      "gains": [
+        "plus_case018"
+      ],
+      "losses": []
+    },
+    {
+      "control": "native_official_aug",
+      "method": "native_official_memory",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "native_official_aug",
+      "method": "native_official_memory",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": 20.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        50.0
+      ],
+      "gains": [
+        "plus_case020",
+        "plus_case026"
+      ],
+      "losses": []
+    }
+  ],
+  "new_GPU_accounting": [
+    {
+      "job_id": "6892917",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 633,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6893179",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 7661,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6893181",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 7661,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6895899",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 1553,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6895900",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 1542,
+      "exit_code": "0:0"
+    }
+  ],
+  "allocated_new_GPU_seconds": 19050,
+  "formal_or_reserved": false,
+  "human_reviews": 0,
+  "known_family_limit": "These official optical families/severities are known training augmentations, not unseen-family generalization; no v3 final or reserved tests",
+  "historical_reference_limit": "Earlier2000-step models are references only; improvements over them cannot isolate operator exactness, data or budget",
+  "scope": "One training seed, exposed fixed40 development cases per model, known-family augmentation; not full LIBERO-Plus",
+  "metadata_sha256": {
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/clean/clean_case000/metadata.json": "a3629c06e53dbca2bbc37a90b08902f6b1e2cd14c67a53147bcf609aa2dfc197",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/clean/clean_case001/metadata.json": "d4c55d699faacf3e065fa74ec76b2c3797fa9a31b9a282c197d80f44ae745418",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/clean/clean_case002/metadata.json": "b8c80a4cb40ccf2bf3fb573c897a7256c5049665a98bfd353a6ae5a32a77caca",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/clean/clean_case003/metadata.json": "6fcfe11bf537b7482a3ca261d6c0a7ea7f9abef08d89e85dd3733249afc76c2b",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/clean/clean_case004/metadata.json": "9f2e2f0dc6e8baefaaf10c0e1d3912560eb92b158a97507616cd0d6aba4ab3a1",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/clean/clean_case005/metadata.json": "e57165116119b970b05b637a177c476e1ad4586a683c0a995272fd114a1bf894",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/clean/clean_case006/metadata.json": "b8ecde24123451c106b96f86bea1d295fea6420e528e2f845c12ff38925e5dea",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/clean/clean_case007/metadata.json": "be21639d3a40a793d3b451f9bade5840cbf46c310dde03ca4bcdeb617cbaf65e",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/clean/clean_case008/metadata.json": "f1c3a614137cdf973f0fea845ec8dadc8d23c37360d5abef9770a2a6371e688b",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/clean/clean_case009/metadata.json": "2d231f49503a42e55abf9746ec0e533bea97668ff037f5a2591aa2578bb924b7",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case000/metadata.json": "e308a7fc88ea921d5cb25a82230e5ba517f2ba2e9a1e5a06151f5bcb874d5bca",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case001/metadata.json": "5f91b2354b375e41c8e3348771e31ffef68f81622ef8ba3a61efb1028f5b16a4",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case002/metadata.json": "1d2b6cf463788ae0e66549c51c14ab5770ddcbd6e42c09bb30e194fe45365bb9",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case003/metadata.json": "35f0fa9bb9ac1e1e849a7e0a56b408fc0f5e7d95174edde213dd47e9000a30dc",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case004/metadata.json": "4e9d6541e31d53c9db3e8b61902d8d4c3b4664867d3e8e8196cb913fadb23412",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case005/metadata.json": "0ff4e7dc84a38075ebb44a99922abc3f857d1b8056fe7b947aa3571664d8a1db",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case006/metadata.json": "bdbdf2a643902a16ceab385332a5b4b9cb26e7770f1704802237774e4c9c9b27",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case007/metadata.json": "45669c57b487c7e4e15605ae9d032665aa93ec2344a8107da2ce8864d3abfa40",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case008/metadata.json": "a8fc28c51acde953c3a9b8a6338c528809000402513e5a694875647cfe277875",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case009/metadata.json": "cc6e7cc71c43402067d4c0557d487b52786e8578eb92c67d1426e23c43e82206",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case010/metadata.json": "c28d05bbc3d91fc7f083493fd69c9f95e783138f5b6efb3694684881e63ff335",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case011/metadata.json": "6eb377d023b4bb2d6ff7a61fc5709e921dee4c70f5f417a7ed7e14538d5bf047",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case012/metadata.json": "4ee4971ef2d6d0b8edee3f08f5a883dd807831788787abe02db28cf4d79a1cb7",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case013/metadata.json": "c8fa95484594c30af62db384e30b01d78c4c4c92084fd3a6276dabb4297e5b60",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case014/metadata.json": "e3fbdeaa42f1302dbc067f3e61c2be257d79443e270542eba8e7f1a3acc47be7",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case015/metadata.json": "81919b9a5c8d6bbb2db28c0f5c7dd2bad0e6916fb902c030563068d56bd801e3",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case016/metadata.json": "0e637e9c69785f8034b7375f04ab59168192fe98fda6b8773f767cf560eec8ea",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case017/metadata.json": "470561ccc7023ad42b101e6a6d55a3b901275fbcae7f0f8401517db416d009a5",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case018/metadata.json": "f0c9cfa32d1a8d70fa6b6c767281c4a26b47856d75d3f4b54d40629d785be82e",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case019/metadata.json": "dca27c6c3b73bf1ebead12b01fb98977ca4dbe2814b3ec2b795a3df454da7a31",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case020/metadata.json": "53c91eec71b18dfad5b3e0154b1033f1fcf237e633816f7aa549c44d1d1e0914",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case021/metadata.json": "d965230e5bd68bb9fe20b26505ce1b84a388e8322c5d014631b2f5b080766551",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case022/metadata.json": "8eb6c8402c24fc793c82d4f66af360f7f3d268634c86d41a276d5575cf2cd92d",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case023/metadata.json": "9ca789090f11e5a99120b06aef645d8725b48734b8f98ba0567f7061447b0262",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case024/metadata.json": "9a7f5a870577722cb041a8ce196a87d381398170b67df6768555643eb7c7ab29",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case025/metadata.json": "26906dc83d93bb67116b87ccbe5801f3fc0908d02a204a2cf13e83f99539df44",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case026/metadata.json": "c8a19374748a0fcfaa198c3d8c267530b540ebd3acd2a949f0c29fb723d8a2fc",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case027/metadata.json": "a6d4852328cd75d42fc323d7f4693d8b6b5d708dd0e523f5dab0c61179ce50a6",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case028/metadata.json": "58525b0c607ac378f3b2a2782f08929789e3d4e2a2868ef3781ea488dbfce7c3",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_aug/seed0/plus/plus_case029/metadata.json": "9db7117bb8cc5c0432139363431efe452e1f2e069dba7a7b2ea560be153e74e5",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case000/metadata.json": "d4933836be01d873b1b986c57da138791b00ab40bbd9dec6f4172b6e09aca4ec",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case001/metadata.json": "e3f2a777e567cb80bffa3bbc5d3362e518791295531b663667b6d82f12aa52e2",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case002/metadata.json": "d749945601fe939efe63e0e01c44c637b3d5b246d762b9ebefece575d477557f",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case003/metadata.json": "1d559de8a92992020f0e8e44eeafd20009cc454f35f2667b11a58f0fdb2b6287",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case004/metadata.json": "d994b8f7b96dfa72facdd4ac40e97c28bf8505eeccbfab8934b3cf6a6a7951fd",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case005/metadata.json": "ea2cd339be6888375b4004c5bbabe732ca25bce1df118920b0779b9c28b22ce3",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case006/metadata.json": "e2c8cbbaabac43009c204ba2e42255107cb008ac50cddfb41592c9e4dcd51df5",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case007/metadata.json": "b90c946f6c541fa8bacb5de07d197b052bf27499239431836f675645f1b05fed",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case008/metadata.json": "88e72552afd63b5dc5cbee4ce0841432fca2d658ccdac1b18cbb7c051c29c919",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case009/metadata.json": "ee4d6b65a915c753b24bf4583894a0fd0c61ca14bc55916c01264e305fe5ebf4",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case000/metadata.json": "99a4b0da6f58060263f9a7d0468a0acc1eb4bc00646688afa092772d8d5a4c4b",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case001/metadata.json": "bb82752efd49814a272986cc0216c2372ff20e4c45bcacf2db0a1a246753ac36",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case002/metadata.json": "96ad70336642738266eb08d476c8622d79ec9403e826ceb3124cd707a6ba7678",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case003/metadata.json": "55dbcf7d83b85c36bd04af5378139f150efb808921c63c415e82db876f20ca4c",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case004/metadata.json": "6e28311ebfe524f658e2d78a37522a1922553a44725001f3a5990b7d42a0c84c",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case005/metadata.json": "c42cf2f344e85b2c11002f2ea21cf877fa27bfa3f4ad2661853e66199c91f66e",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case006/metadata.json": "cd46f13e3c8fefbbfb28447cc5b481b4243d1ab3df04260939d6479834176632",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case007/metadata.json": "e58747c64d93207caedfc14dea32cea7ee6b532677697ed377b61d060fe482f1",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case008/metadata.json": "9e4ac59f358a75f24481ade4d3a649216e375d6c943f298de75da64d17eeff99",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case009/metadata.json": "c283672956ff4e9c917ec23cd4e963621b5f39fc184d76cbcf4fda3bd5e7909d",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case010/metadata.json": "2318c8c480175ce4c02acbafc86568bcb73b723182a161171fb7f6fa43fd6aaa",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case011/metadata.json": "4451b143d4538ef98a5f148f115a07fb8426b0fd2d5fbc5b51ae1c3e4a53f6e1",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case012/metadata.json": "1be60d412099acd40a0a38859d4165fc100edc4ee3fe65a9f4fe3d5cd35b483d",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case013/metadata.json": "2dfe41836ecf3f06b25904b747a652a07350053e22662bf8327b7a912e364ca5",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case014/metadata.json": "044de32c36fee590ae31a89dae4716e8b18a32f8faf910b9ef2ea0a9bb5a39bb",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case015/metadata.json": "97ff774902abeac829df5a49fea531f66530ba1a17257cb005f922f3ced7a0ed",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case016/metadata.json": "2d7d8e1bb57024bbb9d79cc33162d8163e04e22dda3f7d4670fab16fecf4618f",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case017/metadata.json": "ff25ce2e18fe1e59e900e0972097a2409243127e2964f7102cdc10d6b47d9e9c",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case018/metadata.json": "d1d58a49878fac22071c1348aa645c35406c8467c4fe675b6527dfad50582564",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case019/metadata.json": "1e65fb47afbad48432e17775faebee9944d6c744f67cc9394ea3f2a7b8d6d775",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case020/metadata.json": "f518ca6b7366a7e4035a6c1bcc242d2f4c7b14b2876fdd45a18026c3332f1ff6",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case021/metadata.json": "646fed480c9fd2668436354995db48a5cbcdcee292f444ddd0e14b71b7f9299e",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case022/metadata.json": "9f6cb21ddc4e30270ad35125b77df16d1d0a6885b71d89e54d9aeea60871c1a2",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case023/metadata.json": "c319d43242cc99988f2f008d3af00f528ace19e50123fd4a0c75b243c7e7fbbc",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case024/metadata.json": "f426bb5646f6eeef631b65f8e4d05c3c558c6244ac01012f21c8126098b83f9c",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case025/metadata.json": "b5fc784de3d46b75ff7740afbd9dce353b2e56306b191a03ae76754732d06c7a",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case026/metadata.json": "1b124ca2928a40b7116453c9825338dbd253a6c1e5fa16b1e4ad8d188e0645e2",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case027/metadata.json": "1b138527d4b56b23246563e6351343c5bba3052a2cf8f1e8f0360ea522897928",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case028/metadata.json": "acab7dbb6e02231d4c050cf08f9ac9ddad327bc4439b56e9d3b506c0c4d1bbc3",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case029/metadata.json": "a0517aa0c8ea44dc68023ba3bb6d4471b4dceb0eeca4586976fdc57ad45f2d6c"
+  }
+}

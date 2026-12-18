@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/mean_component_actions/measure.py": "dea3494898f5f4001143bd5e46053b81155e4b934d7f7a7e23b996963bfc7251",
+    "/path/to/Conv_AI/alignment/research_week_20261204/mean_component_actions/check.py": "67986789c8ee07c95a1fe8f47f0f9fd7a028a31fbfda16665e01488c0dc696a8",
+    "/path/to/Conv_AI/alignment/research_week_20261204/mean_component_actions/CPU.sbatch": "ab6f773f89c3589784956de363fe56bfe944c3617be5c0add94fa848a05ad2d8",
+    "/path/to/Conv_AI/alignment/research_week_20261204/mean_component_actions/GPU.sbatch": "aba8fb4d2f465892ff931619201de15b1d4926b07622a4e29c300de1b5a19891",
+    "/path/to/Conv_AI/alignment/research_week_20261204/endpoint_visual_drift/measure.py": "6e162466480c517a236865fd089847da8830c04faf23d3f8832bb0a843943c72",
+    "/path/to/Conv_AI/alignment/research_week_20261204/first_action_sensitivity/analyze.py": "e3649257b24ddb096a6cdf646c9db81ffad74fe8b9e602922fd831c8051a775d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/endpoint_visual_drift/mean_none_GPU_7546507/completed.json": "1bddb7afff75a12446121c851b98041157873c7d2a0dcd77d95fa368f04cdca3",
+    "/path/to/Conv_AI/alignment/research_week_20261204/research_manifest.json": "e173847418fc8e517ae16a2ce120f0e56393f397c4889c2d77761a6509a4c5ef",
+    "/path/to/Conv_AI/alignment/research_week_20261204/verified_development.py": "0ba22039032f7bc48201c0ec8e17519796060c5e69014a4c396445a51b88b6b3",
+    "/path/to/Conv_AI/alignment/v97_temporal_correspondence/objective.py": "93a6cece31a9497a71635836aba049b587a4def1d8e467fec4387dcc6401edfe"
+  },
+  "candidate": "None. This is an offline paired-input intervention on the locked no-mean-loss 20k checkpoint.",
+  "cases": "All 120 known development clean\u2013Plus physical-start pairs. Reference actions and K/V are from the corresponding clean case. No selection by success, action magnitude, or image difference. All require state, prompt and seed match and bitwise native action replay. Do not access heldout environments.",
+  "modes": [
+    "unchanged output sham",
+    "replace only per-view current crop-weighted K/V means by broadcasting the difference to every current patch",
+    "replace only spatial remainder, preserving original OOD crop-weighted mean to output precision",
+    "replace full current K/V at same four readers"
+  ],
+  "measured": "Each condition uses native 4-step action sampler, identical initial noise and policy reset. Both views, T0 only, 4 actual K/V projections pairs. T1 fully intact. Compare translation and rotation of eight-step chunks to same-start clean actions. Report median paired reduction and both directions per category, native/sham checksum and post-cast target/rounding RMS. Clean reference is diagnostic only; closer action does not imply better control. No changed policy, rollout, or new visual teacher."
+}

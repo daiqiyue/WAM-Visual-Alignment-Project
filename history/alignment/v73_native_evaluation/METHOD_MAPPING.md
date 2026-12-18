@@ -1,0 +1,3 @@
+这里仅验证/执行v72的独立C0 native784固定教师读出三组，不训练新方法。strict恢复336个FP32训练张量，再移除loss-onlyreadout与teacher并冻结，原action DiT/8reader/归一化/位置/4采样步/8动作重规划不变。无metadata例外。
+
+独立H100执行适配只选择与旧物理参考匹配的CPU/GPU和新输出目录，原科学源码/原始状态检查保留。H200内部double state有1e-14量级差异，不能把预检失败当作policy失败。所有新增计分结果必须来自本轮20k对应checkpoint，16步检查及旧结果fixture不能代替成功率。

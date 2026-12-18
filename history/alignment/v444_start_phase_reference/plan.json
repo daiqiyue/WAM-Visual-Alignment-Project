@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v444_start_phase_reference/probe.py": "b04dcc044a72e6ecbf3ef290b326ea92811f15dab0431402db1abaf3448f49e9",
+    "/path/to/Conv_AI/alignment/v444_start_phase_reference/JOB.sbatch": "4a70585fb90113eb531266bb197394f3f33b55011a59571d6fdd770431e1065e",
+    "/path/to/Conv_AI/alignment/v444_start_phase_reference/AUDIT.sbatch": "8ee5e2da71debd6f80bf1105b34f97e174e7fc670d731e3c273030d8f1e15ff8",
+    "/path/to/Conv_AI/alignment/v442_clean_familiarity_transfer/plan.json": "d54835432b4c24025ca911de674727e39a8aa8a2e2ef02ad7ec30eaef4887ea5",
+    "/path/to/Conv_AI/alignment/v442_clean_familiarity_transfer/probe.py": "f4c98f80199e994cff179aa570f9013f6644d87575535b826c41402a99244bda",
+    "/path/to/Conv_AI/alignment/v442_clean_familiarity_transfer/verified.json": "64fdc4dcbc74afa27c7c98bbd2ec8eaf2c84868f6827b56b77de2716f624dd06"
+  },
+  "reference_plan": "bdfdd57026e82c15826bfa0804c1e97112f777d7970bde92f433da9bc4cc35c9",
+  "modes": [
+    "later_bank",
+    "first_frame_bank"
+  ],
+  "calibration": "For both banks use frame zero of the same ten original clean calibration episodes. Use the lower empirical tenth percentile with strict less comparison.",
+  "bank": "Each arm uses the same 60 distinct original clean training episodes and six per task. Vary only the reference frame: use fixed later frames or the very first stored frame.",
+  "validation": "First stored frame of each of the same 51 isolated validation episodes, then same 140 saved simulation starts.",
+  "boundary": "First stored frame can still differ from the reset observation in pose and scene. No assumption of identical physical state.",
+  "no_plus_fit": true,
+  "no_training": true,
+  "new_rollouts": 0,
+  "formal_holdout_accessed": false,
+  "identity_sha256": "7a9b18249d07e5652660180704365dcfc363bc8d432260c6c5903f17f37b2413"
+}

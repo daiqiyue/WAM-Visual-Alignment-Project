@@ -1,0 +1,37 @@
+{
+  "fixed_UTC": "2026-11-08T10:34:10.511644+00:00",
+  "purpose": "Descriptive paired analysis after all fixed60 trials; no checkpoint/configuration selection",
+  "known_before_protocol": "Some live per-case outcomes have been seen in logs; this is not a blinded preregistration",
+  "plan_sha256": "00624c19be0ae359a01883e9ce9e574c17a64b4c3d999b31b4b4577c95556f02",
+  "required_valid_trials": 60,
+  "required_paired_starts": 30,
+  "models": [
+    "Video_memory_consistency",
+    "Action_readout_consistency"
+  ],
+  "groups": [
+    "Clean",
+    "OOD",
+    "Light",
+    "Background",
+    "Sensor"
+  ],
+  "task_cluster_resamples": 20000,
+  "bootstrap_seed": 20261108,
+  "report": [
+    "all raw successes/trials",
+    "all paired gains and losses",
+    "task-cluster percentile interval for paired success-rate difference",
+    "two-sided exact discordance probability, descriptive only",
+    "deterministic outcome-stratified video examples"
+  ],
+  "limits": [
+    "one training seed",
+    "exposed development cases",
+    "category subsets have different task membership",
+    "no final/heldout access",
+    "no new GPU work",
+    "no new robustness claim from offline loss"
+  ],
+  "execution": "only after completed60 and matching evidence"
+}

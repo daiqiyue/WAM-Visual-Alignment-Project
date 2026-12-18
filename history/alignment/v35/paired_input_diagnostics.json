@@ -1,0 +1,111 @@
+{
+  "utc": "2026-11-13T20:33:14.755025+00:00",
+  "status": "completed",
+  "records": [
+    {
+      "label": "failed_node",
+      "job": 7020610,
+      "node": "compute-node",
+      "status_source": "/path/to/shared/assets/cosmos_visual_alignment/v35_action_prioritized_alignment/pairing_diagnostic/failed_node/status.json",
+      "source_sha256": "982b38b25da0bcf354371d2d5d86a7247e173b837c234a7db15ef3f650d14deb",
+      "probe_source_sha256": "8391ff33731aacb2f1c04aa267961bd9e367d4d27b0c7db79d9276d43899d3ef",
+      "equalities": [
+        {
+          "image_sha256": false,
+          "wrist_sha256": false,
+          "proprio_sha256": true,
+          "instruction": true,
+          "post_warmup_simulator_state_sha256": true
+        },
+        {
+          "image_sha256": false,
+          "wrist_sha256": false,
+          "proprio_sha256": true,
+          "instruction": true,
+          "post_warmup_simulator_state_sha256": true
+        }
+      ],
+      "within_node_difference": {
+        "image": {
+          "maximum": 74.0,
+          "mean": 0.3548380533854167,
+          "changed_fraction": 0.053624471028645836
+        },
+        "wrist": {
+          "maximum": 81.0,
+          "mean": 0.13904825846354166,
+          "changed_fraction": 0.021311442057291668
+        },
+        "proprio": {
+          "maximum": 0.0,
+          "mean": 0.0,
+          "changed_fraction": 0.0
+        }
+      },
+      "GPU": "NVIDIA H100 80GB HBM3, GPU-2b1318e3-765e-8a50-b192-a106eef423af, 615.71.09\n"
+    },
+    {
+      "label": "reference_node",
+      "job": 7020611,
+      "node": "compute-node",
+      "status_source": "/path/to/shared/assets/cosmos_visual_alignment/v35_action_prioritized_alignment/pairing_diagnostic/reference_node/status.json",
+      "source_sha256": "1213f1d93d950bcd29912518daa6bb77c7b68d232a863aa91915fddb19631d5e",
+      "probe_source_sha256": "8391ff33731aacb2f1c04aa267961bd9e367d4d27b0c7db79d9276d43899d3ef",
+      "equalities": [
+        {
+          "image_sha256": false,
+          "wrist_sha256": false,
+          "proprio_sha256": true,
+          "instruction": true,
+          "post_warmup_simulator_state_sha256": true
+        },
+        {
+          "image_sha256": false,
+          "wrist_sha256": false,
+          "proprio_sha256": true,
+          "instruction": true,
+          "post_warmup_simulator_state_sha256": true
+        }
+      ],
+      "within_node_difference": {
+        "image": {
+          "maximum": 76.0,
+          "mean": 0.3420308430989583,
+          "changed_fraction": 0.054346720377604164
+        },
+        "wrist": {
+          "maximum": 90.0,
+          "mean": 0.15997314453125,
+          "changed_fraction": 0.023956298828125
+        },
+        "proprio": {
+          "maximum": 0.0,
+          "mean": 0.0,
+          "changed_fraction": 0.0
+        }
+      },
+      "GPU": "NVIDIA H100 80GB HBM3, GPU-9824dc3f-84e9-ef79-a88d-f35d133cad1d, 615.71.09\n"
+    }
+  ],
+  "scheduler": {
+    "7020610": [
+      "COMPLETED",
+      "0:0",
+      "114"
+    ],
+    "7020611": [
+      "COMPLETED",
+      "0:0",
+      "166"
+    ]
+  },
+  "allocated_gpu_seconds": 280,
+  "allocated_gpu_hours": 0.07777777777777778,
+  "independent_cases": 1,
+  "initialization_observations": 4,
+  "policy_actions": 0,
+  "optimizer_updates": 0,
+  "rollouts": 0,
+  "conclusion": "Differences reproduced on both tested nodes; unique faulty-node attribution unsupported; root cause unconfirmed",
+  "original_exact_guards_retained": true
+}

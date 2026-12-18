@@ -1,0 +1,295 @@
+{
+  "scope": "fixed exposed LIBERO-10 and LIBERO-Plus development cases",
+  "completed": 9,
+  "complete": false,
+  "clean_training_only": true,
+  "exploratory_feature_gate_override": true,
+  "trial_plan": "f6159f596f4a0a582e9b9c620ae0622ccec7d0e38ca43e614444dfee7992aa1c",
+  "pose_plan": "7beec13e5c0027aa52c662b40d4c6a440b19cd8b07ddf6a4ea0eff5ba7dd6248",
+  "pose_readback_sha256": "4b1d662869c72c4a0c8d057b4752d28dfc7fb9a097325d03256fd37843610fd9",
+  "native_reference_sources": {
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_shard0.json": "b182786aa485930db7dbc89297d58fc01881608f451a71b9f4a843143ae66401",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_shard1.json": "7ef573959815978c58658463d6835eda0e9a1854eccaee9e17729e355d9788a1",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_shard2.json": "3d0637cead83681f2c61c843771cd0f4b80d680d86b95568d587cd6dfa51cdd5",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_shard3.json": "c56655aba68dfd1782dcd36ea75a5f6a82f7eea04798ca2755446059195bc563",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_shard4.json": "85a52c248d1795ef7ff854150324e5c42a7866a493524a73e29b9f6b5cefbe3a",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_shard5.json": "51170043bcb4aecf569b9509fc849f0364be14e8dcac9331971c085e37378d44",
+    "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/development/verified_shard6.json": "745e29cb7aa067c7970987963aae97906c9c86d34e6d79271c1a18a4595816d2"
+  },
+  "shared_failure_readback_sha256": "5f2f80d44756391e082f22e638b80856e47a50baab2f19ea25fa97546d91125b",
+  "paired": {
+    "relative_to_native_v184": {
+      "Clean": {
+        "cases": 9,
+        "reference_success": 9,
+        "candidate_success": 9,
+        "gains": [],
+        "losses": [],
+        "net_percentage_points": 0.0,
+        "task_equal_descriptive_95pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "relative_to_pose_only_v380": {
+      "Clean": {
+        "cases": 9,
+        "reference_success": 9,
+        "candidate_success": 9,
+        "gains": [],
+        "losses": [],
+        "net_percentage_points": 0.0,
+        "task_equal_descriptive_95pp": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "timing": {
+    "Clean": {
+      "cases": 9,
+      "action_chunks": 268,
+      "pose_supported_chunks": 250,
+      "visual_supported_chunks": 240,
+      "pose_unsupported_cases": 0,
+      "visual_unsupported_cases": 0,
+      "encoder_ms_p50_p95": [
+        12.011160491965711,
+        12.161041528452188
+      ],
+      "total_action_ms_p50_p95": [
+        268.9342820085585,
+        271.6055164462887
+      ]
+    }
+  },
+  "shared_failures": {
+    "Clean": {
+      "fixed_total": 0,
+      "verified": 0,
+      "recovered": []
+    },
+    "Light Conditions": {
+      "fixed_total": 2,
+      "verified": 0,
+      "recovered": []
+    },
+    "Background Textures": {
+      "fixed_total": 24,
+      "verified": 0,
+      "recovered": []
+    },
+    "Sensor Noise": {
+      "fixed_total": 12,
+      "verified": 0,
+      "recovered": []
+    },
+    "plus": {
+      "fixed_total": 38,
+      "verified": 0,
+      "recovered": []
+    }
+  },
+  "rows": [
+    {
+      "case": "clean_t00_i07",
+      "task": 0,
+      "category": "Clean",
+      "job": "7240380",
+      "success": true,
+      "anchor_success": true,
+      "edited_chunks": 23,
+      "first_edit": 2,
+      "first_action_difference": 16,
+      "same_entire_action_array": false,
+      "metadata_sha256": "5fd19119ebb774f4d67a11763fcd90e129ec17701b2df6c7825ccd28e70963a1",
+      "trace_sha256": "0c767f3d13ab7462f2b6de7d05a473dc77eb1ab89623e4987503567927da04b1",
+      "actions_sha256": "dfe2a22412d4e1bfdcb486d80cb2c50e5d4d304cce3a1772c8f237f70cd1fc82",
+      "pose_only_success": true,
+      "timing_sha256": "7a560522db92648f37d8b6f83353efc9b58b6083bb4c077854c7c09fad8357f0",
+      "pose_supported_chunks": 32,
+      "visual_supported_chunks": 32,
+      "first_action_difference_from_pose": 16,
+      "same_entire_action_array_as_pose": false,
+      "first_planned_chunk_xyz_rms_from_pose": 0.0
+    },
+    {
+      "case": "clean_t00_i08",
+      "task": 0,
+      "category": "Clean",
+      "job": "7240380",
+      "success": true,
+      "anchor_success": true,
+      "edited_chunks": 22,
+      "first_edit": 0,
+      "first_action_difference": 0,
+      "same_entire_action_array": false,
+      "metadata_sha256": "61931a0fb4c8da5feb6d2aeaaff55766d38d2f9d8644201d20aa837690dc55ec",
+      "trace_sha256": "5dc26e17bf13e59b9686ed4217d258e0bf34996e50d54732143c25bda34366db",
+      "actions_sha256": "3f70625b9d62be719c6390b1f616bde83ed76b93e658fb608b0949bd28587931",
+      "pose_only_success": true,
+      "timing_sha256": "10ae409b97f0823e12275f60a00c6647134099c8ff3dcc262dea8cb6007be6a0",
+      "pose_supported_chunks": 32,
+      "visual_supported_chunks": 32,
+      "first_action_difference_from_pose": 0,
+      "same_entire_action_array_as_pose": false,
+      "first_planned_chunk_xyz_rms_from_pose": 0.0005760066555229759
+    },
+    {
+      "case": "clean_t01_i07",
+      "task": 1,
+      "category": "Clean",
+      "job": "7240380",
+      "success": true,
+      "anchor_success": true,
+      "edited_chunks": 11,
+      "first_edit": 3,
+      "first_action_difference": 24,
+      "same_entire_action_array": false,
+      "metadata_sha256": "6a3032c96ea0a7f0eb7c407d13610fcbe5b62ca99892d170f6394df662aa93f7",
+      "trace_sha256": "446841c037028391c8cdd2f4a8dea341634704f6dac3ff9d56e01e0bef6657bd",
+      "actions_sha256": "13608f0c892a3772680b4fc4f293fd607673d671a37702c827617e80fe146522",
+      "pose_only_success": true,
+      "timing_sha256": "2b3b439999191e6f7f51a436182301f090a598f93a1b336ec86d5230a455c097",
+      "pose_supported_chunks": 26,
+      "visual_supported_chunks": 23,
+      "first_action_difference_from_pose": 24,
+      "same_entire_action_array_as_pose": false,
+      "first_planned_chunk_xyz_rms_from_pose": 0.0
+    },
+    {
+      "case": "clean_t01_i08",
+      "task": 1,
+      "category": "Clean",
+      "job": "7240380",
+      "success": true,
+      "anchor_success": true,
+      "edited_chunks": 11,
+      "first_edit": 3,
+      "first_action_difference": 24,
+      "same_entire_action_array": false,
+      "metadata_sha256": "e9af771332f22065dc29aaa6766454fea9446ed48b6d5804588279008baac2e2",
+      "trace_sha256": "5a54f0468a7037e5444e6f1807cf56003bf27e303af4bc443c874026182f9f26",
+      "actions_sha256": "87f9c421f9de38659b65bfa57abeab4fedc992e13ab4132926e1e3619a31496b",
+      "pose_only_success": true,
+      "timing_sha256": "48b28b0bd7e35944156814d96787d23fb0b4aac2cdaa9981ed27867c14539e0c",
+      "pose_supported_chunks": 27,
+      "visual_supported_chunks": 25,
+      "first_action_difference_from_pose": 72,
+      "same_entire_action_array_as_pose": false,
+      "first_planned_chunk_xyz_rms_from_pose": 0.0
+    },
+    {
+      "case": "clean_t02_i07",
+      "task": 2,
+      "category": "Clean",
+      "job": "7240380",
+      "success": true,
+      "anchor_success": true,
+      "edited_chunks": 8,
+      "first_edit": 4,
+      "first_action_difference": 32,
+      "same_entire_action_array": false,
+      "metadata_sha256": "168fb9be17275fda52a6c55048a274c04cd138b2cf59757550fc4933a0ec573a",
+      "trace_sha256": "cc26e6f762f489b4b03823a11c0051a2195a69c48fc001d75416e10d151cc1c0",
+      "actions_sha256": "8d0fcd604e3e9e4ad47f115175fb8d2e61f43271c973e7a8fc15c4d2dbb01f28",
+      "pose_only_success": true,
+      "timing_sha256": "4cb6bf8758785e7b42233f05eac6dd9936b90bb0befbe34bcbd4c7a05546b890",
+      "pose_supported_chunks": 27,
+      "visual_supported_chunks": 25,
+      "first_action_difference_from_pose": 33,
+      "same_entire_action_array_as_pose": false,
+      "first_planned_chunk_xyz_rms_from_pose": 0.0
+    },
+    {
+      "case": "clean_t02_i08",
+      "task": 2,
+      "category": "Clean",
+      "job": "7240380",
+      "success": true,
+      "anchor_success": true,
+      "edited_chunks": 7,
+      "first_edit": 3,
+      "first_action_difference": 24,
+      "same_entire_action_array": false,
+      "metadata_sha256": "9769a42ee531bb707a3eca8517dbd1c3cc6288fc9a59891130146df0991dcea8",
+      "trace_sha256": "a02725b611d0c83e28fc602f70108d3e18b1250d7b718acb76be4d6131e8a63f",
+      "actions_sha256": "8d7eb32ee991bd1fa3973230bf15492d893a746c84503fd7cb5b1549975b0cb0",
+      "pose_only_success": true,
+      "timing_sha256": "c38df296e1c448d61ea6db8391f10f16491777c74a203f06fe35c3bd4ba24ddb",
+      "pose_supported_chunks": 26,
+      "visual_supported_chunks": 24,
+      "first_action_difference_from_pose": 24,
+      "same_entire_action_array_as_pose": false,
+      "first_planned_chunk_xyz_rms_from_pose": 0.0
+    },
+    {
+      "case": "clean_t03_i07",
+      "task": 3,
+      "category": "Clean",
+      "job": "7240380",
+      "success": true,
+      "anchor_success": true,
+      "edited_chunks": 5,
+      "first_edit": 3,
+      "first_action_difference": 24,
+      "same_entire_action_array": false,
+      "metadata_sha256": "21561447b52bd959cd3ed3c94fd6047af01b7cdd4fe7cf5d337894f627b23ee9",
+      "trace_sha256": "f27e839f152516a13128a82eb335b8e80ffda30380e65a58c519422fa9a2bc35",
+      "actions_sha256": "606ec558f38ef82ddfbae43cb25dfec19d8e2470a85051fabe6fc64b43609d4c",
+      "pose_only_success": true,
+      "timing_sha256": "e5da56862db4cc47ddf161929302c62bc5ecffd4ad7fa96c3016f1283a26440c",
+      "pose_supported_chunks": 26,
+      "visual_supported_chunks": 25,
+      "first_action_difference_from_pose": 24,
+      "same_entire_action_array_as_pose": false,
+      "first_planned_chunk_xyz_rms_from_pose": 0.0
+    },
+    {
+      "case": "clean_t03_i08",
+      "task": 3,
+      "category": "Clean",
+      "job": "7240380",
+      "success": true,
+      "anchor_success": true,
+      "edited_chunks": 2,
+      "first_edit": 3,
+      "first_action_difference": 24,
+      "same_entire_action_array": false,
+      "metadata_sha256": "1ce14e8ca2db5a43f4ad530615e6e767f1249dbaa0c9a5e53f00763bf781cebe",
+      "trace_sha256": "250d8aea4d5ca200a8d9467d9e37426665247181b7998141befbed712bd8676d",
+      "actions_sha256": "705ca754145517d728540cc1b44eabbd8b8f1c1cf8d3c9f7e3f8b1d36c326c06",
+      "pose_only_success": true,
+      "timing_sha256": "3fc20980fe55fd6d2002fa360eb9602630db51b211e1bcb13df10ceba42b7552",
+      "pose_supported_chunks": 25,
+      "visual_supported_chunks": 25,
+      "first_action_difference_from_pose": 24,
+      "same_entire_action_array_as_pose": false,
+      "first_planned_chunk_xyz_rms_from_pose": 0.0
+    },
+    {
+      "case": "clean_t04_i07",
+      "task": 4,
+      "category": "Clean",
+      "job": "7240380",
+      "success": true,
+      "anchor_success": true,
+      "edited_chunks": 29,
+      "first_edit": 0,
+      "first_action_difference": 0,
+      "same_entire_action_array": false,
+      "metadata_sha256": "1061e1cfd29094c400aa409508ce571c953e75434a456ac38694176ab4bba298",
+      "trace_sha256": "f7268e384f6a0c66808423d9d71318a854e115903b1beb29b52fc80b40bd1d17",
+      "actions_sha256": "6114c023441b192abf15adaf51a121246a8410aba549b54df77c3151aec1498f",
+      "pose_only_success": true,
+      "timing_sha256": "871785067ab3d8a1a1aa348a5d46ceb85624e415e858e73918d8b1d2be47336a",
+      "pose_supported_chunks": 29,
+      "visual_supported_chunks": 29,
+      "first_action_difference_from_pose": 0,
+      "same_entire_action_array_as_pose": false,
+      "first_planned_chunk_xyz_rms_from_pose": 0.0012523308922713827
+    }
+  ]
+}

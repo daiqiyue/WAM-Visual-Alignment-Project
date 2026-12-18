@@ -1,0 +1,31 @@
+{
+  "status": "locked_before_CPU_compression_measurement",
+  "utc": "2026-11-18T23:51:34.344411+00:00",
+  "inputs": [
+    {
+      "arm": "none",
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v91_parallel_predictive_qualification/none/GPU_7163410/checkpoint_00016.pt",
+      "bytes": 353514013,
+      "sha256": "417d41296190004dbfb811a269c1938b4bb7be1e8d955d10e3ac7c871dd8ebf7",
+      "exact_training_resume_available": true
+    },
+    {
+      "arm": "current",
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v91_parallel_predictive_qualification/current/GPU_7163411/checkpoint_00016.pt",
+      "bytes": 406104125,
+      "sha256": "67e6643ca1f75b919c1fc7a14690b83c4afcce2f2a5de77e4c37973042bb5869",
+      "exact_training_resume_available": true
+    }
+  ],
+  "sources": {
+    "alignment/v92_checkpoint_io/test_cpu.py": "e07d50f58027b32c00993714c2f4a995b3d5ca5f156c2e192e38afe0cfcfa765",
+    "alignment/v92_checkpoint_io/checkpoint.py": "0a92dc71fabaae14591cabd478bfad84e40a9de1d7d6cc6aad59bc75ee8a408f",
+    "alignment/v92_checkpoint_io/__init__.py": "b19c5ba486a486d0de32d2a7dfd53b80e33181604b00b245929beec55f55c124",
+    "alignment/v92_checkpoint_io/CPU.sbatch": "0e0b42002a06300df670f41da4a1eca8eec7ae138580a0d20b4ea318f998a200"
+  },
+  "reason": "Preserve allold checkpoints and400GBcap. Actual new16 raw checkpoints353.5/406.1MB; existing423v80videos total1.024GB/p954.68MB. Need exact lossless storage for upcoming matched full-data checkpoints without precision/freeze changes.",
+  "format": "standardgzip level3, raw serialization staysRAM, no old model rewrite or persistent duplicate",
+  "GPUTests": "not run; compression byte/state equality only",
+  "new_training_updates": 0,
+  "new_rollouts": 0
+}

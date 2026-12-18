@@ -1,0 +1,45 @@
+{
+  "utc": "2026-11-21T04:38:38.907934+00:00",
+  "plan": "11c85796fd030396cf8318bbd9587f49d3f5eb971b8c3583969925e6f8e8dcc5",
+  "reported_before_scheduler_cpu_audit": true,
+  "proof": {
+    "matched_native": {
+      "job": "7210940",
+      "actual_updates": 768,
+      "original_train_episodes": 308,
+      "complete_restore": {
+        "weights_adam_and_rng_exact": true,
+        "physical_action_exact": true
+      },
+      "validation_file": "/path/to/Conv_AI/alignment/v215_contact_policy/GPU_7210940_matched_native/final.json",
+      "validation_sha256": "d7a7ede1a6009bd0a6b6230595c5c8c2ccf60995fb0995cd4a17c9d2a86c3490"
+    },
+    "bilateral_contact": {
+      "job": "7210885",
+      "actual_updates": 768,
+      "original_train_episodes": 308,
+      "complete_restore": {
+        "weights_adam_and_rng_exact": true,
+        "physical_action_exact": true
+      },
+      "validation_file": "/path/to/Conv_AI/alignment/v215_contact_policy/GPU_7210885_bilateral_contact/final.json",
+      "validation_sha256": "ff181de1bbfc24345a1ac7648d70094519cc7b519633faf36ab3e669e302ed44"
+    }
+  },
+  "validation_action_mae": {
+    "matched_native": 0.011979423590076043,
+    "bilateral_contact": 0.011971617194382854
+  },
+  "auxiliary_advantage_candidate_minus_control_px": 0.00038721167402622214,
+  "candidate_minus_control_nll": 0.00017206315641049986,
+  "paired_episode_descriptive_interval_px": [
+    -0.0034566797547206786,
+    0.004028472772787802
+  ],
+  "paired_episode_descriptive_interval_nll": [
+    -5.009880772343388e-05,
+    0.0003863131558453595
+  ],
+  "verified_validation_episodes": 27,
+  "new_rollouts": 0
+}

@@ -1,0 +1,206 @@
+{
+  "state": "full5000_completed_admitted_curves_reviewed_four_evaluation_GPUs_running",
+  "checked_UTC": "2026-11-09T23:28:30.811692+00:00",
+  "checkpoint_sha256": "536cf469b247ea3a65e2a811abdae7214197c7633e74d4d888a3d840e954c291",
+  "GPU_training": "6907569_COMPLETED7856sec",
+  "CPU_admission": "6907570_COMPLETED91sec",
+  "CPU_curves": "6907795_COMPLETED27sec",
+  "CPU_dispatch": "6907632_COMPLETED42sec",
+  "full_training_completed": true,
+  "updates": 5000,
+  "training_episodes": 308,
+  "training_unique_windows": 1987,
+  "validation_windows": 20,
+  "validation_episodes": 10,
+  "original_validation_episodes": 71,
+  "metrics": [
+    {
+      "setting": "Memory",
+      "mean_action_loss": 0.024522216839250176,
+      "mean_official_optical_action_loss": 0.043596982350572945,
+      "mean_background_action_loss": 0.260099129891023,
+      "mean_video_loss": 0.12197308978065849,
+      "mean_alignment_loss": 0.05714531550183892,
+      "mean_semantic_loss": null
+    },
+    {
+      "setting": "Theia 1.74",
+      "mean_action_loss": 0.031559092458337545,
+      "mean_official_optical_action_loss": 0.04168928121216595,
+      "mean_background_action_loss": 0.21093122181482613,
+      "mean_video_loss": 0.1256508153863251,
+      "mean_alignment_loss": 0.024771603709086775,
+      "mean_semantic_loss": 0.3617959678173065
+    },
+    {
+      "setting": "Theia 0.174",
+      "mean_action_loss": 0.024633016821462662,
+      "mean_official_optical_action_loss": 0.043149474263191226,
+      "mean_background_action_loss": 0.25382989649660886,
+      "mean_video_loss": 0.12217010301537812,
+      "mean_alignment_loss": 0.05339311840943992,
+      "mean_semantic_loss": 0.37844666838645935
+    }
+  ],
+  "comparisons": [
+    {
+      "control": "Memory",
+      "metric": "mean_action_loss",
+      "method_value": 0.024633016821462662,
+      "control_value": 0.024522216839250176,
+      "change_percent": 0.45183509687891643
+    },
+    {
+      "control": "Memory",
+      "metric": "mean_official_optical_action_loss",
+      "method_value": 0.043149474263191226,
+      "control_value": 0.043596982350572945,
+      "change_percent": -1.0264657397230148
+    },
+    {
+      "control": "Memory",
+      "metric": "mean_background_action_loss",
+      "method_value": 0.25382989649660886,
+      "control_value": 0.260099129891023,
+      "change_percent": -2.41032463162828
+    },
+    {
+      "control": "Memory",
+      "metric": "mean_video_loss",
+      "method_value": 0.12217010301537812,
+      "control_value": 0.12197308978065849,
+      "change_percent": 0.1615218857486722
+    },
+    {
+      "control": "Memory",
+      "metric": "mean_alignment_loss",
+      "method_value": 0.05339311840943992,
+      "control_value": 0.05714531550183892,
+      "change_percent": -6.566062431273567
+    },
+    {
+      "control": "Memory",
+      "metric": "mean_semantic_loss",
+      "method_value": 0.37844666838645935,
+      "control_value": null,
+      "change_percent": null
+    },
+    {
+      "control": "Theia 1.74",
+      "metric": "mean_action_loss",
+      "method_value": 0.024633016821462662,
+      "control_value": 0.031559092458337545,
+      "change_percent": -21.94637138573703
+    },
+    {
+      "control": "Theia 1.74",
+      "metric": "mean_official_optical_action_loss",
+      "method_value": 0.043149474263191226,
+      "control_value": 0.04168928121216595,
+      "change_percent": 3.5025623099473213
+    },
+    {
+      "control": "Theia 1.74",
+      "metric": "mean_background_action_loss",
+      "method_value": 0.25382989649660886,
+      "control_value": 0.21093122181482613,
+      "change_percent": 20.337754796415553
+    },
+    {
+      "control": "Theia 1.74",
+      "metric": "mean_video_loss",
+      "method_value": 0.12217010301537812,
+      "control_value": 0.1256508153863251,
+      "change_percent": -2.7701470621143365
+    },
+    {
+      "control": "Theia 1.74",
+      "metric": "mean_alignment_loss",
+      "method_value": 0.05339311840943992,
+      "control_value": 0.024771603709086775,
+      "change_percent": 115.54162999085173
+    },
+    {
+      "control": "Theia 1.74",
+      "metric": "mean_semantic_loss",
+      "method_value": 0.37844666838645935,
+      "control_value": 0.3617959678173065,
+      "change_percent": 4.602234975034558
+    }
+  ],
+  "late3500_to5000_Theia_change_percent": -11.124375996489622,
+  "coverage": [
+    {
+      "setting": "Memory",
+      "optimizer_updates": 5000,
+      "episodes": 308,
+      "windows": 1987,
+      "clipped_norm_above1": 813
+    },
+    {
+      "setting": "Theia 1.74",
+      "optimizer_updates": 5000,
+      "episodes": 308,
+      "windows": 1987,
+      "clipped_norm_above1": 4808
+    },
+    {
+      "setting": "Theia 0.174",
+      "optimizer_updates": 5000,
+      "episodes": 308,
+      "windows": 1987,
+      "clipped_norm_above1": 823
+    }
+  ],
+  "AI_full_figures_viewed": 3,
+  "human_reviews": 0,
+  "evaluation_GPU_jobs": [
+    "6910192",
+    "6910193",
+    "6910194",
+    "6910195"
+  ],
+  "evaluation_CPU_report": "6910196",
+  "evaluation_progress_without_success_peek": [
+    {
+      "shard": 0,
+      "status": "running",
+      "completed_trials": 4,
+      "planned_trials": 10
+    },
+    {
+      "shard": 1,
+      "status": "running",
+      "completed_trials": 4,
+      "planned_trials": 10
+    },
+    {
+      "shard": 2,
+      "status": "running",
+      "completed_trials": 4,
+      "planned_trials": 10
+    },
+    {
+      "shard": 3,
+      "status": "running",
+      "completed_trials": 3,
+      "planned_trials": 10
+    }
+  ],
+  "full5000_restore_and_head_removal_completed_shards": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "completed_but_not_finally_audited_new_rollouts": 15,
+  "new_admitted_valid_rollouts": 0,
+  "new_success_rate": null,
+  "completed_model_cohort_GPU_seconds": 8312,
+  "additional_readonly_probe_GPU_seconds": 405,
+  "completed_new_v19_GPU_seconds_so_far": 8717,
+  "evaluation_GPU_cost": "running_not_finalized",
+  "next_decision_policy": "next_decision_policy.json",
+  "next_trained_method_selected": false,
+  "goal_achieved": false
+}

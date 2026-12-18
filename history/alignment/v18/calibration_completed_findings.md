@@ -1,0 +1,19 @@
+# 已完成的训练前梯度校准与待执行训练门槛
+
+GPU6901755已COMPLETED/0:0，共308分配GPU秒；CPU6901754前置通过318份来源，CPU6901756独立终审通过。固定的10个训练窗口来自10个episode／全部10个训练任务，优化器更新0，没有使用validation或OOD选择权重。
+
+语义目标为缓存Theia的clean当前两相机patch，学生为post-block17的H17当前392 token。动作确实对这些当前位置有梯度；语义loss在H17未来输出位置的直接梯度严格为0，未改变actor的future Gaussian输入接口。梯度可以更新实际video LoRA而非只更新独立projector；语义项没有直接动作头／bridge梯度，这是H17辅助监督的正常路径。上游共享参数仍可能改变未来表示，不能声称未来数值冻结。
+
+固定规则是lambda=0.1/median(语义H17梯度范数/clean动作H17梯度范数)。实测未加权中位比值0.057408571，选定lambda=1.741900182239548，中位加权比值0.1；十个clean比值范围0.0096–0.5380，augmented范围0.0006–0.1328。逐窗口全部点在calibration_summary.json，不只展示中位数。两条新分支共用此权重，不扫参数。
+
+权重1.7419并不表示H17语义梯度是动作的1.7419倍；loss值、projector参数梯度与视频feature梯度的尺度不同。第一窗口未加权projector梯度L2约1.259506；这只是校准记录，不是全训练clip状态。训练保持原clip1、AdamW/LR1e-5，实际grad_norm随后全部记录；不能凭loss标量或非零梯度推断控制收益。
+
+C0的原action/bridge初始化哈希严格等于旧增强对照，第一clean与augmented动作loss也逐值相同。没有把Theia特征当动作输入。完整340参数保存恢复、全部16步zero-teacher参数／优化器／动作一致性仍须新smoke完成，不能把本次校准当成这些门槛已通过。
+
+学生实现student.py和objective.py已写出，训练计划冻结338份来源：985844de1e3212a98fc23701743dc953e839ed32f3f09f7e252ed50a4b6b68a1。两条新设置native_theia_current与native_memory_theia_current分别memory权重0/.1，均从独立同C0出发；真实semantic loss为.5lambda*(clean+aug当前Theia cosine)，动作.5clean+.5aug与video FM原目标不变。Theia和target离线，不在线运行。
+
+原CPU训练前置6902446已通过；调度6902447已实际产生两个parity16→semantic-smoke16 GPU作业6902483/6902487和对应终审6902484/6902488。两条完整5000 GPU6902485/6902489只在各自终审成功后启动，完整终审6902486/6902490。排队或提交不计训练完成，新闭环尚未提交。
+
+旧两个5k基线只在zero-teacher的336参数、optimizer moments及原生采样输出精确相等后复用。新完整5000必须重现自己的真实semantic smoke前16步。所有checkpoint与smoke动作资产写共享路径；代码快照只复制代码／配置，模型和1.13GiB目标仅记录共享引用，避免在personal复制大资产。
+
+当前v18已完成GPU成本711秒（先导225＋全目标178＋校准308），新训练／评测成本后续按实际作业另计，不沿用旧5小时软上限。旧v17结果维持clean29/30同分、OOD55/90→61/90，目标仍未达。140保留不提交，v3 final不重跑。

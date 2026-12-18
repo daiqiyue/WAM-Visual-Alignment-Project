@@ -1,0 +1,322 @@
+{
+  "recorded_UTC": "2026-11-09T11:45:04.262343+00:00",
+  "status": "actual2500_CPU_analysis_completed_full5000_pair_continues",
+  "training_plan_sha256": "1df3ce4522a35de21d9e11a3999a484122151cc3e9722bf58f83b45fbc346389",
+  "source_files": 259,
+  "user_GPU_hour_cap": null,
+  "CPU_preflight": {
+    "job": "6892880",
+    "state": "completed",
+    "elapsed_seconds": 142
+  },
+  "paired_smoke": {
+    "GPU_job": "6892917",
+    "state": "completed",
+    "allocated_GPU_seconds": 633,
+    "retained_updates_each": 16,
+    "CPU_admission_job": "6892918",
+    "CPU_admission_elapsed_seconds": 18,
+    "passed": true
+  },
+  "full_training_jobs": {
+    "native_official_aug": {
+      "GPU": "6893179",
+      "CPU_admission": "6893180"
+    },
+    "native_official_memory": {
+      "GPU": "6893181",
+      "CPU_admission": "6893182"
+    },
+    "CPU_next_dispatch": "6893183"
+  },
+  "full_first16_proof": "evidence/full_independent_C0_first16.json",
+  "full_endpoints_completed": false,
+  "terminal_raw_curve_CPU_job": "6893227",
+  "new_development80": "not_run_pending_both_full_admissions",
+  "success_rate": null,
+  "next_action": "Re-poll GPU6893179/6893181, no duplicate jobs. Next fixed validation3500 then5000. At both actual3500 locked checkpoint+validation3500_instrumentation, frozen monitoring/milestone.sbatch and coverage/analyze.sbatch with V16_THROUGH=3500 may run once. Do not run milestone.sbatch at5000 alongside already queued terminal curve6893227 (same actual_05000 output). Real5000 CPU6893180/82 then dispatcher6893183 binds fixed5000 and runs80 old development. Reserved140 unsubmitted, no intermediate-checkpoint or weight selection.",
+  "global_goal_achieved": false,
+  "latest_findings": "training2500_findings.md",
+  "latest_completed_analysis": {
+    "status": "completed_actual2500_CPU_analysis_full5000_still_running",
+    "recorded_UTC": "2026-11-09T11:45:04.246005+00:00",
+    "training_plan_sha256": "1df3ce4522a35de21d9e11a3999a484122151cc3e9722bf58f83b45fbc346389",
+    "CPU_checkpoints_and_curves": {
+      "job": "6894480",
+      "elapsed_seconds": 29
+    },
+    "CPU_actual_coverage": {
+      "job": "6894481",
+      "elapsed_seconds": 9
+    },
+    "metrics": [
+      {
+        "metric": "mean_action_loss",
+        "label": "Clean\u52a8\u4f5cFM",
+        "control": 0.026484069734578952,
+        "memory": 0.0265299592865631,
+        "relative_change_percent": 0.17327228195684885,
+        "tasks_lower_out_of10": 7
+      },
+      {
+        "metric": "mean_official_optical_action_loss",
+        "label": "\u5b98\u65b9\u5149\u5b66\u52a8\u4f5cFM",
+        "control": 0.05275282459333539,
+        "memory": 0.05250687706284225,
+        "relative_change_percent": -0.46622627771899516,
+        "tasks_lower_out_of10": 7
+      },
+      {
+        "metric": "mean_photometric_action_loss",
+        "label": "\u5149\u5ea6\u52a8\u4f5cFM",
+        "control": 0.0602636884432286,
+        "memory": 0.0589638302102685,
+        "relative_change_percent": -2.1569510040604922,
+        "tasks_lower_out_of10": 7
+      },
+      {
+        "metric": "mean_background_action_loss",
+        "label": "\u80cc\u666f\u52a8\u4f5cFM",
+        "control": 0.31615006062202156,
+        "memory": 0.2975316582713276,
+        "relative_change_percent": -5.8891028880596945,
+        "tasks_lower_out_of10": 7
+      },
+      {
+        "metric": "mean_official_optical_memory_error",
+        "label": "\u5b98\u65b9\u5149\u5b66memory\u8bef\u5dee",
+        "control": 0.08692394020035862,
+        "memory": 0.07223923420533537,
+        "relative_change_percent": -16.893741771455804,
+        "tasks_lower_out_of10": 10
+      },
+      {
+        "metric": "mean_photometric_memory_error",
+        "label": "\u5149\u5ea6memory\u8bef\u5dee",
+        "control": 0.09752012025564909,
+        "memory": 0.07952885096892715,
+        "relative_change_percent": -18.44877676479255,
+        "tasks_lower_out_of10": 10
+      },
+      {
+        "metric": "mean_background_memory_error",
+        "label": "\u80cc\u666fmemory\u8bef\u5dee",
+        "control": 0.2944271206855774,
+        "memory": 0.23715495467185974,
+        "relative_change_percent": -19.452068776938315,
+        "tasks_lower_out_of10": 10
+      },
+      {
+        "metric": "mean_video_loss",
+        "label": "Clean\u89c6\u9891FM",
+        "control": 0.12893398450687527,
+        "memory": 0.1289460975676775,
+        "relative_change_percent": 0.00939477737273986,
+        "tasks_lower_out_of10": 4
+      }
+    ],
+    "within_model2000_to2500_percent_change": {
+      "native_official_aug": {
+        "mean_action_loss": -0.6241765954412948,
+        "mean_official_optical_action_loss": -5.537461664320309,
+        "mean_photometric_action_loss": -6.426698841822698,
+        "mean_background_action_loss": -10.333389650232327,
+        "mean_official_optical_memory_error": -3.9676716996683847,
+        "mean_photometric_memory_error": -5.929527153000169,
+        "mean_background_memory_error": -6.330094450629453,
+        "mean_video_loss": -2.78465641689174
+      },
+      "native_official_memory": {
+        "mean_action_loss": -0.9841120142753734,
+        "mean_official_optical_action_loss": -6.433891723878915,
+        "mean_photometric_action_loss": -4.6809280978524885,
+        "mean_background_action_loss": -9.55396481623727,
+        "mean_official_optical_memory_error": -7.413376497515967,
+        "mean_photometric_memory_error": -8.282275546407803,
+        "mean_background_memory_error": -8.537698226284885,
+        "mean_video_loss": -2.6952011344491433
+      }
+    },
+    "retained500_1000_2000_sha256_unchanged": {
+      "native_official_aug:500": "461c3989adc921aed5cb5e6419ed2de1c2fd8795890bd036809bcb077ef92768",
+      "native_official_memory:500": "fcab48852514d2a221feb3c83b085bc873d657157f58a80513d5d1124382a5c0",
+      "native_official_aug:1000": "06a92d57bd8eaeff472a7af9b341ac9255ffbe18489867dda9674a8121bee727",
+      "native_official_memory:1000": "4fa21355bc2223d73125c58bd915fca5b331fa2b66360dd711cec888eebb6460",
+      "native_official_aug:2000": "2919eb441ba8d61dc750947255add628567e142397d62270cf817ff5ff23263a",
+      "native_official_memory:2000": "05536bd762b264ed87ee1bf018566143a9bc28d5e9ea62e61afbd04803bcf510"
+    },
+    "checkpoint2500_sha256": {
+      "native_official_aug": "bb4a2dd10adb3c37668837e0042aec21377075073f6b9a61c1e2c8136a02d6ae",
+      "native_official_memory": "f44a0614a34d12821619850145878297faf132c9955d59571b6d6b331a4aed3a"
+    },
+    "coverage": [
+      {
+        "model": "native_official_aug",
+        "optimizer_updates": 2500,
+        "unique_real_windows": 1987,
+        "unique_train_episodes": 308,
+        "original_validation_episodes_excluded": 71,
+        "fixed_offline_validation_episodes": 10,
+        "episode_quarter_counts": {
+          "0": 626,
+          "1": 637,
+          "2": 651,
+          "3": 586
+        },
+        "augmentation_branches": {
+          "original_v8": 1247,
+          "official_external_optical": 1253
+        },
+        "actual_optical_joint_cells": 50,
+        "actual_optical_joint_cell_counts": {
+          "gaussian_blur:severity4": 24,
+          "glass_blur:severity9": 27,
+          "fog:severity3": 26,
+          "zoom_blur:severity4": 27,
+          "gaussian_blur:severity2": 16,
+          "zoom_blur:severity7": 25,
+          "motion_blur:severity3": 21,
+          "zoom_blur:severity6": 20,
+          "zoom_blur:severity5": 22,
+          "glass_blur:severity7": 36,
+          "fog:severity8": 32,
+          "motion_blur:severity2": 22,
+          "glass_blur:severity5": 30,
+          "motion_blur:severity8": 23,
+          "fog:severity5": 24,
+          "gaussian_blur:severity3": 19,
+          "motion_blur:severity6": 19,
+          "glass_blur:severity1": 26,
+          "motion_blur:severity10": 20,
+          "motion_blur:severity5": 26,
+          "motion_blur:severity1": 21,
+          "gaussian_blur:severity5": 24,
+          "fog:severity10": 33,
+          "gaussian_blur:severity8": 20,
+          "fog:severity6": 20,
+          "gaussian_blur:severity6": 20,
+          "gaussian_blur:severity10": 30,
+          "glass_blur:severity10": 36,
+          "gaussian_blur:severity9": 30,
+          "gaussian_blur:severity1": 33,
+          "gaussian_blur:severity7": 28,
+          "glass_blur:severity4": 21,
+          "glass_blur:severity8": 29,
+          "zoom_blur:severity10": 27,
+          "fog:severity1": 25,
+          "fog:severity7": 26,
+          "glass_blur:severity2": 28,
+          "zoom_blur:severity9": 23,
+          "zoom_blur:severity8": 27,
+          "fog:severity4": 37,
+          "glass_blur:severity6": 22,
+          "motion_blur:severity4": 19,
+          "zoom_blur:severity3": 23,
+          "motion_blur:severity7": 25,
+          "fog:severity9": 23,
+          "motion_blur:severity9": 21,
+          "zoom_blur:severity1": 29,
+          "fog:severity2": 24,
+          "zoom_blur:severity2": 23,
+          "glass_blur:severity3": 21
+        },
+        "original_clean_video_FM_updates": 2429,
+        "updates_prefix_sha256": "db2d2067a514ae8e8a7524d7915324f376acf800bb35e758b16732103b47bcff"
+      },
+      {
+        "model": "native_official_memory",
+        "optimizer_updates": 2500,
+        "unique_real_windows": 1987,
+        "unique_train_episodes": 308,
+        "original_validation_episodes_excluded": 71,
+        "fixed_offline_validation_episodes": 10,
+        "episode_quarter_counts": {
+          "0": 626,
+          "1": 637,
+          "2": 651,
+          "3": 586
+        },
+        "augmentation_branches": {
+          "original_v8": 1247,
+          "official_external_optical": 1253
+        },
+        "actual_optical_joint_cells": 50,
+        "actual_optical_joint_cell_counts": {
+          "gaussian_blur:severity4": 24,
+          "glass_blur:severity9": 27,
+          "fog:severity3": 26,
+          "zoom_blur:severity4": 27,
+          "gaussian_blur:severity2": 16,
+          "zoom_blur:severity7": 25,
+          "motion_blur:severity3": 21,
+          "zoom_blur:severity6": 20,
+          "zoom_blur:severity5": 22,
+          "glass_blur:severity7": 36,
+          "fog:severity8": 32,
+          "motion_blur:severity2": 22,
+          "glass_blur:severity5": 30,
+          "motion_blur:severity8": 23,
+          "fog:severity5": 24,
+          "gaussian_blur:severity3": 19,
+          "motion_blur:severity6": 19,
+          "glass_blur:severity1": 26,
+          "motion_blur:severity10": 20,
+          "motion_blur:severity5": 26,
+          "motion_blur:severity1": 21,
+          "gaussian_blur:severity5": 24,
+          "fog:severity10": 33,
+          "gaussian_blur:severity8": 20,
+          "fog:severity6": 20,
+          "gaussian_blur:severity6": 20,
+          "gaussian_blur:severity10": 30,
+          "glass_blur:severity10": 36,
+          "gaussian_blur:severity9": 30,
+          "gaussian_blur:severity1": 33,
+          "gaussian_blur:severity7": 28,
+          "glass_blur:severity4": 21,
+          "glass_blur:severity8": 29,
+          "zoom_blur:severity10": 27,
+          "fog:severity1": 25,
+          "fog:severity7": 26,
+          "glass_blur:severity2": 28,
+          "zoom_blur:severity9": 23,
+          "zoom_blur:severity8": 27,
+          "fog:severity4": 37,
+          "glass_blur:severity6": 22,
+          "motion_blur:severity4": 19,
+          "zoom_blur:severity3": 23,
+          "motion_blur:severity7": 25,
+          "fog:severity9": 23,
+          "motion_blur:severity9": 21,
+          "zoom_blur:severity1": 29,
+          "fog:severity2": 24,
+          "zoom_blur:severity2": 23,
+          "glass_blur:severity3": 21
+        },
+        "original_clean_video_FM_updates": 2429,
+        "updates_prefix_sha256": "ae47aa4759c838c6f7553560162ddcbf288e46666e8fd8bde1b1731d0dd47346"
+      }
+    ],
+    "current_training": {
+      "native_official_aug": {
+        "status": "running",
+        "actual_logged_updates": 2673,
+        "error": null
+      },
+      "native_official_memory": {
+        "status": "running",
+        "actual_logged_updates": 2675,
+        "error": null
+      }
+    },
+    "core_midpoint_validation": true,
+    "extra_callback_instrumentation_expected": false,
+    "new_policy_rollouts": 0,
+    "new_success_rate": null,
+    "goal_achieved": false,
+    "next_decision": "Continue already locked5000 pair then fixed80 development; no new weights, checkpoints or reserved evaluation selected from this snapshot."
+  },
+  "case_exposure_mapping": "diagnostics/exposure_revision1/fixed_case_training_exposure.json",
+  "previous_turn_classification": "progress: actual2500 CPU checkpoints/optimizer, five raw curve points and exact sampled exposure completed; old checkpoints preserved",
+  "reserved140_reuse": "diagnostics/reserved_reuse/report_corrected.md"
+}

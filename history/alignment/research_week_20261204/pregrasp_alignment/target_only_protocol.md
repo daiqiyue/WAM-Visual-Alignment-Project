@@ -1,0 +1,5 @@
+# Separate object endpoint alignment from transient wrist tracking correction
+
+In the first exact clean trial, the three arms that added a wrist correction all lost the same four whole-task successes. The visual condition tied the original controller, and the target oracle gained one net success but lost first grasps. This follow-up removes the term shared by all three variants. It leaves the Cartesian endpoint schedule, 5 cm target limit, original gripper and orientation controls, localization inputs, donor, fixed clean cases and reset guards intact. Verify the original no-correction trajectory against the recorded comparison again. No fit, validation-selected coefficient, or change to the declared onset and fade window.
+
+Run the original control, frozen initial visual target only, and current oracle target only on the same 70 independent clean starts. Report the originally shared four losses individually. An observation-only candidate qualifies for further direct testing only if it adds at least three net whole-task successes and does not lose first grasps in net. This is a follow-up on the already consulted clean panel. No protected case is opened.

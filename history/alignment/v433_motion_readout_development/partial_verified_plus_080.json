@@ -1,0 +1,5626 @@
+{
+  "scope": "All mutually audited completed Plus development shards; incomplete cohort",
+  "shards": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "cases": 80,
+  "sources": {
+    "/path/to/Conv_AI/alignment/v398_texture_rank_routing/development/texture_rank_router/verified_shard1.json": "8457c97c183fce0895372d8fe8509477a7ca460a40d7cfa95473a5028a054a6f",
+    "/path/to/Conv_AI/alignment/v433_motion_readout_development/development/causal_motion/verified_shard1.json": "38b5178ccb9e5f269df949f86b00f08592676a41d72fb43405db9b6aedfd9f47",
+    "/path/to/Conv_AI/alignment/v433_motion_readout_development/development/shifted_motion/verified_shard1.json": "b110d5a4e721f265cd1cf93166e44a8a495f88ae6657b1196e8b88b1f405c55d",
+    "/path/to/Conv_AI/alignment/v398_texture_rank_routing/development/texture_rank_router/verified_shard2.json": "95ecd4c921012d672e36c9cee0677d1037a3105bfce2337615671978573b6a22",
+    "/path/to/Conv_AI/alignment/v433_motion_readout_development/development/causal_motion/verified_shard2.json": "674ef3e73367361f180bbcdad6b8918367d260b9bc5a56ac3116352a114570e1",
+    "/path/to/Conv_AI/alignment/v433_motion_readout_development/development/shifted_motion/verified_shard2.json": "5d1bea650464d77a74a067b643bd10d0cb006bc08a43dc44e2c76835f3ec7848",
+    "/path/to/Conv_AI/alignment/v398_texture_rank_routing/development/texture_rank_router/verified_shard4.json": "64171de2b5ed5accf3dbd59afd2fc0b3b55ce5345cf53949525ce2b5c3a71a83",
+    "/path/to/Conv_AI/alignment/v433_motion_readout_development/development/causal_motion/verified_shard4.json": "4202077a06ba4e3f798908de8099793e171323b25b0060476bfd887e5f974b85",
+    "/path/to/Conv_AI/alignment/v433_motion_readout_development/development/shifted_motion/verified_shard4.json": "dd97377f00faef6e75901f0ee7f1e56065f2eb5e2d8b0b4379255ee48d8664da",
+    "/path/to/Conv_AI/alignment/v398_texture_rank_routing/development/texture_rank_router/verified_shard5.json": "a8f3cd033d67dc34793935a242b6a93283ff39a522de5a525041f6b0bd094583",
+    "/path/to/Conv_AI/alignment/v433_motion_readout_development/development/causal_motion/verified_shard5.json": "99358f80bd54fbb8785bd294f9ec21d1efafcc724bd7351d69ba1090f49137da",
+    "/path/to/Conv_AI/alignment/v433_motion_readout_development/development/shifted_motion/verified_shard5.json": "5dfb2e8b1a82e5e541db518dca4b4af02f34fd7bbc2b7a26f1aac28892f04231"
+  },
+  "totals": {
+    "cases": 80,
+    "candidate_actions_differ_in_common_length": 74,
+    "median_first_layout_action_difference_step": 8.0,
+    "changed_action_planned_with_same_current_and_previous_image": 74,
+    "successful": {
+      "causal_motion": 51,
+      "shifted_motion": 54,
+      "v398": 58
+    },
+    "support_by_phase": {
+      "causal_motion": {
+        "8\u201363": {
+          "plans": 560,
+          "active": 460,
+          "vetoes": 62,
+          "cells": 10545
+        },
+        "64\u2013191": {
+          "plans": 1272,
+          "active": 1023,
+          "vetoes": 148,
+          "cells": 25535
+        },
+        "192+": {
+          "plans": 1595,
+          "active": 935,
+          "vetoes": 185,
+          "cells": 17264
+        }
+      },
+      "shifted_motion": {
+        "8\u201363": {
+          "plans": 560,
+          "active": 460,
+          "vetoes": 62,
+          "cells": 10577
+        },
+        "64\u2013191": {
+          "plans": 1270,
+          "active": 1023,
+          "vetoes": 149,
+          "cells": 25529
+        },
+        "192+": {
+          "plans": 1519,
+          "active": 955,
+          "vetoes": 180,
+          "cells": 18047
+        }
+      }
+    }
+  },
+  "categories": {
+    "Background Textures": {
+      "cases": 24,
+      "candidate_actions_differ_in_common_length": 24,
+      "median_first_layout_action_difference_step": 8.0,
+      "changed_action_planned_with_same_current_and_previous_image": 24,
+      "successful": {
+        "causal_motion": 10,
+        "shifted_motion": 12,
+        "v398": 12
+      },
+      "support_by_phase": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 168,
+            "active": 163,
+            "vetoes": 0,
+            "cells": 4215
+          },
+          "64\u2013191": {
+            "plans": 380,
+            "active": 355,
+            "vetoes": 0,
+            "cells": 9049
+          },
+          "192+": {
+            "plans": 638,
+            "active": 468,
+            "vetoes": 0,
+            "cells": 8665
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 168,
+            "active": 163,
+            "vetoes": 0,
+            "cells": 4236
+          },
+          "64\u2013191": {
+            "plans": 381,
+            "active": 354,
+            "vetoes": 0,
+            "cells": 8956
+          },
+          "192+": {
+            "plans": 615,
+            "active": 441,
+            "vetoes": 0,
+            "cells": 8103
+          }
+        }
+      }
+    },
+    "Light Conditions": {
+      "cases": 32,
+      "candidate_actions_differ_in_common_length": 32,
+      "median_first_layout_action_difference_step": 8.0,
+      "changed_action_planned_with_same_current_and_previous_image": 32,
+      "successful": {
+        "causal_motion": 27,
+        "shifted_motion": 28,
+        "v398": 30
+      },
+      "support_by_phase": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 224,
+            "active": 208,
+            "vetoes": 0,
+            "cells": 4176
+          },
+          "64\u2013191": {
+            "plans": 509,
+            "active": 492,
+            "vetoes": 0,
+            "cells": 11288
+          },
+          "192+": {
+            "plans": 444,
+            "active": 289,
+            "vetoes": 0,
+            "cells": 5948
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 224,
+            "active": 208,
+            "vetoes": 0,
+            "cells": 4176
+          },
+          "64\u2013191": {
+            "plans": 506,
+            "active": 490,
+            "vetoes": 0,
+            "cells": 11243
+          },
+          "192+": {
+            "plans": 393,
+            "active": 310,
+            "vetoes": 0,
+            "cells": 6476
+          }
+        }
+      }
+    },
+    "Sensor Noise": {
+      "cases": 24,
+      "candidate_actions_differ_in_common_length": 18,
+      "median_first_layout_action_difference_step": 16.0,
+      "changed_action_planned_with_same_current_and_previous_image": 18,
+      "successful": {
+        "causal_motion": 14,
+        "shifted_motion": 14,
+        "v398": 16
+      },
+      "support_by_phase": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 168,
+            "active": 89,
+            "vetoes": 62,
+            "cells": 2154
+          },
+          "64\u2013191": {
+            "plans": 383,
+            "active": 176,
+            "vetoes": 148,
+            "cells": 5198
+          },
+          "192+": {
+            "plans": 513,
+            "active": 178,
+            "vetoes": 185,
+            "cells": 2651
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 168,
+            "active": 89,
+            "vetoes": 62,
+            "cells": 2165
+          },
+          "64\u2013191": {
+            "plans": 383,
+            "active": 179,
+            "vetoes": 149,
+            "cells": 5330
+          },
+          "192+": {
+            "plans": 511,
+            "active": 204,
+            "vetoes": 180,
+            "cells": 3468
+          }
+        }
+      }
+    }
+  },
+  "paired_v398": {
+    "causal_motion": {
+      "gains": [],
+      "losses": [
+        "plus_t01_c1_v0_i07",
+        "plus_t01_c1_v0_i08",
+        "plus_t02_c2_v1_i07",
+        "plus_t02_c2_v1_i08",
+        "plus_t03_c0_v0_i08",
+        "plus_t03_c0_v1_i07",
+        "plus_t03_c0_v1_i08"
+      ]
+    },
+    "shifted_motion": {
+      "gains": [
+        "plus_t02_c1_v1_i07"
+      ],
+      "losses": [
+        "plus_t01_c1_v0_i08",
+        "plus_t02_c2_v1_i07",
+        "plus_t02_c2_v1_i08",
+        "plus_t03_c0_v1_i08",
+        "plus_t05_c0_v1_i07"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "case": "plus_t00_c0_v0_i07",
+      "category": "Light Conditions",
+      "task": 0,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 247,
+        "shifted_motion": 248,
+        "v398": 248
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 238,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 185
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 440
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 206
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 185
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 435
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 206
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c0_v0_i08",
+      "category": "Light Conditions",
+      "task": 0,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 248,
+        "shifted_motion": 255,
+        "v398": 248
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 127,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 183
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 461
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 199
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 184
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 447
+          },
+          "192+": {
+            "plans": 8,
+            "active": 8,
+            "vetoes": 0,
+            "cells": 211
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c0_v1_i07",
+      "category": "Light Conditions",
+      "task": 0,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 251,
+        "shifted_motion": 254,
+        "v398": 259
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 124,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 193
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 460
+          },
+          "192+": {
+            "plans": 8,
+            "active": 8,
+            "vetoes": 0,
+            "cells": 229
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 192
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 447
+          },
+          "192+": {
+            "plans": 8,
+            "active": 8,
+            "vetoes": 0,
+            "cells": 229
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c0_v1_i08",
+      "category": "Light Conditions",
+      "task": 0,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 257,
+        "shifted_motion": 255,
+        "v398": 254
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 60,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 201
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 475
+          },
+          "192+": {
+            "plans": 9,
+            "active": 9,
+            "vetoes": 0,
+            "cells": 246
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 201
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 503
+          },
+          "192+": {
+            "plans": 8,
+            "active": 8,
+            "vetoes": 0,
+            "cells": 228
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c1_v0_i07",
+      "category": "Background Textures",
+      "task": 0,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 252,
+        "shifted_motion": 254,
+        "v398": 250
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 126,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 207
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 470
+          },
+          "192+": {
+            "plans": 8,
+            "active": 8,
+            "vetoes": 0,
+            "cells": 273
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 206
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 483
+          },
+          "192+": {
+            "plans": 8,
+            "active": 8,
+            "vetoes": 0,
+            "cells": 254
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c1_v0_i08",
+      "category": "Background Textures",
+      "task": 0,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 260,
+        "shifted_motion": 311,
+        "v398": 266
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 66,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 214
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 496
+          },
+          "192+": {
+            "plans": 9,
+            "active": 9,
+            "vetoes": 0,
+            "cells": 271
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 216
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 544
+          },
+          "192+": {
+            "plans": 15,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 422
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c1_v1_i07",
+      "category": "Background Textures",
+      "task": 0,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 241,
+        "shifted_motion": 242,
+        "v398": 254
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 120,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 194
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 467
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 196
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 190
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 461
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 192
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c1_v1_i08",
+      "category": "Background Textures",
+      "task": 0,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 245,
+        "shifted_motion": 249,
+        "v398": 249
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 53,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 206
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 497
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 205
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 207
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 493
+          },
+          "192+": {
+            "plans": 8,
+            "active": 8,
+            "vetoes": 0,
+            "cells": 231
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c2_v0_i07",
+      "category": "Sensor Noise",
+      "task": 0,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 56,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 168
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 153
+          },
+          "192+": {
+            "plans": 41,
+            "active": 27,
+            "vetoes": 0,
+            "cells": 225
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 171
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 347
+          },
+          "192+": {
+            "plans": 41,
+            "active": 36,
+            "vetoes": 0,
+            "cells": 479
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c2_v0_i08",
+      "category": "Sensor Noise",
+      "task": 0,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 89,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 167
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 260
+          },
+          "192+": {
+            "plans": 41,
+            "active": 39,
+            "vetoes": 0,
+            "cells": 374
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 165
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 13,
+            "vetoes": 0,
+            "cells": 282
+          },
+          "192+": {
+            "plans": 41,
+            "active": 39,
+            "vetoes": 0,
+            "cells": 490
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c2_v1_i07",
+      "category": "Sensor Noise",
+      "task": 0,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 238,
+        "shifted_motion": 241,
+        "v398": 242
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 119,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 209
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 474
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 185
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 209
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 473
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 191
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c2_v1_i08",
+      "category": "Sensor Noise",
+      "task": 0,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 248,
+        "shifted_motion": 248,
+        "v398": 247
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 189,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 211
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 511
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 200
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 211
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 506
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 214
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c0_v0_i07",
+      "category": "Light Conditions",
+      "task": 1,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 238,
+        "shifted_motion": 240,
+        "v398": 238
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 19,
+      "first_layout_gripper_difference": 57,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 136
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 351
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 133
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 136
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 317
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 134
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c0_v0_i08",
+      "category": "Light Conditions",
+      "task": 1,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 243,
+        "shifted_motion": 241,
+        "v398": 239
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 17
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 19,
+      "first_layout_gripper_difference": 56,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 126
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 319
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 150
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 128
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 329
+          },
+          "192+": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 144
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c0_v1_i07",
+      "category": "Light Conditions",
+      "task": 1,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 236,
+        "shifted_motion": 232,
+        "v398": 236
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 17
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 180,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 129
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 359
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 132
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 129
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 363
+          },
+          "192+": {
+            "plans": 5,
+            "active": 5,
+            "vetoes": 0,
+            "cells": 133
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c0_v1_i08",
+      "category": "Light Conditions",
+      "task": 1,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 239,
+        "shifted_motion": 247,
+        "v398": 241
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 17,
+      "first_layout_gripper_difference": 56,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 124
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 327
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 137
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 124
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 330
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 150
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c1_v0_i07",
+      "category": "Background Textures",
+      "task": 1,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 437,
+        "v398": 376
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 71,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 190
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 77
+          },
+          "192+": {
+            "plans": 41,
+            "active": 21,
+            "vetoes": 0,
+            "cells": 383
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 191
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 87
+          },
+          "192+": {
+            "plans": 31,
+            "active": 31,
+            "vetoes": 0,
+            "cells": 875
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c1_v0_i08",
+      "category": "Background Textures",
+      "task": 1,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 319
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 9
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 54,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 175
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 406
+          },
+          "192+": {
+            "plans": 41,
+            "active": 29,
+            "vetoes": 0,
+            "cells": 565
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 175
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 337
+          },
+          "192+": {
+            "plans": 41,
+            "active": 24,
+            "vetoes": 0,
+            "cells": 469
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c1_v1_i07",
+      "category": "Background Textures",
+      "task": 1,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 242,
+        "shifted_motion": 241,
+        "v398": 238
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 127,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 179
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 387
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 156
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 178
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 404
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 142
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c1_v1_i08",
+      "category": "Background Textures",
+      "task": 1,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 296,
+        "shifted_motion": 298,
+        "v398": 298
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 10,
+      "first_layout_gripper_difference": 96,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 149
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 314
+          },
+          "192+": {
+            "plans": 13,
+            "active": 13,
+            "vetoes": 0,
+            "cells": 301
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 157
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 325
+          },
+          "192+": {
+            "plans": 14,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 300
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c2_v0_i07",
+      "category": "Sensor Noise",
+      "task": 1,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 3,
+            "vetoes": 3,
+            "cells": 35
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 2,
+            "vetoes": 11,
+            "cells": 3
+          },
+          "192+": {
+            "plans": 41,
+            "active": 2,
+            "vetoes": 17,
+            "cells": 6
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 3,
+            "vetoes": 3,
+            "cells": 35
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 12,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 41,
+            "active": 2,
+            "vetoes": 33,
+            "cells": 2
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c2_v0_i08",
+      "category": "Sensor Noise",
+      "task": 1,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 144,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 2,
+            "vetoes": 4,
+            "cells": 21
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 41,
+            "active": 0,
+            "vetoes": 30,
+            "cells": 0
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 2,
+            "vetoes": 4,
+            "cells": 21
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 15,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 41,
+            "active": 13,
+            "vetoes": 11,
+            "cells": 209
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c2_v1_i07",
+      "category": "Sensor Noise",
+      "task": 1,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 238,
+        "shifted_motion": 232,
+        "v398": 239
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 56,
+        "shifted_motion": 56
+      },
+      "first_spatial_layout_action_difference": 56,
+      "first_layout_xyz_difference": 56,
+      "first_layout_gripper_difference": 128,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 56,
+      "shared_rgb_plan_prefix": 8,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 1,
+            "vetoes": 6,
+            "cells": 27
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 2,
+            "vetoes": 14,
+            "cells": 24
+          },
+          "192+": {
+            "plans": 6,
+            "active": 2,
+            "vetoes": 3,
+            "cells": 73
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 1,
+            "vetoes": 6,
+            "cells": 27
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 1,
+            "vetoes": 15,
+            "cells": 2
+          },
+          "192+": {
+            "plans": 5,
+            "active": 2,
+            "vetoes": 2,
+            "cells": 80
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c2_v1_i08",
+      "category": "Sensor Noise",
+      "task": 1,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 259,
+        "shifted_motion": 255,
+        "v398": 261
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 88,
+        "shifted_motion": 88
+      },
+      "first_spatial_layout_action_difference": 88,
+      "first_layout_xyz_difference": 88,
+      "first_layout_gripper_difference": 248,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 88,
+      "shared_rgb_plan_prefix": 12,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 3,
+            "vetoes": 12,
+            "cells": 66
+          },
+          "192+": {
+            "plans": 9,
+            "active": 2,
+            "vetoes": 6,
+            "cells": 62
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 3,
+            "vetoes": 12,
+            "cells": 65
+          },
+          "192+": {
+            "plans": 8,
+            "active": 2,
+            "vetoes": 5,
+            "cells": 62
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c0_v0_i07",
+      "category": "Light Conditions",
+      "task": 2,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 59,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 75
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 208
+          },
+          "192+": {
+            "plans": 41,
+            "active": 22,
+            "vetoes": 0,
+            "cells": 152
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 69
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 191
+          },
+          "192+": {
+            "plans": 41,
+            "active": 23,
+            "vetoes": 0,
+            "cells": 174
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c0_v0_i08",
+      "category": "Light Conditions",
+      "task": 2,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 128,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 82
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 213
+          },
+          "192+": {
+            "plans": 41,
+            "active": 28,
+            "vetoes": 0,
+            "cells": 221
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 82
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 165
+          },
+          "192+": {
+            "plans": 41,
+            "active": 26,
+            "vetoes": 0,
+            "cells": 179
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c0_v1_i07",
+      "category": "Light Conditions",
+      "task": 2,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 244,
+        "shifted_motion": 239,
+        "v398": 240
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 94,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 105
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 270
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 227
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 105
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 275
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 207
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c0_v1_i08",
+      "category": "Light Conditions",
+      "task": 2,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 245,
+        "shifted_motion": 244,
+        "v398": 241
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 96,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 116
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 278
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 230
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 115
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 279
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 217
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c1_v0_i07",
+      "category": "Background Textures",
+      "task": 2,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 106,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 110
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 365
+          },
+          "192+": {
+            "plans": 41,
+            "active": 23,
+            "vetoes": 0,
+            "cells": 298
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 111
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 354
+          },
+          "192+": {
+            "plans": 41,
+            "active": 33,
+            "vetoes": 0,
+            "cells": 451
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c1_v0_i08",
+      "category": "Background Textures",
+      "task": 2,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 75,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 119
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 342
+          },
+          "192+": {
+            "plans": 41,
+            "active": 36,
+            "vetoes": 0,
+            "cells": 440
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 118
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 339
+          },
+          "192+": {
+            "plans": 41,
+            "active": 37,
+            "vetoes": 0,
+            "cells": 494
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c1_v1_i07",
+      "category": "Background Textures",
+      "task": 2,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": true,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 313,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 66,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 107
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 329
+          },
+          "192+": {
+            "plans": 41,
+            "active": 27,
+            "vetoes": 0,
+            "cells": 383
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 105
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 316
+          },
+          "192+": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 444
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c1_v1_i08",
+      "category": "Background Textures",
+      "task": 2,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 120,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 121
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 317
+          },
+          "192+": {
+            "plans": 41,
+            "active": 32,
+            "vetoes": 0,
+            "cells": 526
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 119
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 317
+          },
+          "192+": {
+            "plans": 41,
+            "active": 37,
+            "vetoes": 0,
+            "cells": 604
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c2_v0_i07",
+      "category": "Sensor Noise",
+      "task": 2,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": null,
+        "shifted_motion": null
+      },
+      "first_spatial_layout_action_difference": null,
+      "first_layout_xyz_difference": null,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": false,
+      "first_shared_active_step": null,
+      "shared_rgb_plan_prefix": 65,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 41,
+            "active": 0,
+            "vetoes": 41,
+            "cells": 0
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 41,
+            "active": 0,
+            "vetoes": 41,
+            "cells": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c2_v0_i08",
+      "category": "Sensor Noise",
+      "task": 2,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 344,
+        "shifted_motion": 344,
+        "v398": 344
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": null,
+        "shifted_motion": null
+      },
+      "first_spatial_layout_action_difference": null,
+      "first_layout_xyz_difference": null,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": false,
+      "first_shared_active_step": null,
+      "shared_rgb_plan_prefix": 43,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 19,
+            "active": 0,
+            "vetoes": 19,
+            "cells": 0
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 19,
+            "active": 0,
+            "vetoes": 19,
+            "cells": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c2_v1_i07",
+      "category": "Sensor Noise",
+      "task": 2,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 304
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 66,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 104
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 11,
+            "vetoes": 0,
+            "cells": 217
+          },
+          "192+": {
+            "plans": 41,
+            "active": 30,
+            "vetoes": 0,
+            "cells": 374
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 103
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 11,
+            "vetoes": 0,
+            "cells": 237
+          },
+          "192+": {
+            "plans": 41,
+            "active": 37,
+            "vetoes": 0,
+            "cells": 601
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c2_v1_i08",
+      "category": "Sensor Noise",
+      "task": 2,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 293
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 97,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 105
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 12,
+            "vetoes": 0,
+            "cells": 264
+          },
+          "192+": {
+            "plans": 41,
+            "active": 31,
+            "vetoes": 0,
+            "cells": 337
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 110
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 12,
+            "vetoes": 0,
+            "cells": 279
+          },
+          "192+": {
+            "plans": 41,
+            "active": 28,
+            "vetoes": 0,
+            "cells": 360
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t03_c0_v0_i07",
+      "category": "Light Conditions",
+      "task": 3,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 279,
+        "shifted_motion": 214,
+        "v398": 347
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 17,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 18,
+      "first_layout_gripper_difference": 140,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 58
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 13,
+            "vetoes": 0,
+            "cells": 145
+          },
+          "192+": {
+            "plans": 11,
+            "active": 9,
+            "vetoes": 0,
+            "cells": 163
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 59
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 229
+          },
+          "192+": {
+            "plans": 3,
+            "active": 3,
+            "vetoes": 0,
+            "cells": 68
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t03_c0_v0_i08",
+      "category": "Light Conditions",
+      "task": 3,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 263,
+        "v398": 241
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 70,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 46
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 218
+          },
+          "192+": {
+            "plans": 41,
+            "active": 5,
+            "vetoes": 0,
+            "cells": 84
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 45
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 12,
+            "vetoes": 0,
+            "cells": 159
+          },
+          "192+": {
+            "plans": 9,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 151
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t03_c0_v1_i07",
+      "category": "Light Conditions",
+      "task": 3,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 203,
+        "v398": 200
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 137,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 59
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 248
+          },
+          "192+": {
+            "plans": 41,
+            "active": 2,
+            "vetoes": 0,
+            "cells": 56
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 59
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 231
+          },
+          "192+": {
+            "plans": 2,
+            "active": 2,
+            "vetoes": 0,
+            "cells": 51
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t03_c0_v1_i08",
+      "category": "Light Conditions",
+      "task": 3,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 212
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 69,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 46
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 222
+          },
+          "192+": {
+            "plans": 41,
+            "active": 4,
+            "vetoes": 0,
+            "cells": 86
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 46
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 238
+          },
+          "192+": {
+            "plans": 41,
+            "active": 4,
+            "vetoes": 0,
+            "cells": 87
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c0_v0_i07",
+      "category": "Light Conditions",
+      "task": 5,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 227,
+        "shifted_motion": 270,
+        "v398": 280
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 50,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 212
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 373
+          },
+          "192+": {
+            "plans": 5,
+            "active": 5,
+            "vetoes": 0,
+            "cells": 34
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 214
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 355
+          },
+          "192+": {
+            "plans": 10,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 45
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c0_v0_i08",
+      "category": "Light Conditions",
+      "task": 5,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 245,
+        "shifted_motion": 167,
+        "v398": 213
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 9,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 202
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 341
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 110
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 200
+          },
+          "64\u2013191": {
+            "plans": 13,
+            "active": 13,
+            "vetoes": 0,
+            "cells": 298
+          },
+          "192+": {
+            "plans": 0,
+            "active": 0,
+            "vetoes": 0,
+            "cells": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c0_v1_i07",
+      "category": "Light Conditions",
+      "task": 5,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": false,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 243,
+        "shifted_motion": 520,
+        "v398": 246
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 50,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 213
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 375
+          },
+          "192+": {
+            "plans": 7,
+            "active": 5,
+            "vetoes": 0,
+            "cells": 22
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 214
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 358
+          },
+          "192+": {
+            "plans": 41,
+            "active": 41,
+            "vetoes": 0,
+            "cells": 745
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c0_v1_i08",
+      "category": "Light Conditions",
+      "task": 5,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 168,
+        "shifted_motion": 167,
+        "v398": 168
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 202
+          },
+          "64\u2013191": {
+            "plans": 13,
+            "active": 13,
+            "vetoes": 0,
+            "cells": 297
+          },
+          "192+": {
+            "plans": 0,
+            "active": 0,
+            "vetoes": 0,
+            "cells": 0
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 203
+          },
+          "64\u2013191": {
+            "plans": 13,
+            "active": 13,
+            "vetoes": 0,
+            "cells": 297
+          },
+          "192+": {
+            "plans": 0,
+            "active": 0,
+            "vetoes": 0,
+            "cells": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c1_v0_i07",
+      "category": "Background Textures",
+      "task": 5,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 164,
+        "shifted_motion": 168,
+        "v398": 177
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 226
+          },
+          "64\u2013191": {
+            "plans": 13,
+            "active": 13,
+            "vetoes": 0,
+            "cells": 344
+          },
+          "192+": {
+            "plans": 0,
+            "active": 0,
+            "vetoes": 0,
+            "cells": 0
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 222
+          },
+          "64\u2013191": {
+            "plans": 13,
+            "active": 13,
+            "vetoes": 0,
+            "cells": 346
+          },
+          "192+": {
+            "plans": 0,
+            "active": 0,
+            "vetoes": 0,
+            "cells": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c1_v0_i08",
+      "category": "Background Textures",
+      "task": 5,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 177,
+        "shifted_motion": 215,
+        "v398": 221
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 77,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 210
+          },
+          "64\u2013191": {
+            "plans": 15,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 381
+          },
+          "192+": {
+            "plans": 0,
+            "active": 0,
+            "vetoes": 0,
+            "cells": 0
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 212
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 400
+          },
+          "192+": {
+            "plans": 3,
+            "active": 3,
+            "vetoes": 0,
+            "cells": 36
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c1_v1_i07",
+      "category": "Background Textures",
+      "task": 5,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 475,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 175
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 519
+          },
+          "192+": {
+            "plans": 41,
+            "active": 41,
+            "vetoes": 0,
+            "cells": 1365
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 177
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 450
+          },
+          "192+": {
+            "plans": 41,
+            "active": 33,
+            "vetoes": 0,
+            "cells": 982
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c1_v1_i08",
+      "category": "Background Textures",
+      "task": 5,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 153,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 139
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 380
+          },
+          "192+": {
+            "plans": 41,
+            "active": 38,
+            "vetoes": 0,
+            "cells": 481
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 136
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 409
+          },
+          "192+": {
+            "plans": 41,
+            "active": 17,
+            "vetoes": 0,
+            "cells": 214
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c2_v0_i07",
+      "category": "Sensor Noise",
+      "task": 5,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 287,
+        "shifted_motion": 287,
+        "v398": 287
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": null,
+        "shifted_motion": null
+      },
+      "first_spatial_layout_action_difference": null,
+      "first_layout_xyz_difference": null,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": false,
+      "first_shared_active_step": null,
+      "shared_rgb_plan_prefix": 36,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 12,
+            "active": 0,
+            "vetoes": 12,
+            "cells": 0
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 12,
+            "active": 0,
+            "vetoes": 12,
+            "cells": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c2_v0_i08",
+      "category": "Sensor Noise",
+      "task": 5,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 313,
+        "shifted_motion": 313,
+        "v398": 313
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": null,
+        "shifted_motion": null
+      },
+      "first_spatial_layout_action_difference": null,
+      "first_layout_xyz_difference": null,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": false,
+      "first_shared_active_step": null,
+      "shared_rgb_plan_prefix": 40,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c2_v1_i07",
+      "category": "Sensor Noise",
+      "task": 5,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 177,
+        "shifted_motion": 177,
+        "v398": 177
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": null,
+        "shifted_motion": null
+      },
+      "first_spatial_layout_action_difference": null,
+      "first_layout_xyz_difference": null,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": false,
+      "first_shared_active_step": null,
+      "shared_rgb_plan_prefix": 23,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 15,
+            "active": 0,
+            "vetoes": 15,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 0,
+            "active": 0,
+            "vetoes": 0,
+            "cells": 0
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 15,
+            "active": 0,
+            "vetoes": 15,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 0,
+            "active": 0,
+            "vetoes": 0,
+            "cells": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c2_v1_i08",
+      "category": "Sensor Noise",
+      "task": 5,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": null,
+        "shifted_motion": null
+      },
+      "first_spatial_layout_action_difference": null,
+      "first_layout_xyz_difference": null,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": false,
+      "first_shared_active_step": null,
+      "shared_rgb_plan_prefix": 65,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 41,
+            "active": 0,
+            "vetoes": 41,
+            "cells": 0
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 0,
+            "vetoes": 7,
+            "cells": 0
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 16,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 41,
+            "active": 0,
+            "vetoes": 41,
+            "cells": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c0_v0_i07",
+      "category": "Light Conditions",
+      "task": 6,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 244,
+        "shifted_motion": 241,
+        "v398": 242
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 50,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 63
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 336
+          },
+          "192+": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 98
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 66
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 387
+          },
+          "192+": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 97
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c0_v0_i08",
+      "category": "Light Conditions",
+      "task": 6,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 230,
+        "shifted_motion": 231,
+        "v398": 226
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 186,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 5,
+            "vetoes": 0,
+            "cells": 72
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 404
+          },
+          "192+": {
+            "plans": 5,
+            "active": 4,
+            "vetoes": 0,
+            "cells": 51
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 5,
+            "vetoes": 0,
+            "cells": 70
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 418
+          },
+          "192+": {
+            "plans": 5,
+            "active": 4,
+            "vetoes": 0,
+            "cells": 46
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c0_v1_i07",
+      "category": "Light Conditions",
+      "task": 6,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 244,
+        "shifted_motion": 241,
+        "v398": 242
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 50,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 63
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 336
+          },
+          "192+": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 98
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 66
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 387
+          },
+          "192+": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 97
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c0_v1_i08",
+      "category": "Light Conditions",
+      "task": 6,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 230,
+        "shifted_motion": 231,
+        "v398": 226
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 186,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 5,
+            "vetoes": 0,
+            "cells": 72
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 404
+          },
+          "192+": {
+            "plans": 5,
+            "active": 4,
+            "vetoes": 0,
+            "cells": 51
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 5,
+            "vetoes": 0,
+            "cells": 70
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 418
+          },
+          "192+": {
+            "plans": 5,
+            "active": 4,
+            "vetoes": 0,
+            "cells": 46
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c1_v0_i07",
+      "category": "Background Textures",
+      "task": 6,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 58,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 135
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 501
+          },
+          "192+": {
+            "plans": 41,
+            "active": 13,
+            "vetoes": 0,
+            "cells": 250
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 134
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 489
+          },
+          "192+": {
+            "plans": 41,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 267
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c1_v0_i08",
+      "category": "Background Textures",
+      "task": 6,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 95,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 143
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 231
+          },
+          "192+": {
+            "plans": 41,
+            "active": 32,
+            "vetoes": 0,
+            "cells": 325
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 145
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 13,
+            "vetoes": 0,
+            "cells": 176
+          },
+          "192+": {
+            "plans": 41,
+            "active": 25,
+            "vetoes": 0,
+            "cells": 232
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c1_v1_i07",
+      "category": "Background Textures",
+      "task": 6,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 128
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 194
+          },
+          "192+": {
+            "plans": 41,
+            "active": 36,
+            "vetoes": 0,
+            "cells": 384
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 145
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 13,
+            "vetoes": 0,
+            "cells": 206
+          },
+          "192+": {
+            "plans": 41,
+            "active": 35,
+            "vetoes": 0,
+            "cells": 434
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c1_v1_i08",
+      "category": "Background Textures",
+      "task": 6,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": null,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 145
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 9,
+            "vetoes": 0,
+            "cells": 191
+          },
+          "192+": {
+            "plans": 41,
+            "active": 2,
+            "vetoes": 0,
+            "cells": 7
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 146
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 11,
+            "vetoes": 0,
+            "cells": 201
+          },
+          "192+": {
+            "plans": 41,
+            "active": 2,
+            "vetoes": 0,
+            "cells": 10
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c2_v0_i07",
+      "category": "Sensor Noise",
+      "task": 6,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 209,
+        "shifted_motion": 209,
+        "v398": 207
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 114,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 72
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 564
+          },
+          "192+": {
+            "plans": 3,
+            "active": 3,
+            "vetoes": 0,
+            "cells": 100
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 73
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 588
+          },
+          "192+": {
+            "plans": 3,
+            "active": 3,
+            "vetoes": 0,
+            "cells": 92
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c2_v0_i08",
+      "category": "Sensor Noise",
+      "task": 6,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 209,
+        "shifted_motion": 208,
+        "v398": 208
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 109,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 96
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 613
+          },
+          "192+": {
+            "plans": 3,
+            "active": 3,
+            "vetoes": 0,
+            "cells": 101
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 96
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 14,
+            "vetoes": 0,
+            "cells": 610
+          },
+          "192+": {
+            "plans": 2,
+            "active": 2,
+            "vetoes": 0,
+            "cells": 62
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c2_v1_i07",
+      "category": "Sensor Noise",
+      "task": 6,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 24,
+        "shifted_motion": 24
+      },
+      "first_spatial_layout_action_difference": 24,
+      "first_layout_xyz_difference": 24,
+      "first_layout_gripper_difference": 480,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 24,
+      "shared_rgb_plan_prefix": 4,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 2,
+            "vetoes": 0,
+            "cells": 5
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 1,
+            "vetoes": 0,
+            "cells": 2
+          },
+          "192+": {
+            "plans": 41,
+            "active": 1,
+            "vetoes": 0,
+            "cells": 1
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 2,
+            "vetoes": 0,
+            "cells": 5
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 0,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 41,
+            "active": 3,
+            "vetoes": 0,
+            "cells": 3
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c2_v1_i08",
+      "category": "Sensor Noise",
+      "task": 6,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 24,
+        "shifted_motion": 24
+      },
+      "first_spatial_layout_action_difference": 24,
+      "first_layout_xyz_difference": 24,
+      "first_layout_gripper_difference": 448,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 24,
+      "shared_rgb_plan_prefix": 4,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 3,
+            "vetoes": 0,
+            "cells": 6
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 0,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 41,
+            "active": 3,
+            "vetoes": 0,
+            "cells": 14
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 3,
+            "vetoes": 0,
+            "cells": 6
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 0,
+            "vetoes": 0,
+            "cells": 0
+          },
+          "192+": {
+            "plans": 41,
+            "active": 1,
+            "vetoes": 0,
+            "cells": 1
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c0_v0_i07",
+      "category": "Light Conditions",
+      "task": 7,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 235,
+        "shifted_motion": 240,
+        "v398": 234
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 110,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 183
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 447
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 141
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 181
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 432
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 157
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c0_v0_i08",
+      "category": "Light Conditions",
+      "task": 7,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 251,
+        "shifted_motion": 256,
+        "v398": 253
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 244,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 211
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 475
+          },
+          "192+": {
+            "plans": 8,
+            "active": 8,
+            "vetoes": 0,
+            "cells": 188
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 212
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 466
+          },
+          "192+": {
+            "plans": 8,
+            "active": 8,
+            "vetoes": 0,
+            "cells": 190
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c0_v1_i07",
+      "category": "Light Conditions",
+      "task": 7,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 235,
+        "shifted_motion": 240,
+        "v398": 234
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 110,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 183
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 447
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 141
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 181
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 432
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 157
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c0_v1_i08",
+      "category": "Light Conditions",
+      "task": 7,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 251,
+        "shifted_motion": 256,
+        "v398": 253
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 244,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 211
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 475
+          },
+          "192+": {
+            "plans": 8,
+            "active": 8,
+            "vetoes": 0,
+            "cells": 188
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 212
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 466
+          },
+          "192+": {
+            "plans": 8,
+            "active": 8,
+            "vetoes": 0,
+            "cells": 190
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c1_v0_i07",
+      "category": "Background Textures",
+      "task": 7,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 239,
+        "shifted_motion": 248,
+        "v398": 245
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 106,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 251
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 483
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 167
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 254
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 477
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 189
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c1_v0_i08",
+      "category": "Background Textures",
+      "task": 7,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 243,
+        "shifted_motion": 244,
+        "v398": 245
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 114,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 236
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 478
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 189
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 236
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 489
+          },
+          "192+": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 192
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c1_v1_i07",
+      "category": "Background Textures",
+      "task": 7,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 9,
+      "first_layout_xyz_difference": 9,
+      "first_layout_gripper_difference": 101,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 214
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 428
+          },
+          "192+": {
+            "plans": 41,
+            "active": 35,
+            "vetoes": 0,
+            "cells": 481
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 216
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 439
+          },
+          "192+": {
+            "plans": 41,
+            "active": 35,
+            "vetoes": 0,
+            "cells": 497
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c1_v1_i08",
+      "category": "Background Textures",
+      "task": 7,
+      "success": {
+        "causal_motion": false,
+        "shifted_motion": false,
+        "v398": false
+      },
+      "steps": {
+        "causal_motion": 520,
+        "shifted_motion": 520,
+        "v398": 520
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 68,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 242
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 452
+          },
+          "192+": {
+            "plans": 41,
+            "active": 39,
+            "vetoes": 0,
+            "cells": 1019
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 240
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 414
+          },
+          "192+": {
+            "plans": 41,
+            "active": 26,
+            "vetoes": 0,
+            "cells": 172
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c2_v0_i07",
+      "category": "Sensor Noise",
+      "task": 7,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 223,
+        "shifted_motion": 231,
+        "v398": 227
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 54,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 226
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 519
+          },
+          "192+": {
+            "plans": 4,
+            "active": 4,
+            "vetoes": 0,
+            "cells": 113
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 225
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 15,
+            "vetoes": 0,
+            "cells": 484
+          },
+          "192+": {
+            "plans": 5,
+            "active": 5,
+            "vetoes": 0,
+            "cells": 154
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c2_v0_i08",
+      "category": "Sensor Noise",
+      "task": 7,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 234,
+        "shifted_motion": 237,
+        "v398": 236
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 16,
+        "shifted_motion": 16
+      },
+      "first_spatial_layout_action_difference": 16,
+      "first_layout_xyz_difference": 16,
+      "first_layout_gripper_difference": 113,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 16,
+      "shared_rgb_plan_prefix": 3,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 229
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 500
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 170
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 229
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 499
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 168
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c2_v1_i07",
+      "category": "Sensor Noise",
+      "task": 7,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 233,
+        "shifted_motion": 228,
+        "v398": 225
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 51,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 235
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 487
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 146
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 234
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 500
+          },
+          "192+": {
+            "plans": 5,
+            "active": 5,
+            "vetoes": 0,
+            "cells": 134
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c2_v1_i08",
+      "category": "Sensor Noise",
+      "task": 7,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 240,
+        "shifted_motion": 240,
+        "v398": 238
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 57,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 238
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 541
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 170
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 245
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 458
+          },
+          "192+": {
+            "plans": 6,
+            "active": 6,
+            "vetoes": 0,
+            "cells": 166
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t08_c0_v0_i07",
+      "category": "Light Conditions",
+      "task": 8,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 344,
+        "shifted_motion": 352,
+        "v398": 350
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 101,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 108
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 403
+          },
+          "192+": {
+            "plans": 19,
+            "active": 18,
+            "vetoes": 0,
+            "cells": 493
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 110
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 396
+          },
+          "192+": {
+            "plans": 20,
+            "active": 20,
+            "vetoes": 0,
+            "cells": 496
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t08_c0_v0_i08",
+      "category": "Light Conditions",
+      "task": 8,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 378,
+        "shifted_motion": 379,
+        "v398": 382
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 183,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 98
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 409
+          },
+          "192+": {
+            "plans": 24,
+            "active": 24,
+            "vetoes": 0,
+            "cells": 624
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 97
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 408
+          },
+          "192+": {
+            "plans": 24,
+            "active": 24,
+            "vetoes": 0,
+            "cells": 627
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t08_c0_v1_i07",
+      "category": "Light Conditions",
+      "task": 8,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 345,
+        "shifted_motion": 341,
+        "v398": 342
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 9,
+        "shifted_motion": 10
+      },
+      "first_spatial_layout_action_difference": 9,
+      "first_layout_xyz_difference": 9,
+      "first_layout_gripper_difference": 99,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 116
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 383
+          },
+          "192+": {
+            "plans": 20,
+            "active": 19,
+            "vetoes": 0,
+            "cells": 507
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 118
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 391
+          },
+          "192+": {
+            "plans": 19,
+            "active": 18,
+            "vetoes": 0,
+            "cells": 470
+          }
+        }
+      }
+    },
+    {
+      "case": "plus_t08_c0_v1_i08",
+      "category": "Light Conditions",
+      "task": 8,
+      "success": {
+        "causal_motion": true,
+        "shifted_motion": true,
+        "v398": true
+      },
+      "steps": {
+        "causal_motion": 384,
+        "shifted_motion": 360,
+        "v398": 382
+      },
+      "first_changed_step_against_v398": {
+        "causal_motion": 8,
+        "shifted_motion": 8
+      },
+      "first_spatial_layout_action_difference": 8,
+      "first_layout_xyz_difference": 8,
+      "first_layout_gripper_difference": 103,
+      "first_layout_difference_from_shared_rgb_pair": true,
+      "first_shared_active_step": 8,
+      "shared_rgb_plan_prefix": 2,
+      "cue_coverage": {
+        "causal_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 103
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 389
+          },
+          "192+": {
+            "plans": 24,
+            "active": 23,
+            "vetoes": 0,
+            "cells": 551
+          }
+        },
+        "shifted_motion": {
+          "8\u201363": {
+            "plans": 7,
+            "active": 7,
+            "vetoes": 0,
+            "cells": 103
+          },
+          "64\u2013191": {
+            "plans": 16,
+            "active": 16,
+            "vetoes": 0,
+            "cells": 396
+          },
+          "192+": {
+            "plans": 21,
+            "active": 20,
+            "vetoes": 0,
+            "cells": 544
+          }
+        }
+      }
+    }
+  ]
+}

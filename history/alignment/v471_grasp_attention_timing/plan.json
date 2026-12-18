@@ -1,0 +1,34 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v471_grasp_attention_timing/probe.py": "58f887c6cdf25bd70ef4d39619563f0e5b4ed0e52f248ac3efc4dc3a6ab1560b",
+    "/path/to/Conv_AI/alignment/v465_geometry_close_timing/probe.py": "9d342d69e67b4dad690af5789e6a67aa5dee744bc4200d72798e815fe7cf827b",
+    "/path/to/Conv_AI/alignment/v465_geometry_close_timing/plan.json": "7436a7bacee56a90f0c3d6147fd1fa2780edfcf5d0fbb46435a3b68abfe8599e",
+    "/path/to/Conv_AI/alignment/v465_geometry_close_timing/verified.json": "cbc5c0c6ac1b3237457277ae2166dd7a543e7ae69211271ea1c2a83e779b401c",
+    "/path/to/Conv_AI/alignment/v463_clean_grasp_target_prior/support_verified.json": "6d4ae9c4b02dac959cc22181a6df66d74bfeefdcde52422b32fb2f459bd16c74",
+    "/path/to/Conv_AI/alignment/v463_clean_grasp_target_prior/verified.json": "ef839425959a1dc00c99d0860895a29e7be7d9b48dbeb0884cd4e9462a79cd8d",
+    "/path/to/Conv_AI/alignment/v463_clean_grasp_target_prior/probe.py": "232f179e3f92b58535f183b905e588f6a1dc68ce4fb01faec1ab303baa35c84b",
+    "/path/to/Conv_AI/alignment/v448_clean_pose_bank_support/probe.py": "f43243e937f63aae3a65ddc996b4b88d1f7bc4d73519d4e8ce5f1d5bb1b313ad"
+  },
+  "offsets": [
+    -32,
+    -16,
+    -8,
+    0,
+    8,
+    16,
+    32
+  ],
+  "lag": 8,
+  "arms": [
+    "always",
+    "distance",
+    "distance_and_approach"
+  ],
+  "dose": "clip(2 - normalized ellipsoid distance, 0, 1); variant also requires decreasing distance over 8 frames.",
+  "metric": "Fraction of nominal attention boost retained for each first clean sustained grasp phase.",
+  "inference": "Current and at most eight-step-old end-effector XYZ and task; future event only for offline indexing.",
+  "plus_inputs": 0,
+  "optimizer_updates": 0,
+  "rollouts": 0,
+  "identity": "b7a34e381e9ee79e17fc8d7c7f7c1d5d5754b9527ccc7609bca576ee10889e84"
+}

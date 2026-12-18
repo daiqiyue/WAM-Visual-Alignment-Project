@@ -1,0 +1,157 @@
+{
+  "status": "two_actual_full5000_completed_and_admitted_control_evaluation_pending",
+  "checked_UTC": "2026-11-09T20:02:56.462352+00:00",
+  "training_plan_sha256": "985844de1e3212a98fc23701743dc953e839ed32f3f09f7e252ed50a4b6b68a1",
+  "models": [
+    {
+      "mode": "native_theia_current",
+      "GPU_job": "6902485",
+      "allocated_GPU_seconds": 7677,
+      "CPU_admission": "6902486",
+      "steps": 5000,
+      "checkpoint": "/path/to/Conv_AI/alignment/v18/outputs/theia5000_attempt0/native_theia_current/seed0/step_05000_locked.pt",
+      "shared_checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v18/outputs/theia5000_attempt0/native_theia_current/seed0/step_05000_locked.pt",
+      "sha256": "c95e0ce130ec2f8649b09c14c5a33c3d53187687d4c6842a36b7d498634823e9",
+      "all340_parameters_and_optimizer_restore_exact": true,
+      "native_inference_repeat": true,
+      "unique_train_episodes": 308,
+      "unique_train_windows": 1987
+    },
+    {
+      "mode": "native_memory_theia_current",
+      "GPU_job": "6902489",
+      "allocated_GPU_seconds": 7677,
+      "CPU_admission": "6902490",
+      "steps": 5000,
+      "checkpoint": "/path/to/Conv_AI/alignment/v18/outputs/theia5000_attempt0/native_memory_theia_current/seed0/step_05000_locked.pt",
+      "shared_checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v18/outputs/theia5000_attempt0/native_memory_theia_current/seed0/step_05000_locked.pt",
+      "sha256": "51b213904ebb3daf6f5d1e21a063cc7275a9767e749257ef7d468d7923efb8f1",
+      "all340_parameters_and_optimizer_restore_exact": true,
+      "native_inference_repeat": true,
+      "unique_train_episodes": 308,
+      "unique_train_windows": 1987
+    }
+  ],
+  "final_validation": {
+    "native_official_aug": {
+      "mean_action_loss": 0.024539246474159882,
+      "mean_photometric_action_loss": 0.05502650719136,
+      "mean_photometric_readout_error": 0.608347262442112,
+      "mean_photometric_memory_error": 0.08447498921304941,
+      "mean_background_action_loss": 0.27236490277573466,
+      "mean_background_readout_error": 1.4743519484996797,
+      "mean_background_memory_error": 0.2588840678334236,
+      "mean_official_optical_action_loss": 0.04523906395770609,
+      "mean_official_optical_readout_error": 0.609053885191679,
+      "mean_official_optical_memory_error": 0.07734116846695542,
+      "mean_augmented_action_loss": 0.04523906395770609,
+      "mean_alignment_loss": 0.07734116846695542,
+      "mean_video_loss": 0.12206708174198866
+    },
+    "native_official_memory": {
+      "mean_action_loss": 0.024522216839250176,
+      "mean_photometric_action_loss": 0.053976887138560414,
+      "mean_photometric_readout_error": 0.5416629612445831,
+      "mean_photometric_memory_error": 0.06442073490470648,
+      "mean_background_action_loss": 0.260099129891023,
+      "mean_background_readout_error": 1.344992634654045,
+      "mean_background_memory_error": 0.19421929568052293,
+      "mean_official_optical_action_loss": 0.043596982350572945,
+      "mean_official_optical_readout_error": 0.5597157716751099,
+      "mean_official_optical_memory_error": 0.05714531550183892,
+      "mean_augmented_action_loss": 0.043596982350572945,
+      "mean_alignment_loss": 0.05714531550183892,
+      "mean_video_loss": 0.12197308978065849
+    },
+    "native_theia_current": {
+      "mean_action_loss": 0.03068893833551556,
+      "mean_semantic_clean_loss": 0.3570471227169037,
+      "mean_photometric_action_loss": 0.06314527401700616,
+      "mean_photometric_readout_error": 0.3377975136041641,
+      "mean_photometric_memory_error": 0.039190121460705996,
+      "mean_semantic_photometric_loss": 0.37498570531606673,
+      "mean_background_action_loss": 0.21795411556959152,
+      "mean_background_readout_error": 0.9508969187736511,
+      "mean_background_memory_error": 0.12465642914175987,
+      "mean_semantic_background_loss": 0.5489687040448189,
+      "mean_official_optical_action_loss": 0.041341460216790436,
+      "mean_official_optical_readout_error": 0.3806246042251587,
+      "mean_official_optical_memory_error": 0.0325780157931149,
+      "mean_semantic_official_optical_loss": 0.3717820063233376,
+      "mean_augmented_action_loss": 0.041341460216790436,
+      "mean_alignment_loss": 0.0325780157931149,
+      "mean_semantic_loss": 0.3644145645201206,
+      "mean_video_loss": 0.1258216593414545
+    },
+    "native_memory_theia_current": {
+      "mean_action_loss": 0.031559092458337545,
+      "mean_semantic_clean_loss": 0.35496302992105483,
+      "mean_photometric_action_loss": 0.06441630548797547,
+      "mean_photometric_readout_error": 0.30234984382987024,
+      "mean_photometric_memory_error": 0.03214866193011403,
+      "mean_semantic_photometric_loss": 0.3723739221692085,
+      "mean_background_action_loss": 0.21093122181482613,
+      "mean_background_readout_error": 0.8687649339437484,
+      "mean_background_memory_error": 0.10080569051206112,
+      "mean_semantic_background_loss": 0.5430797979235649,
+      "mean_official_optical_action_loss": 0.04168928121216595,
+      "mean_official_optical_readout_error": 0.3412873037159443,
+      "mean_official_optical_memory_error": 0.024771603709086775,
+      "mean_semantic_official_optical_loss": 0.3686289057135582,
+      "mean_augmented_action_loss": 0.04168928121216595,
+      "mean_alignment_loss": 0.024771603709086775,
+      "mean_semantic_loss": 0.3617959678173065,
+      "mean_video_loss": 0.1256508153863251
+    }
+  },
+  "matched_changes": [
+    {
+      "method": "native_theia_current",
+      "control": "native_official_aug",
+      "final_relative_percent": {
+        "mean_action_loss": 25.060638548259305,
+        "mean_official_optical_action_loss": -8.61557114567958,
+        "mean_background_action_loss": -19.97716543197381,
+        "mean_video_loss": 3.075831375572524,
+        "mean_alignment_loss": -57.87752313693826
+      },
+      "late3500_to5000_relative_percent": {
+        "mean_action_loss": 6.364578187722336,
+        "mean_semantic_loss": -12.799088661426072
+      }
+    },
+    {
+      "method": "native_memory_theia_current",
+      "control": "native_official_memory",
+      "final_relative_percent": {
+        "mean_action_loss": 28.695919562313676,
+        "mean_official_optical_action_loss": -4.375764182637109,
+        "mean_background_action_loss": -18.90352655035693,
+        "mean_video_loss": 3.015194263160992,
+        "mean_alignment_loss": -56.651558414635694
+      },
+      "late3500_to5000_relative_percent": {
+        "mean_action_loss": 5.390353670506176,
+        "mean_semantic_loss": -12.9461230977029
+      }
+    }
+  ],
+  "completed_v18_GPU_seconds_before_current_evaluation": 18075,
+  "all_training_records": 20000,
+  "new_training_update_records": 10000,
+  "reused_control_update_records": 10000,
+  "validation_steps": [
+    0,
+    500,
+    1000,
+    2000,
+    2500,
+    3500,
+    5000
+  ],
+  "validation_windows": 20,
+  "validation_episodes": 10,
+  "new_success_rate": null,
+  "scope": "Loss evidence only; no policy success result inferred. No automated continuation.",
+  "goal_achieved": false
+}

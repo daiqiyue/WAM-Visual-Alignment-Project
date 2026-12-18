@@ -1,0 +1,207 @@
+{
+  "status": "completed_actual_four_cell_figures_and_prior_failure_subgroup",
+  "CPU_job": "6891176",
+  "checked_UTC": "2026-11-09T09:14:28.056227+00:00",
+  "analysis_plan_sha256": "6742704f48cb6206a18d88d97a40f68836b93cb77c916b29216a4e3c0b0d7dd5",
+  "source_result_sha256": "1694b0e293dca3b5527c4be6726d639c867780b1d22c9a7d1c0f2c321eccfb25",
+  "actual_new_rollouts": 40,
+  "reused_rollouts": 120,
+  "unique_initial_cases": 40,
+  "summary": [
+    {
+      "model": "native_photometric",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "model": "native_photometric",
+      "group": "OOD",
+      "successes": 19,
+      "trials": 30,
+      "rate": 0.6333333333333333
+    },
+    {
+      "model": "native_photometric",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_photometric",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "model": "native_photometric",
+      "group": "Sensor",
+      "successes": 4,
+      "trials": 10,
+      "rate": 0.4
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_aug",
+      "group": "OOD",
+      "successes": 18,
+      "trials": 30,
+      "rate": 0.6
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Background",
+      "successes": 5,
+      "trials": 10,
+      "rate": 0.5
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Sensor",
+      "successes": 4,
+      "trials": 10,
+      "rate": 0.4
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_readout",
+      "group": "OOD",
+      "successes": 17,
+      "trials": 30,
+      "rate": 0.5666666666666667
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Background",
+      "successes": 5,
+      "trials": 10,
+      "rate": 0.5
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Sensor",
+      "successes": 3,
+      "trials": 10,
+      "rate": 0.3
+    },
+    {
+      "model": "native_photometric_readout",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_photometric_readout",
+      "group": "OOD",
+      "successes": 17,
+      "trials": 30,
+      "rate": 0.5666666666666667
+    },
+    {
+      "model": "native_photometric_readout",
+      "group": "Light",
+      "successes": 8,
+      "trials": 10,
+      "rate": 0.8
+    },
+    {
+      "model": "native_photometric_readout",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "model": "native_photometric_readout",
+      "group": "Sensor",
+      "successes": 3,
+      "trials": 10,
+      "rate": 0.3
+    }
+  ],
+  "primary_OOD_comparison": {
+    "control": "native_photometric",
+    "method": "native_photometric_readout",
+    "group": "OOD",
+    "cases": 30,
+    "difference_pp": -6.666666666666667,
+    "descriptive_task_percentile95_pp": [
+      -20.0,
+      10.0
+    ],
+    "gains": [
+      "plus_case013",
+      "plus_case026"
+    ],
+    "losses": [
+      "plus_case005",
+      "plus_case008",
+      "plus_case016",
+      "plus_case018"
+    ]
+  },
+  "prior_common_failure_subgroup": {
+    "cases": 9,
+    "successes": 0,
+    "solved": [],
+    "not_solved": [
+      "plus_case002",
+      "plus_case014",
+      "plus_case019",
+      "plus_case020",
+      "plus_case022",
+      "plus_case023",
+      "plus_case027",
+      "plus_case028",
+      "plus_case029"
+    ],
+    "prior_successes": 0,
+    "prior_models": 12,
+    "selection": "Fixed from prior12 observed policies before any v15 rollout outcome",
+    "scope": "Exposed diagnostic subgroup only, original30 OOD denominator unchanged"
+  },
+  "new_GPU_seconds": 5751,
+  "resident_chunk_latency_seconds": {
+    "median": 0.25216864951653406,
+    "count": 1724,
+    "scope": "resident policy, excludes renderer/IPC/model loading; includes first prompt encode"
+  },
+  "parent_policy_peak_allocated_GiB": 20.489227771759033,
+  "figures_directory": "/path/to/shared/assets/cosmos_visual_alignment/figures/v15_completed_development/fixed_attempt0",
+  "new_GPU_jobs": 0,
+  "additional_rollouts": 0,
+  "formal_or_reserved": false,
+  "human_reviews": 0,
+  "goal_achieved": false,
+  "goal_note": "A single-seed exposed subset cannot establish the requested general near-clean OOD performance"
+}

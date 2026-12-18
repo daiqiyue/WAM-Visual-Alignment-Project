@@ -1,0 +1,1 @@
+CPU7095818 COMPLETED0:0/132s. Strict14tensors/17,894,656frozenparams, noCLSparity andinputgradient passed. Rawcosinereproductionexact. Readoutcosineimproves butnormalizedmismatch worsens all3categories andexternal-sensorpairdiscriminationdrops; no policyqualification/trainingadmitted ontheseevidence. No newencoder/GPU/rollout/training. See findings.md/decision.json.

@@ -1,0 +1,46 @@
+{
+  "utc": "2026-11-20T23:24:22.289830+00:00",
+  "slurm_job": "7203534",
+  "sources_sha256": {
+    "/path/to/Conv_AI/alignment/v173_full_motion_alignment/production/GPU_7203534/validation_matched_native_10000.json": "e08b03da9be0f0bee15ad974ac68369d905cfbb9931b6d04315ad110e483cbc0",
+    "/path/to/Conv_AI/alignment/v173_full_motion_alignment/production/GPU_7203534/validation_7500.json": "3d575f64734e298abd943e3dc8a8b315d8de98f43445b9834cc4323f135915af"
+  },
+  "scope": "clean midpoint 7500 candidate against archived 10000 control, different step count",
+  "heldout_action_windows": 142,
+  "heldout_motion_windows": 876,
+  "candidate_rollouts_observed": 0,
+  "statistics": {
+    "motion": {
+      "still": {
+        "episodes": 64,
+        "matched": 0.0069975957852869445,
+        "aligned": 0.007109766615804683,
+        "difference": 0.00011217083051773917,
+        "episode95_m": [
+          8.917692834069807e-05,
+          0.00013647063356898208
+        ]
+      },
+      "moving": {
+        "episodes": 54,
+        "matched": 0.024291728153892543,
+        "aligned": 0.024064541099240763,
+        "difference": -0.00022718705465177844,
+        "episode95_m": [
+          -0.00028801613059913956,
+          -0.00016935028819519522
+        ]
+      }
+    },
+    "action": {
+      "action_mae": {
+        "matched": 0.012030090354921344,
+        "aligned": 0.011970613431827681
+      },
+      "first_four": {
+        "matched": 0.01202710255483267,
+        "aligned": 0.01195941640323322
+      }
+    }
+  }
+}

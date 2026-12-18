@@ -1,0 +1,160 @@
+schema_version: 3
+initialization: C0_original_release_independent_each_method
+old_results: preserved_immutable_v1_v2
+storage:
+  old_120GB_project_gate: disabled_by_explicit_user_instruction
+  old_20GB_reserve_gate: disabled_by_explicit_user_instruction
+  actual_user_hard_quota_GiB: 300
+  actual_user_used_KiB_snapshot: 227504080
+  actual_filesystem_capacity_and_permissions: still_enforced
+resources:
+  account: ece
+  qos: coe-ice
+  partition: coe-gpu
+  GPU_request: one available H100/H200 in coe-gpu; record per run
+  partition_time_limit_hours: 16
+  qos_GPU_minutes_per_job_max: 960
+  qos_GPU_running_minutes_per_user_max: 1920
+  submitted_jobs_per_user_max: 50
+  unrelated_binding_jobs: do_not_modify
+  GPU_on_login: prohibited
+  host_memory_GiB: 64
+  CPU_dependency_finalizer:
+    partition: pace-cpu
+    account: ece
+    qos: coe-ice
+    CPUs: 1
+    host_memory_GiB: 4
+    time_limit_minutes: 30
+    GPU_count: 0
+    validated_actual_CPU_job: 6621127 completed6seconds
+    waiting: afterany dependencies, no idle GPU reservation
+execution_order:
+- interface_audit
+- correctness_and_fit
+- expanded_single_seed
+- lock_configuration
+- three_seed_formal
+data:
+  split: dataset_split_v3.json
+  training_episodes: 308
+  validation_episodes: 71
+  preserve_all_old_validation: true
+  sampler: task_balanced_varying_windows_progress_stages
+  coverage: actual_unique_episode_and_window_keys_per_run
+  all1137_files_verified: true
+training:
+  methods:
+  - continued_baseline
+  - frozen_video_baseline
+  - svam_cosmos
+  - svam_structure_control
+  - robustwam_cosmos
+  - agra_cosmos
+  seed_first: 0
+  planned_action_updates: 5000
+  possible_extension: 10000_only_if_validation_improves_and_resources_allow
+  checkpoint_steps:
+  - 0
+  - 500
+  - 1000
+  - 2500
+  - 5000
+  optimizer: AdamW_v2_1e-5_rank8_QV_LoRA
+  effective_action_batch: 1_with_native4_noise_repeats
+  independent_C0_starts: true
+  launch_gate: real_correctness_and_small_sample_fit_results
+  necessary_extra_control: 'robustwam_query_control: same8queries, alignment0, otherwise
+    matched'
+  AGRA_small_diagnostic_weights:
+  - 0.1
+  - 0.01
+  pilot_AGRA_weight: 0.1
+  pilot_AGRA_weight_reason: '0.1 vs0.01 four-window fits: heldout losses differ5e-8,
+    no material advantage; keep original0.1; weighted alignment/action video-gradient
+    ratio0.185 and0.0185, cosine about-0.041'
+  noise_seed_rule: 100000/500000/110000 +1000000*training_seed+update_index for video-condition/action/video-loss;
+    seed0 unchanged
+  staged_pilots: alignment/v3/evidence/staged_pilot_plan.json; auto1000_to2500_to5000,
+    not complete at intermediate endpoints
+  frozen_pilot_time_limit_minutes: 60
+S_VAM:
+  diagnostic_cases: 30_predeclared_progress_stages
+  planned_generated_training_targets: 300
+  planned_generated_validation_targets: 30_episode_disjoint
+  targets: self_generated_video_only
+  no_quality_selection: true
+  distillation_updates: choose_from_real_validation_curve_not_assume100
+  distillation_updates_completed: 8000
+  selected_decoupler: alignment/v3/outputs/distillation/seed0/selected.pt
+  selection_lock: alignment/v3/outputs/distillation/seed0/selection_lock.json
+  validation_episodes: 10
+  validation_clips: 30
+  training_near_black_cases_kept: 18
+  decoder_correction: same no-affine input LayerNorm for distilled/control; architecture
+    otherwise preserved
+budgets:
+  interface_correctness_initial_GPUh: 2
+  target_generation_estimate_GPUh: 1
+  expanded_single_seed_initial_estimate_GPUh: 12
+  formal_comparison: not_submitted_before_single_seed_review
+  reason: v2_update_costs_plus_new_video_decode_teacher_IO_and_validation_to_be_measured
+  single_seed_requested_job_max_GPUh_including_query_control: 14
+  reason_for_necessary_extra_control: queries change action structure at alignment0;
+    same-query no-alignment control required
+  measured_total_GPUh_snapshot: 11.405833333333339
+  formal_cohort_note: Lock after all single-seed development; keep negative methods.
+    H100 standardized; reuse4 all-H100 seed0 pilots, rerun3 mixed/H200 seed0; independent
+    seed1/2 and matched decoder initializations.
+  remaining_formal_training_estimate_GPUh_before_launch: 18
+  formal_evaluation_extrapolated_GPUh:
+  - 25
+  - 40
+  formal_estimate_scope: 22 policy/reference runs x149 cases; extrapolated from measured20-case
+    runs, not a completion claim or unlimited resource allocation
+jobs:
+  interface_audit: 6619045
+  interface_reaudit: 6619143
+  interface_complete: 6619297
+  correctness_continued_complete: 6619300
+  SVAM_diagnostic: 6619301
+  correctness_frozen: 6619308
+  correctness_Robust: 6619309
+  correctness_AGRA_lambda01: 6619321
+  correctness_query_control: 6619322
+  correctness_AGRA_lambda001: 6619329
+  SVAM_diagnostic_native_sampling: 6619417
+  pilot_continued: 6619452
+  pilot_frozen: 6619453
+  pilot_Robust: 6619459
+  pilot_AGRA: 6619460
+  pilot_query_control: 6619461
+  reset_smoke_v3: 6619383
+  interface_diagnostic_v2: 6619384
+  full_sampling_precision_probe: 6619398
+  SVAM_corpus_even: 6619565
+  SVAM_corpus_odd: 6619566
+  decoupler_fourcase_fit: 6619591
+  formal_first_jobs_manifest: alignment/v3/evidence/formal_submissions.json
+  formal_stage_chain: alignment/v3/evidence/formal_staged_jobs.jsonl
+  CPU_chain: alignment/v3/evidence/pipeline_jobs.jsonl
+evaluation:
+  development: development_protocol_v3.json; old formal exposed
+  final: final_protocol_v3.json; locked89new variants +50new clean inits +10paired
+    references
+  final_has_been_run: true
+execution_status:
+  interface: passed exact0 three seeds
+  data: all1137 verified, all379 episode arrays/video headers checked
+  correctness: all seven settings128 action updates passed; per-module gradient supplement
+    recorded separately
+  single_seed: all7 complete5000,35000 updates; each308train episodes/4861windows;
+    all restore0
+  development: complete240 exposed episodes plus interface/evaluator smoke; all7 selectedstep5000
+  formal: actual completed21/21, reused4, new complete17; latest phaseformal_complete_and_credibility_analysis_saved
+  final: all22 completed149cases each,3278valid episodes
+  independent_integrity: passed3278episodes/136405chunks;1320pre-repair clean byte-identical;source/checkpointSHA
+    verified
+  analysis: three-seed clean/Plus complete; six planned paired intervals preserved;
+    supplemental posthoc sign-flip/Holm explicitly labelled; human semantic failure
+    review pending

@@ -1,0 +1,22 @@
+{
+  "updated_utc": "2026-11-18T08:38:17.137367+00:00",
+  "status": "hardware_rule_verified_on16step_models",
+  "training_hardware": "H200 native-anchor main unchanged",
+  "evaluation_hardware": {
+    "GPU": "h100",
+    "CPU_constraint": "platinum8462y+",
+    "account": "ece",
+    "qos": "coe-ice",
+    "partition": "coe-gpu"
+  },
+  "default_deployment_script": "resource_h100_v2/deploy20k.sbatch",
+  "default_rollout_script": "resource_h100_v2/evaluate20k.sbatch",
+  "original_top_level_H200_scripts": "frozen historical references; use the H100 execution scripts for real evaluation",
+  "original_case_and_state_guards": "unchanged; no numerical tolerance accepted",
+  "scripts": {
+    "alignment/v73_native_evaluation/resource_h100_v2/deploy20k.sbatch": "b4cb53042c8087ab8671e29ba67a7a698ee5db04f9a997d74f589ef92c691a85",
+    "alignment/v73_native_evaluation/resource_h100_v2/evaluate20k.sbatch": "da426dcea31c6af1bb1adf43b206d5e336c77d2cfb7974a9b6191895c5363f03"
+  },
+  "full20k_models": "not ready; no20k deployment or scoredrollouts executed",
+  "seed_scope": "single seed0 development only"
+}

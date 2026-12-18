@@ -1,0 +1,71 @@
+{
+  "status": "completed_C0_temporal_correspondence_CPU_verified_no_training",
+  "utc": "2026-11-19T07:34:45.267479+00:00",
+  "CPU_job": "7168446",
+  "GPU_job": "7168445",
+  "result": "/path/to/shared/assets/cosmos_visual_alignment/v97_temporal_correspondence/GPU_7168445/completed.json",
+  "result_sha256": "3949f098b3a95dd945b7c1c6e9388ffea1568f99becca5b964da6711a376f8a8",
+  "plan_sha256": "e567e6ec8a6073e54a736fab1de0630aaa495d5c480e669ab2fbf65e0e7d820e",
+  "maximum_CPU_GPU_KL_difference": 4.76837158203125e-07,
+  "groups": [
+    {
+      "split": "train",
+      "camera": "external",
+      "windows": 20,
+      "episodes": 20,
+      "native_KL": 3.620530641078949,
+      "repeat_native_KL": 0.8046076357364654,
+      "repeat_teacher_KL": 0.5452875882387161,
+      "shuffled_teacher_KL": 7.812497806549072,
+      "normalized_target_entropy": 0.20995549187064172,
+      "target_diagonal_mass": 0.7767013072967529,
+      "teacher_near_change_MSE": 0.30215672105550767
+    },
+    {
+      "split": "train",
+      "camera": "wrist",
+      "windows": 20,
+      "episodes": 20,
+      "native_KL": 2.9386968851089477,
+      "repeat_native_KL": 1.5196193307638168,
+      "repeat_teacher_KL": 1.2708757042884826,
+      "shuffled_teacher_KL": 6.951816558837891,
+      "normalized_target_entropy": 0.33898949027061465,
+      "target_diagonal_mass": 0.5855917558073997,
+      "teacher_near_change_MSE": 0.42366604059934615
+    },
+    {
+      "split": "validation",
+      "camera": "external",
+      "windows": 20,
+      "episodes": 10,
+      "native_KL": 3.5749062299728394,
+      "repeat_native_KL": 0.7635582700371742,
+      "repeat_teacher_KL": 0.51541238874197,
+      "shuffled_teacher_KL": 7.682691478729248,
+      "normalized_target_entropy": 0.20780258625745773,
+      "target_diagonal_mass": 0.7837289035320282,
+      "teacher_near_change_MSE": 0.3035335011780262
+    },
+    {
+      "split": "validation",
+      "camera": "wrist",
+      "windows": 20,
+      "episodes": 10,
+      "native_KL": 2.8788654685020445,
+      "repeat_native_KL": 1.6231366693973541,
+      "repeat_teacher_KL": 1.2972027242183686,
+      "shuffled_teacher_KL": 6.841503477096557,
+      "normalized_target_entropy": 0.3519636541604996,
+      "target_diagonal_mass": 0.5785091102123261,
+      "teacher_near_change_MSE": 0.4459316313266754
+    }
+  ],
+  "training_feature_gradient_weight_for_ratio5pct_median": 0.007614400983592846,
+  "gradient_weight_scope": "Diagnostic only:20clean train windows, H17 feature gradient, not chosen from OOD; no automatic weight or training admission.",
+  "trainable_parameters_unchanged": true,
+  "optimizer_updates": 0,
+  "new_rollouts": 0,
+  "training_admitted": false,
+  "figure": "/path/to/shared/assets/cosmos_visual_alignment/v97_temporal_correspondence/GPU_7168445/all10_prelocked_training_examples.png"
+}

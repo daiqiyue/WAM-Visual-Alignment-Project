@@ -1,0 +1,39 @@
+{
+  "state": "failed_GPU_initialization_before_any_method_update_not_control_result",
+  "checked_UTC": "2026-11-10T00:21:11.679534+00:00",
+  "GPU_job": "6911022",
+  "GPU_state": "FAILED",
+  "GPU_seconds": 326,
+  "CPU_preflight": "6911021_COMPLETED143sec_passed",
+  "CPU_post": "6911023_FAILED10sec_rejected_incomplete_training",
+  "actual_updates": 0,
+  "failure": "CUDA-capable device(s) is/are busy or unavailable at model.to(cuda), before LoRA/reader construction and optimizer updates",
+  "node": "compute-node",
+  "classification": "GPU initialization infrastructure failure; node-specific root cause not proven beyond this observation",
+  "overbroad_resource_change": "Removed known exclusions for pure training based on EGL-only assumption; restoring known exclusions for retry",
+  "cancelled_own_pending_dependencies": [
+    {
+      "job": "6911024",
+      "state": "PENDING",
+      "command": "/path/to/Conv_AI/alignment/v20/full_training.sbatch",
+      "reason": "DependencyNeverSatisfied"
+    },
+    {
+      "job": "6911025",
+      "state": "PENDING",
+      "command": "/path/to/Conv_AI/alignment/v20/admit_training.sbatch",
+      "reason": "Dependency"
+    },
+    {
+      "job": "6911160",
+      "state": "PENDING",
+      "command": "/path/to/Conv_AI/alignment/v20/evaluation/submit.sbatch",
+      "reason": "Dependency"
+    }
+  ],
+  "old_training_plan_sha256": "97b97912a92b2e0b98a8dbf9264a487c68ea534e409661e33c7877b88b2a7e89",
+  "old_evaluation_plan_sha256": "276688c5db4179d482cb4104e2174828141525bea3be7e5abbbf57355a935825",
+  "all_old_files_preserved": true,
+  "new_success_rate": null,
+  "retry": "independent retry1 namespace; same method/data/hyperparameters, resource exclusions and fast GPU health check only"
+}

@@ -1,0 +1,76 @@
+{
+  "checked_UTC": "2026-11-10T12:34:43.554604+00:00",
+  "status": "completed_historical_gradient_diagnosis_actual_GPU_CPU_and_AI_review",
+  "actual_GPU_job": "6929477",
+  "actual_GPU_seconds": 551,
+  "CPU_qualification": "6929464",
+  "CPU_qualification_seconds": 212,
+  "CPU_admission": "6929478",
+  "CPU_admission_seconds": 10,
+  "CPU_plots": "6929772",
+  "CPU_plots_seconds": 16,
+  "models": 4,
+  "windows_per_model": 20,
+  "unique_input_training_episodes": 20,
+  "optimizer_updates": 0,
+  "new_rollouts": 0,
+  "all336_parameters_all_versions_RNG_modes_hooks_verified_unchanged": true,
+  "actual_trained_objective_statistics": [
+    {
+      "model": "v21_uniform",
+      "actual_trained_form": "uniform",
+      "branch": "native_support_surface_background",
+      "median_shared_cosine": 0.0008621882906067594,
+      "median_shared_aux_to_task_percent": 15.52945114148031,
+      "median_video_LoRA_aux_to_task_percent": 15.622416547520308,
+      "median_reader_aux_to_task_percent": 0.1996125271157115,
+      "negative_dot_windows": 5,
+      "windows": 10
+    },
+    {
+      "model": "v21_uniform",
+      "actual_trained_form": "uniform",
+      "branch": "official_external_optical",
+      "median_shared_cosine": -0.044901145359949664,
+      "median_shared_aux_to_task_percent": 3.6082189302605387,
+      "median_video_LoRA_aux_to_task_percent": 3.6129267275307937,
+      "median_reader_aux_to_task_percent": 0.07874493108790666,
+      "negative_dot_windows": 7,
+      "windows": 10
+    },
+    {
+      "model": "v22_global",
+      "actual_trained_form": "global",
+      "branch": "native_support_surface_background",
+      "median_shared_cosine": -0.0011874164317729249,
+      "median_shared_aux_to_task_percent": 14.079666768151661,
+      "median_video_LoRA_aux_to_task_percent": 14.181042755311935,
+      "median_reader_aux_to_task_percent": 0.18231823113803555,
+      "negative_dot_windows": 5,
+      "windows": 10
+    },
+    {
+      "model": "v22_global",
+      "actual_trained_form": "global",
+      "branch": "official_external_optical",
+      "median_shared_cosine": -0.050451279676197176,
+      "median_shared_aux_to_task_percent": 4.37661153870875,
+      "median_video_LoRA_aux_to_task_percent": 4.381933570044794,
+      "median_reader_aux_to_task_percent": 0.09008148919616221,
+      "negative_dot_windows": 7,
+      "windows": 10
+    }
+  ],
+  "finding": "Alignment is not uniformly tiny in parameter space; it is relatively much weaker on readers than on video LoRA. Median gradient directions near orthogonal, not strong universal conflict.",
+  "normalization_confounds": "At fixed checkpoints per-time formula changes gradient magnitude as well as nominal time allocation; this is part of the method change, not proof of useful future information.",
+  "not_supported": [
+    "Severe gradient opposition established as main cause of OOD regression",
+    "H17 norm alone proves all alignment ineffective",
+    "Zero direct auxiliary head gradient means head untrained",
+    "Time-balanced future mass alone causes any control gain"
+  ],
+  "next_single_action": "Keep original v23 independent5000 and strict40 development evaluation; complete already-queued read-only v23 diagnosis after actual5000 admission; do not launch new weight/head/teacher changes from these local gradients",
+  "balanced_v23_result": "not run; queued behind actual full5000 CPU admission",
+  "formal_or_reserved": false,
+  "goal_achieved": false
+}

@@ -1,0 +1,45 @@
+{
+  "scope": "measured cumulative 7,500-step training validation, 142 windows and 71 held-out clean episodes, before checkpoint receipt and Plus",
+  "sources": {
+    "norm_only": {
+      "5000": {
+        "path": "alignment/v123_action_protected_alignment/production/GPU_7190738/validation_full_05000.json",
+        "sha256": "759bd1e20b2953d2a6b8123fd6cc890c5f1b4a62d895655cbb88d176fe54cd4a"
+      },
+      "7500": {
+        "path": "alignment/v123_action_protected_alignment/production/GPU_7190738/validation_full_07500.json",
+        "sha256": "66101cdd8c9629229782022ae9d8d4bdaa3545445de2bc24802c7217ed7fcbfb"
+      }
+    },
+    "action_protected": {
+      "5000": {
+        "path": "alignment/v123_action_protected_alignment/production/GPU_7190739/validation_full_05000.json",
+        "sha256": "759bd1e20b2953d2a6b8123fd6cc890c5f1b4a62d895655cbb88d176fe54cd4a"
+      },
+      "7500": {
+        "path": "alignment/v123_action_protected_alignment/production/GPU_7190739/validation_full_07500.json",
+        "sha256": "e5d9b4d4d4953dc4568864ebda7859967b3ab43b12f92ffbb84b195bdfe4e92f"
+      }
+    }
+  },
+  "stats": {
+    "action_FM": {
+      "start": 0.007449853643906159,
+      "norm_only": 0.00581750343307774,
+      "action_protected": 0.00578444987977363,
+      "protected_minus_norm_only": -3.3053553304110296e-05,
+      "protected_lower_episodes": 46,
+      "protected_higher_episodes": 25,
+      "protected_tied_episodes": 0
+    },
+    "spatial_affinity_MSE": {
+      "start": 0.04572006349097675,
+      "norm_only": 0.050727236937259286,
+      "action_protected": 0.05105138218528788,
+      "protected_minus_norm_only": 0.000324145248028594,
+      "protected_lower_episodes": 0,
+      "protected_higher_episodes": 71,
+      "protected_tied_episodes": 0
+    }
+  }
+}

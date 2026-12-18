@@ -1,0 +1,262 @@
+{
+  "utc": "2026-11-20T12:13:17.587350+00:00",
+  "CPU_job": "7190299",
+  "family": "v113_matched_grouped_H17_final5000",
+  "scope": "full",
+  "scientific_scope": "matched exposed development evaluation",
+  "valid_rollouts": 280,
+  "rates": [
+    {
+      "arm": "control",
+      "category": "Clean",
+      "successes": 14,
+      "trials": 20,
+      "rate": 0.7
+    },
+    {
+      "arm": "grouped_patch",
+      "category": "Clean",
+      "successes": 11,
+      "trials": 20,
+      "rate": 0.55
+    },
+    {
+      "arm": "control",
+      "category": "Light Conditions",
+      "successes": 10,
+      "trials": 40,
+      "rate": 0.25
+    },
+    {
+      "arm": "grouped_patch",
+      "category": "Light Conditions",
+      "successes": 5,
+      "trials": 40,
+      "rate": 0.125
+    },
+    {
+      "arm": "control",
+      "category": "Background Textures",
+      "successes": 0,
+      "trials": 40,
+      "rate": 0.0
+    },
+    {
+      "arm": "grouped_patch",
+      "category": "Background Textures",
+      "successes": 0,
+      "trials": 40,
+      "rate": 0.0
+    },
+    {
+      "arm": "control",
+      "category": "Sensor Noise",
+      "successes": 4,
+      "trials": 40,
+      "rate": 0.1
+    },
+    {
+      "arm": "grouped_patch",
+      "category": "Sensor Noise",
+      "successes": 4,
+      "trials": 40,
+      "rate": 0.1
+    },
+    {
+      "arm": "control",
+      "category": "OOD",
+      "successes": 14,
+      "trials": 120,
+      "rate": 0.11666666666666667
+    },
+    {
+      "arm": "grouped_patch",
+      "category": "OOD",
+      "successes": 9,
+      "trials": 120,
+      "rate": 0.075
+    }
+  ],
+  "contrasts": [
+    {
+      "arm": "grouped_patch",
+      "reference_arm": "control",
+      "cases": 20,
+      "wins": [
+        "clean_t02_i07",
+        "clean_t07_i08"
+      ],
+      "losses": [
+        "clean_t00_i08",
+        "clean_t03_i07",
+        "clean_t04_i07",
+        "clean_t06_i08",
+        "clean_t08_i07"
+      ],
+      "net_percentage_points": -15.0,
+      "category": "Clean",
+      "task_bootstrap_descriptive95_pp": [
+        -40.0,
+        10.0
+      ]
+    },
+    {
+      "arm": "grouped_patch",
+      "reference_arm": "control",
+      "cases": 40,
+      "wins": [],
+      "losses": [
+        "plus_t00_c0_v0_i08",
+        "plus_t01_c0_v0_i08",
+        "plus_t01_c0_v1_i07",
+        "plus_t01_c0_v1_i08",
+        "plus_t08_c0_v0_i07"
+      ],
+      "net_percentage_points": -12.5,
+      "category": "Light Conditions",
+      "task_bootstrap_descriptive95_pp": [
+        -27.500000000000004,
+        0.0
+      ]
+    },
+    {
+      "arm": "grouped_patch",
+      "reference_arm": "control",
+      "cases": 40,
+      "wins": [],
+      "losses": [],
+      "net_percentage_points": 0.0,
+      "category": "Background Textures",
+      "task_bootstrap_descriptive95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "grouped_patch",
+      "reference_arm": "control",
+      "cases": 40,
+      "wins": [
+        "plus_t07_c2_v1_i08"
+      ],
+      "losses": [
+        "plus_t03_c2_v0_i08"
+      ],
+      "net_percentage_points": 0.0,
+      "category": "Sensor Noise",
+      "task_bootstrap_descriptive95_pp": [
+        -7.5,
+        7.5
+      ]
+    },
+    {
+      "arm": "grouped_patch",
+      "reference_arm": "control",
+      "cases": 120,
+      "wins": [
+        "plus_t07_c2_v1_i08"
+      ],
+      "losses": [
+        "plus_t00_c0_v0_i08",
+        "plus_t01_c0_v0_i08",
+        "plus_t01_c0_v1_i07",
+        "plus_t01_c0_v1_i08",
+        "plus_t03_c2_v0_i08",
+        "plus_t08_c0_v0_i07"
+      ],
+      "net_percentage_points": -4.166666666666667,
+      "category": "OOD",
+      "task_bootstrap_descriptive95_pp": [
+        -10.0,
+        0.8333333333333334
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "arm": "control",
+      "shard": 0,
+      "GPU_job": "7187127",
+      "sha256": "3aa661c8425de33c6c9c9d7752283e73499e15de787c6274d96066d07df44cc1"
+    },
+    {
+      "arm": "control",
+      "shard": 1,
+      "GPU_job": "7187724",
+      "sha256": "f5cff39c734d678627a95b18874066ff0318876041e87e0f5b24985611b2d5d4"
+    },
+    {
+      "arm": "control",
+      "shard": 2,
+      "GPU_job": "7188171",
+      "sha256": "7de03cfe23f3f1404d60c31df95f0eb8b63f67fab92ad224bf342252387ebddc"
+    },
+    {
+      "arm": "control",
+      "shard": 3,
+      "GPU_job": "7190390",
+      "sha256": "66387185c6537244b30b8a897c382a6f6833ff908b1cfcda1ac66ff1a5d56b58"
+    },
+    {
+      "arm": "control",
+      "shard": 4,
+      "GPU_job": "7190844",
+      "sha256": "f10ee26d90a433a58facb5a350dee0946bbaf016e5e8a82593a41cb1b15a3d9f"
+    },
+    {
+      "arm": "control",
+      "shard": 5,
+      "GPU_job": "7191315",
+      "sha256": "bd2e643286e1a4b1e03735cc4366053af2d501e7d349e35be3e1ca11ee7aa64a"
+    },
+    {
+      "arm": "control",
+      "shard": 6,
+      "GPU_job": "7192430",
+      "sha256": "fa7ef285646d40900c45b617d60de9d4e0a60d119edc19a94107b1fcfb6dc607"
+    },
+    {
+      "arm": "grouped_patch",
+      "shard": 0,
+      "GPU_job": "7186159",
+      "sha256": "41f555df9dc2b2bb5e4b5b74b5776166c084a4bb0f051c14649cabe5187f92fd"
+    },
+    {
+      "arm": "grouped_patch",
+      "shard": 1,
+      "GPU_job": "7187908",
+      "sha256": "e375b5a4e03e7b6a34cb8e280f433cf650526881707bcb2dd00e21b7178d5fb5"
+    },
+    {
+      "arm": "grouped_patch",
+      "shard": 2,
+      "GPU_job": "7189025",
+      "sha256": "ee9a72f7128c688c51ee090d644693e5e745751d294e19e949d06dae3828932e"
+    },
+    {
+      "arm": "grouped_patch",
+      "shard": 3,
+      "GPU_job": "7190607",
+      "sha256": "e861481febcfecd1fc65ce66d8570ba0ba7b43a2e5715d4eb60aa4627f85af9b"
+    },
+    {
+      "arm": "grouped_patch",
+      "shard": 4,
+      "GPU_job": "7190982",
+      "sha256": "fe1b994277825e97212d9aeb54fc377b427c9842ea74231d742181d5cdece1ca"
+    },
+    {
+      "arm": "grouped_patch",
+      "shard": 5,
+      "GPU_job": "7191868",
+      "sha256": "7376ceeb5ceb481e347027eeae1cbc9ece66e76fb9b83b1c164766865df1b482"
+    },
+    {
+      "arm": "grouped_patch",
+      "shard": 6,
+      "GPU_job": "7192715",
+      "sha256": "142d90fc4e3772a864e8e2cb2dc2f4e0836676ea131c1a72425db06c01bb9dd5"
+    }
+  ],
+  "manifest_sha256": "76a785f003e2f6f2373b890711ff9341aef711e898d938acb8b8efb75c5f7f7b"
+}

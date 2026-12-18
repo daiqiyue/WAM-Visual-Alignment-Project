@@ -1,0 +1,47 @@
+{
+  "status": "completed",
+  "utc": "2026-11-16T15:29:58.635143+00:00",
+  "GPU_job": "7115020",
+  "CPU_job": "7115021",
+  "allocated_GPU_seconds": 549,
+  "plan_sha256": "1cca0286c471e15ec88b831cd756b910746f97e34deba0c17412c0e1eeb618ae",
+  "checkpoint": "/path/to/shared/checkpoints/cosmos_visual_alignment/alignment/v64/outputs/csa_smoke16_attempt0/warm_theia/seed0/step_00016_locked.pt",
+  "checkpoint_sha256": "fd9eb15029bb392d1d3c6b95e08b471a84857bfb7b2184995e40d795c27041da",
+  "all340_parameters_optimizer_RNG_nextupdate_exact": true,
+  "attention_gradient_reaches_actual_video_and_actor": true,
+  "native_sampler_without_Theia_CSA_and_loss_projector": true,
+  "teacher_cost": {
+    "Theia": {
+      "actual_encoded_images": 0,
+      "encoding_seconds": 0.0,
+      "feature_disk_writes": 0,
+      "RAM_cache_entries": 64,
+      "RAM_cache_max_entries": 64,
+      "hits": 0,
+      "misses": 304,
+      "reference_BF16_exact_images": 0,
+      "cached_payload_RGB_identity_shape_dtype_validations": 304,
+      "cache_read_seconds": 0.879612295422703,
+      "no_live_teacher_model": true,
+      "no_OOD_data_paths": true,
+      "teacher_used_only_for_loss": true,
+      "scope": "Existing targets read and verified; no new encoder-equality comparison claimed"
+    },
+    "CSA": {
+      "actual_image_encoder_calls": 36,
+      "hits": 40,
+      "RAM_cache_entries": 36,
+      "RAM_cache_limit": 64,
+      "forward_and_map_seconds": 1.2280142570380121,
+      "original_feature_cache_writes": 0,
+      "only_current_clean_RGB": true,
+      "teacher_used_only_for_loss": true,
+      "all_parameters_frozen": true
+    },
+    "additional_teacher_loss_only": true,
+    "feature_disk_writes": 0
+  },
+  "new_optimizer_updates": 16,
+  "new_rollouts": 0,
+  "main_training_admitted": false
+}

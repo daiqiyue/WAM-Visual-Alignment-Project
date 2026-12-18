@@ -1,0 +1,47 @@
+{
+  "status": "locked_before_new_policy_rollout_results",
+  "utc": "2026-11-18T15:02:17.918778+00:00",
+  "analysis_source_sha256": "f884a3881e4adfefdab0c7e53a5eebf314bed18e3357dbf45fdc51c2fca76bc5",
+  "case_manifest_identity_sha256": "231d57b02e164b3fe105fcbc3f1b3b7b5506b010031cdbcf0d46d370b45a5d79",
+  "case_manifest_file_sha256": "84dc483bc5a7a077d636c6af740a315e54aed2ae364a51c5456f1cbfd22dbd48",
+  "contrasts": [
+    [
+      "current",
+      "none"
+    ],
+    [
+      "future",
+      "none"
+    ],
+    [
+      "future",
+      "current"
+    ]
+  ],
+  "categories": [
+    "Clean",
+    "Light Conditions",
+    "Background Textures",
+    "Sensor Noise",
+    "OOD"
+  ],
+  "endpoint": "All three independently trained native-interface policies at exactly7500 updates; latest common CPU-verified endpoint locked before new outcomes; no OOD-based selection",
+  "admission": "Require primary analyzer completed with all420 valid rollouts and exact case/checkpoint bindings. Never score partial output as complete.",
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261118,
+  "resampling": "Ten task clusters with replacement, keep paired model outcomes and all case rows within sampled task; same bootstrap task draws for all contrasts",
+  "interval": "Descriptive percentile2.5/97.5 of task-mean paired success differences; not inference across seeds or unseen variants",
+  "outputs": [
+    "Raw success numerators and denominators",
+    "Paired gains and losses for all15 contrasts/categories",
+    "All positive/negative/unchanged case pairs with both videos",
+    "clean minus OOD gap for each arm",
+    "Per-task differences and descriptive task-bootstrap intervals"
+  ],
+  "scope": "One seed; exposed development subset, never full LIBERO-Plus or unseen final. Existing v3/v4 results remain unchanged.",
+  "interpretation": "Require future-vs-none and future-vs-current examination; no future-specific benefit from outperforming only a degraded current control. Readout loss similarity does not establish control benefit. No post-result threshold/metric selection.",
+  "new_training_updates": 0,
+  "new_scored_rollouts": 0,
+  "source_inherited_analysis_sha256": "a71949b540ad094919a478391b3d4395f231eec6c81b52a5ec4b56638b523ecf",
+  "identity_sha256": "d1c34a7889647a12cc25fcf2a76a7e3dfd4f58f377784c998fac85f3416ca0ff"
+}

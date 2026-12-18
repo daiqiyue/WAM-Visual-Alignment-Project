@@ -1,0 +1,464 @@
+{
+  "status": "completed40_new_plus80_reused_exposed_development",
+  "CPU_job": "6910196",
+  "checked_UTC": "2026-11-09T23:38:34.387733+00:00",
+  "training_plan_sha256": "c3afc1210e43e38e88255d9ea3273787fb2c5a1d1c058d9dd593c4bc11bd5d01",
+  "evaluation_source_sha256": "1da34da119c03dcd44cf6c6954a7d8bf38b8a706f1d2e97616cd415dcd0582e9",
+  "new_valid_trials": 40,
+  "reused_valid_trials": 80,
+  "training_seed": 0,
+  "independent_task_init_groups": 10,
+  "summary": [
+    {
+      "setting": "v16_memory",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "v16_memory",
+      "group": "OOD",
+      "successes": 21,
+      "trials": 30,
+      "rate": 0.7
+    },
+    {
+      "setting": "v16_memory",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "v16_memory",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "v16_memory",
+      "group": "Sensor",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "v18_memory_theia",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "setting": "v18_memory_theia",
+      "group": "OOD",
+      "successes": 20,
+      "trials": 30,
+      "rate": 0.6666666666666666
+    },
+    {
+      "setting": "v18_memory_theia",
+      "group": "Light",
+      "successes": 8,
+      "trials": 10,
+      "rate": 0.8
+    },
+    {
+      "setting": "v18_memory_theia",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "v18_memory_theia",
+      "group": "Sensor",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "v19_memory_theia_tenth",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "setting": "v19_memory_theia_tenth",
+      "group": "OOD",
+      "successes": 17,
+      "trials": 30,
+      "rate": 0.5666666666666667
+    },
+    {
+      "setting": "v19_memory_theia_tenth",
+      "group": "Light",
+      "successes": 7,
+      "trials": 10,
+      "rate": 0.7
+    },
+    {
+      "setting": "v19_memory_theia_tenth",
+      "group": "Background",
+      "successes": 5,
+      "trials": 10,
+      "rate": 0.5
+    },
+    {
+      "setting": "v19_memory_theia_tenth",
+      "group": "Sensor",
+      "successes": 5,
+      "trials": 10,
+      "rate": 0.5
+    }
+  ],
+  "paired_differences": [
+    {
+      "comparison_factor": "lower_weight_vs_original_weight",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile2p5_pp": 0.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": []
+    },
+    {
+      "comparison_factor": "lower_weight_vs_original_weight",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -23.333333333333332,
+      "descriptive_task_percentile97p5_pp": 3.3333333333333335,
+      "gains": [
+        "plus_case007"
+      ],
+      "losses": [
+        "plus_case009",
+        "plus_case013",
+        "plus_case025",
+        "plus_case029"
+      ]
+    },
+    {
+      "comparison_factor": "lower_weight_vs_original_weight",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case009"
+      ]
+    },
+    {
+      "comparison_factor": "lower_weight_vs_original_weight",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -40.0,
+      "descriptive_task_percentile97p5_pp": 20.0,
+      "gains": [
+        "plus_case007"
+      ],
+      "losses": [
+        "plus_case013",
+        "plus_case025"
+      ]
+    },
+    {
+      "comparison_factor": "lower_weight_vs_original_weight",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case029"
+      ]
+    },
+    {
+      "comparison_factor": "lower_weight_vs_no_Theia",
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": 10.0,
+      "descriptive_task_percentile2p5_pp": 0.0,
+      "descriptive_task_percentile97p5_pp": 30.0,
+      "gains": [
+        "clean_case009"
+      ],
+      "losses": []
+    },
+    {
+      "comparison_factor": "lower_weight_vs_no_Theia",
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": -13.333333333333334,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case009",
+        "plus_case018",
+        "plus_case020",
+        "plus_case025"
+      ]
+    },
+    {
+      "comparison_factor": "lower_weight_vs_no_Theia",
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": -20.0,
+      "descriptive_task_percentile2p5_pp": -50.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case009",
+        "plus_case018"
+      ]
+    },
+    {
+      "comparison_factor": "lower_weight_vs_no_Theia",
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case025"
+      ]
+    },
+    {
+      "comparison_factor": "lower_weight_vs_no_Theia",
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -30.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case020"
+      ]
+    }
+  ],
+  "actual5000_head_removal_and340_tensor_restore_per_shard": [
+    {
+      "shard": 0,
+      "passed": true,
+      "checkpoint_step": 5000,
+      "all_loaded_trainable_parameters_exact": true,
+      "tensors": 340,
+      "inference_retained_trainable_tensors": 336,
+      "loss_only_head_removed_after_restore": true,
+      "inference_no_teacher_or_auxiliary_capture": true
+    },
+    {
+      "shard": 1,
+      "passed": true,
+      "checkpoint_step": 5000,
+      "all_loaded_trainable_parameters_exact": true,
+      "tensors": 340,
+      "inference_retained_trainable_tensors": 336,
+      "loss_only_head_removed_after_restore": true,
+      "inference_no_teacher_or_auxiliary_capture": true
+    },
+    {
+      "shard": 2,
+      "passed": true,
+      "checkpoint_step": 5000,
+      "all_loaded_trainable_parameters_exact": true,
+      "tensors": 340,
+      "inference_retained_trainable_tensors": 336,
+      "loss_only_head_removed_after_restore": true,
+      "inference_no_teacher_or_auxiliary_capture": true
+    },
+    {
+      "shard": 3,
+      "passed": true,
+      "checkpoint_step": 5000,
+      "all_loaded_trainable_parameters_exact": true,
+      "tensors": 340,
+      "inference_retained_trainable_tensors": 336,
+      "loss_only_head_removed_after_restore": true,
+      "inference_no_teacher_or_auxiliary_capture": true
+    }
+  ],
+  "new_GPU_accounting": [
+    {
+      "job_id": "6910192",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 556,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6910193",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 612,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6910194",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 556,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6910195",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 860,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6907567",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 456,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "6907569",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 7856,
+      "exit_code": "0:0"
+    }
+  ],
+  "total_new_v19_GPU_seconds": 10896,
+  "previous_cohort_cost": "v18:23704 GPU seconds including successful and failed diagnostics, v16 reference19050 separately; reused, not charged again",
+  "policy_failures": 33,
+  "new_policy_failures": 13,
+  "valid_infrastructure_errors": 0,
+  "figures": "/path/to/shared/assets/cosmos_visual_alignment/figures/v19_weight_tenth/CPU_6910196",
+  "AI_image_review": "pending actual inspection",
+  "human_reviews": 0,
+  "online_external_teacher": false,
+  "formal_or_reserved": false,
+  "goal_achieved": false,
+  "metadata_sha256": {
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/clean/clean_case000/metadata.json": "e233cbc0d7936ae7c3b9523d33feb997365a0b4868ede74a5232f415b50946c3",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/clean/clean_case004/metadata.json": "19ad290563718c74bb62dcb9e56c25ebcba342e206a48288dbbb8fc2d3522622",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/clean/clean_case008/metadata.json": "047b5329d175ff93eac10fe1af82202fa7183f8b3794bb54300f216aa694ba0f",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case002/metadata.json": "b26b21d203d17b485dac658d68a4a75866b2c57f35521947b6c285fbddf6b5c9",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case006/metadata.json": "f0f06d3355f59619df9e6f4ab9b0410824b2528ade668de8d9a23df25a031fa5",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case010/metadata.json": "a2a3013ca23e4c1a7313fbb22401a0dc137d074bf7b3ad4498685f3ac2665230",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case014/metadata.json": "62ba9b565f3866c4c961b8551bec9b55ccfd9f56df05fa6aa1f8af6a9920a29a",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case018/metadata.json": "ffd8b737439f1209c02a098b06042a1885dab0d09d37913484c401a0ec5b6d73",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case022/metadata.json": "0063ab075228ae2079c8af6c238b8935d7abb40c73abba5f70d4ed04895bf2ac",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case026/metadata.json": "ed0cf8b2870240c8c6e691c815f81702b79bf65c522311fa7251ad884aa6643a",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/clean/clean_case001/metadata.json": "9ffc91587d4f06defc3f07de66fc94aa0d7395e3e22cbeddea104f043a2c1902",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/clean/clean_case005/metadata.json": "da4eec91050a6cc4e0d5a07b0c75e7af65984ec4dd0b2705b5bd488ad004a79e",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/clean/clean_case009/metadata.json": "99f57123794a482afb59143c29480ed47ceabc40e163371c1ceec041e330991d",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case003/metadata.json": "0358a8ffc239482789f440ef23bba84a95136966ab4e78127959e4da81f6deb1",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case007/metadata.json": "62f128661257e14d9e64c731abee6793f89b2645cf0dea2194869ffa48285508",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case011/metadata.json": "1a1ec4a87268912ea341c6511465edfd11cd9a05254a5ba328971e5cfab023fb",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case015/metadata.json": "d1d4c13202c660055f29a1691a8c8ae9d7d64ce8025c4709669adc8d01cfde58",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case019/metadata.json": "fd0573cb080999813cc6f5730ef9d6d5137d33688b67c5cac975b184420f85ce",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case023/metadata.json": "f78043a57d88232f2c58e502580be60d088f33ebeeb83c8777e3b7baad87351b",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case027/metadata.json": "3fd058dfd328b332bf0e73ba1cc0f232a3b1b1233ee515f15467135b5bead91f",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/clean/clean_case002/metadata.json": "4966f1365fae5200f85bc9fdbb5f0d936d8435d932527a946aedc6572e6d9f12",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/clean/clean_case006/metadata.json": "adda8686c9ac7a8452ed6151f4252f4310864945e7ea69a6a4c922d60abfe3d0",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case000/metadata.json": "b679614b313515031ec20d5e5734b75d2bc71f9fc2b741524158295dcfffb938",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case004/metadata.json": "eb230173305cc3b3eab4d7f7421e57b02b0cb6a65a25cea2c5e5f8aa4d3fb88e",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case008/metadata.json": "fdbb102216d97867643d019f139be29e18f235f2dd0dcd5ca0fa3a7ace05412a",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case012/metadata.json": "0898faa118442a8374746d1623fb7cb5f21e68cdc05d1b880ba97894f6e20e66",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case016/metadata.json": "a004743fb0f4d5b5341f96351cae2b2cc29f04318abec2874bd0d3d83b706960",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case020/metadata.json": "d9604dd4b0ad5738f8ea92a3840834fc0ff06b6341c4fdc957ed89260a13b8b5",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case024/metadata.json": "cdb22d5f97246b5470c975b54afa0358087b0ed7809ab933bddce858a9ec9cf8",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case028/metadata.json": "bec9f26a0a7522609caf01d768cc069d7a69cbbace451f7b9cd40b2d0121a956",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/clean/clean_case003/metadata.json": "0bacc0cfa15ef59bac7e2ebd72c6cc5bdfa0d14067ac9ef687f49787d6709cd9",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/clean/clean_case007/metadata.json": "d13874e3ef2ee39800026fff60a1c09a2bba5ba85b9b5b49ab24a38ee866b3be",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case001/metadata.json": "a51e35c8d8554e7bd40f377e178a34d3872310c67ed9593114c4af8ed32dcf76",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case005/metadata.json": "a3cbaa7f3c1a1eb2e97cea6b825febc8b3a35554245a8fe66d8d4baba7d3be0a",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case009/metadata.json": "90bd1b15597549edbdd5e40400c0f88b46186d3fd900c42114e76b2ff67fc3b4",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case013/metadata.json": "36fee4c6d3b8e7c82500e9e3da84605d6e3a60902454eec3696893474d8aa7c1",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case017/metadata.json": "dacaed6b41f6076cfdbad668ce326bac35064ecd3ef03d2e66e6106da490768d",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case021/metadata.json": "08fca08e0e71fbabd7b9265072944e7a5ef7649942217434dd3d02bb36ef8ee8",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case025/metadata.json": "9470b1391cf1e94938a465565d0b6dc738c3b9c37c67f88b197381ca95cfd531",
+    "/path/to/Conv_AI/alignment/v19/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case029/metadata.json": "95f2a037b4e88d1cde352a98f0f98a1367d720816a06223be5fe997b44a235db",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case000/metadata.json": "d4933836be01d873b1b986c57da138791b00ab40bbd9dec6f4172b6e09aca4ec",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/clean/clean_case000/metadata.json": "36348972bce2ce465e15d427487c83792f8ff46f9800d932f4dfa2cc2d151f34",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case001/metadata.json": "e3f2a777e567cb80bffa3bbc5d3362e518791295531b663667b6d82f12aa52e2",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/clean/clean_case001/metadata.json": "7ca517c8fbcb101cb67d811a8de0c2803a538ee9454f7f893daae5fafb67e36e",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case002/metadata.json": "d749945601fe939efe63e0e01c44c637b3d5b246d762b9ebefece575d477557f",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/clean/clean_case002/metadata.json": "29be3ce6dc87709997d991007df838d7b940ede28e418d40db5a1afdb36bcbde",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case003/metadata.json": "1d559de8a92992020f0e8e44eeafd20009cc454f35f2667b11a58f0fdb2b6287",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/clean/clean_case003/metadata.json": "040c68db1197396f6a834631a2adf40ed4fe6f7f27b7f086f4f4bb83b6a93c33",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case004/metadata.json": "d994b8f7b96dfa72facdd4ac40e97c28bf8505eeccbfab8934b3cf6a6a7951fd",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/clean/clean_case004/metadata.json": "c03a5715ff472db21f150527893449e26dc8dbeeb98c2dca6259077fcab90e8b",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case005/metadata.json": "ea2cd339be6888375b4004c5bbabe732ca25bce1df118920b0779b9c28b22ce3",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/clean/clean_case005/metadata.json": "8b1949ff056f3bde4e3ef4173f95d2cf58f3629d3c068c5b9a86411b217f7136",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case006/metadata.json": "e2c8cbbaabac43009c204ba2e42255107cb008ac50cddfb41592c9e4dcd51df5",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/clean/clean_case006/metadata.json": "37335323ba673d0ca4340424bd8ba59865262236f0330d243cb97628fc70c247",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case007/metadata.json": "b90c946f6c541fa8bacb5de07d197b052bf27499239431836f675645f1b05fed",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/clean/clean_case007/metadata.json": "f405d9de1448fe308a012eccf1fb8e26226178253657aba639b1cba14e08ae0d",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case008/metadata.json": "88e72552afd63b5dc5cbee4ce0841432fca2d658ccdac1b18cbb7c051c29c919",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/clean/clean_case008/metadata.json": "466a8b8690a84ae835ce6d9a865198751087d9e8f1c136b4741eaf2dd4e7c4bb",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/clean/clean_case009/metadata.json": "ee4d6b65a915c753b24bf4583894a0fd0c61ca14bc55916c01264e305fe5ebf4",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/clean/clean_case009/metadata.json": "f5942faca89ffccb45bc2d67a0cc93a924072b75739f0e3ce8486a464247a55b",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case000/metadata.json": "99a4b0da6f58060263f9a7d0468a0acc1eb4bc00646688afa092772d8d5a4c4b",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case000/metadata.json": "52a8cf6ddf09329b4bb256368983fe8534efbff70c9edc22b3a653bb883e8234",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case001/metadata.json": "bb82752efd49814a272986cc0216c2372ff20e4c45bcacf2db0a1a246753ac36",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case001/metadata.json": "3a4598a3fd4dbb44da436d663022ab8082529677f1e42f7f18f303240dbf0085",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case002/metadata.json": "96ad70336642738266eb08d476c8622d79ec9403e826ceb3124cd707a6ba7678",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case002/metadata.json": "13997504301d22e16d3160379885480b3f5aa8ff22d4b1b8f142fb18515f4086",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case003/metadata.json": "55dbcf7d83b85c36bd04af5378139f150efb808921c63c415e82db876f20ca4c",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case003/metadata.json": "f008891f54454ff0f26d95a970da77f671caf203782f67da471e98bd370723e2",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case004/metadata.json": "6e28311ebfe524f658e2d78a37522a1922553a44725001f3a5990b7d42a0c84c",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case004/metadata.json": "8f3b628959496a8447cbf78f3867fe128fa5175905a7084a9244fcf157e3acf5",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case005/metadata.json": "c42cf2f344e85b2c11002f2ea21cf877fa27bfa3f4ad2661853e66199c91f66e",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case005/metadata.json": "75d0d72883493f2d3ad89af06b50903d28ab767cb24bd9fed35f719e4794550b",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case006/metadata.json": "cd46f13e3c8fefbbfb28447cc5b481b4243d1ab3df04260939d6479834176632",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case006/metadata.json": "6ecda0db231eb6abb36e6e0e0a92fdc045ff2935eb65cf8235caf6375982eef4",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case007/metadata.json": "e58747c64d93207caedfc14dea32cea7ee6b532677697ed377b61d060fe482f1",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case007/metadata.json": "f82ce46ab8e9d4dac62a2b0e90251daa11bc217e194ac29341416a5948dc8993",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case008/metadata.json": "9e4ac59f358a75f24481ade4d3a649216e375d6c943f298de75da64d17eeff99",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case008/metadata.json": "f9f8f7c68ebde6f34ccaaad4c7fd312b96d2d780b589ee65cc533d691f793474",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case009/metadata.json": "c283672956ff4e9c917ec23cd4e963621b5f39fc184d76cbcf4fda3bd5e7909d",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case009/metadata.json": "9d2f8bf850c83b66a9850721834b4f06cf3400827638fca27b378e0d3909f3d2",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case010/metadata.json": "2318c8c480175ce4c02acbafc86568bcb73b723182a161171fb7f6fa43fd6aaa",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case010/metadata.json": "6bc1f98dc840116895c80183c016b42304bf43486e064f5312e7fad634444b17",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case011/metadata.json": "4451b143d4538ef98a5f148f115a07fb8426b0fd2d5fbc5b51ae1c3e4a53f6e1",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case011/metadata.json": "dd5c53279ee07d3ec2a29a451e50b8e077a15ff89d631197edec96b737852b28",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case012/metadata.json": "1be60d412099acd40a0a38859d4165fc100edc4ee3fe65a9f4fe3d5cd35b483d",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case012/metadata.json": "115d005c7a5c628399fec2ba063b416044432d57b469bd9323bd8133cf37565f",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case013/metadata.json": "2dfe41836ecf3f06b25904b747a652a07350053e22662bf8327b7a912e364ca5",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case013/metadata.json": "1ad45e14aff681bee3993eedd03d8aa2a95f3a331a7e9cb4eb51e0ff45e3e884",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case014/metadata.json": "044de32c36fee590ae31a89dae4716e8b18a32f8faf910b9ef2ea0a9bb5a39bb",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case014/metadata.json": "a5b9eda54c4707e3d3e00e2f25cdccaaf226901d69e43d6b61c7931d66761463",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case015/metadata.json": "97ff774902abeac829df5a49fea531f66530ba1a17257cb005f922f3ced7a0ed",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case015/metadata.json": "15ddae7b12f2308027d2e329d2ed171c7939e153e68767b80881c5e3bea4d839",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case016/metadata.json": "2d7d8e1bb57024bbb9d79cc33162d8163e04e22dda3f7d4670fab16fecf4618f",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case016/metadata.json": "d269dcc0d45cf56e886006d0b9c6633af9dad0cf677442e009e6b2ab947c67f8",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case017/metadata.json": "ff25ce2e18fe1e59e900e0972097a2409243127e2964f7102cdc10d6b47d9e9c",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case017/metadata.json": "c4fffe25cc4579ec333ec617264087114e7654616ea14ce5db4a490dcf3caaa3",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case018/metadata.json": "d1d58a49878fac22071c1348aa645c35406c8467c4fe675b6527dfad50582564",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case018/metadata.json": "6a9bbccc18757394b7b785e5638a34ba929967608a4b7762e1058f73256c81b4",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case019/metadata.json": "1e65fb47afbad48432e17775faebee9944d6c744f67cc9394ea3f2a7b8d6d775",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case019/metadata.json": "a261d06fc93c7df83a8ea10e8c33b8e510bd938f9e42c6ab2388ca321b741866",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case020/metadata.json": "f518ca6b7366a7e4035a6c1bcc242d2f4c7b14b2876fdd45a18026c3332f1ff6",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case020/metadata.json": "a49ec859f8b0aa5a8c9813e0501b77e2b67ae17c0ef5c35237de5e7032c687f4",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case021/metadata.json": "646fed480c9fd2668436354995db48a5cbcdcee292f444ddd0e14b71b7f9299e",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case021/metadata.json": "cbf82df74387080c009dd79646d7a27ec59043c6ec0312ef38f7b3a1cc7d8591",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case022/metadata.json": "9f6cb21ddc4e30270ad35125b77df16d1d0a6885b71d89e54d9aeea60871c1a2",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case022/metadata.json": "3995b59ee044c3adab5287202728d9f3d2b3231312adc0436a45e1b646632152",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case023/metadata.json": "c319d43242cc99988f2f008d3af00f528ace19e50123fd4a0c75b243c7e7fbbc",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case023/metadata.json": "8e466a0696125ab35055a83858bd96124214e07bc8c3cf7ccdb3ffb6d3b2e516",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case024/metadata.json": "f426bb5646f6eeef631b65f8e4d05c3c558c6244ac01012f21c8126098b83f9c",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case024/metadata.json": "fbc2cc27bee91b0e71f2da213efe85aa14e0499ce515cb9c86cac242b490f25b",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case025/metadata.json": "b5fc784de3d46b75ff7740afbd9dce353b2e56306b191a03ae76754732d06c7a",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case025/metadata.json": "626fc1070e07e1d4d3dd10b21a0a9a16fe551d45e59e5d9dfbfd829c9d6b52b5",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case026/metadata.json": "1b124ca2928a40b7116453c9825338dbd253a6c1e5fa16b1e4ad8d188e0645e2",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard00/plus/plus_case026/metadata.json": "e621f218ea28f20edbb0939f2741049d2e38c6218d0569b22796915a5b9ea4f2",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case027/metadata.json": "1b138527d4b56b23246563e6351343c5bba3052a2cf8f1e8f0360ea522897928",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard01/plus/plus_case027/metadata.json": "7d217fed18e8122af4c185b6ccbe3bce991e0a04031f628407fda8a1f0dd2e1c",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case028/metadata.json": "acab7dbb6e02231d4c050cf08f9ac9ddad327bc4439b56e9d3b506c0c4d1bbc3",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard02/plus/plus_case028/metadata.json": "376b5561bcec453624c4a45a705c1842bb539a369dd15c84b5339aa6be3d5e89",
+    "/path/to/Conv_AI/alignment/v16/outputs/native_eval5000_attempt0/native_official_memory/seed0/plus/plus_case029/metadata.json": "a0517aa0c8ea44dc68023ba3bb6d4471b4dceb0eeca4586976fdc57ad45f2d6c",
+    "/path/to/Conv_AI/alignment/v18/outputs/sharded_eval5000_attempt0/native_memory_theia_current/seed0/shard03/plus/plus_case029/metadata.json": "ea17ba5be9c398b4d1a51394736369f2389e4ff797ec782eba91dfd4c24c45fc"
+  },
+  "limits": "One training seed and40 exposed development cases/10 task-init groups, known augmentation families; not full LIBERO-Plus or unseen-family/state proof. Bootstrap is descriptive, not a calibrated significance claim. Fixed5000, no outcome-selected checkpoint, all gains/losses retained."
+}

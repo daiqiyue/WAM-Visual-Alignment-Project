@@ -1,0 +1,7 @@
+# v20：预先固定的开发结果判定
+
+规则来自已冻结的evaluation/source_plan.json，新增控制结果产生前写入plan.json并冻结代码。净增至少3个OOD成功、至少2个净正任务、clean不低于匹配Memory9/10，才优先复核锁定配方的seed1/2；这不是显著性或目标完成标准。否则只读现有曲线和全部40录像，再决定一次有证据的控制变量。
+
+已完成CPU预检：实际读取v19与v16的80条旧配对。低Theia的4个损失与旧判定一致；旧Memory对Aug虽OOD净+3仍被clean退步保护挡住。另4个谓词边界为明确synthetic correctness checks，不是rollout或模型结果。
+
+CPU6912104依赖原评测调度6911255，之后再依赖实际评测报告CPU成功才执行。当前v20新判定not run。该程序只写next_decision.json，不提交GPU/训练/rollout，不能替代真正的多seed或未用预留评测。旧正式结果不改。

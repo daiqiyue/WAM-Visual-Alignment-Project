@@ -1,0 +1,155 @@
+{
+  "utc": "2026-11-20T22:56:18.042898+00:00",
+  "job": "7204470",
+  "gpu_seconds": 39,
+  "paired_clean": {
+    "clean_t02_i08": "clean_t02_i08"
+  },
+  "results": {
+    "detached": {
+      "results": {
+        "clean_t02_i08": {
+          "success": false,
+          "steps": 520,
+          "telemetry": {
+            "initial_goals": [
+              false,
+              false
+            ],
+            "final_goals": [
+              true,
+              false
+            ],
+            "first_true": [
+              85,
+              null
+            ],
+            "goals": [
+              [
+                "turnon",
+                "flat_stove_1"
+              ],
+              [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ]
+            ],
+            "subjects": {
+              "flat_stove_1": {
+                "movable": false,
+                "contact_geoms": 20,
+                "first_finger_contact": 54,
+                "first_bilateral_contact": 59,
+                "bilateral_control_samples": 35,
+                "movement_over_2cm": null,
+                "max_body_displacement_metres": 0.0,
+                "max_vertical_rise_metres": 0.0
+              },
+              "moka_pot_1": {
+                "movable": true,
+                "contact_geoms": 15,
+                "first_finger_contact": 165,
+                "first_bilateral_contact": null,
+                "bilateral_control_samples": 0,
+                "movement_over_2cm": null,
+                "max_body_displacement_metres": 0.016200754518461466,
+                "max_vertical_rise_metres": 0.007415215205412218
+              }
+            },
+            "subject_bodies": {
+              "flat_stove_1": "flat_stove_1",
+              "moka_pot_1": "moka_pot_1"
+            },
+            "initial_subject_xyz": [
+              [
+                -0.1964154000775812,
+                0.2060747807220875,
+                0.905
+              ],
+              [
+                0.048550403188949945,
+                -0.007937320850965839,
+                0.9661058472495306
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "aligned": {
+      "results": {
+        "clean_t02_i08": {
+          "success": true,
+          "steps": 232,
+          "telemetry": {
+            "initial_goals": [
+              false,
+              false
+            ],
+            "final_goals": [
+              true,
+              true
+            ],
+            "first_true": [
+              85,
+              232
+            ],
+            "goals": [
+              [
+                "turnon",
+                "flat_stove_1"
+              ],
+              [
+                "on",
+                "moka_pot_1",
+                "flat_stove_1_cook_region"
+              ]
+            ],
+            "subjects": {
+              "flat_stove_1": {
+                "movable": false,
+                "contact_geoms": 20,
+                "first_finger_contact": 54,
+                "first_bilateral_contact": 60,
+                "bilateral_control_samples": 33,
+                "movement_over_2cm": null,
+                "max_body_displacement_metres": 0.0,
+                "max_vertical_rise_metres": 0.0
+              },
+              "moka_pot_1": {
+                "movable": true,
+                "contact_geoms": 15,
+                "first_finger_contact": 176,
+                "first_bilateral_contact": 176,
+                "bilateral_control_samples": 57,
+                "movement_over_2cm": 188,
+                "max_body_displacement_metres": 0.24526988469966088,
+                "max_vertical_rise_metres": 0.10872476756026128
+              }
+            },
+            "subject_bodies": {
+              "flat_stove_1": "flat_stove_1",
+              "moka_pot_1": "moka_pot_1"
+            },
+            "initial_subject_xyz": [
+              [
+                -0.1964154000775812,
+                0.2060747807220875,
+                0.905
+              ],
+              [
+                0.048550403188949945,
+                -0.007937320850965839,
+                0.9661058472495306
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  "receipt_sha256": "f99be65ff6dbf2b8672e31e1bc09488c63e17e24b4f61d45d44b9d1448fc68c3",
+  "new_scored_rollouts": 0,
+  "training_updates": 0
+}

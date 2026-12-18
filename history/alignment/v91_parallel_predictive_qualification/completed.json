@@ -1,0 +1,632 @@
+{
+  "status": "completed_all3_bounded16_GPU_CPU_verified",
+  "CPU_job": "7163598",
+  "plan_sha256": "dd23ef305e480163291c31cf76a5b05a1eb3f4a5209691740e759e418edf7cb5",
+  "retained_updates": 48,
+  "total_optimizer_step_calls": 54,
+  "common_initialization_exact": true,
+  "results": [
+    {
+      "status": "completed_bounded16_full_policy_qualification",
+      "utc": "2026-11-18T23:38:47.072038+00:00",
+      "GPU_job": "7163410",
+      "GPU": "NVIDIA H100 80GB HBM3",
+      "resources": {
+        "JobId": "7163410",
+        "JobName": "v91-new-C0-restore16",
+        "MCS_label": "N/A",
+        "Priority": "583339",
+        "Nice": "0",
+        "QOS": "coe-ice",
+        "JobState": "RUNNING",
+        "Reason": "None",
+        "Dependency": "(null)",
+        "Requeue": "0",
+        "Restarts": "0",
+        "BatchFlag": "1",
+        "Reboot": "0",
+        "ExitCode": "0:0",
+        "RunTime": "00:06:35",
+        "TimeLimit": "00:45:00",
+        "TimeMin": "N/A",
+        "SubmitTime": "2026-11-18T18:25:59",
+        "EligibleTime": "2026-11-18T18:25:59",
+        "AccrueTime": "2026-11-18T18:26:00",
+        "StartTime": "2026-11-18T18:26:09",
+        "EndTime": "2026-11-18T19:11:10",
+        "Deadline": "N/A",
+        "PreemptEligibleTime": "2026-11-18T18:56:09",
+        "PreemptTime": "None",
+        "SuspendTime": "None",
+        "SecsPreSuspend": "0",
+        "LastSchedEval": "2026-11-18T18:26:09",
+        "Scheduler": "Backfill",
+        "NumNodes": "1",
+        "NumCPUs": "8",
+        "NumTasks": "1",
+        "CPUs/Task": "8",
+        "ReqB:S:C:T": "0:0:*:*",
+        "ReqTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "AllocTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "Socks/Node": "*",
+        "NtasksPerN:B:S:C": "0:0:*:*",
+        "CoreSpec": "*",
+        "MinCPUsNode": "8",
+        "MinMemoryNode": "96G",
+        "MinTmpDiskNode": "0",
+        "Features": "(null)",
+        "DelayBoot": "00:00:00",
+        "OverSubscribe": "NO",
+        "Exclusive": "NO",
+        "Contiguous": "0",
+        "Licenses": "(null)",
+        "LicensesAlloc": "(null)",
+        "SubmitLine": "sbatch",
+        "TresPerNode": "gres/gpu:h100:1",
+        "TresPerTask": "cpu=8"
+      },
+      "arm": "none",
+      "plan_sha256": "dd23ef305e480163291c31cf76a5b05a1eb3f4a5209691740e759e418edf7cb5",
+      "common_initial_trainables_sha256": "27ad99c97b6cf2f0a6cbefe921cd49fda0c43f80fec9a8d089b7fca5ce46e19e",
+      "original_C0_physical_pairs": [
+        {
+          "sample": "episode190:frame12",
+          "physical8x7_bitwise_exact": true,
+          "actual9queries_and784memory": true
+        },
+        {
+          "sample": "episode33:frame64",
+          "physical8x7_bitwise_exact": true,
+          "actual9queries_and784memory": true
+        }
+      ],
+      "retained_updates": 16,
+      "total_optimizer_step_calls": 18,
+      "verification_lookahead_updates": 2,
+      "all_trainable_tensors": 509,
+      "nonzero_optimizer_parameter_states": 473,
+      "parameters_optimizer_RNG_nextupdate_exact": true,
+      "cold_reconstruction_replay": false,
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v91_parallel_predictive_qualification/none/GPU_7163410/checkpoint_00016.pt",
+        "bytes": 353514013,
+        "sha256": "417d41296190004dbfb811a269c1938b4bb7be1e8d955d10e3ac7c871dd8ebf7",
+        "exact_training_resume_available": true
+      },
+      "initial_validation": 0.0018944912939332426,
+      "final_validation": 0.0018597171889268792,
+      "initial_auxiliary": 0.0,
+      "final_auxiliary": 0.0,
+      "actual_post16_action_to_states_gradient": 4.783497047355922e-07,
+      "teacher_and_loss_head_removed_physical_actions_exact": true,
+      "reset_counter_cache_RNG_replay_exact": true,
+      "teacher_cost": {
+        "actual_encoded_clips": 0
+      },
+      "coverage": {
+        "split": "train",
+        "unique_episodes": 17,
+        "unique_windows": 17,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      },
+      "new_rollouts": 0,
+      "old_model_continuation": false,
+      "automatic_main_training_admitted": false,
+      "capacity": {
+        "utc": "2026-11-18T23:34:23.875548+00:00",
+        "used_bytes": 394406578176,
+        "anticipated_bytes": 1950000000,
+        "cap_bytes": 400000000000,
+        "passed": true,
+        "implementation": "safe_storage atomic-rename retry"
+      },
+      "limits": [
+        "16 updates only; not a convergence/control/OOD result.",
+        "Same-Runtime nonzero replay; independent cold reconstruction still untested.",
+        "No simulator/IPC/physical rollout executed. Initial parity uses2clean windows."
+      ]
+    },
+    {
+      "status": "completed_bounded16_full_policy_qualification",
+      "utc": "2026-11-18T23:38:48.069517+00:00",
+      "GPU_job": "7163411",
+      "GPU": "NVIDIA H100 80GB HBM3",
+      "resources": {
+        "JobId": "7163411",
+        "JobName": "v91-new-C0-restore16",
+        "MCS_label": "N/A",
+        "Priority": "583339",
+        "Nice": "0",
+        "QOS": "coe-ice",
+        "JobState": "RUNNING",
+        "Reason": "None",
+        "Dependency": "(null)",
+        "Requeue": "0",
+        "Restarts": "0",
+        "BatchFlag": "1",
+        "Reboot": "0",
+        "ExitCode": "0:0",
+        "RunTime": "00:06:35",
+        "TimeLimit": "00:45:00",
+        "TimeMin": "N/A",
+        "SubmitTime": "2026-11-18T18:25:59",
+        "EligibleTime": "2026-11-18T18:25:59",
+        "AccrueTime": "Unknown",
+        "StartTime": "2026-11-18T18:26:09",
+        "EndTime": "2026-11-18T19:11:10",
+        "Deadline": "N/A",
+        "PreemptEligibleTime": "2026-11-18T18:56:09",
+        "PreemptTime": "None",
+        "SuspendTime": "None",
+        "SecsPreSuspend": "0",
+        "LastSchedEval": "2026-11-18T18:26:09",
+        "Scheduler": "Backfill",
+        "NumNodes": "1",
+        "NumCPUs": "8",
+        "NumTasks": "1",
+        "CPUs/Task": "8",
+        "ReqB:S:C:T": "0:0:*:*",
+        "ReqTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "AllocTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "Socks/Node": "*",
+        "NtasksPerN:B:S:C": "0:0:*:*",
+        "CoreSpec": "*",
+        "MinCPUsNode": "8",
+        "MinMemoryNode": "96G",
+        "MinTmpDiskNode": "0",
+        "Features": "(null)",
+        "DelayBoot": "00:00:00",
+        "OverSubscribe": "NO",
+        "Exclusive": "NO",
+        "Contiguous": "0",
+        "Licenses": "(null)",
+        "LicensesAlloc": "(null)",
+        "SubmitLine": "sbatch",
+        "TresPerNode": "gres/gpu:h100:1",
+        "TresPerTask": "cpu=8"
+      },
+      "arm": "current",
+      "plan_sha256": "dd23ef305e480163291c31cf76a5b05a1eb3f4a5209691740e759e418edf7cb5",
+      "common_initial_trainables_sha256": "27ad99c97b6cf2f0a6cbefe921cd49fda0c43f80fec9a8d089b7fca5ce46e19e",
+      "original_C0_physical_pairs": [
+        {
+          "sample": "episode190:frame12",
+          "physical8x7_bitwise_exact": true,
+          "actual9queries_and784memory": true
+        },
+        {
+          "sample": "episode33:frame64",
+          "physical8x7_bitwise_exact": true,
+          "actual9queries_and784memory": true
+        }
+      ],
+      "retained_updates": 16,
+      "total_optimizer_step_calls": 18,
+      "verification_lookahead_updates": 2,
+      "all_trainable_tensors": 509,
+      "nonzero_optimizer_parameter_states": 509,
+      "parameters_optimizer_RNG_nextupdate_exact": true,
+      "cold_reconstruction_replay": false,
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v91_parallel_predictive_qualification/current/GPU_7163411/checkpoint_00016.pt",
+        "bytes": 406104125,
+        "sha256": "67e6643ca1f75b919c1fc7a14690b83c4afcce2f2a5de77e4c37973042bb5869",
+        "exact_training_resume_available": true
+      },
+      "initial_validation": 0.0018944912939332426,
+      "final_validation": 0.00184962107159663,
+      "initial_auxiliary": 2.9654685974121096,
+      "final_auxiliary": 2.9632333278656007,
+      "actual_post16_action_to_states_gradient": 1.2133308473494253e-06,
+      "teacher_and_loss_head_removed_physical_actions_exact": true,
+      "reset_counter_cache_RNG_replay_exact": true,
+      "teacher_cost": {
+        "actual_encoded_clips": 666,
+        "encoding_seconds": 17.126795711461455,
+        "cache_hits": 21,
+        "cache_misses": 37,
+        "cache_entries": 37,
+        "cache_max_entries": 64,
+        "feature_disk_writes": 0,
+        "all_parameters_frozen": true,
+        "preprocessing": "official deterministic resize292/center_crop256/normalization; exactlyfour suppliedframes; no sampling/augmentation",
+        "loss_only": true,
+        "real_future_in_policy_input": false
+      },
+      "coverage": {
+        "split": "train",
+        "unique_episodes": 17,
+        "unique_windows": 17,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      },
+      "new_rollouts": 0,
+      "old_model_continuation": false,
+      "automatic_main_training_admitted": false,
+      "capacity": {
+        "utc": "2026-11-18T23:34:23.875567+00:00",
+        "used_bytes": 394406578176,
+        "anticipated_bytes": 1950000000,
+        "cap_bytes": 400000000000,
+        "passed": true,
+        "implementation": "safe_storage atomic-rename retry"
+      },
+      "limits": [
+        "16 updates only; not a convergence/control/OOD result.",
+        "Same-Runtime nonzero replay; independent cold reconstruction still untested.",
+        "No simulator/IPC/physical rollout executed. Initial parity uses2clean windows."
+      ]
+    },
+    {
+      "status": "completed_bounded16_full_policy_qualification",
+      "utc": "2026-11-18T23:51:03.461702+00:00",
+      "GPU_job": "7163578",
+      "GPU": "NVIDIA H100 80GB HBM3",
+      "resources": {
+        "JobId": "7163578",
+        "JobName": "v91-future-GPU-recovery",
+        "MCS_label": "N/A",
+        "Priority": "583339",
+        "Nice": "0",
+        "QOS": "coe-ice",
+        "JobState": "RUNNING",
+        "Reason": "None",
+        "Dependency": "(null)",
+        "Requeue": "0",
+        "Restarts": "0",
+        "BatchFlag": "1",
+        "Reboot": "0",
+        "ExitCode": "0:0",
+        "RunTime": "00:03:31",
+        "TimeLimit": "00:45:00",
+        "TimeMin": "N/A",
+        "SubmitTime": "2026-11-18T18:41:25",
+        "EligibleTime": "2026-11-18T18:41:25",
+        "AccrueTime": "2026-11-18T18:41:26",
+        "StartTime": "2026-11-18T18:41:50",
+        "EndTime": "2026-11-18T19:26:51",
+        "Deadline": "N/A",
+        "PreemptEligibleTime": "2026-11-18T19:11:50",
+        "PreemptTime": "None",
+        "SuspendTime": "None",
+        "SecsPreSuspend": "0",
+        "LastSchedEval": "2026-11-18T18:41:50",
+        "Scheduler": "Backfill",
+        "NumNodes": "1",
+        "NumCPUs": "8",
+        "NumTasks": "1",
+        "CPUs/Task": "8",
+        "ReqB:S:C:T": "0:0:*:*",
+        "ReqTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "AllocTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "Socks/Node": "*",
+        "NtasksPerN:B:S:C": "0:0:*:*",
+        "CoreSpec": "*",
+        "MinCPUsNode": "8",
+        "MinMemoryNode": "96G",
+        "MinTmpDiskNode": "0",
+        "Features": "(null)",
+        "DelayBoot": "00:00:00",
+        "OverSubscribe": "NO",
+        "Exclusive": "NO",
+        "Contiguous": "0",
+        "Licenses": "(null)",
+        "LicensesAlloc": "(null)",
+        "SubmitLine": "sbatch",
+        "--exclude": "compute-node",
+        "TresPerNode": "gres/gpu:h100:1",
+        "TresPerTask": "cpu=8"
+      },
+      "arm": "future",
+      "plan_sha256": "dd23ef305e480163291c31cf76a5b05a1eb3f4a5209691740e759e418edf7cb5",
+      "common_initial_trainables_sha256": "27ad99c97b6cf2f0a6cbefe921cd49fda0c43f80fec9a8d089b7fca5ce46e19e",
+      "original_C0_physical_pairs": [
+        {
+          "sample": "episode190:frame12",
+          "physical8x7_bitwise_exact": true,
+          "actual9queries_and784memory": true
+        },
+        {
+          "sample": "episode33:frame64",
+          "physical8x7_bitwise_exact": true,
+          "actual9queries_and784memory": true
+        }
+      ],
+      "retained_updates": 16,
+      "total_optimizer_step_calls": 18,
+      "verification_lookahead_updates": 2,
+      "all_trainable_tensors": 509,
+      "nonzero_optimizer_parameter_states": 509,
+      "parameters_optimizer_RNG_nextupdate_exact": true,
+      "cold_reconstruction_replay": false,
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v91_parallel_predictive_qualification/future/GPU_7163578/checkpoint_00016.pt",
+        "bytes": 406104125,
+        "sha256": "495db1cc5b0c19ce7f0aee2b002951c9eff82e3ac58719beb63e4fdd2712a0fb",
+        "exact_training_resume_available": true
+      },
+      "initial_validation": 0.0018944912939332426,
+      "final_validation": 0.0018398403713945299,
+      "initial_auxiliary": 2.6635053992271422,
+      "final_auxiliary": 2.644756758213043,
+      "actual_post16_action_to_states_gradient": 1.1056506536988309e-06,
+      "teacher_and_loss_head_removed_physical_actions_exact": true,
+      "reset_counter_cache_RNG_replay_exact": true,
+      "teacher_cost": {
+        "actual_encoded_clips": 666,
+        "encoding_seconds": 6.899099783040583,
+        "cache_hits": 21,
+        "cache_misses": 37,
+        "cache_entries": 37,
+        "cache_max_entries": 64,
+        "feature_disk_writes": 0,
+        "all_parameters_frozen": true,
+        "preprocessing": "official deterministic resize292/center_crop256/normalization; exactlyfour suppliedframes; no sampling/augmentation",
+        "loss_only": true,
+        "real_future_in_policy_input": false
+      },
+      "coverage": {
+        "split": "train",
+        "unique_episodes": 17,
+        "unique_windows": 17,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      },
+      "new_rollouts": 0,
+      "old_model_continuation": false,
+      "automatic_main_training_admitted": false,
+      "capacity": {
+        "utc": "2026-11-18T23:47:00.669543+00:00",
+        "used_bytes": 395167800320,
+        "anticipated_bytes": 1950000000,
+        "cap_bytes": 400000000000,
+        "passed": true,
+        "implementation": "safe_storage atomic-rename retry"
+      },
+      "limits": [
+        "16 updates only; not a convergence/control/OOD result.",
+        "Same-Runtime nonzero replay; independent cold reconstruction still untested.",
+        "No simulator/IPC/physical rollout executed. Initial parity uses2clean windows."
+      ]
+    }
+  ],
+  "actual_post16_action_to_state_gradient_positive_all": true,
+  "new_rollouts": 0,
+  "automatic_main_training_admitted": false,
+  "cold_reconstruction_tested": false
+}

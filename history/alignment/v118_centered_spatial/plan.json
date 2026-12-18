@@ -1,0 +1,30 @@
+{
+  "utc": "2026-11-20T07:20:29.311263+00:00",
+  "status": "locked_before_extraction",
+  "sources": {
+    "alignment/v118_centered_spatial/screen.py": "2b352e9b20f39c8a12f8fa8b1260e8a1eafd7ab21c34c3ac6aa90d333de37dbb",
+    "alignment/v118_centered_spatial/SCREEN_CPU.sbatch": "8c93d6c736997aff2944ce86b8dd0b7f65650e7ff687179535eff0703d6a61fb",
+    "alignment/v116_view_intervention/plan.json": "0d8461a110a9d9078078137663c39190d943c9c65b255911bb2b0665b02fb2a3",
+    "alignment/v113_grouped_patch_alignment/teacher_BG_CPU_7186367.json": "24fe29f38b4905b1d18bf9e39448857c80ae049ae3eda823ccb86e7eede9e09f",
+    "alignment/v113_grouped_patch_alignment/diagnose_teacher_background.py": "df624c982c8daec873b833fe8d9021c44aad02b77dd5e53431d188171f95707f",
+    "alignment/v113_grouped_patch_alignment/teacher.py": "bd4e0ec18bbb0490b58423b7ceecd22ac7edbef8450391e706d339fb1169fc60",
+    "alignment/v113_grouped_patch_alignment/model.py": "9947148725f1175bca1fa9bb139e4ffd96b48462d9e6ea81a2e0e94564bc4d75"
+  },
+  "teacher_weights_sha256": "7a6f7b3b9fa4b8732e707476a03cd6cdce210048582f21aafb7991c17d98e362",
+  "variants": [
+    "raw_affinity",
+    "centered_affinity"
+  ],
+  "cases": 140,
+  "same_physics_ood_pairs": 120,
+  "unperturbed_references": 10,
+  "wrist_background_criterion": {
+    "max_centered_to_raw_median_ratio": 0.9,
+    "min_improved_pairs": 26
+  },
+  "statistic": "Median of OOD same-state affinity RMS divided by within-task clean different-init RMS; off-diagonal entries only",
+  "scope": "Diagnostic on previously exposed starts. Proposed follow-up trains only on clean LIBERO-10.",
+  "fit": false,
+  "new_rollouts": 0,
+  "identity_sha256": "bb232701105410e9ca9dd5d193e7ab89632bc9d857027cf6609f8725fea5dffd"
+}

@@ -1,0 +1,64 @@
+{
+  "utc": "2026-11-18T06:22:13.458356+00:00",
+  "status": "completed_all140_CPU_paired_analysis",
+  "jobs": {
+    "deployment_GPU": 7153037,
+    "eval_shard0_GPU": 7153038,
+    "eval_shard1_GPU": 7153039,
+    "eval_shard2_GPU": 7153040,
+    "eval_shard3_GPU": 7153041,
+    "eval_shard4_GPU": 7153042,
+    "eval_shard5_GPU": 7153043,
+    "eval_shard6_GPU": 7153044,
+    "analysis_CPU": null,
+    "analysis_CPU_cancelled_before_start": 7153045,
+    "analysis_execution": "CPU-only existing analyzer, local metadata driver waiting for all seven shards, no GPU/no rollouts",
+    "analysis_driver": "CPU_analysis_driver.json"
+  },
+  "target_new_development_rollouts": 140,
+  "completed_new_rollouts": 140,
+  "new_training_updates": 0,
+  "matched_control": "v56uniform20k",
+  "checkpoint_step": 20000,
+  "scope": "previouslyexposedLong10subset, not fullPlus or unseenfinal",
+  "additional_asset_reservation_bytes": 2000000000,
+  "shared_cap_bytes": 400000000000,
+  "analysis_execution": "completed CPU_analysis_driver.json",
+  "rates": {
+    "Clean": {
+      "successes": 19,
+      "control_successes": 20,
+      "trials": 20,
+      "gains": 0,
+      "losses": 1
+    },
+    "Light Conditions": {
+      "successes": 34,
+      "control_successes": 34,
+      "trials": 40,
+      "gains": 2,
+      "losses": 2
+    },
+    "Background Textures": {
+      "successes": 10,
+      "control_successes": 11,
+      "trials": 40,
+      "gains": 1,
+      "losses": 2
+    },
+    "Sensor Noise": {
+      "successes": 19,
+      "control_successes": 20,
+      "trials": 40,
+      "gains": 1,
+      "losses": 2
+    },
+    "OOD": {
+      "successes": 63,
+      "control_successes": 65,
+      "trials": 120,
+      "gains": 4,
+      "losses": 6
+    }
+  }
+}

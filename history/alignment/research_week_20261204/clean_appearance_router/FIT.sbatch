@@ -1,0 +1,26 @@
+#!/bin/bash
+#SBATCH --job-name=cosmos-clean-appearance-fit
+#SBATCH --account=YOUR_ACCOUNT
+#SBATCH --qos=coc-ice
+#SBATCH --partition=ice-cpu
+#SBATCH --cpus-per-task=10
+#SBATCH --mem=32G
+#SBATCH --time=00:35:00
+#SBATCH --no-requeue
+#SBATCH --output=alignment/research_week_20261204/clean_appearance_router/fit-%j.log
+set -euo pipefail
+export CUDA_VISIBLE_DEVICES='' OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+export PYTHONPATH="$PWD/alignment:$PWD/alignment/scripts:$PWD/alignment/env_overlay:$PWD/phase1:$PWD/phase1/scripts"
+export LD_LIBRARY_PATH="$PWD/alignment/env_overlay/native/root/usr/lib64${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+out="$PWD/alignment/research_week_20261204/clean_appearance_router/fit_$SLURM_JOB_ID"
+mkdir "$out"
+module=research_week_20261204.clean_appearance_router.fit
+pids=()
+for t in {0..9}; do
+    phase1/envs/models/bin/python -Bu -m "$module" "$t" "$out" > "$out/task-$t.log" 2>&1 &
+    pids+=("$!")
+done
+failed=0
+for pid in "${pids[@]}"; do wait "$pid" || failed=1; done
+test "$failed" -eq 0
+phase1/envs/models/bin/python -Bu -m "$module" fit "$out"

@@ -1,0 +1,937 @@
+{
+  "status": "completed_all3_action_key16_GPU_CPU_verified",
+  "utc": "2026-11-19T13:54:49.616765+00:00",
+  "CPU_job": "7171247",
+  "results": [
+    {
+      "status": "completed_action_key16_GPU_pending_CPU",
+      "utc": "2026-11-19T13:54:06.488134+00:00",
+      "GPU_job": "7171312",
+      "resources": {
+        "JobId": "7171312",
+        "ArrayJobId": "7171246",
+        "ArrayTaskId": "0",
+        "ArrayTaskThrottle": "3",
+        "JobName": "v106-key-native-relation16",
+        "MCS_label": "N/A",
+        "Priority": "583339",
+        "Nice": "0",
+        "QOS": "coe-ice",
+        "JobState": "RUNNING",
+        "Reason": "None",
+        "Dependency": "(null)",
+        "Requeue": "0",
+        "Restarts": "0",
+        "BatchFlag": "1",
+        "Reboot": "0",
+        "ExitCode": "0:0",
+        "RunTime": "00:06:17",
+        "TimeLimit": "00:45:00",
+        "TimeMin": "N/A",
+        "SubmitTime": "2026-11-19T08:43:41",
+        "EligibleTime": "2026-11-19T08:45:40",
+        "AccrueTime": "2026-11-19T08:45:41",
+        "StartTime": "2026-11-19T08:45:41",
+        "EndTime": "2026-11-19T09:30:41",
+        "Deadline": "N/A",
+        "PreemptEligibleTime": "2026-11-19T09:15:41",
+        "PreemptTime": "None",
+        "SuspendTime": "None",
+        "SecsPreSuspend": "0",
+        "LastSchedEval": "2026-11-19T08:45:41",
+        "Scheduler": "Main",
+        "NumNodes": "1",
+        "NumCPUs": "8",
+        "NumTasks": "1",
+        "CPUs/Task": "8",
+        "ReqB:S:C:T": "0:0:*:*",
+        "ReqTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "AllocTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "Socks/Node": "*",
+        "NtasksPerN:B:S:C": "0:0:*:*",
+        "CoreSpec": "*",
+        "MinCPUsNode": "8",
+        "MinMemoryNode": "96G",
+        "MinTmpDiskNode": "0",
+        "Features": "platinum8462y+",
+        "DelayBoot": "00:00:00",
+        "OverSubscribe": "NO",
+        "Exclusive": "NO",
+        "Contiguous": "0",
+        "Licenses": "(null)",
+        "LicensesAlloc": "(null)",
+        "SubmitLine": "sbatch",
+        "--dependency": "afterok:7171245",
+        "--array": "0-2%3",
+        "TresPerNode": "gres/gpu:h100:1",
+        "TresPerTask": "cpu=8"
+      },
+      "arm": "none",
+      "common_initial_trainables_sha256": "b53083b21814b2b3a504a596c36c5958207950f99907f60b1c7c59442b0c7cd0",
+      "plan_sha256": "5296f057ca97bdff15b5bcb51b4770420e1790a3129e689f0938893825aa88da",
+      "retained_updates": 16,
+      "actual_step_calls": 18,
+      "retained_update_seconds": [
+        33.890356274088845,
+        5.086683386936784,
+        5.164727036841214,
+        5.168124382849783,
+        5.172350521199405,
+        5.201986665837467,
+        5.268684237962589,
+        5.387049000011757,
+        5.202400326030329,
+        5.129018867155537,
+        1.1647935670334846,
+        1.0981656659860164,
+        1.1487245769239962,
+        1.3106669101398438,
+        1.1252708840183914,
+        1.1584415268152952
+      ],
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v106_action_key_qualification/none/GPU_7171312/checkpoint_00016.pt.gz",
+        "bytes": 91074550,
+        "sha256": "345128da3eecf9ee62e7928ee35d5e68aea7385a46b9dd4646b8c2b22844b71e",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98396181,
+        "uncompressed_sha256": "fa32363164df089995731b65ec1a551da161a35ce7e23de19c00c1b31f1eebae",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "optimizer_RNG_parameters_next_update_exact": true,
+      "teacher_removed_actions_exact": true,
+      "native8routes_4samplingsteps": true,
+      "physical_action_shape": [
+        8,
+        7
+      ],
+      "coverage": {
+        "split": "train",
+        "unique_episodes": 16,
+        "unique_windows": 16,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      },
+      "coverage_including_two_rolledback17th_update_probes": {
+        "split": "train",
+        "unique_episodes": 17,
+        "unique_windows": 17,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      },
+      "first_update": {
+        "step": 1,
+        "sample": "episode190:frame12",
+        "action_loss": 0.001293741981498897,
+        "auxiliary_KL": 0.0,
+        "video_loss": 0.0031155748292803764,
+        "gradient_norm": 0.014278915710747242,
+        "weight": 0.0028814234069235284,
+        "diagnostics": {
+          "action_to_native_H17": 8.174937829608098e-05,
+          "GT_future_in_actor": false
+        }
+      },
+      "last_update": {
+        "step": 16,
+        "sample": "episode241:frame152",
+        "action_loss": 0.0005781344952993095,
+        "auxiliary_KL": 0.0,
+        "video_loss": 0.03489655256271362,
+        "gradient_norm": 0.006816752254962921,
+        "weight": 0.0028814234069235284,
+        "diagnostics": null
+      },
+      "checkpoint_parameter_sha256": "45e189c8fd632bdb5262455032552590db16b0d176088b64b74c738cbfa1dd8d",
+      "teacher_cost": null,
+      "main_training_admitted": false,
+      "new_rollouts": 0
+    },
+    {
+      "status": "completed_action_key16_GPU_pending_CPU",
+      "utc": "2026-11-19T13:54:10.341579+00:00",
+      "GPU_job": "7171313",
+      "resources": {
+        "JobId": "7171313",
+        "ArrayJobId": "7171246",
+        "ArrayTaskId": "1",
+        "ArrayTaskThrottle": "3",
+        "JobName": "v106-key-native-relation16",
+        "MCS_label": "N/A",
+        "Priority": "583339",
+        "Nice": "0",
+        "QOS": "coe-ice",
+        "JobState": "RUNNING",
+        "Reason": "None",
+        "Dependency": "(null)",
+        "Requeue": "0",
+        "Restarts": "0",
+        "BatchFlag": "1",
+        "Reboot": "0",
+        "ExitCode": "0:0",
+        "RunTime": "00:06:17",
+        "TimeLimit": "00:45:00",
+        "TimeMin": "N/A",
+        "SubmitTime": "2026-11-19T08:43:41",
+        "EligibleTime": "2026-11-19T08:45:40",
+        "AccrueTime": "Unknown",
+        "StartTime": "2026-11-19T08:45:41",
+        "EndTime": "2026-11-19T09:30:41",
+        "Deadline": "N/A",
+        "PreemptEligibleTime": "2026-11-19T09:15:41",
+        "PreemptTime": "None",
+        "SuspendTime": "None",
+        "SecsPreSuspend": "0",
+        "LastSchedEval": "2026-11-19T08:45:41",
+        "Scheduler": "Main",
+        "NumNodes": "1",
+        "NumCPUs": "8",
+        "NumTasks": "1",
+        "CPUs/Task": "8",
+        "ReqB:S:C:T": "0:0:*:*",
+        "ReqTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "AllocTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "Socks/Node": "*",
+        "NtasksPerN:B:S:C": "0:0:*:*",
+        "CoreSpec": "*",
+        "MinCPUsNode": "8",
+        "MinMemoryNode": "96G",
+        "MinTmpDiskNode": "0",
+        "Features": "platinum8462y+",
+        "DelayBoot": "00:00:00",
+        "OverSubscribe": "NO",
+        "Exclusive": "NO",
+        "Contiguous": "0",
+        "Licenses": "(null)",
+        "LicensesAlloc": "(null)",
+        "SubmitLine": "sbatch",
+        "--dependency": "afterok:7171245",
+        "--array": "0-2%3",
+        "TresPerNode": "gres/gpu:h100:1",
+        "TresPerTask": "cpu=8"
+      },
+      "arm": "current",
+      "common_initial_trainables_sha256": "b53083b21814b2b3a504a596c36c5958207950f99907f60b1c7c59442b0c7cd0",
+      "plan_sha256": "5296f057ca97bdff15b5bcb51b4770420e1790a3129e689f0938893825aa88da",
+      "retained_updates": 16,
+      "actual_step_calls": 18,
+      "retained_update_seconds": [
+        21.94656495586969,
+        5.428853078978136,
+        5.46665187808685,
+        5.528144830837846,
+        5.450867527164519,
+        5.5304428450763226,
+        5.552288104780018,
+        5.649931740947068,
+        5.468340971972793,
+        5.3839134408626705,
+        1.355980603955686,
+        1.3520554569549859,
+        1.4021716711577028,
+        1.4076528360601515,
+        1.5167934941127896,
+        1.399273794842884
+      ],
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v106_action_key_qualification/current/GPU_7171313/checkpoint_00016.pt.gz",
+        "bytes": 91073199,
+        "sha256": "1789a866207bb844af31f04630f4b66b682192bc86330cd3fc0be00f4607c937",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98396181,
+        "uncompressed_sha256": "01e176bc1fe7cd21e0b3fa2c2ba70426ba6b5539a1d19debbd78cc244b9cb8c5",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "optimizer_RNG_parameters_next_update_exact": true,
+      "teacher_removed_actions_exact": true,
+      "native8routes_4samplingsteps": true,
+      "physical_action_shape": [
+        8,
+        7
+      ],
+      "coverage": {
+        "split": "train",
+        "unique_episodes": 16,
+        "unique_windows": 16,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      },
+      "coverage_including_two_rolledback17th_update_probes": {
+        "split": "train",
+        "unique_episodes": 17,
+        "unique_windows": 17,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      },
+      "first_update": {
+        "step": 1,
+        "sample": "episode190:frame12",
+        "action_loss": 0.001293741981498897,
+        "auxiliary_KL": 1.9891332387924194,
+        "video_loss": 0.0031155748292803764,
+        "gradient_norm": 0.014279252849519253,
+        "weight": 0.0028814234069235284,
+        "diagnostics": {
+          "action_to_native_H17": 8.174937829608098e-05,
+          "GT_future_in_actor": false,
+          "auxiliary_to_video_LoRA": 0.06587394369782638
+        }
+      },
+      "last_update": {
+        "step": 16,
+        "sample": "episode241:frame152",
+        "action_loss": 0.0005716713494621217,
+        "auxiliary_KL": 1.81723952293396,
+        "video_loss": 0.03484637662768364,
+        "gradient_norm": 0.0066102491691708565,
+        "weight": 0.0028814234069235284,
+        "diagnostics": null
+      },
+      "checkpoint_parameter_sha256": "5b9206c92b41554c99ef80e639ce57d3197ba040e61b02d171c2cc2982733eba",
+      "teacher_cost": {
+        "actual_encoded_clips": 306,
+        "encoding_seconds": 14.668893849942833,
+        "cache_hits": 1,
+        "cache_misses": 17,
+        "cache_entries": 17,
+        "cache_max_entries": 64,
+        "feature_disk_writes": 0,
+        "all_parameters_frozen": true,
+        "preprocessing": "official deterministic resize292/center_crop256/normalization; exactlyfour suppliedframes; no sampling/augmentation",
+        "loss_only": true,
+        "real_future_in_policy_input": false
+      },
+      "main_training_admitted": false,
+      "new_rollouts": 0
+    },
+    {
+      "status": "completed_action_key16_GPU_pending_CPU",
+      "utc": "2026-11-19T13:54:10.850459+00:00",
+      "GPU_job": "7171246",
+      "resources": {
+        "JobId": "7171312",
+        "ArrayJobId": "7171246",
+        "ArrayTaskId": "0",
+        "ArrayTaskThrottle": "3",
+        "JobName": "v106-key-native-relation16",
+        "MCS_label": "N/A",
+        "Priority": "583339",
+        "Nice": "0",
+        "QOS": "coe-ice",
+        "JobState": "RUNNING",
+        "Reason": "None",
+        "Dependency": "(null)",
+        "Requeue": "0",
+        "Restarts": "0",
+        "BatchFlag": "1",
+        "Reboot": "0",
+        "ExitCode": "0:0",
+        "RunTime": "00:06:17",
+        "TimeLimit": "00:45:00",
+        "TimeMin": "N/A",
+        "SubmitTime": "2026-11-19T08:43:41",
+        "EligibleTime": "2026-11-19T08:45:40",
+        "AccrueTime": "2026-11-19T08:45:41",
+        "StartTime": "2026-11-19T08:45:41",
+        "EndTime": "2026-11-19T09:30:41",
+        "Deadline": "N/A",
+        "PreemptEligibleTime": "2026-11-19T09:15:41",
+        "PreemptTime": "None",
+        "SuspendTime": "None",
+        "SecsPreSuspend": "0",
+        "LastSchedEval": "2026-11-19T08:45:41",
+        "Scheduler": "Main",
+        "NumNodes": "1",
+        "NumCPUs": "8",
+        "NumTasks": "1",
+        "CPUs/Task": "8",
+        "ReqB:S:C:T": "0:0:*:*",
+        "ReqTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "AllocTRES": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+        "Socks/Node": "*",
+        "NtasksPerN:B:S:C": "0:0:*:*",
+        "CoreSpec": "*",
+        "MinCPUsNode": "8",
+        "MinMemoryNode": "96G",
+        "MinTmpDiskNode": "0",
+        "Features": "platinum8462y+",
+        "DelayBoot": "00:00:00",
+        "OverSubscribe": "NO",
+        "Exclusive": "NO",
+        "Contiguous": "0",
+        "Licenses": "(null)",
+        "LicensesAlloc": "(null)",
+        "SubmitLine": "sbatch",
+        "--dependency": "afterok:7171245",
+        "--array": "0-2%3",
+        "TresPerNode": "gres/gpu:h100:1",
+        "TresPerTask": "cpu=8"
+      },
+      "arm": "future",
+      "common_initial_trainables_sha256": "b53083b21814b2b3a504a596c36c5958207950f99907f60b1c7c59442b0c7cd0",
+      "plan_sha256": "5296f057ca97bdff15b5bcb51b4770420e1790a3129e689f0938893825aa88da",
+      "retained_updates": 16,
+      "actual_step_calls": 18,
+      "retained_update_seconds": [
+        27.107588678132743,
+        5.549968420062214,
+        5.518513334915042,
+        5.614546675933525,
+        5.516707337927073,
+        5.505323202116415,
+        5.771725279977545,
+        5.541919277980924,
+        5.510874804807827,
+        5.447415248956531,
+        1.3587510539218783,
+        1.3584355199709535,
+        1.406254380941391,
+        1.5667282270733267,
+        1.3793964982032776,
+        1.4196544999722391
+      ],
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v106_action_key_qualification/future/GPU_7171246/checkpoint_00016.pt.gz",
+        "bytes": 91082919,
+        "sha256": "a8253b7542c6ce265e760d1967e6f4351485828cff83fb1864cc13b7ce926e7b",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98396181,
+        "uncompressed_sha256": "6abbb846a279684f497dd8a448f1c41b6b3dbfb94652161c7d5130877618139b",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "optimizer_RNG_parameters_next_update_exact": true,
+      "teacher_removed_actions_exact": true,
+      "native8routes_4samplingsteps": true,
+      "physical_action_shape": [
+        8,
+        7
+      ],
+      "coverage": {
+        "split": "train",
+        "unique_episodes": 16,
+        "unique_windows": 16,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      },
+      "coverage_including_two_rolledback17th_update_probes": {
+        "split": "train",
+        "unique_episodes": 17,
+        "unique_windows": 17,
+        "episodes": [
+          0,
+          45,
+          50,
+          139,
+          168,
+          190,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338
+        ],
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "per_task": {
+          "0": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "1": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "2": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "3": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "4": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "5": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "6": {
+            "episodes": 2,
+            "windows": 2
+          },
+          "7": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "8": {
+            "episodes": 1,
+            "windows": 1
+          },
+          "9": {
+            "episodes": 1,
+            "windows": 1
+          }
+        }
+      },
+      "first_update": {
+        "step": 1,
+        "sample": "episode190:frame12",
+        "action_loss": 0.001293741981498897,
+        "auxiliary_KL": 1.3424403667449951,
+        "video_loss": 0.0031155748292803764,
+        "gradient_norm": 0.014278574846684933,
+        "weight": 0.0028814234069235284,
+        "diagnostics": {
+          "action_to_native_H17": 8.174937829608098e-05,
+          "GT_future_in_actor": false,
+          "auxiliary_to_video_LoRA": 0.04896958629638016
+        }
+      },
+      "last_update": {
+        "step": 16,
+        "sample": "episode241:frame152",
+        "action_loss": 0.0005680543254129589,
+        "auxiliary_KL": 1.3292075395584106,
+        "video_loss": 0.034841205924749374,
+        "gradient_norm": 0.006464459467679262,
+        "weight": 0.0028814234069235284,
+        "diagnostics": null
+      },
+      "checkpoint_parameter_sha256": "23c80940b9001cdb5ac00ea95bda1f6dead136247c0af246c40e02f86a7b5b94",
+      "teacher_cost": {
+        "actual_encoded_clips": 306,
+        "encoding_seconds": 19.699008921161294,
+        "cache_hits": 1,
+        "cache_misses": 17,
+        "cache_entries": 17,
+        "cache_max_entries": 64,
+        "feature_disk_writes": 0,
+        "all_parameters_frozen": true,
+        "preprocessing": "official deterministic resize292/center_crop256/normalization; exactlyfour suppliedframes; no sampling/augmentation",
+        "loss_only": true,
+        "real_future_in_policy_input": false
+      },
+      "main_training_admitted": false,
+      "new_rollouts": 0
+    }
+  ],
+  "common_initialization_exact": true,
+  "retained_updates": 48,
+  "actual_step_calls": 54,
+  "checkpoint_FP32_optimizer_RNG_sources_verified": true,
+  "new_rollouts": 0,
+  "main_training_admitted": false,
+  "scope": "True16-update qualification and next-update restore; not convergence, control or OOD benefit."
+}

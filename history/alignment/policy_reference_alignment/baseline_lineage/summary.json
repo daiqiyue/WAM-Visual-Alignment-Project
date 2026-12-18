@@ -1,0 +1,62 @@
+{
+  "utc": "2026-11-24T17:14:46.892181+00:00",
+  "common_checkpoint": {
+    "step": 10000,
+    "receipt": {
+      "path": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/training/checkpoint_10000.pt.gz",
+      "bytes": 90760512,
+      "sha256": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+      "format": "gzip_of_original_torch_serialization",
+      "uncompressed_bytes": 98544981,
+      "uncompressed_sha256": "881fb6b7d65d6afbc436079f49932b4329b1f9f2fef830b2abe18683337f7a44",
+      "exact_training_resume_available": true,
+      "tensor_or_optimizer_precision_changed": false
+    },
+    "full_restore_exact": true,
+    "fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8",
+    "validation": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/GPU_7205171/validation_10000.json",
+    "validation_sha256": "3b7999d8ea7b806b8747de68b2cab896e70becfc0bd19eccc9b51147eec85b75"
+  },
+  "prior_stage_new_action_updates": 5000,
+  "prior_stage_actual_auxiliary_slots": 1250,
+  "auxiliary_labeled_train_episodes": 179,
+  "auxiliary_labeled_tasks": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7
+  ],
+  "prior_auxiliary_weight_calibration": 0.0010035097715444862,
+  "supervisor": "/path/to/Conv_AI/alignment/v183_wrist_object_alignment/GPU_7204903/wrist_readout.npz",
+  "prior_stage_original_clean_only": true,
+  "prior_no_teacher_in_policy": true,
+  "all_new_four_comparison_cells_share_this_initialization": true,
+  "sources": {
+    "alignment/v184_query_free_wrist_policy/production/plan.json": {
+      "snapshot": "alignment/policy_reference_alignment/baseline_lineage/0_plan.json",
+      "sha256": "524419c0692d82cd15e8e1bb9608085b4c19f16e895af8293670d5a294b58259"
+    },
+    "alignment/v184_query_free_wrist_policy/production/GPU_7205171/completed.json": {
+      "snapshot": "alignment/policy_reference_alignment/baseline_lineage/1_completed.json",
+      "sha256": "b8e9be180b28562ec38b6affdf88b2db1c1c15836f83cc9da7eb185fdef5d626"
+    },
+    "alignment/v184_query_free_wrist_policy/production/GPU_7205171/updates.jsonl": {
+      "snapshot": "alignment/policy_reference_alignment/baseline_lineage/2_updates.jsonl",
+      "sha256": "db5b8fd88dea7b9f4b758a29d0cac1f564d76a2af4c8701b33effbf2f71ed38f"
+    },
+    "alignment/v184_query_free_wrist_policy/production.py": {
+      "snapshot": "alignment/policy_reference_alignment/baseline_lineage/3_production.py",
+      "sha256": "aeebc9f86e3c0d67eb53a81512e924e046bf0dc33efef3122b8a2b68c13e9e01"
+    },
+    "alignment/v183_wrist_object_alignment/README.md": {
+      "snapshot": "alignment/policy_reference_alignment/baseline_lineage/4_README.md",
+      "sha256": "6ef784d41d7c3e4b69c91886bc9de2e0c9006e53d697a9673b48916d5c33062d"
+    }
+  },
+  "new_GPU_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_rollouts": 0,
+  "Shared_writes": 0
+}

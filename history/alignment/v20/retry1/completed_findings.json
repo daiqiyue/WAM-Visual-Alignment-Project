@@ -1,0 +1,266 @@
+{
+  "status": "completed_v20_seed0_fixed5000_control_and_validation_negative_next_diagnosis_pending",
+  "checked_UTC": "2026-11-10T03:52:00.231036+00:00",
+  "training_plan_sha256": "536566325bd171a79acd33fc444a8fa86df00fd2c7e783d18e01ae2c4adf4b13",
+  "evaluation_source_sha256": "26827069dbc14d125916300f6e06788683ae5d971e2ef82d937d6f10dfe68467",
+  "CPU_report": "6914970_COMPLETED26sec",
+  "summary": [
+    {
+      "setting": "moving_Memory",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "moving_Memory",
+      "group": "OOD",
+      "successes": 21,
+      "trials": 30,
+      "rate": 0.7
+    },
+    {
+      "setting": "moving_Memory",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "moving_Memory",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "moving_Memory",
+      "group": "Sensor",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "setting": "fixed_C0_Memory",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "setting": "fixed_C0_Memory",
+      "group": "OOD",
+      "successes": 18,
+      "trials": 30,
+      "rate": 0.6
+    },
+    {
+      "setting": "fixed_C0_Memory",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "setting": "fixed_C0_Memory",
+      "group": "Background",
+      "successes": 4,
+      "trials": 10,
+      "rate": 0.4
+    },
+    {
+      "setting": "fixed_C0_Memory",
+      "group": "Sensor",
+      "successes": 5,
+      "trials": 10,
+      "rate": 0.5
+    }
+  ],
+  "paired_differences": [
+    {
+      "group": "Clean",
+      "cases": 10,
+      "difference_pp": 10.0,
+      "descriptive_task_percentile2p5_pp": 0.0,
+      "descriptive_task_percentile97p5_pp": 30.0,
+      "gains": [
+        "clean_case009"
+      ],
+      "losses": []
+    },
+    {
+      "group": "OOD",
+      "cases": 30,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -26.666666666666668,
+      "descriptive_task_percentile97p5_pp": 6.666666666666667,
+      "gains": [
+        "plus_case002"
+      ],
+      "losses": [
+        "plus_case007",
+        "plus_case020",
+        "plus_case025",
+        "plus_case026"
+      ]
+    },
+    {
+      "group": "Light",
+      "cases": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile2p5_pp": 0.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": []
+    },
+    {
+      "group": "Background",
+      "cases": 10,
+      "difference_pp": -20.0,
+      "descriptive_task_percentile2p5_pp": -50.0,
+      "descriptive_task_percentile97p5_pp": 0.0,
+      "gains": [],
+      "losses": [
+        "plus_case007",
+        "plus_case025"
+      ]
+    },
+    {
+      "group": "Sensor",
+      "cases": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile2p5_pp": -40.0,
+      "descriptive_task_percentile97p5_pp": 20.0,
+      "gains": [
+        "plus_case002"
+      ],
+      "losses": [
+        "plus_case020",
+        "plus_case026"
+      ]
+    }
+  ],
+  "new_valid_rollouts": 40,
+  "reused_valid_rollouts": 40,
+  "independent_task_init_groups": 10,
+  "all40_initial_physics_and_input_exact": true,
+  "actual336_tensor_restore_per_shard": [
+    {
+      "shard": 0,
+      "passed": true,
+      "tensors": 336,
+      "checkpoint_step": 5000,
+      "no_loss_only_head_present": true,
+      "no_added_online_teacher_or_projector": true,
+      "all_parameters_exact": true
+    },
+    {
+      "shard": 1,
+      "passed": true,
+      "tensors": 336,
+      "checkpoint_step": 5000,
+      "no_loss_only_head_present": true,
+      "no_added_online_teacher_or_projector": true,
+      "all_parameters_exact": true
+    },
+    {
+      "shard": 2,
+      "passed": true,
+      "tensors": 336,
+      "checkpoint_step": 5000,
+      "no_loss_only_head_present": true,
+      "no_added_online_teacher_or_projector": true,
+      "all_parameters_exact": true
+    },
+    {
+      "shard": 3,
+      "passed": true,
+      "tensors": 336,
+      "checkpoint_step": 5000,
+      "no_loss_only_head_present": true,
+      "no_added_online_teacher_or_projector": true,
+      "all_parameters_exact": true
+    }
+  ],
+  "new_true_policy_failures": 12,
+  "valid_infrastructure_errors": 0,
+  "model_cohort_GPU_seconds_including_failed326": 13739,
+  "native_validation_data_GPU_seconds": 1001,
+  "offline_model_validation_GPU_seconds": 962,
+  "whole_round_GPU_seconds": 15702,
+  "whole_round_GPU_hours": 4.361666666666666,
+  "older_v16_v19_costs_recharged": false,
+  "read_only_142_comparison": "/path/to/Conv_AI/alignment/v20/retry1/diagnostics/validation71/comparison_actual142/report.md",
+  "AI_result_figures_actually_viewed": 2,
+  "AI_learning_figures_actually_viewed": 2,
+  "AI_expanded_validation_figures_actually_viewed": 2,
+  "AI_case_contact_sheets_actually_viewed": 5,
+  "planned_case_contact_sheets": 40,
+  "human_reviews": 0,
+  "full_video_playbacks": 0,
+  "all_case_extraction_CPU": "6914974_COMPLETED122sec",
+  "predeclared_next_decision": {
+    "control_clean": 9,
+    "method_clean": 10,
+    "clean_trials": 10,
+    "control_OOD": 21,
+    "method_OOD": 18,
+    "OOD_trials": 30,
+    "net_OOD_gains": -3,
+    "OOD_gains": [
+      "plus_case002"
+    ],
+    "OOD_losses": [
+      "plus_case007",
+      "plus_case020",
+      "plus_case025",
+      "plus_case026"
+    ],
+    "task_net_OOD_gains": {
+      "0": 1,
+      "1": 0,
+      "2": -1,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": -1,
+      "7": 0,
+      "8": -2,
+      "9": 0
+    },
+    "net_positive_tasks": [
+      0
+    ],
+    "replication_priority_met": false,
+    "state": "completed_predeclared_priority_decision_not_goal_completion",
+    "checked_UTC": "2026-11-10T03:46:27.318429+00:00",
+    "CPU_job": "6914973",
+    "policy_sha256": "d76c82807ec6e1ea5f528af78e70457dbd27f404f2dd39a1db0dc407cf803ee8",
+    "report_sha256": "1563ed4b27e0d392fa582bf7bea4905392c841ca5d0c81712632346b3b179d1a",
+    "paired_cases_sha256": "7176688d9d49aa7f9d7bc1c8193789b8da098cf3b50b6f6b9499b495da8937c5",
+    "actual_report_CPU_job": "6914970",
+    "actual_report_CPU_state": "COMPLETED",
+    "selected_next_action": "diagnose_existing_curves_and_all40_videos_before_selecting_one_next_controlled_change",
+    "new_training_submitted": false,
+    "new_GPU_jobs": 0,
+    "new_rollouts": 0,
+    "reserved140": "not_run",
+    "goal_completion_proven": false,
+    "limits": "Exposed development priority rule, not significance, convergence or completion. No automatic training extension, teacher/head/LR change, or reserved evaluation."
+  },
+  "selected_new_method": null,
+  "new_training_submitted": false,
+  "formal_or_reserved": false,
+  "reserved140": "not_run",
+  "goal_achieved": false,
+  "standalone_inference_latency": "unavailable_not_isolated_in_this_round",
+  "limitations": "One seed,40 exposed cases/10 task-init groups; three-category LIBERO10/Long subset, not fullLIBEROPlus or unseen-family/state proof. Task bootstrap descriptive, not a calibrated significance claim. Fixed5000, all gains/losses retained.",
+  "original20_scalar_parity_checks": {
+    "moving_Memory": 313,
+    "fixed_C0_Memory": 398
+  },
+  "original20_scalar_mismatches": {
+    "moving_Memory": 0,
+    "fixed_C0_Memory": 0
+  }
+}

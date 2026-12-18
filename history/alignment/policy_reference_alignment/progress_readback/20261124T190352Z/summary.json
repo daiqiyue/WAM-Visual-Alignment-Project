@@ -1,0 +1,97 @@
+{
+  "utc": "2026-11-24T19:03:52.541687+00:00",
+  "previous_goal_turn_classification": "progress: completed fixed midpoint learning readback and independent source/cold-state checks",
+  "current_goal_turn_classification": "progress: actual historical case-context CPU verification plus lossless capacity recovery with independent full-byte audit",
+  "objective_achieved": false,
+  "training": {
+    "reference_control": {
+      "job": "7287300",
+      "attempt": 1,
+      "segment": 2,
+      "status": "running",
+      "step": 13700,
+      "retained_new_updates": 3700,
+      "latest_update": {
+        "step": 13700,
+        "key": "episode261:frame66",
+        "action": 0.0006371851777657866,
+        "video": 0.003864991245791316,
+        "auxiliary": null,
+        "gradient_norm": 0.005152595695108175,
+        "weight": 0.0,
+        "gradient": null,
+        "reference_loss": 1.3423273230728228e-05,
+        "reference_weight": 1.0
+      },
+      "teacher_cost": {
+        "actual_encoded_clips": 0,
+        "encoding_seconds": 0.0,
+        "cache_hits": 0,
+        "maximum_cpu_cache_entries": 64,
+        "target_frame_scope": "original clean current/past only",
+        "no_online_teacher": true,
+        "feature_disk_writes": 0
+      }
+    },
+    "reference_and_KV": {
+      "job": "7287301",
+      "attempt": 1,
+      "segment": 2,
+      "status": "running",
+      "step": 13450,
+      "retained_new_updates": 3450,
+      "latest_update": {
+        "step": 13450,
+        "key": "episode299:frame169",
+        "action": 0.0009262701496481895,
+        "video": 0.004958741832524538,
+        "auxiliary": 2.4422378540039062,
+        "gradient_norm": 0.006106617394834757,
+        "weight": 0.01,
+        "gradient": null,
+        "reference_loss": 4.8873265768634155e-05,
+        "reference_weight": 1.0
+      },
+      "teacher_cost": {
+        "actual_encoded_clips": 1900,
+        "encoding_seconds": 44.52630154485814,
+        "cache_hits": 0,
+        "maximum_cpu_cache_entries": 64,
+        "target_frame_scope": "original clean current/past only",
+        "no_online_teacher": true,
+        "feature_disk_writes": 0
+      }
+    }
+  },
+  "new_valid_rollouts": 0,
+  "new_success_rate": "unavailable",
+  "historical_context_CPU_job": "7290311",
+  "historical_context_completed_seconds": 2,
+  "final_context_CPU_job": "7290312",
+  "final_context_dependency": "afterok:7287569",
+  "preservation": {
+    "status": "completed",
+    "CPU_job": "7290528",
+    "preservation_job": "7290446",
+    "completed_utc": "2026-11-24T19:01:07.717308+00:00",
+    "preservation_summary_sha256": "7e09674774b0c3d6a7c829734bc0eb10945f809c662c27169af1e3d0e28ffa05",
+    "groups": 9,
+    "all_original_paths_and_full_SHA_verified": 379,
+    "paths_relinked": 370,
+    "released_duplicate_inode_blocks_bytes": 1021568000,
+    "observed_Shared_net_reduction_bytes": 1021568000,
+    "after_Shared_allocated_bytes": 397668582400,
+    "source_sha256": "b245e166f9e309564c64f06a7f5c7674aeff18d50c905119dd19e4740e06fa8e",
+    "model_science_sources_both103_unchanged": true,
+    "primary_report_source_lock_unchanged": true,
+    "old_copy_metadata_retained": true,
+    "metadata_changes_reported": true,
+    "checkpoints_changed": 0,
+    "primary_results_changed": 0,
+    "Shared_writes": 0,
+    "GPU_calls": 0,
+    "new_rollouts": 0,
+    "new_training_updates": 0
+  },
+  "observed_sampled_GPU_memory_scope": "Slurm batch allocation; not instantaneous torch training peak"
+}

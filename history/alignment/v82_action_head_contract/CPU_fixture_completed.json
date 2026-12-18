@@ -1,0 +1,55 @@
+{
+  "status": "completed_CPU_fixture_contracts",
+  "model_evaluated": false,
+  "pretrained_C0_weights_loaded": false,
+  "GPU_used": false,
+  "reference_scope": {
+    "version": 1,
+    "scope": "full",
+    "master_dtype": "torch.float32",
+    "sampler_compute_dtype": "torch.bfloat16",
+    "original_compute_parameter_numel_by_dtype": {
+      "torch.bfloat16": 2720,
+      "torch.float32": 1024
+    },
+    "parameters": 3744,
+    "trainable_parameters": 3744,
+    "native_forward_and_sampler_unchanged": true,
+    "build_before_routing_hooks": true,
+    "initialization": "provided_reference",
+    "seed": null
+  },
+  "lora_scope": {
+    "initialization": "provided_reference",
+    "scope": "lora",
+    "trainable_parameters": 1024,
+    "sampler_compute_dtype": "torch.bfloat16"
+  },
+  "random_scope": {
+    "version": 1,
+    "scope": "full",
+    "master_dtype": "torch.float32",
+    "sampler_compute_dtype": "torch.bfloat16",
+    "original_compute_parameter_numel_by_dtype": {
+      "torch.bfloat16": 2720,
+      "torch.float32": 1024
+    },
+    "parameters": 3744,
+    "trainable_parameters": 3744,
+    "native_forward_and_sampler_unchanged": true,
+    "build_before_routing_hooks": true,
+    "initialization": "random",
+    "seed": 82123
+  },
+  "RNG_preserved_on_build": true,
+  "reference_values_unchanged": true,
+  "mixed_dtype_forward_and_sampler_exact": true,
+  "FP32_master_gradients_finite": true,
+  "fixture_state_save_restore_exact": true,
+  "random_seed_reproducible": true,
+  "random_LoRA_only_rejected": true,
+  "predictive32_memory_precision_preserved": true,
+  "eight_memory_routes_4steps_verified": true,
+  "optimizer_updates": 0,
+  "new_rollouts": 0
+}

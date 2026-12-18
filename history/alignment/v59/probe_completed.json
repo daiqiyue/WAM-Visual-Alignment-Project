@@ -1,0 +1,2242 @@
+{
+  "status": "completed_readonly_GPU_kinematic_attention_probe",
+  "utc": "2026-11-16T11:26:51.930437+00:00",
+  "GPU_job": "7110992",
+  "plan_sha256": "f3e3a8c2277fd9239070aa2321d4207a6b70a5177b7642460216f88aa301b0b2",
+  "train_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "training_gradient_rows": [
+    {
+      "index": 0,
+      "sample": "episode190:frame12",
+      "task": 0,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode190:frame12",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.043597087264060974,
+          -0.059314366430044174,
+          0.6833224296569824
+        ],
+        "future_opencv_pixel": [
+          101.74622178681126,
+          79.77183248023272
+        ],
+        "target_dataset_pixel": [
+          153.25377821318875,
+          79.77183248023272
+        ],
+        "target_patch_center": [
+          7.90840974603376,
+          3.889865838762727
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378447065235184,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.014278915710747242,
+        "video": 0.0015658756019547582,
+        "action_and_readers": 0.014192796312272549
+      },
+      "semantic_gradient": {
+        "policy": 3.596390962600708,
+        "video": 0.31576237082481384,
+        "action_and_readers": 3.5825021266937256
+      },
+      "uniform_gradient": {
+        "policy": 1.972561001777649,
+        "video": 0.169976145029068,
+        "action_and_readers": 1.965223789215088
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.02704840898513794,
+      "proposed_weight_global": 0.0003970345788106845,
+      "proposed_weight_by_group": {
+        "video": 0.0004959031685328687,
+        "action_and_readers": 0.0003961699340391185
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.00793524831533432,
+        "current_external_mass": [
+          0.6589223742485046,
+          0.6581428647041321,
+          0.7028746008872986,
+          0.6643394231796265
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "sample": "episode168:frame50",
+      "task": 1,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode168:frame50",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.12218543142080307,
+          -0.1020546704530716,
+          0.5238445401191711
+        ],
+        "future_opencv_pixel": [
+          90.86221999161314,
+          122.48531177492795
+        ],
+        "target_dataset_pixel": [
+          164.13778000838687,
+          122.48531177492795
+        ],
+        "target_patch_center": [
+          8.503628594208656,
+          6.225759237691372
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378754314560943,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.0067082555033266544,
+        "video": 0.0024017428513616323,
+        "action_and_readers": 0.006263570860028267
+      },
+      "semantic_gradient": {
+        "policy": 3.8647472858428955,
+        "video": 0.4248659908771515,
+        "action_and_readers": 3.841322660446167
+      },
+      "uniform_gradient": {
+        "policy": 2.246623992919922,
+        "video": 0.22007906436920166,
+        "action_and_readers": 2.235818386077881
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.03986383602023125,
+      "proposed_weight_global": 0.00017357552789803163,
+      "proposed_weight_by_group": {
+        "video": 0.0005652942111001038,
+        "action_and_readers": 0.0001630576604387812
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.005504774395376444,
+        "current_external_mass": [
+          0.7426287531852722,
+          0.7169994115829468,
+          0.7493985295295715,
+          0.7563085556030273
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "sample": "episode139:frame43",
+      "task": 2,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode139:frame43",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.009713146835565567,
+          -0.05970679596066475,
+          1.1552996635437012
+        ],
+        "future_opencv_pixel": [
+          105.10426572149888,
+          102.74517905907129
+        ],
+        "target_dataset_pixel": [
+          149.89573427850112,
+          102.74517905907129
+        ],
+        "target_patch_center": [
+          7.72476671835553,
+          5.146220729792962
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378769506248402,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.022816449403762817,
+        "video": 0.003000403754413128,
+        "action_and_readers": 0.022618310526013374
+      },
+      "semantic_gradient": {
+        "policy": 3.1933887004852295,
+        "video": 0.4747914969921112,
+        "action_and_readers": 3.157895803451538
+      },
+      "uniform_gradient": {
+        "policy": 1.6635057926177979,
+        "video": 0.20365813374519348,
+        "action_and_readers": 1.6509920358657837
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.04178479313850403,
+      "proposed_weight_global": 0.0007144902028461459,
+      "proposed_weight_by_group": {
+        "video": 0.0006319413412879592,
+        "action_and_readers": 0.0007162462580713355
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.004442569334059954,
+        "current_external_mass": [
+          0.6250157952308655,
+          0.6267291307449341,
+          0.6450969576835632,
+          0.5977638959884644
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "sample": "episode50:frame16",
+      "task": 3,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode50:frame16",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.1953718066215515,
+          0.11686442047357559,
+          1.16616952419281
+        ],
+        "future_opencv_pixel": [
+          166.27752086321607,
+          65.45394208427727
+        ],
+        "target_dataset_pixel": [
+          88.72247913678393,
+          65.45394208427727
+        ],
+        "target_patch_center": [
+          4.379354327792871,
+          3.1068562077339132
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8370868191876673,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.0053251623176038265,
+        "video": 0.0035461015067994595,
+        "action_and_readers": 0.003972721751779318
+      },
+      "semantic_gradient": {
+        "policy": 4.922718524932861,
+        "video": 0.41330933570861816,
+        "action_and_readers": 4.905337333679199
+      },
+      "uniform_gradient": {
+        "policy": 2.1368956565856934,
+        "video": 0.1753467172384262,
+        "action_and_readers": 2.1296894550323486
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.03502633050084114,
+      "proposed_weight_global": 0.00010817523469263265,
+      "proposed_weight_by_group": {
+        "video": 0.000857977597026613,
+        "action_and_readers": 8.098773808079001e-05
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.006206471938639879,
+        "current_external_mass": [
+          0.7792203426361084,
+          0.7672840356826782,
+          0.7564792633056641,
+          0.7676182985305786
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "sample": "episode237:frame61",
+      "task": 4,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode237:frame61",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.034267574548721313,
+          -0.12494617700576782,
+          0.48278772830963135
+        ],
+        "future_opencv_pixel": [
+          75.68884997639255,
+          170.88091831810598
+        ],
+        "target_dataset_pixel": [
+          179.31115002360747,
+          170.88091831810598
+        ],
+        "target_patch_center": [
+          9.333422266916033,
+          8.87239397052142
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8377808209891824,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.014933131635189056,
+        "video": 0.0015270154690369964,
+        "action_and_readers": 0.014854852110147476
+      },
+      "semantic_gradient": {
+        "policy": 3.8656816482543945,
+        "video": 0.3654926121234894,
+        "action_and_readers": 3.8483645915985107
+      },
+      "uniform_gradient": {
+        "policy": 2.2624261379241943,
+        "video": 0.20282816886901855,
+        "action_and_readers": 2.2533159255981445
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.03394503518939018,
+      "proposed_weight_global": 0.00038630008867730564,
+      "proposed_weight_by_group": {
+        "video": 0.00041779653497375264,
+        "action_and_readers": 0.0003860042819897466
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.005979095585644245,
+        "current_external_mass": [
+          0.575546145439148,
+          0.5754832029342651,
+          0.5737817287445068,
+          0.5596078038215637
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "sample": "episode219:frame42",
+      "task": 5,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode219:frame42",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.056007176637649536,
+          -0.1427438110113144,
+          0.5859770178794861
+        ],
+        "future_opencv_pixel": [
+          69.97175954120567,
+          114.6265771129538
+        ],
+        "target_dataset_pixel": [
+          185.02824045879433,
+          114.6265771129538
+        ],
+        "target_patch_center": [
+          9.646075650090316,
+          5.795984685864661
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8375690495361594,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.03659877926111221,
+        "video": 0.0034340571146458387,
+        "action_and_readers": 0.03643731772899628
+      },
+      "semantic_gradient": {
+        "policy": 3.3550925254821777,
+        "video": 0.3320532739162445,
+        "action_and_readers": 3.33862042427063
+      },
+      "uniform_gradient": {
+        "policy": 1.6771204471588135,
+        "video": 0.14219695329666138,
+        "action_and_readers": 1.671081304550171
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.031141294166445732,
+      "proposed_weight_global": 0.0010908426215712908,
+      "proposed_weight_by_group": {
+        "video": 0.0010341886029746024,
+        "action_and_readers": 0.0010913884508735833
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.007126079872250557,
+        "current_external_mass": [
+          0.631960391998291,
+          0.6769586801528931,
+          0.6570720076560974,
+          0.6510782837867737
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "sample": "episode283:frame118",
+      "task": 6,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode283:frame118",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.03173038363456726,
+          0.01063695177435875,
+          1.0093739032745361
+        ],
+        "future_opencv_pixel": [
+          131.79881669337587,
+          154.32362644290322
+        ],
+        "target_dataset_pixel": [
+          123.20118330662413,
+          154.32362644290322
+        ],
+        "target_patch_center": [
+          6.264908462081007,
+          7.966917071096269
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378768848159908,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.006310130935162306,
+        "video": 0.0016291143838316202,
+        "action_and_readers": 0.006096206605434418
+      },
+      "semantic_gradient": {
+        "policy": 1.8295271396636963,
+        "video": 0.20833121240139008,
+        "action_and_readers": 1.817626953125
+      },
+      "uniform_gradient": {
+        "policy": 1.7998533248901367,
+        "video": 0.17810383439064026,
+        "action_and_readers": 1.7910194396972656
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.017873305827379227,
+      "proposed_weight_global": 0.000344905019355014,
+      "proposed_weight_by_group": {
+        "video": 0.0007819828651948796,
+        "action_and_readers": 0.0003353937173386082
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.005850203335285187,
+        "current_external_mass": [
+          0.5791857242584229,
+          0.5604111552238464,
+          0.6167381405830383,
+          0.5982627272605896
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "sample": "episode273:frame82",
+      "task": 7,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode273:frame82",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.08465741574764252,
+          -0.09397342056035995,
+          0.7128118276596069
+        ],
+        "future_opencv_pixel": [
+          77.38181585101547,
+          92.35716050723109
+        ],
+        "target_dataset_pixel": [
+          177.61818414898454,
+          92.35716050723109
+        ],
+        "target_patch_center": [
+          9.240838195647592,
+          4.5781259652392
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378186571043313,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.00371285411529243,
+        "video": 0.0014400340151041746,
+        "action_and_readers": 0.0034222195390611887
+      },
+      "semantic_gradient": {
+        "policy": 3.2221133708953857,
+        "video": 0.3030376136302948,
+        "action_and_readers": 3.207831382751465
+      },
+      "uniform_gradient": {
+        "policy": 2.6713266372680664,
+        "video": 0.24812687933444977,
+        "action_and_readers": 2.659777879714966
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.027448229491710663,
+      "proposed_weight_global": 0.00011523039967587092,
+      "proposed_weight_by_group": {
+        "video": 0.0004751997607996652,
+        "action_and_readers": 0.00010668327386104179
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.006767244543880224,
+        "current_external_mass": [
+          0.5628283619880676,
+          0.5679282546043396,
+          0.5367976427078247,
+          0.557879626750946
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "sample": "episode338:frame58",
+      "task": 8,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode338:frame58",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.029060624539852142,
+          -0.07687936723232269,
+          1.0034770965576172
+        ],
+        "future_opencv_pixel": [
+          102.07234947015044,
+          141.52504179962224
+        ],
+        "target_dataset_pixel": [
+          152.92765052984956,
+          141.52504179962224
+        ],
+        "target_patch_center": [
+          7.890574638351147,
+          7.266994473416841
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.837876938617652,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.0068510291166603565,
+        "video": 0.0040007769130170345,
+        "action_and_readers": 0.00556150870397687
+      },
+      "semantic_gradient": {
+        "policy": 2.206456184387207,
+        "video": 0.20434047281742096,
+        "action_and_readers": 2.1969738006591797
+      },
+      "uniform_gradient": {
+        "policy": 1.2929482460021973,
+        "video": 0.10394924134016037,
+        "action_and_readers": 1.2887628078460693
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.018732186406850815,
+      "proposed_weight_global": 0.0003104992143119794,
+      "proposed_weight_by_group": {
+        "video": 0.0019578974531353588,
+        "action_and_readers": 0.00025314406126774003
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.004630585201084614,
+        "current_external_mass": [
+          0.6449424624443054,
+          0.5653172135353088,
+          0.5986474752426147,
+          0.5901468992233276
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "sample": "episode258:frame47",
+      "task": 9,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode258:frame47",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.22674816846847534,
+          0.15370695292949677,
+          0.9830453395843506
+        ],
+        "future_opencv_pixel": [
+          179.22098174178043,
+          147.14529663558426
+        ],
+        "target_dataset_pixel": [
+          75.77901825821957,
+          147.14529663558426
+        ],
+        "target_patch_center": [
+          3.6715088109963823,
+          7.574352159758515
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.837793435977728,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.0046570575796067715,
+        "video": 0.0033170413225889206,
+        "action_and_readers": 0.0032688563223928213
+      },
+      "semantic_gradient": {
+        "policy": 2.313028335571289,
+        "video": 0.24438747763633728,
+        "action_and_readers": 2.300081253051758
+      },
+      "uniform_gradient": {
+        "policy": 1.710453987121582,
+        "video": 0.17112822830677032,
+        "action_and_readers": 1.7018718719482422
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.0211972426623106,
+      "proposed_weight_global": 0.00020134027361392166,
+      "proposed_weight_by_group": {
+        "video": 0.0013572877606785035,
+        "action_and_readers": 0.000142119167227492
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.006086334120482206,
+        "current_external_mass": [
+          0.598730206489563,
+          0.577482283115387,
+          0.5651160478591919,
+          0.5291354656219482
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "sample": "episode0:frame136",
+      "task": 0,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode0:frame136",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.018301328644156456,
+          0.05804794281721115,
+          0.6310999393463135
+        ],
+        "future_opencv_pixel": [
+          153.47011050625142,
+          105.50962350113348
+        ],
+        "target_dataset_pixel": [
+          101.52988949374858,
+          105.50962350113348
+        ],
+        "target_patch_center": [
+          5.079759581689376,
+          5.297401285218237
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378769171228098,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.006620174273848534,
+        "video": 0.001700784545391798,
+        "action_and_readers": 0.0063979714177548885
+      },
+      "semantic_gradient": {
+        "policy": 3.679816246032715,
+        "video": 0.324001282453537,
+        "action_and_readers": 3.66552472114563
+      },
+      "uniform_gradient": {
+        "policy": 2.0029025077819824,
+        "video": 0.16779161989688873,
+        "action_and_readers": 1.9958618879318237
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.030365653336048126,
+      "proposed_weight_global": 0.00017990502327353653,
+      "proposed_weight_by_group": {
+        "video": 0.0005249314238858598,
+        "action_and_readers": 0.00017454448965645647
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.00573583971709013,
+        "current_external_mass": [
+          0.7149875164031982,
+          0.7314487099647522,
+          0.7317564487457275,
+          0.7464507222175598
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "sample": "episode212:frame94",
+      "task": 1,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode212:frame94",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.1677173376083374,
+          0.03052511438727379,
+          0.6102718114852905
+        ],
+        "future_opencv_pixel": [
+          144.92294591848201,
+          163.91340813009364
+        ],
+        "target_dataset_pixel": [
+          110.07705408151799,
+          163.91340813009364
+        ],
+        "target_patch_center": [
+          5.547182645083015,
+          8.491358257114497
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.83787564362066,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.003932925406843424,
+        "video": 0.0029606446623802185,
+        "action_and_readers": 0.002588916104286909
+      },
+      "semantic_gradient": {
+        "policy": 3.9615871906280518,
+        "video": 0.36276909708976746,
+        "action_and_readers": 3.9449424743652344
+      },
+      "uniform_gradient": {
+        "policy": 2.1535778045654297,
+        "video": 0.18908114731311798,
+        "action_and_readers": 2.145261287689209
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.030335180461406708,
+      "proposed_weight_global": 9.927650756109992e-05,
+      "proposed_weight_by_group": {
+        "video": 0.0008161237233632405,
+        "action_and_readers": 6.562620674724748e-05
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.005640910007059574,
+        "current_external_mass": [
+          0.39916616678237915,
+          0.4230788052082062,
+          0.42377156019210815,
+          0.4226909279823303
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "sample": "episode324:frame160",
+      "task": 2,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode324:frame160",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.04803239926695824,
+          0.1540326178073883,
+          1.0502104759216309
+        ],
+        "future_opencv_pixel": [
+          180.78900407996045,
+          125.19861961014739
+        ],
+        "target_dataset_pixel": [
+          74.21099592003955,
+          125.19861961014739
+        ],
+        "target_patch_center": [
+          3.585757589377163,
+          6.3741432599299355
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.837756892776114,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.1746601164340973,
+        "video": 0.019277255982160568,
+        "action_and_readers": 0.17359302937984467
+      },
+      "semantic_gradient": {
+        "policy": 3.3027408123016357,
+        "video": 0.3401896059513092,
+        "action_and_readers": 3.2851736545562744
+      },
+      "uniform_gradient": {
+        "policy": 1.6540100574493408,
+        "video": 0.1616673320531845,
+        "action_and_readers": 1.6460901498794556
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.030206024646759033,
+      "proposed_weight_global": 0.00528833857575336,
+      "proposed_weight_by_group": {
+        "video": 0.0056666210974475485,
+        "action_and_readers": 0.005284135562790873
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.005517468322068453,
+        "current_external_mass": [
+          0.2984718084335327,
+          0.3023054599761963,
+          0.2743484079837799,
+          0.3002217411994934
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "sample": "episode45:frame175",
+      "task": 3,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode45:frame175",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.03595908358693123,
+          -0.07528679072856903,
+          1.0408498048782349
+        ],
+        "future_opencv_pixel": [
+          100.37659179096629,
+          147.03435994527766
+        ],
+        "target_dataset_pixel": [
+          154.6234082090337,
+          147.03435994527766
+        ],
+        "target_patch_center": [
+          7.983311386431531,
+          7.568285309507372
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378769471023793,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.028157010674476624,
+        "video": 0.0034548549447208643,
+        "action_and_readers": 0.027944253757596016
+      },
+      "semantic_gradient": {
+        "policy": 2.4869604110717773,
+        "video": 0.27146127820014954,
+        "action_and_readers": 2.4721004962921143
+      },
+      "uniform_gradient": {
+        "policy": 1.7028648853302002,
+        "video": 0.1544642448425293,
+        "action_and_readers": 1.6958448886871338
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.025724148377776146,
+      "proposed_weight_global": 0.0011321857215387725,
+      "proposed_weight_by_group": {
+        "video": 0.001272687938267787,
+        "action_and_readers": 0.0011303850227573436
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.0060743894428014755,
+        "current_external_mass": [
+          0.7056096792221069,
+          0.7088636159896851,
+          0.6675820350646973,
+          0.6928548216819763
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "sample": "episode208:frame84",
+      "task": 4,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode208:frame84",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.07499916851520538,
+          0.1810411661863327,
+          0.7135247588157654
+        ],
+        "future_opencv_pixel": [
+          224.20673389074392,
+          89.80115913773018
+        ],
+        "target_dataset_pixel": [
+          30.79326610925608,
+          89.80115913773018
+        ],
+        "target_patch_center": [
+          1.211350490349942,
+          4.438344640344619
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.7187357098274667,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.006840604357421398,
+        "video": 0.0011585491010919213,
+        "action_and_readers": 0.006741782650351524
+      },
+      "semantic_gradient": {
+        "policy": 5.047524452209473,
+        "video": 0.5486499071121216,
+        "action_and_readers": 5.017617225646973
+      },
+      "uniform_gradient": {
+        "policy": 2.8974525928497314,
+        "video": 0.2835270166397095,
+        "action_and_readers": 2.883547067642212
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.04908091202378273,
+      "proposed_weight_global": 0.00013552394688107027,
+      "proposed_weight_by_group": {
+        "video": 0.00021116363751705902,
+        "action_and_readers": 0.00013436223504438878
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.007123539224267006,
+        "current_external_mass": [
+          0.45831456780433655,
+          0.4570353329181671,
+          0.47177764773368835,
+          0.42828693985939026
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "sample": "episode241:frame152",
+      "task": 5,
+      "action_native_exact": true,
+      "RNG_native_exact": true,
+      "target_projection": {
+        "sample": "episode241:frame152",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.0020849427673965693,
+          0.23426054418087006,
+          0.6224306225776672
+        ],
+        "future_opencv_pixel": [
+          232.6771139086528,
+          113.20073424512617
+        ],
+        "target_dataset_pixel": [
+          22.322886091347186,
+          113.20073424512617
+        ],
+        "target_patch_center": [
+          0.7481265831205492,
+          5.718008904030338
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.6026942702995988,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "primary_gradient": {
+        "policy": 0.006566448137164116,
+        "video": 0.004099379759281874,
+        "action_and_readers": 0.005129651166498661
+      },
+      "semantic_gradient": {
+        "policy": 3.0433826446533203,
+        "video": 0.3154458701610565,
+        "action_and_readers": 3.0269906520843506
+      },
+      "uniform_gradient": {
+        "policy": 1.727150559425354,
+        "video": 0.15347802639007568,
+        "action_and_readers": 1.7203178405761719
+      },
+      "attention_loss_to_actual_action_H17_gradient": 0.028913389891386032,
+      "proposed_weight_global": 0.00021576150303348127,
+      "proposed_weight_by_group": {
+        "video": 0.0012995509363266866,
+        "action_and_readers": 0.0001694637267203466
+      },
+      "attention_contract": {
+        "state_prefix_tokens": 1,
+        "query_index": 3,
+        "action_offset": 2,
+        "queries": 9,
+        "keys": 784,
+        "heads": 12,
+        "batch": 4,
+        "context_reconstruction_relative_RMS": 0.005671482998877764,
+        "current_external_mass": [
+          0.43471968173980713,
+          0.4179486632347107,
+          0.41418224573135376,
+          0.38529422879219055
+        ]
+      }
+    }
+  ],
+  "heldout_readouts": [
+    {
+      "index": 0,
+      "sample": "episode33:frame64",
+      "action_FM": 0.0010368223302066326,
+      "geometric_KL": 3.234050750732422,
+      "uniform_KL": 1.5869665145874023,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode33:frame64",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.0797744020819664,
+          -0.11493182182312012,
+          0.6237872838973999
+        ],
+        "future_opencv_pixel": [
+          81.2890542050491,
+          96.47892987463594
+        ],
+        "target_dataset_pixel": [
+          173.7109457949509,
+          96.47892987463594
+        ],
+        "target_patch_center": [
+          9.027161098161377,
+          4.803535227519153
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378545668848143,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.006295147351920605,
+      "native_current_external_mass": [
+        0.32833197712898254,
+        0.33503565192222595,
+        0.33392083644866943,
+        0.32728177309036255
+      ]
+    },
+    {
+      "index": 1,
+      "sample": "episode33:frame193",
+      "action_FM": 0.0029974638018757105,
+      "geometric_KL": 3.2960808277130127,
+      "uniform_KL": 1.3280491828918457,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode33:frame193",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.07456982135772705,
+          0.14069205522537231,
+          0.5253425240516663
+        ],
+        "future_opencv_pixel": [
+          181.8102614180108,
+          131.34743793819055
+        ],
+        "target_dataset_pixel": [
+          73.18973858198919,
+          131.34743793819055
+        ],
+        "target_patch_center": [
+          3.5299075787025336,
+          6.710406762244796
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8377254794565387,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.006068138405680656,
+      "native_current_external_mass": [
+        0.6890949606895447,
+        0.6927510499954224,
+        0.6896818280220032,
+        0.6921578645706177
+      ]
+    },
+    {
+      "index": 14,
+      "sample": "episode19:frame62",
+      "action_FM": 0.0005674506537616253,
+      "geometric_KL": 4.105490684509277,
+      "uniform_KL": 1.2335518598556519,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode19:frame62",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.13041797280311584,
+          -0.14319221675395966,
+          0.5350369215011597
+        ],
+        "future_opencv_pixel": [
+          75.95758012227097,
+          117.45745677570136
+        ],
+        "target_dataset_pixel": [
+          179.04241987772903,
+          117.45745677570136
+        ],
+        "target_patch_center": [
+          9.318726087063306,
+          5.9507984174211686
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8377966797796557,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.004622690845280886,
+      "native_current_external_mass": [
+        0.607287585735321,
+        0.6113314628601074,
+        0.612209677696228,
+        0.6071715950965881
+      ]
+    },
+    {
+      "index": 15,
+      "sample": "episode19:frame186",
+      "action_FM": 0.00044136535143479705,
+      "geometric_KL": 2.968055486679077,
+      "uniform_KL": 1.2099508047103882,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode19:frame186",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.02755139023065567,
+          0.11205020546913147,
+          0.5117065906524658
+        ],
+        "future_opencv_pixel": [
+          172.66318152510476,
+          146.0116905772317
+        ],
+        "target_dataset_pixel": [
+          82.33681847489524,
+          146.0116905772317
+        ],
+        "target_patch_center": [
+          4.030138510345833,
+          7.512358078442357
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.83786015792279,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.005466484930366278,
+      "native_current_external_mass": [
+        0.6509658098220825,
+        0.6510123014450073,
+        0.6494874954223633,
+        0.6496611833572388
+      ]
+    },
+    {
+      "index": 28,
+      "sample": "episode84:frame61",
+      "action_FM": 0.004920803941786289,
+      "geometric_KL": 1.9193700551986694,
+      "uniform_KL": 0.7955911755561829,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode84:frame61",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.03619135916233063,
+          -0.023361774161458015,
+          1.040472388267517
+        ],
+        "future_opencv_pixel": [
+          119.42895995650673,
+          147.1943521846289
+        ],
+        "target_dataset_pixel": [
+          135.57104004349327,
+          147.1943521846289
+        ],
+        "target_patch_center": [
+          6.941385002378539,
+          7.577034885096893
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378770526309607,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.004905779380351305,
+      "native_current_external_mass": [
+        0.5887474417686462,
+        0.5828992128372192,
+        0.5944434404373169,
+        0.5934488773345947
+      ]
+    },
+    {
+      "index": 29,
+      "sample": "episode84:frame184",
+      "action_FM": 0.009640946984291077,
+      "geometric_KL": 1.8523889780044556,
+      "uniform_KL": 1.4843943119049072,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode84:frame184",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.08554356545209885,
+          0.11628598719835281,
+          1.1690293550491333
+        ],
+        "future_opencv_pixel": [
+          169.96897203862216,
+          83.18130533062094
+        ],
+        "target_dataset_pixel": [
+          85.03102796137784,
+          83.18130533062094
+        ],
+        "target_patch_center": [
+          4.177478091637851,
+          4.076321385268333
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378548962815935,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.0050675151869654655,
+      "native_current_external_mass": [
+        0.653481662273407,
+        0.6559212803840637,
+        0.651358425617218,
+        0.6581478714942932
+      ]
+    },
+    {
+      "index": 40,
+      "sample": "episode48:frame69",
+      "action_FM": 0.0011275013675913215,
+      "geometric_KL": 2.999668836593628,
+      "uniform_KL": 1.4790698289871216,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode48:frame69",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.21284222602844238,
+          0.1977277249097824,
+          0.9288500547409058
+        ],
+        "future_opencv_pixel": [
+          183.23799114764472,
+          123.16688923846826
+        ],
+        "target_dataset_pixel": [
+          71.76200885235528,
+          123.16688923846826
+        ],
+        "target_patch_center": [
+          3.4518286091131793,
+          6.263033005228733
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8376685897821714,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.005722789093852043,
+      "native_current_external_mass": [
+        0.49296557903289795,
+        0.4955480396747589,
+        0.5000555515289307,
+        0.49144551157951355
+      ]
+    },
+    {
+      "index": 41,
+      "sample": "episode48:frame207",
+      "action_FM": 0.0013362837489694357,
+      "geometric_KL": 2.202425956726074,
+      "uniform_KL": 1.3641786575317383,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode48:frame207",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.08216026425361633,
+          -0.1041468009352684,
+          1.0548986196517944
+        ],
+        "future_opencv_pixel": [
+          87.64223222804077,
+          155.11562859410455
+        ],
+        "target_dataset_pixel": [
+          167.35776777195923,
+          155.11562859410455
+        ],
+        "target_patch_center": [
+          8.67972167502902,
+          8.010229688740093
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378727005088678,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.0056218346580863,
+      "native_current_external_mass": [
+        0.6425620913505554,
+        0.639767050743103,
+        0.642280638217926,
+        0.6416672468185425
+      ]
+    },
+    {
+      "index": 56,
+      "sample": "episode41:frame58",
+      "action_FM": 0.0010014193831011653,
+      "geometric_KL": 2.8014307022094727,
+      "uniform_KL": 1.6329030990600586,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode41:frame58",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.09549874067306519,
+          -0.0710131973028183,
+          0.6411421298980713
+        ],
+        "future_opencv_pixel": [
+          91.57139863123383,
+          128.20136305797374
+        ],
+        "target_dataset_pixel": [
+          163.42860136876618,
+          128.20136305797374
+        ],
+        "target_patch_center": [
+          8.464845387354401,
+          6.538355792232939
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378758541382156,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.005780145525932312,
+      "native_current_external_mass": [
+        0.4984346032142639,
+        0.48183807730674744,
+        0.49610382318496704,
+        0.5017251372337341
+      ]
+    },
+    {
+      "index": 57,
+      "sample": "episode41:frame176",
+      "action_FM": 0.000730026513338089,
+      "geometric_KL": 4.831742286682129,
+      "uniform_KL": 2.516343593597412,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode41:frame176",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.13611288368701935,
+          0.027001215144991875,
+          0.4825476408004761
+        ],
+        "future_opencv_pixel": [
+          137.45175873723693,
+          132.38690958286537
+        ],
+        "target_dataset_pixel": [
+          117.54824126276307,
+          132.38690958286537
+        ],
+        "target_patch_center": [
+          5.955763194057355,
+          6.7672528678129495
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.837876959243747,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.005229721777141094,
+      "native_current_external_mass": [
+        0.545264720916748,
+        0.5386964678764343,
+        0.5407174825668335,
+        0.5457859635353088
+      ]
+    },
+    {
+      "index": 72,
+      "sample": "episode92:frame69",
+      "action_FM": 0.003323348006233573,
+      "geometric_KL": 3.7027840614318848,
+      "uniform_KL": 1.4871009588241577,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode92:frame69",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.05862674489617348,
+          -0.16057665646076202,
+          0.525076687335968
+        ],
+        "future_opencv_pixel": [
+          65.55050204988423,
+          134.7701121213022
+        ],
+        "target_dataset_pixel": [
+          189.44949795011576,
+          134.7701121213022
+        ],
+        "target_patch_center": [
+          9.887863169146955,
+          6.8975842566337136
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8371048814119297,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.007914296351373196,
+      "native_current_external_mass": [
+        0.7143347859382629,
+        0.7078692317008972,
+        0.7085979580879211,
+        0.6998041272163391
+      ]
+    },
+    {
+      "index": 73,
+      "sample": "episode92:frame209",
+      "action_FM": 0.0018654359737411141,
+      "geometric_KL": 4.363347053527832,
+      "uniform_KL": 1.9117344617843628,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode92:frame209",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.0897783637046814,
+          0.012630016542971134,
+          0.5092071294784546
+        ],
+        "future_opencv_pixel": [
+          132.70614025466293,
+          133.36718078418488
+        ],
+        "target_dataset_pixel": [
+          122.29385974533707,
+          133.36718078418488
+        ],
+        "target_patch_center": [
+          6.215289204823121,
+          6.82086144913511
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378770018654986,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.005751825403422117,
+      "native_current_external_mass": [
+        0.5415453910827637,
+        0.5337496399879456,
+        0.5357191562652588,
+        0.5376050472259521
+      ]
+    },
+    {
+      "index": 84,
+      "sample": "episode10:frame95",
+      "action_FM": 0.001157686347141862,
+      "geometric_KL": 2.5980591773986816,
+      "uniform_KL": 0.9547110795974731,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode10:frame95",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.016629282385110855,
+          -0.004276472143828869,
+          1.0048848390579224
+        ],
+        "future_opencv_pixel": [
+          126.49808378101511,
+          151.78220078846553
+        ],
+        "target_dataset_pixel": [
+          128.5019162189849,
+          151.78220078846553
+        ],
+        "target_patch_center": [
+          6.554792293225736,
+          7.827932855619208
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378770723323896,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.006869722157716751,
+      "native_current_external_mass": [
+        0.6600357890129089,
+        0.6662421226501465,
+        0.6659318208694458,
+        0.6645627021789551
+      ]
+    },
+    {
+      "index": 85,
+      "sample": "episode10:frame286",
+      "action_FM": 0.0005705039366148412,
+      "geometric_KL": 2.6071295738220215,
+      "uniform_KL": 0.745579719543457,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode10:frame286",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.06465589255094528,
+          0.18593855202198029,
+          1.0043195486068726
+        ],
+        "future_opencv_pixel": [
+          188.9026582628335,
+          133.5960293942916
+        ],
+        "target_dataset_pixel": [
+          66.09734173716649,
+          133.5960293942916
+        ],
+        "target_patch_center": [
+          3.142042126251292,
+          6.833376607500322
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8371854957245914,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.006243040319532156,
+      "native_current_external_mass": [
+        0.5970630645751953,
+        0.5899032354354858,
+        0.5863761901855469,
+        0.5857915282249451
+      ]
+    },
+    {
+      "index": 94,
+      "sample": "episode17:frame62",
+      "action_FM": 0.0007117667119018734,
+      "geometric_KL": 4.551390171051025,
+      "uniform_KL": 2.321307897567749,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode17:frame62",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.08719984441995621,
+          -0.2290247231721878,
+          0.4687817096710205
+        ],
+        "future_opencv_pixel": [
+          26.978501008828452,
+          190.76698955975291
+        ],
+        "target_dataset_pixel": [
+          228.02149899117154,
+          190.76698955975291
+        ],
+        "target_patch_center": [
+          11.997269476079694,
+          9.959913491548988
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.6712647551609066,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.005354052409529686,
+      "native_current_external_mass": [
+        0.5867969989776611,
+        0.5881021022796631,
+        0.5955166816711426,
+        0.5911974906921387
+      ]
+    },
+    {
+      "index": 95,
+      "sample": "episode17:frame186",
+      "action_FM": 0.0006762068369425833,
+      "geometric_KL": 3.651900291442871,
+      "uniform_KL": 1.3945400714874268,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode17:frame186",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.07404301315546036,
+          0.029131611809134483,
+          0.5984324216842651
+        ],
+        "future_opencv_pixel": [
+          141.9968514733482,
+          140.1545051726853
+        ],
+        "target_dataset_pixel": [
+          113.00314852665181,
+          140.1545051726853
+        ],
+        "target_patch_center": [
+          5.707203435051271,
+          7.192043251631228
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378770554165036,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.006168681662529707,
+      "native_current_external_mass": [
+        0.4058307707309723,
+        0.40125739574432373,
+        0.40702110528945923,
+        0.4024600386619568
+      ]
+    },
+    {
+      "index": 112,
+      "sample": "episode14:frame64",
+      "action_FM": 0.0010388951050117612,
+      "geometric_KL": 2.185702085494995,
+      "uniform_KL": 0.9654874205589294,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode14:frame64",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.028483308851718903,
+          -0.07828329503536224,
+          1.0653764009475708
+        ],
+        "future_opencv_pixel": [
+          100.41455976205663,
+          125.28979365468204
+        ],
+        "target_dataset_pixel": [
+          154.58544023794337,
+          125.28979365468204
+        ],
+        "target_patch_center": [
+          7.981235013012528,
+          6.379129340490424
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.837876938767898,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.004237226210534573,
+      "native_current_external_mass": [
+        0.5385268926620483,
+        0.5423347353935242,
+        0.5428566932678223,
+        0.5435107946395874
+      ]
+    },
+    {
+      "index": 113,
+      "sample": "episode14:frame192",
+      "action_FM": 0.0009431238286197186,
+      "geometric_KL": 3.4432687759399414,
+      "uniform_KL": 1.302503228187561,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode14:frame192",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          0.005595341324806213,
+          -0.02364491857588291,
+          0.9603474140167236
+        ],
+        "future_opencv_pixel": [
+          120.02693159313671,
+          160.17977407569222
+        ],
+        "target_dataset_pixel": [
+          134.9730684068633,
+          160.17977407569222
+        ],
+        "target_patch_center": [
+          6.9086834285003365,
+          8.287175144764419
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8378764549675926,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.005004093516618013,
+      "native_current_external_mass": [
+        0.7113842964172363,
+        0.7118849158287048,
+        0.708650529384613,
+        0.7121092081069946
+      ]
+    },
+    {
+      "index": 126,
+      "sample": "episode27:frame58",
+      "action_FM": 0.0024286259431391954,
+      "geometric_KL": 2.4883010387420654,
+      "uniform_KL": 0.9091390371322632,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode27:frame58",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.22701098024845123,
+          0.16495314240455627,
+          0.9868926405906677
+        ],
+        "future_opencv_pixel": [
+          183.10010748416212,
+          146.136103112181
+        ],
+        "target_dataset_pixel": [
+          71.89989251583788,
+          146.136103112181
+        ],
+        "target_patch_center": [
+          3.4593691219598837,
+          7.519161888947398
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.8376749334518223,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.005244883708655834,
+      "native_current_external_mass": [
+        0.6453167796134949,
+        0.6446736454963684,
+        0.6395547389984131,
+        0.6424182057380676
+      ]
+    },
+    {
+      "index": 127,
+      "sample": "episode27:frame174",
+      "action_FM": 0.0013741491129621863,
+      "geometric_KL": 2.085313558578491,
+      "uniform_KL": 1.4845610857009888,
+      "eligible": true,
+      "target_projection": {
+        "sample": "episode27:frame174",
+        "source": "existingclean proprioXYZ at t+2 + officialclean camera metadata",
+        "future_offset": 2,
+        "native_query_index_with_state_prefix": 3,
+        "future_EEF_world": [
+          -0.41372746229171753,
+          -0.12567231059074402,
+          1.268540620803833
+        ],
+        "future_opencv_pixel": [
+          84.53238217522521,
+          30.414799257348257
+        ],
+        "target_dataset_pixel": [
+          170.46761782477478,
+          30.414799257348257
+        ],
+        "target_patch_center": [
+          8.84979159979237,
+          1.1906530843862329
+        ],
+        "coordinate_convention": "flip_x relative to OpenCVprojection",
+        "gaussian_sigma_patches": 1,
+        "future_valid": true,
+        "in_front": true,
+        "in_image": true,
+        "target_entropy_nats": 2.714552913661113,
+        "no_GT_future_in_actor_input": true,
+        "not_object_mask_or_contact_label": true
+      },
+      "native_context_relative_RMS": 0.00637724157422781,
+      "native_current_external_mass": [
+        0.4997541308403015,
+        0.5033592581748962,
+        0.4978903532028198,
+        0.5024397969245911
+      ]
+    }
+  ],
+  "coefficient_calibrated_on_clean_train_only": 0.00021384427546209826,
+  "coefficient_rule": "Minimum of video/action-reader group medians, each targeting0.1 primary(action+video) gradient. Uniformcontrol would use samecoefficient.",
+  "coefficient_bounds_ok": true,
+  "all_global_coefficient_proposals": [
+    0.0003970345788106845,
+    0.00017357552789803163,
+    0.0007144902028461459,
+    0.00010817523469263265,
+    0.00038630008867730564,
+    0.0010908426215712908,
+    0.000344905019355014,
+    0.00011523039967587092,
+    0.0003104992143119794,
+    0.00020134027361392166,
+    0.00017990502327353653,
+    9.927650756109992e-05,
+    0.00528833857575336,
+    0.0011321857215387725,
+    0.00013552394688107027,
+    0.00021576150303348127
+  ],
+  "all_group_coefficient_proposals": {
+    "video": [
+      0.0004959031685328687,
+      0.0005652942111001038,
+      0.0006319413412879592,
+      0.000857977597026613,
+      0.00041779653497375264,
+      0.0010341886029746024,
+      0.0007819828651948796,
+      0.0004751997607996652,
+      0.0019578974531353588,
+      0.0013572877606785035,
+      0.0005249314238858598,
+      0.0008161237233632405,
+      0.0056666210974475485,
+      0.001272687938267787,
+      0.00021116363751705902,
+      0.0012995509363266866
+    ],
+    "action_and_readers": [
+      0.0003961699340391185,
+      0.0001630576604387812,
+      0.0007162462580713355,
+      8.098773808079001e-05,
+      0.0003860042819897466,
+      0.0010913884508735833,
+      0.0003353937173386082,
+      0.00010668327386104179,
+      0.00025314406126774003,
+      0.000142119167227492,
+      0.00017454448965645647,
+      6.562620674724748e-05,
+      0.005284135562790873,
+      0.0011303850227573436,
+      0.00013436223504438878,
+      0.0001694637267203466
+    ]
+  },
+  "target_auxiliary_gradient_ratio": 0.1,
+  "all_trainable_parameters_unchanged": true,
+  "native_forward_and_RNG_exact": true,
+  "actual_QKV_observed_not_recomputed": true,
+  "source_layer": "native block14, crossroute7, warmH17base plus H27 residualreader",
+  "native_state_prefix": 1,
+  "physical_action_offset": 2,
+  "native_query_index": 3,
+  "no_action_position_changes": true,
+  "teacher_target_not_actor_input": true,
+  "future_proprio_loss_only": true,
+  "additional_clean_camera_metadata": true,
+  "attention_capture_removed_before_policy_inference": true,
+  "native_sampler_exact_teacher_forbidden": true,
+  "teacher_object_absent_from_runtime_inference": true,
+  "teacher_cost_probe_scope": {
+    "actual_encoded_images": 0,
+    "encoding_seconds": 0.0,
+    "feature_disk_writes": 0,
+    "RAM_cache_entries": 64,
+    "RAM_cache_max_entries": 64,
+    "hits": 0,
+    "misses": 144,
+    "reference_BF16_exact_images": 0,
+    "cached_payload_RGB_identity_shape_dtype_validations": 144,
+    "cache_read_seconds": 0.45743830339051783,
+    "no_live_teacher_model": true,
+    "no_OOD_data_paths": true,
+    "teacher_used_only_for_loss": true,
+    "scope": "Existing targets read and verified; no new encoder-equality comparison claimed"
+  },
+  "new_optimizer_updates": 0,
+  "new_rollouts": 0,
+  "policy_training_admitted": false,
+  "geometry_scope": "FutureEEFsite loss target only; not object mask/contact; projected in current externalcam. Uniformcontrol must use identical geometric eligibility mask/coefficient."
+}

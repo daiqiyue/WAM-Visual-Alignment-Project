@@ -1,0 +1,26 @@
+{
+  "hypothesis": "After clean training, does supervision reduce the disturbance of the actual T0 keys/values read by the actor at a matched physical start, while preserving separation of different clean starts?",
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/endpoint_visual_drift/measure.py": "e74f6e22ee987c28064776d18bd56d8cd4423341d4c57e80433e1ca223eb8e85",
+    "/path/to/Conv_AI/alignment/research_week_20261204/endpoint_visual_drift/GPU.sbatch": "35e6ef9a4beb40a6e5e2e6702c66a989a8cbd1596411f4f278894063b798f115",
+    "/path/to/Conv_AI/alignment/research_week_20261204/first_action_sensitivity/analyze.py": "e3649257b24ddb096a6cdf646c9db81ffad74fe8b9e602922fd831c8051a775d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/verified_development.py": "0ba22039032f7bc48201c0ec8e17519796060c5e69014a4c396445a51b88b6b3",
+    "/path/to/Conv_AI/alignment/research_week_20261204/research_manifest.json": "e173847418fc8e517ae16a2ce120f0e56393f397c4889c2d77761a6509a4c5ef",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/calibration_plan.json": "79168be7daa87505b7cd06f96367891fab86cc7aa7c034cb94bb6daebf6ba87f",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/objective.py": "733763f29ff8d314b1f4eddf76e605d20a45b10c40de0cc4e13a2053481be861",
+    "/path/to/Conv_AI/alignment/teacher_mean_alignment/development.py": "a5b5515e92c2a937ff29b4f96378cb1d36f77b5df4cd48cc6c0d825426b6b0fc",
+    "/path/to/Conv_AI/alignment/v110_key_selected_evaluation/evaluation_protocol.json": "bfceaa0ba6acbdd8958f98161b2c73d438edd0ca2db849b8be5566f11e927faa",
+    "/path/to/Conv_AI/alignment/v103_action_key_relation/capture.py": "8b36a4e38b2d3990405501ffa000b04638c5929cfb9b0000dfc34d2fb281e16a",
+    "/path/to/Conv_AI/alignment/v97_temporal_correspondence/objective.py": "93a6cece31a9497a71635836aba049b587a4def1d8e467fec4387dcc6401edfe",
+    "/path/to/Conv_AI/alignment/v124_future_noise_medoid/screen.py": "9f4180cdc70ad841f8b11fb63c09d231cf4c1d948a92f54cfe0ec7c9a5785e17"
+  },
+  "arms": [
+    "mean_none",
+    "mean_task",
+    "mean_teacher"
+  ],
+  "selection": "Each audited 20k endpoint, all original 20 clean and 120 exposed visual development starts, after its controller verifies every shard. Never use heldout or fit on Plus.",
+  "readout": "Capture actual inference K/V for readers 4-7 on all 4 solver steps; verify repetition and actual archived native action bytes. Pool current T0 of each view exactly on its 8x8 grid and use fixed clean-training scales. No extra teacher is input to any policy.",
+  "metrics": "Per-view RMS of within-pair change, separate K and V, median per category. Report between-two-starts clean dispersion per task and its median. Fixed contrast is target vs no new alignment and task centroid; smaller perturbation drift and lower clean separation together can reflect feature compression. Only initial state is paired. No pooled multilayer cache stored.",
+  "output": "Casewise measurements, checksums, action equivalence, 0 new scored rollouts; normalized T0 coarse means only, without any causal robustness attribution."
+}

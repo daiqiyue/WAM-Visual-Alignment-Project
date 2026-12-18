@@ -1,0 +1,53 @@
+{
+  "status": "completed_CPU_native_architecture_construction",
+  "config_source": "/path/to/Conv_AI/phase1/assets/mondo-robotics/dit4dit-model/dit4dit_libero/config.yaml",
+  "config_sha256": "ce046d04496409bfd06d0870629d97b4ba59102cad2351a35438499cb1518075",
+  "pretrained_C0_weights_loaded": false,
+  "real_policy_forward_run": false,
+  "GPU_used": false,
+  "original_native_parameters": 163073544,
+  "LoRA_parameters": 475136,
+  "full_trainable_parameters": 163548680,
+  "native_LoRA_modules": 32,
+  "original16block_architecture_preserved": true,
+  "original8action_4step_sampler_preserved": true,
+  "cross_attention_dim": 2048,
+  "full_reference_contract": {
+    "version": 1,
+    "scope": "full",
+    "master_dtype": "torch.float32",
+    "sampler_compute_dtype": "torch.bfloat16",
+    "original_compute_parameter_numel_by_dtype": {
+      "torch.bfloat16": 163073544,
+      "torch.float32": 475136
+    },
+    "parameters": 163548680,
+    "trainable_parameters": 163548680,
+    "native_forward_and_sampler_unchanged": true,
+    "build_before_routing_hooks": true,
+    "initialization": "provided_reference",
+    "seed": null
+  },
+  "fresh_contract": {
+    "version": 1,
+    "scope": "full",
+    "master_dtype": "torch.float32",
+    "sampler_compute_dtype": "torch.bfloat16",
+    "original_compute_parameter_numel_by_dtype": {
+      "torch.bfloat16": 163073544,
+      "torch.float32": 475136
+    },
+    "parameters": 163548680,
+    "trainable_parameters": 163548680,
+    "native_forward_and_sampler_unchanged": true,
+    "build_before_routing_hooks": true,
+    "initialization": "random",
+    "seed": 82200
+  },
+  "all_original_parameter_values_roundtrip_exact": true,
+  "reference_values_unchanged": true,
+  "fresh_full_construction_RNG_preserved": true,
+  "GPU_zero_update_parity": "not_run",
+  "optimizer_updates": 0,
+  "new_rollouts": 0
+}

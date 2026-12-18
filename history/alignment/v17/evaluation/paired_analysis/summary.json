@@ -1,0 +1,142 @@
+{
+  "status": "completed_predeclared_three_seed_paired_analysis",
+  "CPU_job": "6899881",
+  "checked_UTC": "2026-11-09T16:22:26.579456+00:00",
+  "analysis_plan_sha256": "47fe0be76f426aa24d144d5c8620e9a7e9533a662aa58622014d29d3a2e2c1e4",
+  "primary_audit_sha256": "2e94e57b746412b7bcdbc49615a8200209434258047240107d1964bd9b050891",
+  "paired_ranges": [
+    {
+      "group": "Clean",
+      "control_successes": 29,
+      "method_successes": 29,
+      "policy_trials_per_model": 30,
+      "unique_case_specs": 10,
+      "training_seeds": 3,
+      "difference_pp": 0.0,
+      "descriptive_crossed_percentile2p5_pp": -16.666666666666664,
+      "descriptive_crossed_percentile97p5_pp": 13.33333333333333,
+      "seed0_difference_pp": -10.0,
+      "seed1_difference_pp": 10.0,
+      "seed2_difference_pp": 0.0,
+      "positive_seeds": 1,
+      "negative_seeds": 1,
+      "zero_seeds": 1
+    },
+    {
+      "group": "OOD",
+      "control_successes": 55,
+      "method_successes": 61,
+      "policy_trials_per_model": 90,
+      "unique_case_specs": 30,
+      "training_seeds": 3,
+      "difference_pp": 6.666666666666667,
+      "descriptive_crossed_percentile2p5_pp": -2.2222222222222254,
+      "descriptive_crossed_percentile97p5_pp": 16.666666666666668,
+      "seed0_difference_pp": 10.0,
+      "seed1_difference_pp": 6.666666666666667,
+      "seed2_difference_pp": 3.3333333333333335,
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "zero_seeds": 0
+    },
+    {
+      "group": "Light",
+      "control_successes": 26,
+      "method_successes": 27,
+      "policy_trials_per_model": 30,
+      "unique_case_specs": 10,
+      "training_seeds": 3,
+      "difference_pp": 3.3333333333333335,
+      "descriptive_crossed_percentile2p5_pp": -9.999999999999998,
+      "descriptive_crossed_percentile97p5_pp": 19.999999999999996,
+      "seed0_difference_pp": 10.0,
+      "seed1_difference_pp": 0.0,
+      "seed2_difference_pp": 0.0,
+      "positive_seeds": 1,
+      "negative_seeds": 0,
+      "zero_seeds": 2
+    },
+    {
+      "group": "Background",
+      "control_successes": 16,
+      "method_successes": 17,
+      "policy_trials_per_model": 30,
+      "unique_case_specs": 10,
+      "training_seeds": 3,
+      "difference_pp": 3.3333333333333335,
+      "descriptive_crossed_percentile2p5_pp": -13.33333333333333,
+      "descriptive_crossed_percentile97p5_pp": 20.0,
+      "seed0_difference_pp": 0.0,
+      "seed1_difference_pp": 10.0,
+      "seed2_difference_pp": 0.0,
+      "positive_seeds": 1,
+      "negative_seeds": 0,
+      "zero_seeds": 2
+    },
+    {
+      "group": "Sensor",
+      "control_successes": 13,
+      "method_successes": 17,
+      "policy_trials_per_model": 30,
+      "unique_case_specs": 10,
+      "training_seeds": 3,
+      "difference_pp": 13.333333333333334,
+      "descriptive_crossed_percentile2p5_pp": 0.0,
+      "descriptive_crossed_percentile97p5_pp": 36.66666666666667,
+      "seed0_difference_pp": 20.0,
+      "seed1_difference_pp": 10.0,
+      "seed2_difference_pp": 10.0,
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "zero_seeds": 0
+    }
+  ],
+  "clean_OOD_gaps": [
+    {
+      "model": "native_official_aug",
+      "clean_minus_OOD_pp": 35.55555555555555,
+      "descriptive_percentile2p5_pp": 15.555555555555555,
+      "descriptive_percentile97p5_pp": 57.77777777777777
+    },
+    {
+      "model": "native_official_memory",
+      "clean_minus_OOD_pp": 28.888888888888886,
+      "descriptive_percentile2p5_pp": 11.111111111111116,
+      "descriptive_percentile97p5_pp": 48.88888888888889
+    }
+  ],
+  "gap_closure_decomposition": {
+    "OOD_improvement_component_pp": 6.666666666666667,
+    "negative_clean_change_component_pp": -0.0,
+    "total_gap_closure_pp": 6.666666666666667,
+    "interpretation": "A clean decrease narrows the gap but is not an OOD benefit; retain both components"
+  },
+  "resources": {
+    "new_model_cohort_GPU_seconds": 38260,
+    "extra_existing_checkpoint_diagnostic_GPU_seconds": 290,
+    "total_new_v17_GPU_seconds": 38550,
+    "reused_v16_GPU_seconds": 19050,
+    "combined_v16_plus_v17_GPU_seconds": 57600,
+    "checkpoint_bytes_all_six_retained_outputs_unique_inodes": 4131983138,
+    "checkpoint_storage_scope": "logical bytes of top-level retained/latest delta checkpoint files, including optimizer/RNG; hardlinks deduplicated, excludes common C0, environments/data and prior project versions"
+  },
+  "figures": "/path/to/shared/assets/cosmos_visual_alignment/figures/v17_completed_development/paired_attempt0",
+  "policy_trials": 240,
+  "new_policy_trials": 160,
+  "reused_policy_trials": 80,
+  "unique_case_specs": 40,
+  "unique_task_initialization_groups": 10,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "resampling": "20,000 independent seed-row/task-column draws, common across arms/groups; descriptive only, not calibrated small-sample coverage",
+  "formal_or_reserved": false,
+  "new_GPU_jobs": 0,
+  "new_rollouts_by_analysis": 0,
+  "human_reviews": 0,
+  "AI_plot_review": "pending actual inspection",
+  "goal_achieved": false,
+  "limits": "Exposed development, three seeds, ten task/init groups, known training perturbation families/severities; does not establish unseen-state/family generalization. Same start/RNG rules, later trajectories diverge. No automatic new training or reserved140 execution."
+}

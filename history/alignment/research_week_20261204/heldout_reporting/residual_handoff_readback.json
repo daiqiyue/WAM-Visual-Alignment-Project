@@ -1,0 +1,616 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_results/paired.csv": "969907875f0be1dc31cf9d274cd3af55ee9c9a2d21e9362c583de4f1ad471461",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_results/verified.json": "9e3fd819c366b5a772dca11d673e1c2f131f5e4d6cff536448a3c9ec350864e4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/residual_placement_geometry_lock.json": "19ec3339cca19387ec7c2d6771da936486b0f2193ac086399b76533b6fd1208a",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/residual_placement_CPU_7598559/verified.json": "f24f61abfd6df2eec4ddf80e635996ed927b2f596f6ac58ddd0dcbfdf4a2a6fd",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595670/plus_long_0013_i37/router/router/verified.json": "dfa29a763d43fbc7a519d0086a782e5d24f5a5728545238b2d42e68b42a1a76b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595670/plus_long_0013_i37/router/router/actions.npy": "9cc5e9896dbd64b482751478aebe4c1e099079670a5f44cb46c2f960df232275",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596743/plus_long_0013_i37/router/router/verified.json": "ab9c1885e2911cc88581fba4218d2e1e9514de3e90bdb0ea027d53f8297a955f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596743/plus_long_0013_i37/router/router/actions.npy": "d6ec587f6483c799ab3bdff1c78ead6667d8c37181c88ca11dbf47f5140516bd",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596744/plus_long_0013_i37/router/router/verified.json": "24410f8b36f9cbc0fdd43a50c8322dfc678f606d37be9cc4a40bf72aaf9e3890",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596744/plus_long_0013_i37/router/router/actions.npy": "6625a815a4e8cf25c631092e03911c05591762110202d51a51e5bd5d12adee08",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_3/verified.json": "43ea10f18e47a1d0315c1c8442759d3e7991792af46b400a8bc1804aeaca286d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_3/library.npz": "31d042e02fcf9b8149aac14a101b8e4a72a52c0769b75f236914781e52fc91e0",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595668/plus_long_0089_i26/router/router/verified.json": "1f17e01301146ca93832e1670d0644b3ebb3a449fcb659cb850638be101db035",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595668/plus_long_0089_i26/router/router/actions.npy": "2572d45eb47f2a8fe93ea7335a39ac55333e49ee94d543deeca0577ffa07b09d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_0089_i26/router/router/verified.json": "5bd2fba5b71ea7290472fcb2103c77127b1de7ed8f6607ce4efd21d72a601c82",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_0089_i26/router/router/actions.npy": "2f220979eac4f3732f9e14f0892e1de57e7323cb66f24224a14e2d76bbe3f8a6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_0089_i26/router/router/verified.json": "94ea7e245247f0dc5da5b7a1a4b39cf48d178f0e053676ff45a7223541c3e578",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_0089_i26/router/router/actions.npy": "d225a1d03ff7e1bbfd3a845766a02c44e79a4629a33f95218352f59d18434f72",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_2/verified.json": "6ab5b794495264d98a688d0814966a56177e381bee2d1c7777762957735f8e2a",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_2/library.npz": "dcc68c1fb5d25da388c7a36c2e5ed8a2bcc3042486a18f6fc366fc9ca9d2ecab",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595667/plus_long_0137_i36/router/router/verified.json": "a61dde6e53f915b1d2c342f2dfa5cfc7ec0ebc0bc3c50a4a145ab325f71547b0",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595667/plus_long_0137_i36/router/router/actions.npy": "5a13947f84efb194cc09d08da0e95739cee9cfad7283e666e911f24fe0ec7236",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_0137_i36/router/router/verified.json": "7e34660c2adede6c0b0895060c5212cfa199f09c8d0596cf6f2c96f8b82c0013",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_0137_i36/router/router/actions.npy": "574e4f52fa752df4f1ef683af940c1fd2b20ab1f17999da4ba9e142f12d0accd",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_0137_i36/router/router/verified.json": "8722bab81b2de6e5f41cdaabacfe02bb247892c2e9a3d5b8cfe316ee274eaa89",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_0137_i36/router/router/actions.npy": "b4f89f6e363769c52683c159d50f8c2befb712fc148cb9a5bb413175685cd632",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_6/verified.json": "9973066626c9d0eb63f960e24ff000f6745218b85b7d66089f716457304fd4d6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_6/library.npz": "4ba8a01250e446a66f1aeb53c9492baf7e9436b7a8f509e20c3b4bf7e0887a07",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595671/plus_long_0272_i26/router/router/verified.json": "0ee5154d09122a92df1dc77dc81ff28ea835eb24c95748c57b04cd650c7b97cb",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595671/plus_long_0272_i26/router/router/actions.npy": "7fe2fb0989459819cef4b95cb896bb0ad9c3055fa2abb4411d144bcb20efd5b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_0272_i26/router/router/verified.json": "402808f0c8cf6e6a54869161cddc995e3a7807ea36cdb6957c175954a5a36e18",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_0272_i26/router/router/actions.npy": "f70eef1289082c3906c6c3d855e5abbc995af52ded3e54f3a60ca693b38c6b95",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_0272_i26/router/router/verified.json": "613d6aa1cfd611c48609887d2ea0a445c67527d7f1328a8d3d116e765bf50604",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_0272_i26/router/router/actions.npy": "abcdc3da817f8e8528746d5825dda6255c7231c08b32c7fe154a142ae60c9b0c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_1/verified.json": "05b9604ee74a045a317ef396dc0a1e0fd23fdbc67b23f58d3ea30db4b88fdf70",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_1/library.npz": "dfb0f146849f9d4dd6d9d7207130498fe9d01029659be89f021338f9139b1147",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595672/plus_long_0475_i16/router/router/verified.json": "e20bf457c55cb8c4e5d8299adbcae01330b41702ac6a603ea2729bbfc3a41228",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595672/plus_long_0475_i16/router/router/actions.npy": "8e07d68677afdfa372c2209666b0535bf3ca8c1a0c183ca6838073e5a797dc38",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_0475_i16/router/router/verified.json": "3736b222bd295ca600c3c8cc3861a3da1f7c9a43f2354fcfc3ac919bf3a4efa8",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_0475_i16/router/router/actions.npy": "518a7a3f516e76b7fed9391df7e85f10cd12498317a229f916753c7f3ccee96e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_0475_i16/router/router/verified.json": "9d3e929fbfb8909b5b07e1ec25586aeb53d1a279025b1e84b9be848dd16e0893",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_0475_i16/router/router/actions.npy": "51dc34d0b45c771d58d198cc3b4e449f8e51e99b93927bc0e8670166d64ea6cd",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_0/verified.json": "1113ea949ed46f87a5fd34df3a0568669da8110c1ce365e67deefbd00d6ed81e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_0/library.npz": "32f49bbb4f98baae4c4f4d25a5bf64b32fafb6c4c431be7061ad841633ea8e6b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595673/plus_long_0480_i43/router/router/verified.json": "429258c2bda137e3df5d659fced89e541401169c1b589d1c50faf68aab904948",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595673/plus_long_0480_i43/router/router/actions.npy": "c4fdb867d2aaf02fc33a37be4fc50dc1b61993d410353262f7a4c05d57dff475",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_0480_i43/router/router/verified.json": "914bfb0bfe8152d2956696ee2c247fd4e0d61e97722feb671c58f6baafb88ab4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_0480_i43/router/router/actions.npy": "a027dbfaa4def288cc9766011c05df407ad31f39a49dee58ea1167f80e708ffc",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_0480_i43/router/router/verified.json": "9f9ce978d20abdc0a58d26391f56b2019e43e949f4d199639c3b9234d69a0787",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_0480_i43/router/router/actions.npy": "954cd8eb664d694449e809374e71d66409b61f0de477f14d67c7b99b76f58d10",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595668/plus_long_0532_i26/router/router/verified.json": "f44a02e16a95c73e8f4736a9a8294f6920b23ad0f2b11b1a562371d5d6eeb3ba",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595668/plus_long_0532_i26/router/router/actions.npy": "6c29dd63c6a64e22aeccb38f1a6cb3c321a0a4b943ab99a597ff1e1803150600",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_0532_i26/router/router/verified.json": "61df09f994c601108d4ba5202fa4f7a470c0eec07d7a3f3b96b27d6e398516e7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_0532_i26/router/router/actions.npy": "3b3b0a364cbab5ae5283c79e7a69dd6aa8bed046d63660290ef51523f34120b5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_0532_i26/router/router/verified.json": "d4bee4a5eaec94199bc57c3c5ac97f85ce5a54758e16bbf4fe543d1ae8f631e6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_0532_i26/router/router/actions.npy": "2e7dabee7f00dcdfd0440cffdace2e5e401a21fae76bfc68ad293da9a6dea9ac",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595669/plus_long_0555_i46/router/router/verified.json": "07fd9aac6e4c67af3d5ea19b13b29b2bd511a182dd49527f99b9c62b0c3d6852",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595669/plus_long_0555_i46/router/router/actions.npy": "28b6c72af269543fa4b449f41594c25c2bd93dc60b2d53b3aa7a5e6b284a6673",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_0555_i46/router/router/verified.json": "abc458f03d0f4e77acc698bb049165914f2e23485d80952f49636592c2fdcd7b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_0555_i46/router/router/actions.npy": "2737746e5db656a8632a87db6520ba30e7fac9140a0ffdaf1374700d5b2c4569",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_0555_i46/router/router/verified.json": "765bced6221f898f5a0c988eff92a970edef8fb76e816d8918cf29e5853e4f7a",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_0555_i46/router/router/actions.npy": "3ba734c0baebc038aa26ef3a88bbf3f93277823486066d4bd0d48264cc72b7e8",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595667/plus_long_0867_i43/router/router/verified.json": "2019dcef51792019ddbeaf275a95211e734d1119b3f7be0157a5ec0fa8811f2d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595667/plus_long_0867_i43/router/router/actions.npy": "375985fd94fbce3fdfa3ecf40d4ad7807b90c4f8b931a07fc289ec48ec70c590",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_0867_i43/router/router/verified.json": "a42f323ae59ef92ca1157c6a33f26da48af7eb3500851b4838c45f91905b89d3",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_0867_i43/router/router/actions.npy": "7bee34b9f3940dd963ad2ded9449bbb9a1616030354aaa3b20a99aae99bcf493",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_0867_i43/router/router/verified.json": "537badc9ababe99989418a9994255be8bfd90f5795fa6d92a076fd66c9834cc4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_0867_i43/router/router/actions.npy": "9487ac698a257a0ad492a616ba81e2b5161a5cdbb9a9866486db7f570ded724c",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595671/plus_long_0944_i26/router/router/verified.json": "5adfe1bfbaf5261d290c481751522a9d7206a4ce5dd5de58bae51b9579d8cfc8",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595671/plus_long_0944_i26/router/router/actions.npy": "7d65f39b0ff0e8fefadb4ec740168936e86aea5444f28d537090813d050af0c0",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_0944_i26/router/router/verified.json": "64589e5b33d405f2ed2141477e84515d8e824f612dbdee8e094ba2dbb9fb20af",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_0944_i26/router/router/actions.npy": "225db7a6d41b7c2d4c1f8dcaebc42b987d7163234f08500dfd87e748ef26a579",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_0944_i26/router/router/verified.json": "e74d73174f3e293ff14fc99e4cd59c01c8d255a6e36b85543073eb0d5d1bb066",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_0944_i26/router/router/actions.npy": "bab34fa48551d1c3e722d0f0ae3f7274201be01472a06e93f47ef50885cddeac",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595672/plus_long_0946_i46/router/router/verified.json": "f135fe0c7631a1580c6c8c60d61caa4c245d0b6cf74266af5de3e84734b86b8a",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595672/plus_long_0946_i46/router/router/actions.npy": "b56842052a81c8c3ce5406ebb90abf45fe46ebb1750a608edb077b66ecb3b7ad",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_0946_i46/router/router/verified.json": "ac2e4fe42c3884f20e373a94035ac465841efef6977df8d3cd943537270aebe9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_0946_i46/router/router/actions.npy": "c5f0e18a1f442fb3e1b9426516ba1994ccf518986ed5914bb5df4712c1d8dec4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_0946_i46/router/router/verified.json": "894ef9fa23d7f74a3c95eaaabd91496d8fc5c3a424c04c79dc052af79c9b5762",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_0946_i46/router/router/actions.npy": "37ed1581317f65e475c1104ccd0de9c1d39ca08c0402466ec7698833f1d34422",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595666/plus_long_1003_i05/router/router/verified.json": "6ca9563951977120fd9c806ef5bd018f34ef5810fb6ed4dbf25c5611a07486be",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595666/plus_long_1003_i05/router/router/actions.npy": "0771b7d27f536d10c84d0d2f8ffa54da3c6428d4693af988510ef79d0651fa31",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_1003_i05/router/router/verified.json": "6729252e9e250f9746d738f501ce095161fd2038544dcc3312cd5dbede1c1863",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_1003_i05/router/router/actions.npy": "40675367ea7076092102d9be6c76e93a9737a5af7cd47af7f44ff182e1c3cc36",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_1003_i05/router/router/verified.json": "189bc19f6d61519798e972226e1787de55b95d8f9febc80805219216efcb361d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_1003_i05/router/router/actions.npy": "16e3fbb6ea11b9d98441c3e73ad8108f0ea04adb1749d7eaf420108e925f06c1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_4/verified.json": "de94eb3b81d582072ce55c6c5f50c4e4dae389c75160e6cb77d82cdfbb256f02",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_4/library.npz": "2a617e7d0e36c2f41e90ebe5994913067e413cf21cc01139f939cff4f73751cc",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595667/plus_long_1042_i36/router/router/verified.json": "3949283880cd3624c6fa8f16ab70768ff6c5c7327ffe3b1db0fc212c59d5bc59",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595667/plus_long_1042_i36/router/router/actions.npy": "97f6a190af8deae82e267aef3cd1a1f8f4b69f1d4b0a9fe5a11ea0604696e53a",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_1042_i36/router/router/verified.json": "3d88bd978fdce4598cd2356cf5a8d497fe3a43c0171d088549f827e2dcb28071",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_1042_i36/router/router/actions.npy": "78902b211713c8a60d95e9871efb953b2b04e4874b0de0ba6ce23f92f23388b0",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_1042_i36/router/router/verified.json": "de2a37a4c2d1453c039ba69392b1b4a7cc6de8bee6a1a1c0f9fc5fc963e89862",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_1042_i36/router/router/actions.npy": "c41cd9b7bece98bcb6e70031ab7045bc7b7a9efa9492b068675b02e4d15b5832",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595668/plus_long_1058_i16/router/router/verified.json": "5ce00c1039c25e531653107da880512ebc088f5a6a4810032d45793b77c26e9f",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595668/plus_long_1058_i16/router/router/actions.npy": "f5f8d9f1a4c6ce6382f0bf122c3a6c98e323480f42916230a5a73418d406ea9e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_1058_i16/router/router/verified.json": "770b5b8be8491bb34c343f857d6482920967361cfb6d13a1c1e734f4fa5a1b6e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_1058_i16/router/router/actions.npy": "c6b7dc3756bfcd2bc3e40be64b37273eca373c66a3287d6a441dad03b2571429",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_1058_i16/router/router/verified.json": "34c900e5ec76599d340bde714ec5bccfb551652dc65debd58c2bce65f432a3e5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_1058_i16/router/router/actions.npy": "de7eaa54ac035daaa98ad8dd9c5a0e916bb42724799ceb07820b94eb2fcd9f43",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595668/plus_long_1559_i37/router/router/verified.json": "4974d21c77695bc4e6264fd1d8211c44f47f9f169beca186816b981021137aab",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595668/plus_long_1559_i37/router/router/actions.npy": "8d6433b78e0748a31717e694925619b5af6827730928a286893183e0b46e4dbd",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_1559_i37/router/router/verified.json": "2030921c284d3aea7007da575eb4f4af758b7c43ed5c88558fa1d289701ac9c6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_1559_i37/router/router/actions.npy": "f264b99470b9bd2a1d0cc162c4414243f38aef3bf8d5090962e2385f674384bc",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_1559_i37/router/router/verified.json": "36a6268d085e0628d17a5495c52baab786bc91906ff93f3156b5251636bff5a8",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_1559_i37/router/router/actions.npy": "68c9b26df7f25433953feb2be30322841215f7bad5572e1cc52028972685fe5e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_7/verified.json": "e03ebc207e9dad90e8562609b3e389a8fda7f45cb794b12f828e28db2ff14209",
+    "/path/to/Conv_AI/alignment/research_week_20261204/scene_visual/bank_7557976/task_7/library.npz": "6afe67e622423b172f6b853cf6ab203e1d185df712422e36dd616009a7111bb1",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595666/plus_long_1696_i16/router/router/verified.json": "edf5215e982e9955fe60b2a71b9b7f9ab4a8002a96cbe4fa68647a053c54bcb0",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595666/plus_long_1696_i16/router/router/actions.npy": "45839a5516f0d04a2435986c304aab176871ec5fdac8b39d94b43c000fa67cb0",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_1696_i16/router/router/verified.json": "dc30726d48aba6a86c3f8409d990bb06ab404485f75660202f8f007def303cca",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_1696_i16/router/router/actions.npy": "d26b56eae6be1f8716dce8332bd55faf83a0b300b5913135234a7f2ea222d6c8",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_1696_i16/router/router/verified.json": "7fae4131d432b7948d84f43c65fdb205c4322ec0985dcbe70a91cee1d539c08d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_1696_i16/router/router/actions.npy": "11e16fe4c049616196a57c9d67cb37701aebef6821bdee70929cec87c868fb1a",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595667/plus_long_1948_i00/router/router/verified.json": "6d10ab6c3e151ce960a35112d082dab184f4812aa19efd60b6ecd37a4dcd90c5",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595667/plus_long_1948_i00/router/router/actions.npy": "af5a079367c30c6c7864dca62b97a46039d18e937fd1e3bfa940e0ff17a567c4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_1948_i00/router/router/verified.json": "dc88064019b36d93f1e2a0acfb3e613b6dca7d85c7d05c9e53e34cbcf76ef7a7",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596745/plus_long_1948_i00/router/router/actions.npy": "29acd3c27c32dfe65e315a42270168c7d184f2bb32d42b00a148eb83113ba9b8",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_1948_i00/router/router/verified.json": "80512504dfa2693a6941165c11dd00e39dcced01b425ba7d0255dfb5e3ab9a31",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596747/plus_long_1948_i00/router/router/actions.npy": "9ce8963dd5b38d316245c8123a7ddfdcabb7da1b668325e1877b09017f347e9e",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595667/plus_long_2270_i37/router/router/verified.json": "2eccbd7ccde4e79693d582efe79b04e764d9c194b2004a571086e2d776b93edc",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595667/plus_long_2270_i37/router/router/actions.npy": "899a86d33275d6905a01a5680135cac1e6b80a41f8f7c1180f25ef6d3e0be9f6",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_2270_i37/router/router/verified.json": "8724ca9ad3ec881657d81b265e5405c2a64e7264c1d7e1b5ede09478e804e94b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_2270_i37/router/router/actions.npy": "0b6542c6f805b8c4ccfa00a4bbec0cc78c08da12e0459fa66d1622e093495652",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_2270_i37/router/router/verified.json": "afa40744985ac68c4621af202c4fcd20edf373b80c76e32bf2e0d1c6fa2244dd",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_2270_i37/router/router/actions.npy": "c6adb5de19fdc86fb12bc68aebef3dfb5a8298f99ea11ee93d07b2439c2a8f48",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595669/plus_long_2400_i15/router/router/verified.json": "9a8d2ed5ed303c90462c0f89d15b029a8c99c4ff8ce1f4da858a2ee0be75de18",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595669/plus_long_2400_i15/router/router/actions.npy": "9819f814718d7adbe4c0627a33375d5c2bb7d97dd9f72335b01f6dc32fd11a06",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_2400_i15/router/router/verified.json": "93f472aeed4a574235728827f6ef9172cd0c8efaf3c9516117c1d14175b8b66d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_2400_i15/router/router/actions.npy": "47d2c0660a642017a90a923eda6b911d750cfb56a50b234ffc39da79811941a4",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_2400_i15/router/router/verified.json": "790b15e5416b9f13a22b3b796eb841744fb5b97c9d41a7cc8e5aa29888ec5423",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_2400_i15/router/router/actions.npy": "54a3f127cd70d30608500b8cba898bcde2da7edb25fa99784becff54053f44db",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595671/plus_long_2466_i16/router/router/verified.json": "c100703144e5a7320c17b86ca8aefb63ac378e39265235d194b1ec9cb351bcaa",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/confirmation_runs/GPU_7595671/plus_long_2466_i16/router/router/actions.npy": "82d47252595308034c172858fcf1cdee508606772afbd320fab0fdb44fdb80f9",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_2466_i16/router/router/verified.json": "b0956f3ab63d57d7454a50b3479ae05aecfce2b826f4ea646a02fc984fd0059d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_1/GPU_7596746/plus_long_2466_i16/router/router/actions.npy": "5e9a0d1d027a15b8e2a064155afefafea5817d43ab7a76163845689517013c4d",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_2466_i16/router/router/verified.json": "2fbd042d35fd6043659a143e0439a9ed587da282bd03420282dab3f2e2746b5b",
+    "/path/to/Conv_AI/alignment/research_week_20261204/heldout_reporting/order_replication_runs/order_2/GPU_7596748/plus_long_2466_i16/router/router/actions.npy": "8cde765d8dafad15a03609ce7c9bd2437c23dd214410657ea1641fb89a746e8b"
+  },
+  "cases": [
+    {
+      "case": "plus_long_0013_i37",
+      "category": "Background Textures",
+      "first_difference": {
+        "0-1": 218,
+        "0-2": 218,
+        "1-2": 218
+      },
+      "compatible_clean_donors": [
+        287
+      ],
+      "supported_donor_boundary": 218,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_0089_i26",
+      "category": "Background Textures",
+      "first_difference": {
+        "0-1": 448,
+        "0-2": 448,
+        "1-2": 448
+      },
+      "compatible_clean_donors": [
+        34
+      ],
+      "supported_donor_boundary": 448,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": [
+        {
+          "goal": [
+            "in",
+            "white_yellow_mug_1",
+            "microwave_1_heating_region"
+          ],
+          "first_contact": 176
+        }
+      ]
+    },
+    {
+      "case": "plus_long_0137_i36",
+      "category": "Background Textures",
+      "first_difference": {
+        "0-1": 420,
+        "0-2": 420,
+        "1-2": 420
+      },
+      "compatible_clean_donors": [
+        86
+      ],
+      "supported_donor_boundary": 420,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": [
+        {
+          "goal": [
+            "on",
+            "moka_pot_1",
+            "flat_stove_1_cook_region"
+          ],
+          "first_contact": 323
+        }
+      ]
+    },
+    {
+      "case": "plus_long_0272_i26",
+      "category": "Background Textures",
+      "first_difference": {
+        "0-1": 300,
+        "0-2": 300,
+        "1-2": 300
+      },
+      "compatible_clean_donors": [
+        197
+      ],
+      "supported_donor_boundary": 300,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_0475_i16",
+      "category": "Robot Initial States",
+      "first_difference": {
+        "0-1": 263,
+        "0-2": 263,
+        "1-2": 263
+      },
+      "compatible_clean_donors": [
+        309
+      ],
+      "supported_donor_boundary": 263,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": [
+        {
+          "goal": [
+            "on",
+            "white_yellow_mug_1",
+            "plate_2"
+          ],
+          "first_contact": 205
+        }
+      ]
+    },
+    {
+      "case": "plus_long_0480_i43",
+      "category": "Robot Initial States",
+      "first_difference": {
+        "0-1": 263,
+        "0-2": 263,
+        "1-2": 263
+      },
+      "compatible_clean_donors": [
+        309
+      ],
+      "supported_donor_boundary": 263,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_0532_i26",
+      "category": "Robot Initial States",
+      "first_difference": {
+        "0-1": 341,
+        "0-2": 341,
+        "1-2": 341
+      },
+      "compatible_clean_donors": [
+        356
+      ],
+      "supported_donor_boundary": 341,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_0555_i46",
+      "category": "Robot Initial States",
+      "first_difference": {
+        "0-1": 219,
+        "0-2": 219,
+        "1-2": 219
+      },
+      "compatible_clean_donors": [
+        138
+      ],
+      "supported_donor_boundary": 219,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_0867_i43",
+      "category": "Camera Viewpoints",
+      "first_difference": {
+        "0-1": 245,
+        "0-2": 245,
+        "1-2": 245
+      },
+      "compatible_clean_donors": [
+        343
+      ],
+      "supported_donor_boundary": 245,
+      "order_success": {
+        "0": 0,
+        "1": 1,
+        "2": 1
+      },
+      "xy_failed_contact_starts": [
+        {
+          "goal": [
+            "on",
+            "white_yellow_mug_1",
+            "plate_2"
+          ],
+          "first_contact": 182
+        }
+      ]
+    },
+    {
+      "case": "plus_long_0944_i26",
+      "category": "Camera Viewpoints",
+      "first_difference": {
+        "0-1": 300,
+        "0-2": 300,
+        "1-2": 300
+      },
+      "compatible_clean_donors": [
+        197
+      ],
+      "supported_donor_boundary": 300,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_0946_i46",
+      "category": "Camera Viewpoints",
+      "first_difference": {
+        "0-1": 341,
+        "0-2": 341,
+        "1-2": 341
+      },
+      "compatible_clean_donors": [
+        356
+      ],
+      "supported_donor_boundary": 341,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": [
+        {
+          "goal": [
+            "on",
+            "porcelain_mug_1",
+            "plate_1"
+          ],
+          "first_contact": 51
+        }
+      ]
+    },
+    {
+      "case": "plus_long_1003_i05",
+      "category": "Camera Viewpoints",
+      "first_difference": {
+        "0-1": 333,
+        "0-2": 333,
+        "1-2": 333
+      },
+      "compatible_clean_donors": [
+        161
+      ],
+      "supported_donor_boundary": 333,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_1042_i36",
+      "category": "Camera Viewpoints",
+      "first_difference": {
+        "0-1": 391,
+        "0-2": 391,
+        "1-2": 391
+      },
+      "compatible_clean_donors": [
+        100
+      ],
+      "supported_donor_boundary": 391,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_1058_i16",
+      "category": "Camera Viewpoints",
+      "first_difference": {
+        "0-1": 367,
+        "0-2": 367,
+        "1-2": 367
+      },
+      "compatible_clean_donors": [
+        57
+      ],
+      "supported_donor_boundary": 367,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_1559_i37",
+      "category": "Sensor Noise",
+      "first_difference": {
+        "0-1": 233,
+        "0-2": 233,
+        "1-2": 233
+      },
+      "compatible_clean_donors": [
+        251
+      ],
+      "supported_donor_boundary": 233,
+      "order_success": {
+        "0": 0,
+        "1": 1,
+        "2": 1
+      },
+      "xy_failed_contact_starts": [
+        {
+          "goal": [
+            "in",
+            "butter_1",
+            "basket_1_contain_region"
+          ],
+          "first_contact": 350
+        }
+      ]
+    },
+    {
+      "case": "plus_long_1696_i16",
+      "category": "Sensor Noise",
+      "first_difference": {
+        "0-1": 236,
+        "0-2": 236,
+        "1-2": 236
+      },
+      "compatible_clean_donors": [
+        107
+      ],
+      "supported_donor_boundary": 236,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": [
+        {
+          "goal": [
+            "on",
+            "porcelain_mug_1",
+            "plate_1"
+          ],
+          "first_contact": 51
+        },
+        {
+          "goal": [
+            "on",
+            "white_yellow_mug_1",
+            "plate_2"
+          ],
+          "first_contact": 193
+        }
+      ]
+    },
+    {
+      "case": "plus_long_1948_i00",
+      "category": "Objects Layout",
+      "first_difference": {
+        "0-1": 231,
+        "0-2": 231,
+        "1-2": 231
+      },
+      "compatible_clean_donors": [
+        202
+      ],
+      "supported_donor_boundary": 231,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_2270_i37",
+      "category": "Light Conditions",
+      "first_difference": {
+        "0-1": 218,
+        "0-2": 218,
+        "1-2": 218
+      },
+      "compatible_clean_donors": [
+        287
+      ],
+      "supported_donor_boundary": 218,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_2400_i15",
+      "category": "Light Conditions",
+      "first_difference": {
+        "0-1": 280,
+        "0-2": 280,
+        "1-2": 280
+      },
+      "compatible_clean_donors": [
+        281
+      ],
+      "supported_donor_boundary": 280,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": []
+    },
+    {
+      "case": "plus_long_2466_i16",
+      "category": "Light Conditions",
+      "first_difference": {
+        "0-1": 224,
+        "0-2": 224,
+        "1-2": 224
+      },
+      "compatible_clean_donors": [
+        367
+      ],
+      "supported_donor_boundary": 224,
+      "order_success": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "xy_failed_contact_starts": [
+        {
+          "goal": [
+            "on",
+            "porcelain_mug_1",
+            "plate_1"
+          ],
+          "first_contact": 57
+        }
+      ]
+    }
+  ],
+  "retrieval_starts": 20,
+  "donor_boundary_supported": 20,
+  "acquired_but_missed_xy_first_contact": {
+    "before_boundary": 8,
+    "at_or_after_boundary": 1
+  },
+  "recovered_on_another_order": [
+    "plus_long_0867_i43",
+    "plus_long_1559_i37"
+  ],
+  "new_rollouts": 0,
+  "plus_training_inputs": 0
+}

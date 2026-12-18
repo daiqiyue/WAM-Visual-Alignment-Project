@@ -1,0 +1,561 @@
+{
+  "utc": "2026-11-24T21:13:45.328458+00:00",
+  "status": "completed_readonly_prefix_snapshot",
+  "training_updates_each": 5000,
+  "model_or_protocol_edits": 0,
+  "new_GPU_calls": 0,
+  "audited_shards": {
+    "reference_control": [
+      0,
+      1,
+      2
+    ],
+    "reference_and_KV": [
+      0
+    ]
+  },
+  "total_audited_new_rollouts": 80,
+  "metrics": [
+    {
+      "arm": "reference_control",
+      "group": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "success_rate": 1.0
+    },
+    {
+      "arm": "reference_control",
+      "group": "OOD",
+      "successes": 26,
+      "trials": 40,
+      "success_rate": 0.65
+    },
+    {
+      "arm": "reference_control",
+      "group": "Light Conditions",
+      "successes": 13,
+      "trials": 16,
+      "success_rate": 0.8125
+    },
+    {
+      "arm": "reference_control",
+      "group": "Background Textures",
+      "successes": 7,
+      "trials": 12,
+      "success_rate": 0.5833333333333334
+    },
+    {
+      "arm": "reference_control",
+      "group": "Sensor Noise",
+      "successes": 6,
+      "trials": 12,
+      "success_rate": 0.5
+    },
+    {
+      "arm": "reference_and_KV",
+      "group": "Clean",
+      "successes": 20,
+      "trials": 20,
+      "success_rate": 1.0
+    },
+    {
+      "arm": "reference_and_KV",
+      "group": "OOD",
+      "successes": 0,
+      "trials": 0,
+      "success_rate": null
+    },
+    {
+      "arm": "reference_and_KV",
+      "group": "Light Conditions",
+      "successes": 0,
+      "trials": 0,
+      "success_rate": null
+    },
+    {
+      "arm": "reference_and_KV",
+      "group": "Background Textures",
+      "successes": 0,
+      "trials": 0,
+      "success_rate": null
+    },
+    {
+      "arm": "reference_and_KV",
+      "group": "Sensor Noise",
+      "successes": 0,
+      "trials": 0,
+      "success_rate": null
+    }
+  ],
+  "paired_new_arms_on_identical_available_cases": {
+    "Clean": {
+      "trials": 20,
+      "alignment_wins": [],
+      "alignment_losses": [],
+      "net_percentage_points": 0.0
+    },
+    "OOD": {
+      "trials": 0,
+      "alignment_wins": [],
+      "alignment_losses": [],
+      "net_percentage_points": null
+    },
+    "Light Conditions": {
+      "trials": 0,
+      "alignment_wins": [],
+      "alignment_losses": [],
+      "net_percentage_points": null
+    },
+    "Background Textures": {
+      "trials": 0,
+      "alignment_wins": [],
+      "alignment_losses": [],
+      "net_percentage_points": null
+    },
+    "Sensor Noise": {
+      "trials": 0,
+      "alignment_wins": [],
+      "alignment_losses": [],
+      "net_percentage_points": null
+    }
+  },
+  "old_results_on_identical_prefix": [
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "common_v184_10000",
+      "group": "Clean",
+      "successes": 20,
+      "trials": 20
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "common_v184_10000",
+      "group": "OOD",
+      "successes": 29,
+      "trials": 40
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "common_v184_10000",
+      "group": "Light Conditions",
+      "successes": 14,
+      "trials": 16
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "common_v184_10000",
+      "group": "Background Textures",
+      "successes": 8,
+      "trials": 12
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "common_v184_10000",
+      "group": "Sensor Noise",
+      "successes": 7,
+      "trials": 12
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "contact_native_15k",
+      "group": "Clean",
+      "successes": 20,
+      "trials": 20
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "contact_native_15k",
+      "group": "OOD",
+      "successes": 24,
+      "trials": 40
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "contact_native_15k",
+      "group": "Light Conditions",
+      "successes": 13,
+      "trials": 16
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "contact_native_15k",
+      "group": "Background Textures",
+      "successes": 7,
+      "trials": 12
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "contact_native_15k",
+      "group": "Sensor Noise",
+      "successes": 4,
+      "trials": 12
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "kv_weight_stronger",
+      "group": "Clean",
+      "successes": 19,
+      "trials": 20
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "kv_weight_stronger",
+      "group": "OOD",
+      "successes": 24,
+      "trials": 40
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "kv_weight_stronger",
+      "group": "Light Conditions",
+      "successes": 14,
+      "trials": 16
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "kv_weight_stronger",
+      "group": "Background Textures",
+      "successes": 6,
+      "trials": 12
+    },
+    {
+      "prefix_of": "reference_control",
+      "old_arm": "kv_weight_stronger",
+      "group": "Sensor Noise",
+      "successes": 4,
+      "trials": 12
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "common_v184_10000",
+      "group": "Clean",
+      "successes": 20,
+      "trials": 20
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "common_v184_10000",
+      "group": "OOD",
+      "successes": 0,
+      "trials": 0
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "common_v184_10000",
+      "group": "Light Conditions",
+      "successes": 0,
+      "trials": 0
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "common_v184_10000",
+      "group": "Background Textures",
+      "successes": 0,
+      "trials": 0
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "common_v184_10000",
+      "group": "Sensor Noise",
+      "successes": 0,
+      "trials": 0
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "contact_native_15k",
+      "group": "Clean",
+      "successes": 20,
+      "trials": 20
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "contact_native_15k",
+      "group": "OOD",
+      "successes": 0,
+      "trials": 0
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "contact_native_15k",
+      "group": "Light Conditions",
+      "successes": 0,
+      "trials": 0
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "contact_native_15k",
+      "group": "Background Textures",
+      "successes": 0,
+      "trials": 0
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "contact_native_15k",
+      "group": "Sensor Noise",
+      "successes": 0,
+      "trials": 0
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "kv_weight_stronger",
+      "group": "Clean",
+      "successes": 19,
+      "trials": 20
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "kv_weight_stronger",
+      "group": "OOD",
+      "successes": 0,
+      "trials": 0
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "kv_weight_stronger",
+      "group": "Light Conditions",
+      "successes": 0,
+      "trials": 0
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "kv_weight_stronger",
+      "group": "Background Textures",
+      "successes": 0,
+      "trials": 0
+    },
+    {
+      "prefix_of": "reference_and_KV",
+      "old_arm": "kv_weight_stronger",
+      "group": "Sensor Noise",
+      "successes": 0,
+      "trials": 0
+    }
+  ],
+  "dispatches": {
+    "reference_control": {
+      "jobs": {
+        "0": "7292022",
+        "1": "7292193",
+        "2": "7292584",
+        "3": "7293114"
+      },
+      "utc": "2026-11-24T21:10:34.176732+00:00",
+      "status": "submitted_candidate_shard",
+      "cpu_job": "7291936",
+      "prior_failed_job": "7291500",
+      "recovery_contract": "54a890609c7ec17b2bf9d85ddae717cdd0f95bb05e9cc79b375e8ae5f7e5ef62"
+    },
+    "reference_and_KV": {
+      "jobs": {
+        "0": "7292531",
+        "1": "7292870"
+      },
+      "utc": "2026-11-24T21:02:46.938723+00:00",
+      "status": "submitted_candidate_shard",
+      "cpu_job": "7292440",
+      "prior_failed_job": "7292023",
+      "recovery_contract": "54a890609c7ec17b2bf9d85ddae717cdd0f95bb05e9cc79b375e8ae5f7e5ef62",
+      "resource_recovery_contract": "e24492a90bd080c9c2c2feb0307b2ae0704fefb77dd55267454bcda8737aeba8"
+    }
+  },
+  "locked_source_counts": {
+    "REPORT_SOURCE_LOCK.json": 6,
+    "INFERENCE_METRICS_LOCK.json": 2,
+    "training_plans/reference_control.json": 103,
+    "training_plans/reference_and_KV.json": 103,
+    "evaluations/reference_control/development/plan.json": 13,
+    "evaluations/reference_and_KV/development/plan.json": 13
+  },
+  "source_SHA256": {
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/REPORT_SOURCE_LOCK.json": "66ba1d9ac64b83d74b06104f0a43d1a7d4af83b1b0a77bab2354007f604cc564",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/INFERENCE_METRICS_LOCK.json": "9407429a2662a14215db9c97f76f28096471da1e3fe1c3bbecdd94972f158418",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training_plans/reference_control.json": "a4060d8bf556973dd29f9a87e776eeed5cc5c935922e5dd63a6c58b52f811fb0",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/training_plans/reference_and_KV.json": "34a46fbf090a75e099553f826a725f999205b7770ce8f7570681acddfb34e2ed",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_control/development/plan.json": "6237683c63c9fbc942df72cf05f46c76e704fc902580534de06e959f6ddf5402",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_and_KV/development/plan.json": "003daf62d9e8d23e999e8a7f7ac1347e79dcb2e947f066afd976f870e431d86d",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_control/development/verified_shard0.json": "c0138d253f136b96bfa089491fcd8697370e8c42357fc555034b06271da2acc5",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_control/development/shard0/GPU_7292022/status.json": "96886eafa8938883ab60aff33f14d4de1e3509186430eba65094be25283077a7",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_control/development/shard0/GPU_7292022/inference_metrics_qualification.json": "326ee22ace9e84a6dd7087cb8968d03a25c1728508046b2c2747b5b32171e4a9",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_control/development/verified_shard1.json": "4c384678ee6c34562f661eb7adc3bab904d0c4cbd1a1fe539f5f38ecf84821d7",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_control/development/shard1/GPU_7292193/status.json": "301ff36b090244f444f76ad7774c969a3ae551e6255fa13083ec59cf6b21e2c2",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_control/development/shard1/GPU_7292193/inference_metrics_qualification.json": "f10a95034567954ebd76eba0bb8dc2b775edf5b1cbeee7c6d7a60b48d2cf0a3f",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_control/development/verified_shard2.json": "0292d7d624228a513062737229c31e58cd289e9bee6aee0e9f68a5d04bc16448",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_control/development/shard2/GPU_7292584/status.json": "d0d4a8faea831cb751bde7a01f76a548cabcab9354018108cd37fa40be98a986",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_control/development/shard2/GPU_7292584/inference_metrics_qualification.json": "e05a19b175b3b833f2a894a387b90a900dc73c7510a2f58e62474edb2a120cd8",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_and_KV/development/verified_shard0.json": "bf63b27a970dd2f3be123bd7c88dfec75e7a372a2d4b6b78a45698948aeb56c0",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_and_KV/development/shard0/GPU_7292531/status.json": "c88ab3d7fb6c5d5a696ddc63dccb0b5610e84a578acaa31cc529e3886812c486",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/evaluations/reference_and_KV/development/shard0/GPU_7292531/inference_metrics_qualification.json": "2c013a63e4d252ae9653faa114ceb127e078b59f8099d0252674ab3d9b53c10b",
+    "/path/to/Conv_AI/alignment/policy_reference_alignment/initialization_context/historical_CPU_7290311/summary.json": "90e61917fcd6144acb5e2f1a77b19132aaccb70723be702a6b3ac060ba718a21"
+  },
+  "GPU_allocations": [
+    {
+      "job": "7287194",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 908,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T11:19:13",
+      "end": "2026-11-24T11:34:21",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7287300",
+      "state": "REQUEUED",
+      "exit_code": "0:0",
+      "seconds": 4132,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T11:42:20",
+      "end": "2026-11-24T12:51:12",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7287301",
+      "state": "REQUEUED",
+      "exit_code": "0:0",
+      "seconds": 4120,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T11:46:21",
+      "end": "2026-11-24T12:55:01",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7287300",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 4821,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T13:22:26",
+      "end": "2026-11-24T14:42:47",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7287301",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 4110,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T13:36:01",
+      "end": "2026-11-24T14:44:31",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7291500",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "seconds": 563,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T14:56:31",
+      "end": "2026-11-24T15:05:54",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7291543",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "seconds": 231,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T14:58:32",
+      "end": "2026-11-24T15:02:23",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7292022",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 960,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T15:17:40",
+      "end": "2026-11-24T15:33:40",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7292023",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "seconds": 508,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T15:17:40",
+      "end": "2026-11-24T15:26:08",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7292193",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 915,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T15:34:17",
+      "end": "2026-11-24T15:49:32",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7292204",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 129,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=32G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T15:34:47",
+      "end": "2026-11-24T15:36:56",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7292531",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 927,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T15:47:15",
+      "end": "2026-11-24T16:02:42",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7292584",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "seconds": 1182,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T15:50:23",
+      "end": "2026-11-24T16:10:05",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7292870",
+      "state": "RUNNING",
+      "exit_code": "0:0",
+      "seconds": 657,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T16:02:48",
+      "end": "Unknown",
+      "allocated_GPUs": 1
+    },
+    {
+      "job": "7293114",
+      "state": "RUNNING",
+      "exit_code": "0:0",
+      "seconds": 72,
+      "alloc_tres": "billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=96G,node=1",
+      "node": "compute-node",
+      "start": "2026-11-24T16:12:33",
+      "end": "Unknown",
+      "allocated_GPUs": 1
+    }
+  ],
+  "selected_terminal_GPU_seconds": 23506,
+  "selected_terminal_GPU_hours": 6.529444444444445,
+  "cost_scope": "Qualification + both main training allocations including requeues + current study evaluation attempts and 129s renderer diagnostic. Excludes running/pending allocations, reused prior policies, prior reference primitive, legacy full-head codec and unrelated studies.",
+  "scope": "Single seed, fixed exposed development prefix; not full/unseen LIBERO-Plus. Unequal prefixes are not a causal comparison. Failed zero-policy infrastructure and reset probes are not rollouts."
+}

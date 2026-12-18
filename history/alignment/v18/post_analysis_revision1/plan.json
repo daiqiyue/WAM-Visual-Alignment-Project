@@ -1,0 +1,48 @@
+{
+  "status": "fixed_post_analysis_before_new_rollouts",
+  "created_UTC": "2026-11-09T18:29:01.454651+00:00",
+  "training_plan_sha256": "985844de1e3212a98fc23701743dc953e839ed32f3f09f7e252ed50a4b6b68a1",
+  "evaluation_source_sha256": "4f527165b094e03da2f98def7ef797102eb6f5bbf56b59430a93aa633a69193a",
+  "sources": {
+    "alignment/v18/post_analysis_revision1/common.py": "28bcd1c6784cd51b2c9ce3a865a07985d39b65001df2ae5b6bdaf1ba476c8a17",
+    "alignment/v18/post_analysis_revision1/dispatch.py": "767c2bce508f89c30332eab60c212d4bfb647446662751e34383a44d2a4aae30",
+    "alignment/v18/post_analysis_revision1/preflight.py": "32fa244a3cf9dcdc7a5574d658e28377335904fa908e25e3bc0dc60da02e3b56",
+    "alignment/v18/post_analysis_revision1/prepare.py": "2e118afd4cf38daf61f48cca2def6e1cdcf340ab88f12a7b13a6d4e0d7537bde",
+    "alignment/v18/post_analysis_revision1/report.py": "5915aa0d3ae83b47d3e448a6969f9a0f2032c4eccec3e9a06e98f99bfaf242d3",
+    "alignment/v18/post_analysis_revision1/dispatch.sbatch": "48932608e6e89639772230ddb6943631b24b9d186ba65273b627f212c372fba5",
+    "alignment/v18/post_analysis_revision1/preflight.sbatch": "82f226484858896681a1ccb059e3b5064b1f26260e51ccb17a7862d3d876fc10",
+    "alignment/v18/post_analysis_revision1/report.sbatch": "cfe3f56aa0049f2a8744fcbf9f52b0b91a5aea3ce2e525b0be00d39eb72e54b0",
+    "alignment/v18/post_analysis_revision1/case_mapping.csv": "b4eac851b568c1e3825358bd3192909442015bcee50324638e97c9f93b424273",
+    "alignment/v18/post_analysis_revision1/case_mapping.json": "2b8d9fb61fdec0c734f34ea37d398c043b7a62f4aa2f577dca5b92cf36711127",
+    "alignment/v18/post_analysis_revision1/revision_context.json": "601ee6a7d70ae02f20eafebf253ad7dd28817b2473deeec5db0998f3a359e3ba",
+    "alignment/v18/evaluation/source_plan.json": "5b5df2f1ded4b6640c4d28b2aedab71517cd2dd523be1f18ba77e59a3a679a05",
+    "alignment/v16/diagnostics/exposure_revision1/fixed_case_training_exposure.json": "ca844d61aaed8532f9e44ba600a2a2a8efed3249edf3866bb68ceda983b822de"
+  },
+  "model_order": [
+    "native_official_aug",
+    "native_official_memory",
+    "native_theia_current",
+    "native_memory_theia_current"
+  ],
+  "groups": [
+    "Clean",
+    "OOD",
+    "Light",
+    "Background",
+    "Sensor"
+  ],
+  "expected_new_trials": 80,
+  "expected_reused_trials": 80,
+  "training_seed": 0,
+  "task_init_groups": 10,
+  "display": "Success percentages on fixed 0-100 axis; actual counts and all flips in CSV/report; no invented repeated C0 trials",
+  "statistics": "Reuse predeclared primary task-bootstrap contrasts; no new significance tests or result-driven subgroup selection",
+  "subgroup_scope": "Each task/category cell is one case, not an independently estimated task success probability",
+  "outcome_filtering": false,
+  "video_selection": "Link every case and every gain/loss; do not select only favorable clips",
+  "execution": "CPU only after primary80new+80reused audit completed; no policy run or training",
+  "limits": "Exposed subset, same ten scenes/starts, known optical families/severities; one training seed. v3 final and reserved140 unchanged.",
+  "no_auto_training_or_reserved": true,
+  "goal_achieved": false,
+  "identity_sha256": "4ab3838c810a14b3173166b6849d0d88863a3f9a0439373f7468d28f09caabec"
+}

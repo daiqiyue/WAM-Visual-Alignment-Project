@@ -1,0 +1,27 @@
+scope: clean_training_only_readonly_gradient_diagnosis
+cpu_admission:
+  job: "7267260"
+  status: completed
+  elapsed_seconds: 268
+gpu_measurement:
+  job: "7267423"
+  status: completed
+  elapsed_seconds: 512
+  completed_measurements: 90
+  planned_measurements: 90
+  existing_checkpoints: [common_start_10000, no_added_KV_15000, current_KV_15000]
+  fixed_clean_windows_per_checkpoint: 30
+  policy_optimizer_updates: 0
+  new_closed_loop_rollouts: 0
+independent_review:
+  job: "7268180"
+  status: completed
+  elapsed_seconds: 1
+  actual_parameter_group_rows: 450
+original_development:
+  verified_clean: [20, 20]
+  verified_OOD_prefix: [17, 20]
+  remaining_OOD_trials: 100
+  next_gpu_job: "7269410"
+  status: incomplete
+  full_new_OOD_success_rate: null

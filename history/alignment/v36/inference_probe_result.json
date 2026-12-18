@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "utc": "2026-11-15T05:52:00.175727+00:00",
+  "job": "7073673",
+  "plan_sha256": "fee3546a42e691251a67de544f9fea1c9d532edcf198fcf4a029bdbbb3c2b268",
+  "optimizer_updates": 0,
+  "rollouts": 0,
+  "sources": {
+    "online_current": {
+      "arm": "online_current",
+      "label_teacher_absent": true,
+      "online_encoder_retained": true,
+      "alignment_projector_retained": false,
+      "action_readout_retained": true,
+      "future_labels_accepted": false,
+      "strict_restored_tensors": 346,
+      "checkpoint_step": 16,
+      "training_inference_actions_exact": true,
+      "repeated_actions_exact": true,
+      "maximum_action_difference": 0.0,
+      "physical_action_sha256": "ff09b8ad798a8026d794bfd4705f499237f1fa588259bf5b99afd15547a3647d",
+      "IPC": {
+        "passed": true,
+        "bitwise_equal_physical_actions": true,
+        "shape": [
+          8,
+          7
+        ],
+        "source": "training current observation, no formal image or future teacher",
+        "action_sha256": "ddf94e8243dba16e2ca969ae43c188d6f301a2fa48ab3eba1506b879446750ae",
+        "policy_weights_and_core_code_unchanged": true
+      }
+    },
+    "distilled_current": {
+      "arm": "distilled_current",
+      "label_teacher_absent": true,
+      "online_encoder_retained": false,
+      "alignment_projector_retained": true,
+      "action_readout_retained": true,
+      "future_labels_accepted": false,
+      "strict_restored_tensors": 346,
+      "checkpoint_step": 16,
+      "training_inference_actions_exact": true,
+      "repeated_actions_exact": true,
+      "maximum_action_difference": 0.0,
+      "physical_action_sha256": "084b1a7193ffb3bef533064d885b4dc1752d461259dce9d2980d7cd1e2d07ce8",
+      "IPC": {
+        "passed": true,
+        "bitwise_equal_physical_actions": true,
+        "shape": [
+          8,
+          7
+        ],
+        "source": "training current observation, no formal image or future teacher",
+        "action_sha256": "f42daeb8b7611161c6b3e7eda05964fcae242382ae37170dc1ad6a6c6dd01a34",
+        "policy_weights_and_core_code_unchanged": true
+      }
+    }
+  },
+  "finished_utc": "2026-11-15T05:53:30.068695+00:00",
+  "elapsed_seconds": 88.44330571289174
+}

@@ -1,0 +1,68 @@
+# Latest: v12 fixed1000 complete60valid/30pairs; readout clean10/10 OOD11/20 vs8/10,10/20; GPU TIMEOUT after artifacts; cohort17944sec. See budget1000/completed_findings.md.
+experiment: action_conditioned_visual_readout_consistency
+state: fixed1000_all60_valid_CPU_verified_GPU_timeout
+initialization: independent_original_C0
+posttraining_data: fixed_LIBERO10_episode_split_all308_eligible_train_episodes
+parent_controls: [v8_augmentation_only2000, v8_memory_consistency2000]
+alignment_site: native_cross_attention_updates_after_output_dropout_before_residual_add
+blocks: [0, 2, 4, 6, 8, 10, 12, 14]
+tokens: trailing8_action_tokens_excluding_prepended_state
+target: moving_clean_student_stop_gradient_same_noisy_action_and_time
+new_parameters: 0
+loss: per_token_relative_MSE_weight0.1
+action_video_objectives: unchanged_v8
+LR: 0.00001
+planned_updates: {smoke: 16, full: 2000}
+new_GPU_jobs: {smoke6869704: completed_359_seconds, full6869745: cancelled_budget_at_durable1000, control6870164: timeout3261_all60_results_valid}
+new_rollouts: completed60_valid_30_start_pairs_GPU_job_timeout_after_results
+full_training: original2000_budget_stopped_not_complete_valid1000_retained
+cohort_cap_GPU_seconds: 18000
+prior_actual_GPU_seconds: 11737
+remaining_at_entry_GPU_seconds: 6263
+smoke_cap_seconds: 720
+prospective_full_cap_seconds: 4200
+prospective_evaluation_caps: {40_cases: 1680, 30_cases: 1320}
+evaluation: metadata_only_case_lists_fixed_before_GPU_smoke_then_budget_select_before_outcomes
+formal_or_reserved: not_run
+storage: checkpoints_assets_team_shared_code_logs_personal
+actual_smoke_GPU_seconds: 359
+selected_evaluation_cases_before_outcomes: 30_exact_preGPU_metadata_fallback
+initial_estimated_full_seconds: 4032.6719912301005
+original_maximum_cohort_GPU_seconds: 17976
+CPU_terminal_training_gate: original6869749_cancelled_unused_new6870147_completed87_seconds
+CPU_loss_plot: completed_6869794_18_seconds_actual148_updates
+observed_timing_at99_updates:
+  recent30_median_seconds: 2.087751892482629
+  update_only_full_forecast_seconds: 4471.816347609478
+  evidence: evidence/live_cost_0099.json
+budget_clarification:
+  state: pending_optional_for_original2000_current_pilot_executes_within18000
+  requested_cumulative_cap_seconds: 19800
+  no_increase_applied: true
+  original_allocation_cap_seconds_still: 4200
+active_budget1000:
+  entry: budget1000/progress.md
+  decision: cost_only_before_new_validation_or_rollout_selection
+  source_policy_files: original111_unchanged
+  trained_step_each_model: 1000
+  models: [v8_memory_consistency1000, v12_action_readout_consistency1000]
+  cases_per_model: 30
+  max_new_rollouts: 60
+  evaluation_job: 6870164
+  state: all60_results_completed_GPU_timeout3261
+  CPU_summary_job: completed6870165_5_seconds
+  max_evaluation_GPU_seconds: 3240
+  max_cumulative_cohort_GPU_seconds: 17923
+  original2000_completed: false
+  new_robustness_benefit: clean10of10_OOD11of20_vs8of10_10of20_limited_signal
+
+completed_v12_fixed1000:
+  entry: alignment/v12/budget1000/completed_findings.md
+  valid_trials: 60
+  paired_starts: 30
+  GPU_evaluation_6870164: TIMEOUT_3261_seconds_all_results_committed
+  CPU_audit_6870165: COMPLETED_5_seconds
+  CPU_uncertainty_retry_6871568: COMPLETED
+  actual_cohort_GPU_seconds: 17944
+  conservative_batch_cohort_GPU_seconds: 17950
+  new_GPU_training: not_run_budget_remaining_insufficient

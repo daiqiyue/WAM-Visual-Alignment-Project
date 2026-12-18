@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-21T16:10:42.675734+00:00",
+  "original": "371f8ea34bff2b982968e5b578412c86b3e4cc80d7c8ce15e0dada24c1ea9959",
+  "original_clean_only": true,
+  "query": "current wrist tokens, task, current proprio, elapsed frame",
+  "gallery": "L2 mean clean training object patch descriptor, one nearest window per distinct episode",
+  "k": 5,
+  "fusion_weight": 0.25,
+  "optical_shift": [
+    5,
+    7
+  ],
+  "arms": [
+    "prior",
+    "ridge_dino",
+    "gallery_only",
+    "prior_gallery",
+    "prior_shifted_gallery"
+  ],
+  "metric": "episode-weighted localization error, paired 95% resampling, one-grid-cell hit",
+  "success_gate": "paired upper bounds below zero vs ridge_dino and prior_shifted_gallery on all 47 fixed clean windows",
+  "files": {
+    "/path/to/Conv_AI/alignment/v257_clean_target_gallery/screen.py": "a1d41927a98d72beeb85eb54f3c20897ad9370430c3d09575509eebb763206cc",
+    "/path/to/Conv_AI/alignment/v257_clean_target_gallery/SCREEN_CPU.sbatch": "14d9bab1defc8fe1315b27b81887eea95fb17383c56e1a3d40a13394fe7c1177",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/plan.json": "7d7fdfec96f80941d6ed498f3269069beea005906f8c737596c5b18291aeb4a9",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/recovery_plan.json": "5cba154068f3ef533c3a6a8d932d91679cdc7173491e7ea8d03f740b4c0cc711",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/comparison_GPU_7221536/completed.json": "40e2a11ed58938c6408a99d883a5517e6214266f9d3c9c5f688adadbf1412c28",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/comparison_GPU_7221536/train.npz": "b95bf9a2d7e1442088914ea88c6338aa26eac8c9ed5c17f410796d0b355ccd0d",
+    "/path/to/Conv_AI/alignment/v246_pregrasp_target_localization/comparison_GPU_7221536/validation.npz": "6528b306e1e7f5d849636b54506bb91d6aad3bab54a9f301d20ef9a1ebfd13cc"
+  },
+  "identity_sha256": "dae5b19e0d4571add937124bd3b87031075ee57a898c5eb438c08a6f7139971f"
+}

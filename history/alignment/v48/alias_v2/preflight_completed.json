@@ -1,0 +1,66 @@
+{
+  "status": "completed",
+  "utc": "2026-11-15T23:47:24.186689+00:00",
+  "CPU_job": "7096452",
+  "plan_sha256": "d827468fb8519e8e8a4d94ffd8ddea4bbc114e49ae8703b7a67601c993a67469",
+  "weights_sha256": "8899faf998dedbc230261ab736fa57015280727399429122d44d4f9e7aac2ddd",
+  "weights_revision": "8615eefb62f2db4f8d6ebaa59160086981672829",
+  "weights_bytes": 6759558100,
+  "model_header": {
+    "config": {
+      "backbone": {
+        "name": "vitg",
+        "out_layers": [
+          19,
+          27,
+          33,
+          39
+        ],
+        "alt_start": 13,
+        "qknorm_start": 13,
+        "rope_start": 13,
+        "cat_token": true
+      },
+      "head": {
+        "dim_in": 3072,
+        "output_dim": 2,
+        "features": 256,
+        "out_channels": [
+          256,
+          512,
+          1024,
+          1024
+        ]
+      }
+    },
+    "components": {
+      "backbone": {
+        "prefix": "model.da3.backbone.",
+        "tensors": 675,
+        "expected_state_dict_keys": 675,
+        "parameters": 1136489216,
+        "reconstructed_aliases": {}
+      },
+      "head": {
+        "prefix": "model.da3.head.",
+        "tensors": 156,
+        "expected_state_dict_keys": 162,
+        "parameters": 50114878,
+        "reconstructed_aliases": {
+          "scratch.output_conv2_aux.1.2.weight": "scratch.output_conv2_aux.0.2.weight",
+          "scratch.output_conv2_aux.2.2.weight": "scratch.output_conv2_aux.0.2.weight",
+          "scratch.output_conv2_aux.3.2.weight": "scratch.output_conv2_aux.0.2.weight",
+          "scratch.output_conv2_aux.1.2.bias": "scratch.output_conv2_aux.0.2.bias",
+          "scratch.output_conv2_aux.2.2.bias": "scratch.output_conv2_aux.0.2.bias",
+          "scratch.output_conv2_aux.3.2.bias": "scratch.output_conv2_aux.0.2.bias"
+        }
+      }
+    },
+    "source": "Depth-onlyrelativeanyview backbone+fullDualDPThead; sharedLNaliasesrestoredbyidentity, no invented orrandomweights; no metric/pose/GS."
+  },
+  "expected_sequences": "deduplicatecurrent/+2RGBpairs perview; no guessedduplicates",
+  "training_updates": 0,
+  "new_GPU_compute": 0,
+  "new_policy_rollouts": 0,
+  "new_downloads": 0
+}

@@ -1,0 +1,68 @@
+status: 20000_completed_independently_verified_fixed40evaluation_running
+training_plan: training_plan.json
+agent_decision: decision_after5000.json
+report: matched20000_findings.md
+mode: original_v6_full_random_multilayer_head_Theia_H8
+training: clean_LIBERO10_only
+train_episodes: 308
+validation_episodes: 71
+validation_windows: 142
+latest_completed_endpoint: 20000
+actual_train_windows_at5000: 4877
+actual_action_FM_at5000: 0.13794654912092316
+matched_baseline5000_FM: 0.1345787742240748
+relative_difference_percent: 2.502456212924775
+Theia_cosine_loss5000: 0.4232911541008613
+qualification: completed
+gradient_probe: completed_4clean_windows
+readout_splits: completed_500_and5000_all142
+readout_result: readout_splits_findings.md
+deployment: completed_nativePolicy_andIPC_exact
+deployment_result: deployment_probe_result.json
+continuation_jobs:
+  theia10000_GPU: 7083230
+  verify10000_CPU: 7083231
+  theia15000_GPU: 7083232
+  verify15000_CPU: 7083233
+  theia20000_GPU: 7083234
+  verify20000_CPU: 7083235
+continuation_state: 10000_running_later_dependencies_pending
+jobs: jobs.json
+closedloop:
+  status: not_run
+  cases: closedloop_protocol.json
+  target_endpoint: 20000
+  cases_count: 40
+  primary_control: v37_full_random_head_no_alignment_same_cases
+  results: null
+  controller: actual_running_7083623_after_CPU_preflight7083622
+shared_storage_cap_bytes: 400000000000
+GPU_hour_cap: null
+old_results: read_only
+source_and_hyperparameters: original_training_plan_unchanged
+continuation_plan: continuation_plan.json
+continuation_preflight: continuation_preflight.json
+continuation_live_status: continuation_status.json
+training_curves: training_curves.md
+updated_utc: '2026-11-15T21:49:45.885177+00:00'
+latest_verified_step: 20000
+latest_matched_review: matched20000_review.json
+actual_action_FM_at20000: 0.09400846990166416
+Theia_cosine_loss20000: 0.30641961160679937
+actual20k_evaluation: first10shard7093533running;40notcompleted
+long_continuation: v42/full_head_theia_admission.json
+long_continuation_status: admitted_to50000_own20k_resumequal_running
+new_20k_success_rate: null
+actual_20k_fixed40:
+  status: completed_GPU_and_source_validation
+  new_rollouts: 40
+  reused_control_rollouts: 40
+  clean:
+    Theia: 4/10
+    control: 5/10
+  OOD:
+    Theia: 2/30
+    control: 5/30
+  alignment_benefit: notobserved;netnegative3/30
+  all10BG_review: completed_AI_fixed5frames_each;notfullvideo/human
+  future50k: independentv42prelockedbeforeOODinspection;unchanged

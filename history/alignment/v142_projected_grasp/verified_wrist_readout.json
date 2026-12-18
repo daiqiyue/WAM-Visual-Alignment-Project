@@ -1,0 +1,149 @@
+{
+  "utc": "2026-11-20T15:45:09.707563+00:00",
+  "status": "independent_CPU_recomputed_wrist_readout",
+  "job": "7196350",
+  "heldout_events": 124,
+  "heldout_episodes": 71,
+  "positioning_scope": "Frozen clean qualification only; no robot policy outcome. Hand geometry strata are descriptive.",
+  "source": {
+    "/path/to/Conv_AI/alignment/v142_projected_grasp/WRIST_7196350/completed.json": "de619986cd6c11181ccbb19d28ce60fc3f4a83a713dec289700b2bb247afeee6",
+    "/path/to/Conv_AI/alignment/v142_projected_grasp/wrist_readout_plan.json": "002a28c970f55042f4e3663b13ada6bcd219242f0552afb467ca1191829d1852",
+    "/path/to/Conv_AI/alignment/v142_projected_grasp/completed.json": "03dea1a98a820aacb66aa8caaef56f9182da2f5a60424a4674cfe0a486300d5d",
+    "/path/to/Conv_AI/alignment/v141_clean_carry_targets/completed.json": "02f0a488bf22edac465564d939265fa78ca45347ba6734c98ae365177939865d",
+    "/path/to/Conv_AI/alignment/v142_projected_grasp/pose_action_control.json": "74ab9110fecc9d7baa114ef32d7d911a7cd68a4bce529242e1aa67bdbf20a1ea",
+    "/path/to/Conv_AI/alignment/v142_projected_grasp/RGB_7196271/completed.json": "dcfa297199eb549a4fa0dbeb7ceed0f027e96bb5fb12ff85303bc5866dd947df",
+    "/path/to/Conv_AI/alignment/v142_projected_grasp/verify_wrist_readout.py": "a2927df99d3a77fd874fcc35257179fd237674923cf024ac99b6d5aaf3a41e6b"
+  },
+  "main_comparison_passed": true,
+  "analysis": {
+    "all": {
+      "errors": {
+        "pose": {
+          "mean_error_tokens": 0.7025716061900489,
+          "median_error_tokens": 0.6015152847708003,
+          "within_one_token": 98
+        },
+        "wide_wrist": {
+          "mean_error_tokens": 0.5283916387554918,
+          "median_error_tokens": 0.49202584767449664,
+          "within_one_token": 114
+        },
+        "local_wrist": {
+          "mean_error_tokens": 0.4970704092252078,
+          "median_error_tokens": 0.4303271834652723,
+          "within_one_token": 115
+        }
+      },
+      "contrasts": {
+        "pose": {
+          "windows": 124,
+          "improved_windows": 94,
+          "paired_mean_error_delta": -0.19972626526115894,
+          "improved_episodes": 58,
+          "episodes": 71,
+          "descriptive_95": [
+            -0.26030324347415207,
+            -0.13999440598803534
+          ]
+        },
+        "wide_wrist": {
+          "windows": 124,
+          "improved_windows": 62,
+          "paired_mean_error_delta": -0.029657486456682744,
+          "improved_episodes": 39,
+          "episodes": 71,
+          "descriptive_95": [
+            -0.07626970102001047,
+            0.016711451259748617
+          ]
+        }
+      }
+    },
+    "gripper_blocked": {
+      "errors": {
+        "pose": {
+          "mean_error_tokens": 0.6698715958406629,
+          "median_error_tokens": 0.5433360216643771,
+          "within_one_token": 40
+        },
+        "wide_wrist": {
+          "mean_error_tokens": 0.531728568855182,
+          "median_error_tokens": 0.45768268050068484,
+          "within_one_token": 44
+        },
+        "local_wrist": {
+          "mean_error_tokens": 0.49880281323748243,
+          "median_error_tokens": 0.4221028815131731,
+          "within_one_token": 46
+        }
+      },
+      "contrasts": {
+        "pose": {
+          "windows": 49,
+          "improved_windows": 34,
+          "paired_mean_error_delta": -0.20768949854886026,
+          "improved_episodes": 25,
+          "episodes": 33,
+          "descriptive_95": [
+            -0.32339640526037683,
+            -0.10143618542027857
+          ]
+        },
+        "wide_wrist": {
+          "windows": 49,
+          "improved_windows": 22,
+          "paired_mean_error_delta": -0.05164746519186617,
+          "improved_episodes": 14,
+          "episodes": 33,
+          "descriptive_95": [
+            -0.16129716006721903,
+            0.03996106546149885
+          ]
+        }
+      }
+    },
+    "clear_of_gripper": {
+      "errors": {
+        "pose": {
+          "mean_error_tokens": 0.7239356129516475,
+          "median_error_tokens": 0.688934417058453,
+          "within_one_token": 58
+        },
+        "wide_wrist": {
+          "mean_error_tokens": 0.526211511090361,
+          "median_error_tokens": 0.5225727828657195,
+          "within_one_token": 70
+        },
+        "local_wrist": {
+          "mean_error_tokens": 0.49593857193718843,
+          "median_error_tokens": 0.4323470340473909,
+          "within_one_token": 69
+        }
+      },
+      "contrasts": {
+        "pose": {
+          "windows": 75,
+          "improved_windows": 60,
+          "paired_mean_error_delta": -0.20985413243604942,
+          "improved_episodes": 46,
+          "episodes": 55,
+          "descriptive_95": [
+            -0.2937113031827957,
+            -0.13152512559733573
+          ]
+        },
+        "wide_wrist": {
+          "windows": 75,
+          "improved_windows": 40,
+          "paired_mean_error_delta": -0.02132686355051001,
+          "improved_episodes": 31,
+          "episodes": 55,
+          "descriptive_95": [
+            -0.07917627047055081,
+            0.03592844914404783
+          ]
+        }
+      }
+    }
+  }
+}

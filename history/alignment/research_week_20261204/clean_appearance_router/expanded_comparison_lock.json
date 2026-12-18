@@ -1,0 +1,1442 @@
+{
+  "status": "locked_before_candidate_policy_rollouts",
+  "arms": [
+    "native",
+    "retrieval",
+    "router"
+  ],
+  "train_clean_only": true,
+  "weights_file_identity": "752228df0a8e6765c8feb0fb74d7090179387415a6bce71576f231955d717f1c",
+  "policy_checkpoint_identity": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+  "policy_seed": 7,
+  "warmup_steps": 10,
+  "max_steps": 520,
+  "independent_init_origin": "Previously reserved LIBERO-Plus Long official environment and initialization manifest",
+  "inclusion": "All cases where the official instruction is already indexed by all frozen policies.",
+  "language_cases": 20,
+  "language_status": "excluded from this comparison; official instructions retained unchanged",
+  "per_category_counts": {
+    "Clean": 20,
+    "Background Textures": 20,
+    "Camera Viewpoints": 20,
+    "Light Conditions": 20,
+    "Objects Layout": 20,
+    "Robot Initial States": 20,
+    "Sensor Noise": 20
+  },
+  "known_name_disjoint_ood": 113,
+  "estimated_new_scored_rollouts": 420,
+  "cases": [
+    {
+      "case": "clean_t00_i09",
+      "task": 0,
+      "category": "Clean",
+      "init": 9,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "3d09fb7b6965328e11bd7abfdb58333428e00484c192bf88338d0f3d69ac5406",
+      "warm_state_sha256": "a09881294f6f7a5d1231924a8a96666e57de833f804d1c568a2f09d242251c1b"
+    },
+    {
+      "case": "clean_t00_i10",
+      "task": 0,
+      "category": "Clean",
+      "init": 10,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "f3f14a7829a2265990d40f5a6212c297fb802727b98a8e1a66fcb16c757f5143",
+      "warm_state_sha256": "982d13f10bfee7ba29432e83dbe5316a8d2a186623274400f52b8323ba568aee"
+    },
+    {
+      "case": "clean_t01_i09",
+      "task": 1,
+      "category": "Clean",
+      "init": 9,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "63ad7d8d6f448eeffd9a59a8d1c13f1640a7a5e0226502c8436a77ee5360a5f5",
+      "warm_state_sha256": "4633fdafb186b39ed3d2bdb10217dc9c55bfb0ff046ec7863957a127c203122d"
+    },
+    {
+      "case": "clean_t01_i10",
+      "task": 1,
+      "category": "Clean",
+      "init": 10,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "9277007e6616dc82740a46e99a7fe08550cd26c47d92ec095c657f7666dd0136",
+      "warm_state_sha256": "3e128dcda8fa8b3bb52aad5f740e8410519228f6e36fa5260503cda49613e4c0"
+    },
+    {
+      "case": "clean_t02_i09",
+      "task": 2,
+      "category": "Clean",
+      "init": 9,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "fe4e1ad710fc072172e81cacf79f27923daa0f7b56c80ed0a8aecff90635d759",
+      "warm_state_sha256": "c005ddde0ad031076de52130b675fea7f8d89837b5b0bb9b85b87e509a886826"
+    },
+    {
+      "case": "clean_t02_i10",
+      "task": 2,
+      "category": "Clean",
+      "init": 10,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "f75f908010665975aa51b3dd00798d8da79ee47d1d2c0a2460941e507dbd5736",
+      "warm_state_sha256": "2d88ddc736a2cd203d1c7c24293682002c8b54aa57389871e845e977dc04a0c7"
+    },
+    {
+      "case": "clean_t03_i09",
+      "task": 3,
+      "category": "Clean",
+      "init": 9,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "5a55a76afddbf522462c41c3f0e9ee5823061d9632721d6f652fe855fca74736",
+      "warm_state_sha256": "2bc274b8a26099205d19f7f2d551024bb6d3dc05bd67dd88dfddbe625b921b21"
+    },
+    {
+      "case": "clean_t03_i10",
+      "task": 3,
+      "category": "Clean",
+      "init": 10,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "5fd1895f41fc1fd6032c6ea5592fb32d61cc6cb0e5af3e89e6ee06ad287187e9",
+      "warm_state_sha256": "79e78a16c62758f79247deebe8c8ebe195c55e5c62108f1e75b68d46040a7cd7"
+    },
+    {
+      "case": "clean_t04_i09",
+      "task": 4,
+      "category": "Clean",
+      "init": 9,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "3d2e8682243eea8849aa951f676fe1951030d2f89713571e23724c45d22d03e5",
+      "warm_state_sha256": "26e28ceed43c50fe17a2a3767712dd5b627042873c0f2c148251266599299cfb"
+    },
+    {
+      "case": "clean_t04_i10",
+      "task": 4,
+      "category": "Clean",
+      "init": 10,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "03d2ad0efa258979c55567ee8c76735572d94d9d542184f28b3870213f119953",
+      "warm_state_sha256": "996748ad65b883446b11085a1fbe17012b8d42b86f31502e585009d149e94c9e"
+    },
+    {
+      "case": "clean_t05_i09",
+      "task": 5,
+      "category": "Clean",
+      "init": 9,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "2d485bf26d885754bc4f03ffbe09567c61e6df490cff21a8c6d76ad549be444d",
+      "warm_state_sha256": "846f6ec1c374bafad232c0fc3abbfb0a2a2b8d5a88505c2b22300f8882953664"
+    },
+    {
+      "case": "clean_t05_i10",
+      "task": 5,
+      "category": "Clean",
+      "init": 10,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "ec85606b107d6c4ec253bea2b62b13171069c1546d6d27214dbf37f05965477b",
+      "warm_state_sha256": "3300913048b70346445b0aeecdcc8a80aa77d7775a04ac7a9a3668c8842e21cc"
+    },
+    {
+      "case": "clean_t06_i09",
+      "task": 6,
+      "category": "Clean",
+      "init": 9,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "3281826636e406df33f6b9aa122a1dcfb4378779f47fa00390b8e1d8f81d192c",
+      "warm_state_sha256": "44bdb19b52eec1099bc5260d627106fde1c88c392c6ed902551bf98403c8831f"
+    },
+    {
+      "case": "clean_t06_i10",
+      "task": 6,
+      "category": "Clean",
+      "init": 10,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "4eac5afc960c2d6641be206178848b6623f9b98dcb191644d7563bef6118ef87",
+      "warm_state_sha256": "1d04e11cedf2536d6f549836495f5c84b85157781cbeaa4843426d267154cdac"
+    },
+    {
+      "case": "clean_t07_i09",
+      "task": 7,
+      "category": "Clean",
+      "init": 9,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "19713eb7d8beccb704465ab424f6f64b2c31bc3647940da21ace4d6236906c18",
+      "warm_state_sha256": "e23fa549446f05a2fe4e15c81a9e09b47b7882c4677013297a03ec3a0b12759b"
+    },
+    {
+      "case": "clean_t07_i10",
+      "task": 7,
+      "category": "Clean",
+      "init": 10,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "b619ce531bfa83ae1288b4041e436bba44c2202a823892d2f06387e366a98e68",
+      "warm_state_sha256": "f2df9c1bda80af25790d6896943f3600345a86082335e979e8a48d9a584f53cb"
+    },
+    {
+      "case": "clean_t08_i09",
+      "task": 8,
+      "category": "Clean",
+      "init": 9,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "ebdcc138b98b701bf3bd1a6c90abf66aa7abd34574250c258cf9be5c26271cd4",
+      "warm_state_sha256": "d66fd23c2c608f73ce076ca38c5a4d8e8f66b61a35084fb64641ce553d06a843"
+    },
+    {
+      "case": "clean_t08_i10",
+      "task": 8,
+      "category": "Clean",
+      "init": 10,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "098c331d6cad1772de3e8ee22a7f983b4c109493f657735e7e7e78319ac1f455",
+      "warm_state_sha256": "631c10e9791f28214b5238d05d46524808a6539810dcfcd078f3c7c986bc683a"
+    },
+    {
+      "case": "clean_t09_i09",
+      "task": 9,
+      "category": "Clean",
+      "init": 9,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "b15e6a13c7a8ef65ea60b458e3f318adf4c99e9945c2be1431e76639ec2a9f2d",
+      "warm_state_sha256": "bdc334a28e1088184973ff1a6aeece39ac868c85c87df7c9d197fcb9e7d7b38b"
+    },
+    {
+      "case": "clean_t09_i10",
+      "task": 9,
+      "category": "Clean",
+      "init": 10,
+      "official_id": null,
+      "no_known_variant_name_overlap": null,
+      "official_raw_state_sha256": "c9bcb378e751faef595e7c5f2fadddb734dcf966958b899d483ce60e65005bd8",
+      "warm_state_sha256": "716fa05a5bed5f48df5dc4f681a396fe1f29d1956bc6e877a1289160178ab861"
+    },
+    {
+      "case": "plus_long_0156_i09",
+      "task": 0,
+      "category": "Background Textures",
+      "init": 9,
+      "official_id": 156,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3d09fb7b6965328e11bd7abfdb58333428e00484c192bf88338d0f3d69ac5406",
+      "warm_state_sha256": "a09881294f6f7a5d1231924a8a96666e57de833f804d1c568a2f09d242251c1b"
+    },
+    {
+      "case": "plus_long_0149_i10",
+      "task": 0,
+      "category": "Background Textures",
+      "init": 10,
+      "official_id": 149,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "f3f14a7829a2265990d40f5a6212c297fb802727b98a8e1a66fcb16c757f5143",
+      "warm_state_sha256": "982d13f10bfee7ba29432e83dbe5316a8d2a186623274400f52b8323ba568aee"
+    },
+    {
+      "case": "plus_long_0693_i09",
+      "task": 0,
+      "category": "Camera Viewpoints",
+      "init": 9,
+      "official_id": 693,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3d09fb7b6965328e11bd7abfdb58333428e00484c192bf88338d0f3d69ac5406",
+      "warm_state_sha256": "a09881294f6f7a5d1231924a8a96666e57de833f804d1c568a2f09d242251c1b"
+    },
+    {
+      "case": "plus_long_0692_i10",
+      "task": 0,
+      "category": "Camera Viewpoints",
+      "init": 10,
+      "official_id": 692,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "f3f14a7829a2265990d40f5a6212c297fb802727b98a8e1a66fcb16c757f5143",
+      "warm_state_sha256": "982d13f10bfee7ba29432e83dbe5316a8d2a186623274400f52b8323ba568aee"
+    },
+    {
+      "case": "plus_long_2414_i09",
+      "task": 0,
+      "category": "Light Conditions",
+      "init": 9,
+      "official_id": 2414,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3d09fb7b6965328e11bd7abfdb58333428e00484c192bf88338d0f3d69ac5406",
+      "warm_state_sha256": "a09881294f6f7a5d1231924a8a96666e57de833f804d1c568a2f09d242251c1b"
+    },
+    {
+      "case": "plus_long_2407_i10",
+      "task": 0,
+      "category": "Light Conditions",
+      "init": 10,
+      "official_id": 2407,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "f3f14a7829a2265990d40f5a6212c297fb802727b98a8e1a66fcb16c757f5143",
+      "warm_state_sha256": "982d13f10bfee7ba29432e83dbe5316a8d2a186623274400f52b8323ba568aee"
+    },
+    {
+      "case": "plus_long_2083_i00",
+      "task": 0,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2083,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "6aacd93d433950840bebf57ca0402d7d2deac3dabddd12d801e9b251059dabe7",
+      "warm_state_sha256": "0c6bb37ca2e2ecfaa30c951b9fbf8289d95b232a96a01e2d384f54b162403f4d"
+    },
+    {
+      "case": "plus_long_2087_i00",
+      "task": 0,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2087,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "82152f0975f201207ac85a1065dd484a912544ce46f753bded65afe4408f2cd5",
+      "warm_state_sha256": "57c55b7f34a3a1e1a794f544f9be0743f64dea81a8ebb6fd211062baaf4f25bb"
+    },
+    {
+      "case": "plus_long_0324_i09",
+      "task": 0,
+      "category": "Robot Initial States",
+      "init": 9,
+      "official_id": 324,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3d09fb7b6965328e11bd7abfdb58333428e00484c192bf88338d0f3d69ac5406",
+      "warm_state_sha256": "4eac2ee619453daae22e2cde935df00b0e7b510f37987355b67ab249fcb7baa5"
+    },
+    {
+      "case": "plus_long_0300_i10",
+      "task": 0,
+      "category": "Robot Initial States",
+      "init": 10,
+      "official_id": 300,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "f3f14a7829a2265990d40f5a6212c297fb802727b98a8e1a66fcb16c757f5143",
+      "warm_state_sha256": "3b2c920d088d42ce04f6209c113b06582ec9b2577ed69c5f6d47201a32667dd5"
+    },
+    {
+      "case": "plus_long_1518_i09",
+      "task": 0,
+      "category": "Sensor Noise",
+      "init": 9,
+      "official_id": 1518,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3d09fb7b6965328e11bd7abfdb58333428e00484c192bf88338d0f3d69ac5406",
+      "warm_state_sha256": "a09881294f6f7a5d1231924a8a96666e57de833f804d1c568a2f09d242251c1b"
+    },
+    {
+      "case": "plus_long_1506_i10",
+      "task": 0,
+      "category": "Sensor Noise",
+      "init": 10,
+      "official_id": 1506,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "f3f14a7829a2265990d40f5a6212c297fb802727b98a8e1a66fcb16c757f5143",
+      "warm_state_sha256": "982d13f10bfee7ba29432e83dbe5316a8d2a186623274400f52b8323ba568aee"
+    },
+    {
+      "case": "plus_long_0170_i09",
+      "task": 1,
+      "category": "Background Textures",
+      "init": 9,
+      "official_id": 170,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "63ad7d8d6f448eeffd9a59a8d1c13f1640a7a5e0226502c8436a77ee5360a5f5",
+      "warm_state_sha256": "4633fdafb186b39ed3d2bdb10217dc9c55bfb0ff046ec7863957a127c203122d"
+    },
+    {
+      "case": "plus_long_0172_i10",
+      "task": 1,
+      "category": "Background Textures",
+      "init": 10,
+      "official_id": 172,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "9277007e6616dc82740a46e99a7fe08550cd26c47d92ec095c657f7666dd0136",
+      "warm_state_sha256": "3e128dcda8fa8b3bb52aad5f740e8410519228f6e36fa5260503cda49613e4c0"
+    },
+    {
+      "case": "plus_long_0727_i09",
+      "task": 1,
+      "category": "Camera Viewpoints",
+      "init": 9,
+      "official_id": 727,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "63ad7d8d6f448eeffd9a59a8d1c13f1640a7a5e0226502c8436a77ee5360a5f5",
+      "warm_state_sha256": "4633fdafb186b39ed3d2bdb10217dc9c55bfb0ff046ec7863957a127c203122d"
+    },
+    {
+      "case": "plus_long_0729_i10",
+      "task": 1,
+      "category": "Camera Viewpoints",
+      "init": 10,
+      "official_id": 729,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "9277007e6616dc82740a46e99a7fe08550cd26c47d92ec095c657f7666dd0136",
+      "warm_state_sha256": "3e128dcda8fa8b3bb52aad5f740e8410519228f6e36fa5260503cda49613e4c0"
+    },
+    {
+      "case": "plus_long_2417_i09",
+      "task": 1,
+      "category": "Light Conditions",
+      "init": 9,
+      "official_id": 2417,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "63ad7d8d6f448eeffd9a59a8d1c13f1640a7a5e0226502c8436a77ee5360a5f5",
+      "warm_state_sha256": "4633fdafb186b39ed3d2bdb10217dc9c55bfb0ff046ec7863957a127c203122d"
+    },
+    {
+      "case": "plus_long_2419_i10",
+      "task": 1,
+      "category": "Light Conditions",
+      "init": 10,
+      "official_id": 2419,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "9277007e6616dc82740a46e99a7fe08550cd26c47d92ec095c657f7666dd0136",
+      "warm_state_sha256": "3e128dcda8fa8b3bb52aad5f740e8410519228f6e36fa5260503cda49613e4c0"
+    },
+    {
+      "case": "plus_long_2125_i00",
+      "task": 1,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2125,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "55d17d84891411c0fcd6e0ec973b5ba976421e4fa36598be9dfaf5312d8767cc",
+      "warm_state_sha256": "16bd13db8aba6f37afe7d72870398235cd1d0b03b5e911d44da7d704d31ac924"
+    },
+    {
+      "case": "plus_long_2127_i00",
+      "task": 1,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2127,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "2e22c36425f7ca1d976f1f59eea602f3b062aca180ca19eec654d6ffd38c3409",
+      "warm_state_sha256": "9a8d41265708baa7848a9c5c83b8ff3776547442c701b9f1a252cca45c8f02c8"
+    },
+    {
+      "case": "plus_long_0350_i09",
+      "task": 1,
+      "category": "Robot Initial States",
+      "init": 9,
+      "official_id": 350,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "63ad7d8d6f448eeffd9a59a8d1c13f1640a7a5e0226502c8436a77ee5360a5f5",
+      "warm_state_sha256": "4169e324da529b19c1964a9a2e9a0ea90b8451919531836ab0a455ced8d4b130"
+    },
+    {
+      "case": "plus_long_0340_i10",
+      "task": 1,
+      "category": "Robot Initial States",
+      "init": 10,
+      "official_id": 340,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "9277007e6616dc82740a46e99a7fe08550cd26c47d92ec095c657f7666dd0136",
+      "warm_state_sha256": "efbe91f57d2eab8a1cb2614829c94be775adc1eb692af8b73dea24560ad121af"
+    },
+    {
+      "case": "plus_long_1543_i09",
+      "task": 1,
+      "category": "Sensor Noise",
+      "init": 9,
+      "official_id": 1543,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "63ad7d8d6f448eeffd9a59a8d1c13f1640a7a5e0226502c8436a77ee5360a5f5",
+      "warm_state_sha256": "4633fdafb186b39ed3d2bdb10217dc9c55bfb0ff046ec7863957a127c203122d"
+    },
+    {
+      "case": "plus_long_1560_i10",
+      "task": 1,
+      "category": "Sensor Noise",
+      "init": 10,
+      "official_id": 1560,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "9277007e6616dc82740a46e99a7fe08550cd26c47d92ec095c657f7666dd0136",
+      "warm_state_sha256": "3e128dcda8fa8b3bb52aad5f740e8410519228f6e36fa5260503cda49613e4c0"
+    },
+    {
+      "case": "plus_long_0002_i09",
+      "task": 2,
+      "category": "Background Textures",
+      "init": 9,
+      "official_id": 2,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "fe4e1ad710fc072172e81cacf79f27923daa0f7b56c80ed0a8aecff90635d759",
+      "warm_state_sha256": "c005ddde0ad031076de52130b675fea7f8d89837b5b0bb9b85b87e509a886826"
+    },
+    {
+      "case": "plus_long_0021_i10",
+      "task": 2,
+      "category": "Background Textures",
+      "init": 10,
+      "official_id": 21,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "f75f908010665975aa51b3dd00798d8da79ee47d1d2c0a2460941e507dbd5736",
+      "warm_state_sha256": "2d88ddc736a2cd203d1c7c24293682002c8b54aa57389871e845e977dc04a0c7"
+    },
+    {
+      "case": "plus_long_0768_i09",
+      "task": 2,
+      "category": "Camera Viewpoints",
+      "init": 9,
+      "official_id": 768,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "fe4e1ad710fc072172e81cacf79f27923daa0f7b56c80ed0a8aecff90635d759",
+      "warm_state_sha256": "c005ddde0ad031076de52130b675fea7f8d89837b5b0bb9b85b87e509a886826"
+    },
+    {
+      "case": "plus_long_0743_i10",
+      "task": 2,
+      "category": "Camera Viewpoints",
+      "init": 10,
+      "official_id": 743,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "f75f908010665975aa51b3dd00798d8da79ee47d1d2c0a2460941e507dbd5736",
+      "warm_state_sha256": "2d88ddc736a2cd203d1c7c24293682002c8b54aa57389871e845e977dc04a0c7"
+    },
+    {
+      "case": "plus_long_2262_i09",
+      "task": 2,
+      "category": "Light Conditions",
+      "init": 9,
+      "official_id": 2262,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "fe4e1ad710fc072172e81cacf79f27923daa0f7b56c80ed0a8aecff90635d759",
+      "warm_state_sha256": "c005ddde0ad031076de52130b675fea7f8d89837b5b0bb9b85b87e509a886826"
+    },
+    {
+      "case": "plus_long_2287_i10",
+      "task": 2,
+      "category": "Light Conditions",
+      "init": 10,
+      "official_id": 2287,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "f75f908010665975aa51b3dd00798d8da79ee47d1d2c0a2460941e507dbd5736",
+      "warm_state_sha256": "2d88ddc736a2cd203d1c7c24293682002c8b54aa57389871e845e977dc04a0c7"
+    },
+    {
+      "case": "plus_long_1958_i00",
+      "task": 2,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 1958,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "aef667d3d01010a4070c741ba3573716135c2290aae3d8ba1ebdca9eda8349d2",
+      "warm_state_sha256": "ae88badab69b63eb66ebdf8aaaff2122aad5d0a25ed32b39b3b46bb58524455f"
+    },
+    {
+      "case": "plus_long_1956_i00",
+      "task": 2,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 1956,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "51ae01539e51139e772918febb67d0e948b5fae7df37da7f5b6ba8c677338a87",
+      "warm_state_sha256": "84ff6fbf9227e6979822903a2aef17e9dd327ae109e987764e8bf72eb17e3daa"
+    },
+    {
+      "case": "plus_long_0394_i09",
+      "task": 2,
+      "category": "Robot Initial States",
+      "init": 9,
+      "official_id": 394,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "fe4e1ad710fc072172e81cacf79f27923daa0f7b56c80ed0a8aecff90635d759",
+      "warm_state_sha256": "752dedcf1b538b2836dd6b56c616d2c32c85e528301f63a02569ea608394e1e1"
+    },
+    {
+      "case": "plus_long_0409_i10",
+      "task": 2,
+      "category": "Robot Initial States",
+      "init": 10,
+      "official_id": 409,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "f75f908010665975aa51b3dd00798d8da79ee47d1d2c0a2460941e507dbd5736",
+      "warm_state_sha256": "437b1815c35dae93990b578b0278b3ba38315a74dd7125057f46c84a4bf19b7c"
+    },
+    {
+      "case": "plus_long_1567_i09",
+      "task": 2,
+      "category": "Sensor Noise",
+      "init": 9,
+      "official_id": 1567,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "fe4e1ad710fc072172e81cacf79f27923daa0f7b56c80ed0a8aecff90635d759",
+      "warm_state_sha256": "c005ddde0ad031076de52130b675fea7f8d89837b5b0bb9b85b87e509a886826"
+    },
+    {
+      "case": "plus_long_1591_i10",
+      "task": 2,
+      "category": "Sensor Noise",
+      "init": 10,
+      "official_id": 1591,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "f75f908010665975aa51b3dd00798d8da79ee47d1d2c0a2460941e507dbd5736",
+      "warm_state_sha256": "2d88ddc736a2cd203d1c7c24293682002c8b54aa57389871e845e977dc04a0c7"
+    },
+    {
+      "case": "plus_long_0043_i09",
+      "task": 3,
+      "category": "Background Textures",
+      "init": 9,
+      "official_id": 43,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "5a55a76afddbf522462c41c3f0e9ee5823061d9632721d6f652fe855fca74736",
+      "warm_state_sha256": "2bc274b8a26099205d19f7f2d551024bb6d3dc05bd67dd88dfddbe625b921b21"
+    },
+    {
+      "case": "plus_long_0078_i10",
+      "task": 3,
+      "category": "Background Textures",
+      "init": 10,
+      "official_id": 78,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "5fd1895f41fc1fd6032c6ea5592fb32d61cc6cb0e5af3e89e6ee06ad287187e9",
+      "warm_state_sha256": "79e78a16c62758f79247deebe8c8ebe195c55e5c62108f1e75b68d46040a7cd7"
+    },
+    {
+      "case": "plus_long_0801_i09",
+      "task": 3,
+      "category": "Camera Viewpoints",
+      "init": 9,
+      "official_id": 801,
+      "no_known_variant_name_overlap": false,
+      "official_raw_state_sha256": "5a55a76afddbf522462c41c3f0e9ee5823061d9632721d6f652fe855fca74736",
+      "warm_state_sha256": "2bc274b8a26099205d19f7f2d551024bb6d3dc05bd67dd88dfddbe625b921b21"
+    },
+    {
+      "case": "plus_long_0800_i10",
+      "task": 3,
+      "category": "Camera Viewpoints",
+      "init": 10,
+      "official_id": 800,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "5fd1895f41fc1fd6032c6ea5592fb32d61cc6cb0e5af3e89e6ee06ad287187e9",
+      "warm_state_sha256": "79e78a16c62758f79247deebe8c8ebe195c55e5c62108f1e75b68d46040a7cd7"
+    },
+    {
+      "case": "plus_long_2293_i09",
+      "task": 3,
+      "category": "Light Conditions",
+      "init": 9,
+      "official_id": 2293,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "5a55a76afddbf522462c41c3f0e9ee5823061d9632721d6f652fe855fca74736",
+      "warm_state_sha256": "2bc274b8a26099205d19f7f2d551024bb6d3dc05bd67dd88dfddbe625b921b21"
+    },
+    {
+      "case": "plus_long_2333_i10",
+      "task": 3,
+      "category": "Light Conditions",
+      "init": 10,
+      "official_id": 2333,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "5fd1895f41fc1fd6032c6ea5592fb32d61cc6cb0e5af3e89e6ee06ad287187e9",
+      "warm_state_sha256": "79e78a16c62758f79247deebe8c8ebe195c55e5c62108f1e75b68d46040a7cd7"
+    },
+    {
+      "case": "plus_long_1975_i00",
+      "task": 3,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 1975,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "36c1e6ddb45392e5d0350a7f7badbb1e1f81f779048ea8dc158cc81faf4b2848",
+      "warm_state_sha256": "1fabe2c2792bfe71dffcf9dc988ecc45225b4309b099fe49b253b965add30526"
+    },
+    {
+      "case": "plus_long_1979_i00",
+      "task": 3,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 1979,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "7ed04b1a939d4529811e6826c60f5e527c114416e04f3d5450afe8907fea1365",
+      "warm_state_sha256": "615d9bd82688a67368941f349d720c6e67c58a1ba045876f7c088592ae316cbf"
+    },
+    {
+      "case": "plus_long_0450_i09",
+      "task": 3,
+      "category": "Robot Initial States",
+      "init": 9,
+      "official_id": 450,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "5a55a76afddbf522462c41c3f0e9ee5823061d9632721d6f652fe855fca74736",
+      "warm_state_sha256": "e0504b54db9a4cafe1ef8d2244cf8d9ab4071207e11badd2b0c3eb89b567ce0d"
+    },
+    {
+      "case": "plus_long_0414_i10",
+      "task": 3,
+      "category": "Robot Initial States",
+      "init": 10,
+      "official_id": 414,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "5fd1895f41fc1fd6032c6ea5592fb32d61cc6cb0e5af3e89e6ee06ad287187e9",
+      "warm_state_sha256": "fbf371bfcf43b2503486c733c98e895234edb7a7c87c2959ae8f95944032698a"
+    },
+    {
+      "case": "plus_long_1635_i09",
+      "task": 3,
+      "category": "Sensor Noise",
+      "init": 9,
+      "official_id": 1635,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "5a55a76afddbf522462c41c3f0e9ee5823061d9632721d6f652fe855fca74736",
+      "warm_state_sha256": "2bc274b8a26099205d19f7f2d551024bb6d3dc05bd67dd88dfddbe625b921b21"
+    },
+    {
+      "case": "plus_long_1614_i10",
+      "task": 3,
+      "category": "Sensor Noise",
+      "init": 10,
+      "official_id": 1614,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "5fd1895f41fc1fd6032c6ea5592fb32d61cc6cb0e5af3e89e6ee06ad287187e9",
+      "warm_state_sha256": "79e78a16c62758f79247deebe8c8ebe195c55e5c62108f1e75b68d46040a7cd7"
+    },
+    {
+      "case": "plus_long_0223_i09",
+      "task": 4,
+      "category": "Background Textures",
+      "init": 9,
+      "official_id": 223,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3d2e8682243eea8849aa951f676fe1951030d2f89713571e23724c45d22d03e5",
+      "warm_state_sha256": "26e28ceed43c50fe17a2a3767712dd5b627042873c0f2c148251266599299cfb"
+    },
+    {
+      "case": "plus_long_0204_i10",
+      "task": 4,
+      "category": "Background Textures",
+      "init": 10,
+      "official_id": 204,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "03d2ad0efa258979c55567ee8c76735572d94d9d542184f28b3870213f119953",
+      "warm_state_sha256": "996748ad65b883446b11085a1fbe17012b8d42b86f31502e585009d149e94c9e"
+    },
+    {
+      "case": "plus_long_0831_i09",
+      "task": 4,
+      "category": "Camera Viewpoints",
+      "init": 9,
+      "official_id": 831,
+      "no_known_variant_name_overlap": false,
+      "official_raw_state_sha256": "3d2e8682243eea8849aa951f676fe1951030d2f89713571e23724c45d22d03e5",
+      "warm_state_sha256": "26e28ceed43c50fe17a2a3767712dd5b627042873c0f2c148251266599299cfb"
+    },
+    {
+      "case": "plus_long_0830_i10",
+      "task": 4,
+      "category": "Camera Viewpoints",
+      "init": 10,
+      "official_id": 830,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "03d2ad0efa258979c55567ee8c76735572d94d9d542184f28b3870213f119953",
+      "warm_state_sha256": "996748ad65b883446b11085a1fbe17012b8d42b86f31502e585009d149e94c9e"
+    },
+    {
+      "case": "plus_long_2436_i09",
+      "task": 4,
+      "category": "Light Conditions",
+      "init": 9,
+      "official_id": 2436,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3d2e8682243eea8849aa951f676fe1951030d2f89713571e23724c45d22d03e5",
+      "warm_state_sha256": "26e28ceed43c50fe17a2a3767712dd5b627042873c0f2c148251266599299cfb"
+    },
+    {
+      "case": "plus_long_2441_i10",
+      "task": 4,
+      "category": "Light Conditions",
+      "init": 10,
+      "official_id": 2441,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "03d2ad0efa258979c55567ee8c76735572d94d9d542184f28b3870213f119953",
+      "warm_state_sha256": "996748ad65b883446b11085a1fbe17012b8d42b86f31502e585009d149e94c9e"
+    },
+    {
+      "case": "plus_long_2160_i00",
+      "task": 4,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2160,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "94c5b83d663b58ff28e41be52b7d62ccde686875a0010decc006b69cfc64b763",
+      "warm_state_sha256": "8a42dca7c6161060e3a81e81667f70326e86a076e68cd21ced50c859e4d1cb5f"
+    },
+    {
+      "case": "plus_long_2157_i00",
+      "task": 4,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2157,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "d7d250847e8cea6a03f0c0c63eccb903c72be8cc680c6844677666bbbb735898",
+      "warm_state_sha256": "d8432a423d728ba6b6bc9faccd13d80589d4934c896d540f9dd6bb33d4d900e2"
+    },
+    {
+      "case": "plus_long_0482_i09",
+      "task": 4,
+      "category": "Robot Initial States",
+      "init": 9,
+      "official_id": 482,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3d2e8682243eea8849aa951f676fe1951030d2f89713571e23724c45d22d03e5",
+      "warm_state_sha256": "cef3631a2341b322f389b373326314c44fccf2f82f0bd1080b7f84ab17f9f97c"
+    },
+    {
+      "case": "plus_long_0459_i10",
+      "task": 4,
+      "category": "Robot Initial States",
+      "init": 10,
+      "official_id": 459,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "03d2ad0efa258979c55567ee8c76735572d94d9d542184f28b3870213f119953",
+      "warm_state_sha256": "c4c413ead15c410883c4aca7bc74710368fc0fa76683518e51f8c1a3d2763586"
+    },
+    {
+      "case": "plus_long_1703_i09",
+      "task": 4,
+      "category": "Sensor Noise",
+      "init": 9,
+      "official_id": 1703,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3d2e8682243eea8849aa951f676fe1951030d2f89713571e23724c45d22d03e5",
+      "warm_state_sha256": "26e28ceed43c50fe17a2a3767712dd5b627042873c0f2c148251266599299cfb"
+    },
+    {
+      "case": "plus_long_1672_i10",
+      "task": 4,
+      "category": "Sensor Noise",
+      "init": 10,
+      "official_id": 1672,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "03d2ad0efa258979c55567ee8c76735572d94d9d542184f28b3870213f119953",
+      "warm_state_sha256": "996748ad65b883446b11085a1fbe17012b8d42b86f31502e585009d149e94c9e"
+    },
+    {
+      "case": "plus_long_0284_i09",
+      "task": 5,
+      "category": "Background Textures",
+      "init": 9,
+      "official_id": 284,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "2d485bf26d885754bc4f03ffbe09567c61e6df490cff21a8c6d76ad549be444d",
+      "warm_state_sha256": "846f6ec1c374bafad232c0fc3abbfb0a2a2b8d5a88505c2b22300f8882953664"
+    },
+    {
+      "case": "plus_long_0285_i10",
+      "task": 5,
+      "category": "Background Textures",
+      "init": 10,
+      "official_id": 285,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "ec85606b107d6c4ec253bea2b62b13171069c1546d6d27214dbf37f05965477b",
+      "warm_state_sha256": "3300913048b70346445b0aeecdcc8a80aa77d7775a04ac7a9a3668c8842e21cc"
+    },
+    {
+      "case": "plus_long_0903_i09",
+      "task": 5,
+      "category": "Camera Viewpoints",
+      "init": 9,
+      "official_id": 903,
+      "no_known_variant_name_overlap": false,
+      "official_raw_state_sha256": "2d485bf26d885754bc4f03ffbe09567c61e6df490cff21a8c6d76ad549be444d",
+      "warm_state_sha256": "846f6ec1c374bafad232c0fc3abbfb0a2a2b8d5a88505c2b22300f8882953664"
+    },
+    {
+      "case": "plus_long_0895_i10",
+      "task": 5,
+      "category": "Camera Viewpoints",
+      "init": 10,
+      "official_id": 895,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "ec85606b107d6c4ec253bea2b62b13171069c1546d6d27214dbf37f05965477b",
+      "warm_state_sha256": "3300913048b70346445b0aeecdcc8a80aa77d7775a04ac7a9a3668c8842e21cc"
+    },
+    {
+      "case": "plus_long_2507_i09",
+      "task": 5,
+      "category": "Light Conditions",
+      "init": 9,
+      "official_id": 2507,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "2d485bf26d885754bc4f03ffbe09567c61e6df490cff21a8c6d76ad549be444d",
+      "warm_state_sha256": "846f6ec1c374bafad232c0fc3abbfb0a2a2b8d5a88505c2b22300f8882953664"
+    },
+    {
+      "case": "plus_long_2506_i10",
+      "task": 5,
+      "category": "Light Conditions",
+      "init": 10,
+      "official_id": 2506,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "ec85606b107d6c4ec253bea2b62b13171069c1546d6d27214dbf37f05965477b",
+      "warm_state_sha256": "3300913048b70346445b0aeecdcc8a80aa77d7775a04ac7a9a3668c8842e21cc"
+    },
+    {
+      "case": "plus_long_2233_i00",
+      "task": 5,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2233,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "82b0d0a3257185f3a334f54e648560683aa737e433c19bda01214c7a9e09acd2",
+      "warm_state_sha256": "b03a782c9fe3338ad8d931ce34e4c961a0dfe45687ffb34f298b6c3332692049"
+    },
+    {
+      "case": "plus_long_2242_i00",
+      "task": 5,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2242,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "9a0e0b1528fb4b60647af06e33d5329e23430bc72abd0f03afb89e6162b7c796",
+      "warm_state_sha256": "a833d0337a6c87803b8035d3d1b6646e5a156609ebf8507047b36bb78cc038c6"
+    },
+    {
+      "case": "plus_long_0503_i09",
+      "task": 5,
+      "category": "Robot Initial States",
+      "init": 9,
+      "official_id": 503,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "2d485bf26d885754bc4f03ffbe09567c61e6df490cff21a8c6d76ad549be444d",
+      "warm_state_sha256": "b8ad2a34276b92401064a18b002f785a8272f16366724b803ce27afbd67fac93"
+    },
+    {
+      "case": "plus_long_0522_i10",
+      "task": 5,
+      "category": "Robot Initial States",
+      "init": 10,
+      "official_id": 522,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "ec85606b107d6c4ec253bea2b62b13171069c1546d6d27214dbf37f05965477b",
+      "warm_state_sha256": "6738320909213fac19efcae7120975d8622ff107300c96719c526b8d62765f5d"
+    },
+    {
+      "case": "plus_long_1741_i09",
+      "task": 5,
+      "category": "Sensor Noise",
+      "init": 9,
+      "official_id": 1741,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "2d485bf26d885754bc4f03ffbe09567c61e6df490cff21a8c6d76ad549be444d",
+      "warm_state_sha256": "846f6ec1c374bafad232c0fc3abbfb0a2a2b8d5a88505c2b22300f8882953664"
+    },
+    {
+      "case": "plus_long_1744_i10",
+      "task": 5,
+      "category": "Sensor Noise",
+      "init": 10,
+      "official_id": 1744,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "ec85606b107d6c4ec253bea2b62b13171069c1546d6d27214dbf37f05965477b",
+      "warm_state_sha256": "3300913048b70346445b0aeecdcc8a80aa77d7775a04ac7a9a3668c8842e21cc"
+    },
+    {
+      "case": "plus_long_0263_i09",
+      "task": 6,
+      "category": "Background Textures",
+      "init": 9,
+      "official_id": 263,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3281826636e406df33f6b9aa122a1dcfb4378779f47fa00390b8e1d8f81d192c",
+      "warm_state_sha256": "44bdb19b52eec1099bc5260d627106fde1c88c392c6ed902551bf98403c8831f"
+    },
+    {
+      "case": "plus_long_0271_i10",
+      "task": 6,
+      "category": "Background Textures",
+      "init": 10,
+      "official_id": 271,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "4eac5afc960c2d6641be206178848b6623f9b98dcb191644d7563bef6118ef87",
+      "warm_state_sha256": "1d04e11cedf2536d6f549836495f5c84b85157781cbeaa4843426d267154cdac"
+    },
+    {
+      "case": "plus_long_0945_i09",
+      "task": 6,
+      "category": "Camera Viewpoints",
+      "init": 9,
+      "official_id": 945,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3281826636e406df33f6b9aa122a1dcfb4378779f47fa00390b8e1d8f81d192c",
+      "warm_state_sha256": "44bdb19b52eec1099bc5260d627106fde1c88c392c6ed902551bf98403c8831f"
+    },
+    {
+      "case": "plus_long_0932_i10",
+      "task": 6,
+      "category": "Camera Viewpoints",
+      "init": 10,
+      "official_id": 932,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "4eac5afc960c2d6641be206178848b6623f9b98dcb191644d7563bef6118ef87",
+      "warm_state_sha256": "1d04e11cedf2536d6f549836495f5c84b85157781cbeaa4843426d267154cdac"
+    },
+    {
+      "case": "plus_long_2468_i09",
+      "task": 6,
+      "category": "Light Conditions",
+      "init": 9,
+      "official_id": 2468,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3281826636e406df33f6b9aa122a1dcfb4378779f47fa00390b8e1d8f81d192c",
+      "warm_state_sha256": "44bdb19b52eec1099bc5260d627106fde1c88c392c6ed902551bf98403c8831f"
+    },
+    {
+      "case": "plus_long_2469_i10",
+      "task": 6,
+      "category": "Light Conditions",
+      "init": 10,
+      "official_id": 2469,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "4eac5afc960c2d6641be206178848b6623f9b98dcb191644d7563bef6118ef87",
+      "warm_state_sha256": "1d04e11cedf2536d6f549836495f5c84b85157781cbeaa4843426d267154cdac"
+    },
+    {
+      "case": "plus_long_2191_i00",
+      "task": 6,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2191,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "59596eb7f12f3988c7d76dbc3b0d48e40c9e20f3546794813bf146a28d5dbb53",
+      "warm_state_sha256": "252bd36a9ec6523486df91e05bab9f6efdf5ef04fef3ca965df13203610949a7"
+    },
+    {
+      "case": "plus_long_2192_i00",
+      "task": 6,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2192,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "366e3b40def0243ca70e7655482aa8d5ec360c5369c36e2ff18dc0a96759a6df",
+      "warm_state_sha256": "ebaa818bb53e08f9613f999677ad643999d5117d0ad4bddb2baf79b0e470b243"
+    },
+    {
+      "case": "plus_long_0546_i09",
+      "task": 6,
+      "category": "Robot Initial States",
+      "init": 9,
+      "official_id": 546,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3281826636e406df33f6b9aa122a1dcfb4378779f47fa00390b8e1d8f81d192c",
+      "warm_state_sha256": "701b97232e96f2997b94a1b7a0bc5e4caee31edaf76e7d732573f5ad025f910f"
+    },
+    {
+      "case": "plus_long_0552_i10",
+      "task": 6,
+      "category": "Robot Initial States",
+      "init": 10,
+      "official_id": 552,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "4eac5afc960c2d6641be206178848b6623f9b98dcb191644d7563bef6118ef87",
+      "warm_state_sha256": "2b7162e61838c988e51540b07a029988fbf2fea70422553badb652d05a1e6465"
+    },
+    {
+      "case": "plus_long_1775_i09",
+      "task": 6,
+      "category": "Sensor Noise",
+      "init": 9,
+      "official_id": 1775,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "3281826636e406df33f6b9aa122a1dcfb4378779f47fa00390b8e1d8f81d192c",
+      "warm_state_sha256": "44bdb19b52eec1099bc5260d627106fde1c88c392c6ed902551bf98403c8831f"
+    },
+    {
+      "case": "plus_long_1766_i10",
+      "task": 6,
+      "category": "Sensor Noise",
+      "init": 10,
+      "official_id": 1766,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "4eac5afc960c2d6641be206178848b6623f9b98dcb191644d7563bef6118ef87",
+      "warm_state_sha256": "1d04e11cedf2536d6f549836495f5c84b85157781cbeaa4843426d267154cdac"
+    },
+    {
+      "case": "plus_long_0139_i09",
+      "task": 7,
+      "category": "Background Textures",
+      "init": 9,
+      "official_id": 139,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "19713eb7d8beccb704465ab424f6f64b2c31bc3647940da21ace4d6236906c18",
+      "warm_state_sha256": "e23fa549446f05a2fe4e15c81a9e09b47b7882c4677013297a03ec3a0b12759b"
+    },
+    {
+      "case": "plus_long_0142_i10",
+      "task": 7,
+      "category": "Background Textures",
+      "init": 10,
+      "official_id": 142,
+      "no_known_variant_name_overlap": false,
+      "official_raw_state_sha256": "b619ce531bfa83ae1288b4041e436bba44c2202a823892d2f06387e366a98e68",
+      "warm_state_sha256": "f2df9c1bda80af25790d6896943f3600345a86082335e979e8a48d9a584f53cb"
+    },
+    {
+      "case": "plus_long_0975_i09",
+      "task": 7,
+      "category": "Camera Viewpoints",
+      "init": 9,
+      "official_id": 975,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "19713eb7d8beccb704465ab424f6f64b2c31bc3647940da21ace4d6236906c18",
+      "warm_state_sha256": "e23fa549446f05a2fe4e15c81a9e09b47b7882c4677013297a03ec3a0b12759b"
+    },
+    {
+      "case": "plus_long_0969_i10",
+      "task": 7,
+      "category": "Camera Viewpoints",
+      "init": 10,
+      "official_id": 969,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "b619ce531bfa83ae1288b4041e436bba44c2202a823892d2f06387e366a98e68",
+      "warm_state_sha256": "f2df9c1bda80af25790d6896943f3600345a86082335e979e8a48d9a584f53cb"
+    },
+    {
+      "case": "plus_long_2399_i09",
+      "task": 7,
+      "category": "Light Conditions",
+      "init": 9,
+      "official_id": 2399,
+      "no_known_variant_name_overlap": false,
+      "official_raw_state_sha256": "19713eb7d8beccb704465ab424f6f64b2c31bc3647940da21ace4d6236906c18",
+      "warm_state_sha256": "e23fa549446f05a2fe4e15c81a9e09b47b7882c4677013297a03ec3a0b12759b"
+    },
+    {
+      "case": "plus_long_2400_i10",
+      "task": 7,
+      "category": "Light Conditions",
+      "init": 10,
+      "official_id": 2400,
+      "no_known_variant_name_overlap": false,
+      "official_raw_state_sha256": "b619ce531bfa83ae1288b4041e436bba44c2202a823892d2f06387e366a98e68",
+      "warm_state_sha256": "f2df9c1bda80af25790d6896943f3600345a86082335e979e8a48d9a584f53cb"
+    },
+    {
+      "case": "plus_long_2058_i00",
+      "task": 7,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2058,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "e089cfe01da6d4a791d3f0d9ceb15cbc06024a3fae068822cfc594a4ea5a621e",
+      "warm_state_sha256": "60f106905fde9eaee88910613171f7693b0f8622a4e6ffe6b8a0da01784f7119"
+    },
+    {
+      "case": "plus_long_2056_i00",
+      "task": 7,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2056,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "beba05a3034583e1d2c3e523997769643a1688f00da944ecfa908f568277e519",
+      "warm_state_sha256": "18802c742cfb34ffc758a3c6c4be6fb4b66eea0413d8b77bd191ea3830c33d86"
+    },
+    {
+      "case": "plus_long_0603_i09",
+      "task": 7,
+      "category": "Robot Initial States",
+      "init": 9,
+      "official_id": 603,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "19713eb7d8beccb704465ab424f6f64b2c31bc3647940da21ace4d6236906c18",
+      "warm_state_sha256": "82fe5de044c3fc5b01c3b3db1758ac9f6d582b1b8943cb23236eef2a39f79e38"
+    },
+    {
+      "case": "plus_long_0570_i10",
+      "task": 7,
+      "category": "Robot Initial States",
+      "init": 10,
+      "official_id": 570,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "b619ce531bfa83ae1288b4041e436bba44c2202a823892d2f06387e366a98e68",
+      "warm_state_sha256": "63196e0219fdd2456d293c8cdb6b1a26bffed8cf4a51d6a682106048c420db86"
+    },
+    {
+      "case": "plus_long_1833_i09",
+      "task": 7,
+      "category": "Sensor Noise",
+      "init": 9,
+      "official_id": 1833,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "19713eb7d8beccb704465ab424f6f64b2c31bc3647940da21ace4d6236906c18",
+      "warm_state_sha256": "e23fa549446f05a2fe4e15c81a9e09b47b7882c4677013297a03ec3a0b12759b"
+    },
+    {
+      "case": "plus_long_1835_i10",
+      "task": 7,
+      "category": "Sensor Noise",
+      "init": 10,
+      "official_id": 1835,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "b619ce531bfa83ae1288b4041e436bba44c2202a823892d2f06387e366a98e68",
+      "warm_state_sha256": "f2df9c1bda80af25790d6896943f3600345a86082335e979e8a48d9a584f53cb"
+    },
+    {
+      "case": "plus_long_0107_i09",
+      "task": 8,
+      "category": "Background Textures",
+      "init": 9,
+      "official_id": 107,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "ebdcc138b98b701bf3bd1a6c90abf66aa7abd34574250c258cf9be5c26271cd4",
+      "warm_state_sha256": "d66fd23c2c608f73ce076ca38c5a4d8e8f66b61a35084fb64641ce553d06a843"
+    },
+    {
+      "case": "plus_long_0125_i10",
+      "task": 8,
+      "category": "Background Textures",
+      "init": 10,
+      "official_id": 125,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "098c331d6cad1772de3e8ee22a7f983b4c109493f657735e7e7e78319ac1f455",
+      "warm_state_sha256": "631c10e9791f28214b5238d05d46524808a6539810dcfcd078f3c7c986bc683a"
+    },
+    {
+      "case": "plus_long_1034_i09",
+      "task": 8,
+      "category": "Camera Viewpoints",
+      "init": 9,
+      "official_id": 1034,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "ebdcc138b98b701bf3bd1a6c90abf66aa7abd34574250c258cf9be5c26271cd4",
+      "warm_state_sha256": "d66fd23c2c608f73ce076ca38c5a4d8e8f66b61a35084fb64641ce553d06a843"
+    },
+    {
+      "case": "plus_long_1028_i10",
+      "task": 8,
+      "category": "Camera Viewpoints",
+      "init": 10,
+      "official_id": 1028,
+      "no_known_variant_name_overlap": false,
+      "official_raw_state_sha256": "098c331d6cad1772de3e8ee22a7f983b4c109493f657735e7e7e78319ac1f455",
+      "warm_state_sha256": "631c10e9791f28214b5238d05d46524808a6539810dcfcd078f3c7c986bc683a"
+    },
+    {
+      "case": "plus_long_2382_i09",
+      "task": 8,
+      "category": "Light Conditions",
+      "init": 9,
+      "official_id": 2382,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "ebdcc138b98b701bf3bd1a6c90abf66aa7abd34574250c258cf9be5c26271cd4",
+      "warm_state_sha256": "d66fd23c2c608f73ce076ca38c5a4d8e8f66b61a35084fb64641ce553d06a843"
+    },
+    {
+      "case": "plus_long_2377_i10",
+      "task": 8,
+      "category": "Light Conditions",
+      "init": 10,
+      "official_id": 2377,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "098c331d6cad1772de3e8ee22a7f983b4c109493f657735e7e7e78319ac1f455",
+      "warm_state_sha256": "631c10e9791f28214b5238d05d46524808a6539810dcfcd078f3c7c986bc683a"
+    },
+    {
+      "case": "plus_long_2040_i00",
+      "task": 8,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2040,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "008d74989412d6de395adc3c2b721cc0863031d2e2591b27283a953bb9436f62",
+      "warm_state_sha256": "746e260ade5b259803c9a8c49cf81387bf507b29d08f8d5a0f36893a5dbeaff8"
+    },
+    {
+      "case": "plus_long_2044_i00",
+      "task": 8,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2044,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "96cb291de601da45783186145fb5544e957cea6186648fa73bc719704a345cfc",
+      "warm_state_sha256": "4ab656a2c68d0269ed78d18009ce8060886bd13903aa562fa13e291bcc7b7e40"
+    },
+    {
+      "case": "plus_long_0619_i09",
+      "task": 8,
+      "category": "Robot Initial States",
+      "init": 9,
+      "official_id": 619,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "ebdcc138b98b701bf3bd1a6c90abf66aa7abd34574250c258cf9be5c26271cd4",
+      "warm_state_sha256": "30e06283f801625ccc79c069cf6986147ae7c786705db2a9c2032acad353cc0a"
+    },
+    {
+      "case": "plus_long_0620_i10",
+      "task": 8,
+      "category": "Robot Initial States",
+      "init": 10,
+      "official_id": 620,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "098c331d6cad1772de3e8ee22a7f983b4c109493f657735e7e7e78319ac1f455",
+      "warm_state_sha256": "d7f79ff4b1b0ff2a20177a08668b6fafd4a9cab7811aa3dee45b7cf14cabdf13"
+    },
+    {
+      "case": "plus_long_1870_i09",
+      "task": 8,
+      "category": "Sensor Noise",
+      "init": 9,
+      "official_id": 1870,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "ebdcc138b98b701bf3bd1a6c90abf66aa7abd34574250c258cf9be5c26271cd4",
+      "warm_state_sha256": "d66fd23c2c608f73ce076ca38c5a4d8e8f66b61a35084fb64641ce553d06a843"
+    },
+    {
+      "case": "plus_long_1876_i10",
+      "task": 8,
+      "category": "Sensor Noise",
+      "init": 10,
+      "official_id": 1876,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "098c331d6cad1772de3e8ee22a7f983b4c109493f657735e7e7e78319ac1f455",
+      "warm_state_sha256": "631c10e9791f28214b5238d05d46524808a6539810dcfcd078f3c7c986bc683a"
+    },
+    {
+      "case": "plus_long_0083_i09",
+      "task": 9,
+      "category": "Background Textures",
+      "init": 9,
+      "official_id": 83,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "b15e6a13c7a8ef65ea60b458e3f318adf4c99e9945c2be1431e76639ec2a9f2d",
+      "warm_state_sha256": "bdc334a28e1088184973ff1a6aeece39ac868c85c87df7c9d197fcb9e7d7b38b"
+    },
+    {
+      "case": "plus_long_0079_i10",
+      "task": 9,
+      "category": "Background Textures",
+      "init": 10,
+      "official_id": 79,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "c9bcb378e751faef595e7c5f2fadddb734dcf966958b899d483ce60e65005bd8",
+      "warm_state_sha256": "716fa05a5bed5f48df5dc4f681a396fe1f29d1956bc6e877a1289160178ab861"
+    },
+    {
+      "case": "plus_long_1084_i09",
+      "task": 9,
+      "category": "Camera Viewpoints",
+      "init": 9,
+      "official_id": 1084,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "b15e6a13c7a8ef65ea60b458e3f318adf4c99e9945c2be1431e76639ec2a9f2d",
+      "warm_state_sha256": "bdc334a28e1088184973ff1a6aeece39ac868c85c87df7c9d197fcb9e7d7b38b"
+    },
+    {
+      "case": "plus_long_1086_i10",
+      "task": 9,
+      "category": "Camera Viewpoints",
+      "init": 10,
+      "official_id": 1086,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "c9bcb378e751faef595e7c5f2fadddb734dcf966958b899d483ce60e65005bd8",
+      "warm_state_sha256": "716fa05a5bed5f48df5dc4f681a396fe1f29d1956bc6e877a1289160178ab861"
+    },
+    {
+      "case": "plus_long_2356_i09",
+      "task": 9,
+      "category": "Light Conditions",
+      "init": 9,
+      "official_id": 2356,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "b15e6a13c7a8ef65ea60b458e3f318adf4c99e9945c2be1431e76639ec2a9f2d",
+      "warm_state_sha256": "bdc334a28e1088184973ff1a6aeece39ac868c85c87df7c9d197fcb9e7d7b38b"
+    },
+    {
+      "case": "plus_long_2372_i10",
+      "task": 9,
+      "category": "Light Conditions",
+      "init": 10,
+      "official_id": 2372,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "c9bcb378e751faef595e7c5f2fadddb734dcf966958b899d483ce60e65005bd8",
+      "warm_state_sha256": "716fa05a5bed5f48df5dc4f681a396fe1f29d1956bc6e877a1289160178ab861"
+    },
+    {
+      "case": "plus_long_2019_i00",
+      "task": 9,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2019,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "e6df2b7b31b4d96f259b90885242af0da69e74f5f36bb3e3623e0aea9dc554ec",
+      "warm_state_sha256": "591d8752a6f5f826a9dac86371459ca1aa4b39cc59f5b34db7fe1e9ced4a2e1d"
+    },
+    {
+      "case": "plus_long_2008_i00",
+      "task": 9,
+      "category": "Objects Layout",
+      "init": 0,
+      "official_id": 2008,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "145dde533d2ccaac5cc59c346e3e085de0c99293f39bd1c4e37a0cd54282471c",
+      "warm_state_sha256": "d562c34e24adbba88a30d84cf3d3159f86d0e74b51b4bbb3dedf9ae92a3fad9a"
+    },
+    {
+      "case": "plus_long_0658_i09",
+      "task": 9,
+      "category": "Robot Initial States",
+      "init": 9,
+      "official_id": 658,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "b15e6a13c7a8ef65ea60b458e3f318adf4c99e9945c2be1431e76639ec2a9f2d",
+      "warm_state_sha256": "c68d0772a5db4cef0987312af5e8c3c0319afe61ac2ba577ecd254b14a143014"
+    },
+    {
+      "case": "plus_long_0670_i10",
+      "task": 9,
+      "category": "Robot Initial States",
+      "init": 10,
+      "official_id": 670,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "c9bcb378e751faef595e7c5f2fadddb734dcf966958b899d483ce60e65005bd8",
+      "warm_state_sha256": "66d978058ee8207c6aeebb585b3bd0fa02f2607416caac395a11eb099b0f728e"
+    },
+    {
+      "case": "plus_long_1910_i09",
+      "task": 9,
+      "category": "Sensor Noise",
+      "init": 9,
+      "official_id": 1910,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "b15e6a13c7a8ef65ea60b458e3f318adf4c99e9945c2be1431e76639ec2a9f2d",
+      "warm_state_sha256": "bdc334a28e1088184973ff1a6aeece39ac868c85c87df7c9d197fcb9e7d7b38b"
+    },
+    {
+      "case": "plus_long_1886_i10",
+      "task": 9,
+      "category": "Sensor Noise",
+      "init": 10,
+      "official_id": 1886,
+      "no_known_variant_name_overlap": true,
+      "official_raw_state_sha256": "c9bcb378e751faef595e7c5f2fadddb734dcf966958b899d483ce60e65005bd8",
+      "warm_state_sha256": "716fa05a5bed5f48df5dc4f681a396fe1f29d1956bc6e877a1289160178ab861"
+    }
+  ],
+  "frozen_primary": "Compare three closed-loop arms over all 140 cases, include paired clean and pooled OOD results, six category tables and descriptive task-cluster intervals. Report exposure classes explicitly.",
+  "pair_requirements": "Native, retrieval and router start from identical physical, RGB, proprio, wording and seed. Require official raw row and warm physics, confirm two identical observations before the first action for each case, and compare router actions to the independently executed chosen arm.",
+  "sources": {
+    "/path/to/Conv_AI/alignment/expanded_plus/readiness_proven.json": "09be73abaf26927c6405266153a32cc0cd03adabfed93bbfa0f4fa83201fb12c",
+    "/path/to/Conv_AI/alignment/expanded_plus/protocol.json": "250a72c308ec7b2841564f77c0228bdba6b96b8000c568fc05f96d47d8e93e67",
+    "/path/to/Conv_AI/alignment/expanded_plus/rollout.py": "9500b1a6102bc20f657fafb7450b5d8df08d6823795c45a460edb482d1a77427",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_appearance_router/fresh_panel_lock.json": "d720a2b5d7b249dded5b52f2de6d667290cc20614aab34f4060ca5f708677273",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_appearance_router/expanded_policy_compatibility.json": "6ed1bcc8afcd8188a23b03923498fcd4019859d04f9547845f69ebcf7be4dcbe",
+    "/path/to/Conv_AI/alignment/research_week_20261204/clean_appearance_router/fresh_panel_results/analysis.json": "f6d3efdcfc88a74bbe572b8f406eea8fc1a5be915a3fd046e2cd67a75eaf0773"
+  },
+  "new_policy_scores_for_this_selection": 0
+}

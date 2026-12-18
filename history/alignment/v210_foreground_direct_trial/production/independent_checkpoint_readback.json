@@ -1,0 +1,44 @@
+{
+  "checkpoint_sha256": "b94fe41099f829d2183d3ca020c1acf2ad13132b828acbd105ea1c122358ba0d",
+  "compressed_and_uncompressed_sha_verified": true,
+  "training_updates": 5000,
+  "original_clean_episodes": 308,
+  "held_clean_episodes": 71,
+  "matched_clean_metrics": {
+    "control": {
+      "action_mae": 0.012030090354921346,
+      "first_four": 0.01202710255483267,
+      "correct_local_pairs": 0.9405396636337242,
+      "weighted_pair_loss": 0.4257477662944297
+    },
+    "candidate": {
+      "action_mae": 0.012021551062743741,
+      "first_four": 0.012027755388455791,
+      "correct_local_pairs": 0.9411592827397833,
+      "weighted_pair_loss": 0.4256358734273235
+    }
+  },
+  "action_delta_candidate_minus_control": [
+    -8.5392921776051e-06,
+    6.528336231206972e-07
+  ],
+  "paired_episode_bootstrap_95pct": [
+    [
+      -4.276625350969757e-05,
+      2.4948272852176758e-05
+    ],
+    [
+      -4.553186137146138e-05,
+      4.6338443439388144e-05
+    ]
+  ],
+  "metric_order": [
+    "action_mae",
+    "first_four"
+  ],
+  "source_gpu_restore": {
+    "weights_adam_and_rng_exact": true,
+    "physical_action_exact": true
+  },
+  "closedloop_not_measured_here": true
+}

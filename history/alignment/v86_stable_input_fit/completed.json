@@ -1,0 +1,5597 @@
+{
+  "status": "completed_all_GPU_CPU_verified",
+  "utc": "2026-11-18T21:42:09.483531+00:00",
+  "plan_sha256": "eb55740c8586ec40e26778c81ff750516c37e7e2c96c023dcb4113cc10588fd7",
+  "results": {
+    "joint_reference": {
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v86_stable_input_fit/joint_reference/GPU_7162248/checkpoint_00512.pt",
+        "bytes": 2209111037,
+        "sha256": "105b5d9e608a159188e03c704e9fd8bc2d9f567e7fca8d856d9024c4a1df6da6",
+        "exact_training_resume_available": true
+      },
+      "retained_updates": 512,
+      "coverage": {
+        "optimizer_updates": 512,
+        "training_sample_exposures": 512,
+        "unique_windows": 20,
+        "unique_episodes": 20,
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode198:frame136",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode28:frame83",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode344:frame102",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "episodes": [
+          0,
+          28,
+          45,
+          50,
+          139,
+          168,
+          190,
+          198,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338,
+          344
+        ],
+        "tasks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "repeated_diffusion_batch": 4,
+        "independent_demonstrations_count": 20
+      },
+      "fixed_nonhead": false,
+      "frozen_nonhead_unchanged": false,
+      "GPU_job": "7162248",
+      "initial_head_sha256": "c5a0ca4501f7ed796d2bba5e9db1d2827405434521c402a9199787279e7b39a0",
+      "initial_nonhead_sha256": "e03ccd088aac29103bbceff868be076b6664741f202a818d83d9eb90f2d095e2",
+      "offline_measurements": [
+        {
+          "step": 0,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.236001119017601
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.34157323837280273
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.4944903552532196
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.1322319060564041
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.23589757084846497
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.17511126399040222
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.21448230743408203
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.8658024668693542
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.04601874575018883
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.19464978575706482
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.2706526219844818
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.2593661844730377
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.4226255416870117
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.057447124272584915
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.45369330048561096
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.1403609812259674
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.42262500524520874
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.9556120038032532
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.37660884857177734
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.12063480913639069
+              }
+            ],
+            "mean_action_FM_loss": 0.32079425901174546
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.8381388783454895
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.6406067609786987
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.24065081775188446
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.1806977093219757
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.40100064873695374
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 2.1459736824035645
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.5678308606147766
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.1555151492357254
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.46894970536231995
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.5724707245826721
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.8157727718353271
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.448050856590271
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.18418987095355988
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.26551470160484314
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.3466821312904358
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.34642669558525085
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.13451816141605377
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.19354891777038574
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.22554217278957367
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.47876760363578796
+              }
+            ],
+            "mean_action_FM_loss": 0.5825424410402775
+          }
+        },
+        {
+          "step": 16,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.2307690680027008
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.7850284576416016
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.4794106185436249
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.10819797962903976
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.2575831711292267
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.05765784904360771
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.4587525427341461
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 1.0713895559310913
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.014291008934378624
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.31306692957878113
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.28004589676856995
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.3585853576660156
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.5735388398170471
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.0752648189663887
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.4968756139278412
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.23118962347507477
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.6526713967323303
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 1.0801094770431519
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.44150736927986145
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.31826528906822205
+              }
+            ],
+            "mean_action_FM_loss": 0.4142100431956351
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 1.3051847219467163
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 1.1373207569122314
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.4710959792137146
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.07626702636480331
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.2200080305337906
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 2.0647027492523193
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.7225248217582703
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.06509574502706528
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.6991585493087769
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.818766713142395
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 2.9521636962890625
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 2.112114191055298
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.413542777299881
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.3972686231136322
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.5033817887306213
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.5162945985794067
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.042899928987026215
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.12612232565879822
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.4108510911464691
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.5368071794509888
+              }
+            ],
+            "mean_action_FM_loss": 0.7795785646885633
+          }
+        },
+        {
+          "step": 64,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.23336388170719147
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.7559986114501953
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.44281333684921265
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.08376812189817429
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.30673879384994507
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.15005426108837128
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.10307085514068604
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.5562430024147034
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.04734059050679207
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.30117934942245483
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.13565175235271454
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.33521753549575806
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.5118987560272217
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.062109995633363724
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.44339999556541443
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.16069068014621735
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.3815867006778717
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.5376337766647339
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.4515427052974701
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.34683671593666077
+              }
+            ],
+            "mean_action_FM_loss": 0.31735697090625764
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 1.091581106185913
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.842610776424408
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.370909184217453
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.14653661847114563
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.23109109699726105
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.5128270387649536
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.7196448445320129
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.11676418781280518
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.5283932089805603
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.6184049844741821
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.6233795881271362
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.3683077096939087
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.5069574117660522
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.3189169764518738
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.3799096941947937
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.3850139081478119
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.13377097249031067
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.15755309164524078
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.33427363634109497
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.5594459176063538
+              }
+            ],
+            "mean_action_FM_loss": 0.5973145976662636
+          }
+        },
+        {
+          "step": 128,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.17715872824192047
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.18554462492465973
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.4122946560382843
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.09462576359510422
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.23520293831825256
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.11791565269231796
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.11377519369125366
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.3394085466861725
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.05155382305383682
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.13208605349063873
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.10542251169681549
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.21312575042247772
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.19383738934993744
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.06890441477298737
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.23295681178569794
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.17116424441337585
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.31749433279037476
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.2865946888923645
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.2557632327079773
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.13060711324214935
+              }
+            ],
+            "mean_action_FM_loss": 0.19177182354032993
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.6127117872238159
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.2166595160961151
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.2204926311969757
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.16970045864582062
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.21699057519435883
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.1820366382598877
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.4730878472328186
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.11425270885229111
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.23344074189662933
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.5226853489875793
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.7981261014938354
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.7723051905632019
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.1635487824678421
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.24747131764888763
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.3476928770542145
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.28211575746536255
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.132004514336586
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.16233788430690765
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.1935195028781891
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.3428598940372467
+              }
+            ],
+            "mean_action_FM_loss": 0.3702020037919283
+          }
+        },
+        {
+          "step": 256,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.18932196497917175
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.15204857289791107
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.3752318024635315
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.19492770731449127
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.21875730156898499
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.046725887805223465
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.15712453424930573
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.2268752157688141
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.04273299127817154
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.0736594870686531
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.13740967214107513
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.14531883597373962
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.15090665221214294
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.05498603731393814
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.16726316511631012
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.2077987939119339
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.30069923400878906
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.2075614184141159
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.09670677036046982
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.06385787576436996
+              }
+            ],
+            "mean_action_FM_loss": 0.16049569603055716
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.46618059277534485
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.16319668292999268
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.17791379988193512
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.13605739176273346
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.18592990934848785
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.7019588351249695
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.34740012884140015
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.10674961656332016
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.19060447812080383
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.4503937363624573
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.4240284562110901
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.5052183866500854
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.11032950133085251
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.18083040416240692
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.32703372836112976
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.27212288975715637
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.09093242138624191
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.20410506427288055
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.1404586136341095
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.18990753591060638
+              }
+            ],
+            "mean_action_FM_loss": 0.2685676086694002
+          }
+        },
+        {
+          "step": 512,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.08941497653722763
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.14560537040233612
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.2833625376224518
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.0619727186858654
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.169215127825737
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.03959378972649574
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.16595058143138885
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.07993023842573166
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.019250359386205673
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.03435787558555603
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.10328936576843262
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.05791223794221878
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.09230690449476242
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.04159145802259445
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.06746315956115723
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.12484617531299591
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.1989898532629013
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.10517612844705582
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.031630124896764755
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.03271885961294174
+              }
+            ],
+            "mean_action_FM_loss": 0.09722889214754105
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.4485423266887665
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.1643172949552536
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.21713709831237793
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.11533667147159576
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.18499231338500977
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.5884110331535339
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.5042678117752075
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.05114109069108963
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.1456393152475357
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.48881885409355164
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.34569305181503296
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.45759183168411255
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.10911505669355392
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.30259937047958374
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.31593820452690125
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.20401498675346375
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.07217065989971161
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.11300979554653168
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.0815143808722496
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.19150424003601074
+              }
+            ],
+            "mean_action_FM_loss": 0.2550877694040537
+          }
+        }
+      ]
+    },
+    "fixed_nonhead_reference": {
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v86_stable_input_fit/fixed_nonhead_reference/GPU_7162249/checkpoint_00512.pt",
+        "bytes": 1963142909,
+        "sha256": "21e691ffcbce6ebcac72afd16f436333ac004d39445cd13e100e68e0984fa6e5",
+        "exact_training_resume_available": true
+      },
+      "retained_updates": 512,
+      "coverage": {
+        "optimizer_updates": 512,
+        "training_sample_exposures": 512,
+        "unique_windows": 20,
+        "unique_episodes": 20,
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode198:frame136",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode28:frame83",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode344:frame102",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "episodes": [
+          0,
+          28,
+          45,
+          50,
+          139,
+          168,
+          190,
+          198,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338,
+          344
+        ],
+        "tasks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "repeated_diffusion_batch": 4,
+        "independent_demonstrations_count": 20
+      },
+      "fixed_nonhead": true,
+      "frozen_nonhead_unchanged": true,
+      "GPU_job": "7162249",
+      "initial_head_sha256": "c5a0ca4501f7ed796d2bba5e9db1d2827405434521c402a9199787279e7b39a0",
+      "initial_nonhead_sha256": "e03ccd088aac29103bbceff868be076b6664741f202a818d83d9eb90f2d095e2",
+      "offline_measurements": [
+        {
+          "step": 0,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.236001119017601
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.34157323837280273
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.4944903552532196
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.1322319060564041
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.23589757084846497
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.17511126399040222
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.21448230743408203
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.8658024668693542
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.04601874575018883
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.19464978575706482
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.2706526219844818
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.2593661844730377
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.4226255416870117
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.057447124272584915
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.45369330048561096
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.1403609812259674
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.42262500524520874
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.9556120038032532
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.37660884857177734
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.12063480913639069
+              }
+            ],
+            "mean_action_FM_loss": 0.32079425901174546
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.8381388783454895
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.6406067609786987
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.24065081775188446
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.1806977093219757
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.40100064873695374
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 2.1459736824035645
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.5678308606147766
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.1555151492357254
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.46894970536231995
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.5724707245826721
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.8157727718353271
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.448050856590271
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.18418987095355988
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.26551470160484314
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.3466821312904358
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.34642669558525085
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.13451816141605377
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.19354891777038574
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.22554217278957367
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.47876760363578796
+              }
+            ],
+            "mean_action_FM_loss": 0.5825424410402775
+          }
+        },
+        {
+          "step": 16,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.22610077261924744
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.33386293053627014
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.4736669957637787
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.1440366953611374
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.19485004246234894
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.12012568861246109
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.18523100018501282
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.8280830383300781
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.03499787673354149
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.14664950966835022
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.2609875798225403
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.2003963142633438
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.3815072476863861
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.05700380355119705
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.3951069712638855
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.16493701934814453
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.46814635396003723
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.8893277049064636
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.2542581260204315
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.10497568547725677
+              }
+            ],
+            "mean_action_FM_loss": 0.2932125678285956
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.8160502314567566
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.6402331590652466
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.21846333146095276
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.15552937984466553
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.3063349425792694
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 2.0333425998687744
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.4811178743839264
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.12058258801698685
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.4750969111919403
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.576694905757904
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.8250353336334229
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.4527275562286377
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.1523207128047943
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.22029373049736023
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.35826849937438965
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.33319026231765747
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.10805250704288483
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.18705613911151886
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.17950840294361115
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.40199747681617737
+              }
+            ],
+            "mean_action_FM_loss": 0.5520948272198438
+          }
+        },
+        {
+          "step": 64,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.2698669731616974
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.24474932253360748
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.4679467976093292
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.16141243278980255
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.2170955091714859
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.12364111840724945
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.14304815232753754
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.5032873749732971
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.04768082872033119
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.08321237564086914
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.1593358814716339
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.1431983858346939
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.22636009752750397
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.061363279819488525
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.24891693890094757
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.1994415670633316
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.4054141640663147
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.4423043429851532
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.14390002191066742
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.07314795255661011
+              }
+            ],
+            "mean_action_FM_loss": 0.2182661758735776
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.7266103625297546
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.40037330985069275
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.17642275989055634
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.18015272915363312
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.25510847568511963
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.6648657321929932
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.4143567681312561
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.12375291436910629
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.3320503830909729
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.4955381453037262
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.2804052829742432
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.100014090538025
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.1236833855509758
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.1541777402162552
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.31300631165504456
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.271431565284729
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.1307678371667862
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.19675037264823914
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.13883957266807556
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.31935352087020874
+              }
+            ],
+            "mean_action_FM_loss": 0.43988306298851965
+          }
+        },
+        {
+          "step": 128,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.1942189782857895
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.16210879385471344
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.4140273630619049
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.12164098024368286
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.22243188321590424
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.09963390976190567
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.12568357586860657
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.3683716654777527
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.04381385073065758
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.08964164555072784
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.12058451026678085
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.18133008480072021
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.214323952794075
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.05097099021077156
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.22813518345355988
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.1671285331249237
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.33578190207481384
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.31062859296798706
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.15098585188388824
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.07988803833723068
+              }
+            ],
+            "mean_action_FM_loss": 0.18406651429831983
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.5857611894607544
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.2284633368253708
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.18954703211784363
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.15434369444847107
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.20153972506523132
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.2884052991867065
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.42192432284355164
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.10516263544559479
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.28772178292274475
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.4690936505794525
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.7451499104499817
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.7455288767814636
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.14068326354026794
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.20023944973945618
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.3275396525859833
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.2797033190727234
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.11349797993898392
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.1808403879404068
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.13495345413684845
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.30868688225746155
+              }
+            ],
+            "mean_action_FM_loss": 0.3554392922669649
+          }
+        },
+        {
+          "step": 256,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.20722268521785736
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.14639592170715332
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.4038243591785431
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.19063887000083923
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.24472524225711823
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.05135808512568474
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.16072261333465576
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.2249503880739212
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.042240507900714874
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.07045818120241165
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.12388873845338821
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.14250777661800385
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.16119568049907684
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.04933544993400574
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.16993699967861176
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.20745864510536194
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.29292502999305725
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.22031034529209137
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.07627730816602707
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.053982943296432495
+              }
+            ],
+            "mean_action_FM_loss": 0.1620177885517478
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.46141380071640015
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.1584838181734085
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.16884925961494446
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.153533935546875
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.1896846741437912
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.834568977355957
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.36179018020629883
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.11075892299413681
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.207815483212471
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.4145067632198334
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.4112754166126251
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.4991280138492584
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.11866094917058945
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.15748415887355804
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.3129567801952362
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.25262215733528137
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.10109934955835342
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.21312321722507477
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.1295733004808426
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.19539472460746765
+              }
+            ],
+            "mean_action_FM_loss": 0.27263619415462015
+          }
+        },
+        {
+          "step": 512,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.15032902359962463
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.15534274280071259
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.32646963000297546
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.12736396491527557
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.20873329043388367
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.04705169424414635
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.1555662453174591
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.21689562499523163
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.03793170303106308
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.08750647306442261
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.11998502165079117
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.17366397380828857
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.17690317332744598
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.04107358679175377
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.17692244052886963
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.16927705705165863
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.23603609204292297
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.20243485271930695
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.12107406556606293
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.06718049198389053
+              }
+            ],
+            "mean_action_FM_loss": 0.1498870573937893
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.4036537706851959
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.15744741261005402
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.17961515486240387
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.12800364196300507
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.18116548657417297
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.6515523195266724
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.36113327741622925
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.08028866350650787
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.18477818369865417
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.40005603432655334
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.33401423692703247
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.41121116280555725
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.12922921776771545
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.2317778319120407
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.3151008188724518
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.2577674090862274
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.09576673060655594
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.17939762771129608
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.13111822307109833
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.20992879569530487
+              }
+            ],
+            "mean_action_FM_loss": 0.25115029998123645
+          }
+        }
+      ]
+    },
+    "fixed_nonhead_random": {
+      "checkpoint": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v86_stable_input_fit/fixed_nonhead_random/GPU_7162250/checkpoint_00512.pt",
+        "bytes": 1963142909,
+        "sha256": "a1e21579e64da32498105112d2d6b82a58ab9764b59b4045fa951eb6d5013dfd",
+        "exact_training_resume_available": true
+      },
+      "retained_updates": 512,
+      "coverage": {
+        "optimizer_updates": 512,
+        "training_sample_exposures": 512,
+        "unique_windows": 20,
+        "unique_episodes": 20,
+        "windows": [
+          "episode0:frame136",
+          "episode139:frame43",
+          "episode168:frame50",
+          "episode190:frame12",
+          "episode198:frame136",
+          "episode204:frame204",
+          "episode208:frame84",
+          "episode212:frame94",
+          "episode219:frame42",
+          "episode237:frame61",
+          "episode241:frame152",
+          "episode258:frame47",
+          "episode273:frame82",
+          "episode283:frame118",
+          "episode28:frame83",
+          "episode324:frame160",
+          "episode338:frame58",
+          "episode344:frame102",
+          "episode45:frame175",
+          "episode50:frame16"
+        ],
+        "episodes": [
+          0,
+          28,
+          45,
+          50,
+          139,
+          168,
+          190,
+          198,
+          204,
+          208,
+          212,
+          219,
+          237,
+          241,
+          258,
+          273,
+          283,
+          324,
+          338,
+          344
+        ],
+        "tasks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "repeated_diffusion_batch": 4,
+        "independent_demonstrations_count": 20
+      },
+      "fixed_nonhead": true,
+      "frozen_nonhead_unchanged": true,
+      "GPU_job": "7162250",
+      "initial_head_sha256": "ce9da8201120be9e4647cf5af4997b00d6177d70f3a1ab120251519259bc2738",
+      "initial_nonhead_sha256": "e03ccd088aac29103bbceff868be076b6664741f202a818d83d9eb90f2d095e2",
+      "offline_measurements": [
+        {
+          "step": 0,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 1.3241088390350342
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 1.1783239841461182
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 1.5037333965301514
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 1.3638278245925903
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 1.1424940824508667
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 1.33282470703125
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 1.2746268510818481
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 1.1373745203018188
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 1.1090073585510254
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 1.0761181116104126
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 1.2107465267181396
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.9914988279342651
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 1.351866602897644
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 1.271161437034607
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 1.1444408893585205
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 1.208281397819519
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 1.301153540611267
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 1.0560989379882812
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.9498307108879089
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 1.2149627208709717
+              }
+            ],
+            "mean_action_FM_loss": 1.207124063372612
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 1.2940341234207153
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 1.2274205684661865
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 1.1785383224487305
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 1.205923318862915
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.272240400314331
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.3871726989746094
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 1.117719292640686
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 1.3173153400421143
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 1.140095829963684
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 1.0804015398025513
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.2360684871673584
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.186334252357483
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 1.1447747945785522
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 1.0369490385055542
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 1.208914041519165
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 1.1329199075698853
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 1.12864089012146
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 1.3954296112060547
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 1.078400731086731
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 1.1377815008163452
+              }
+            ],
+            "mean_action_FM_loss": 1.1953537344932557
+          }
+        },
+        {
+          "step": 16,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 1.2708978652954102
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 1.2503986358642578
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 1.4473685026168823
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 1.1370418071746826
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 1.086959958076477
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 1.2183549404144287
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 1.2066131830215454
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 1.127632975578308
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 1.081661343574524
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 1.1352483034133911
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 1.0765340328216553
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 1.1128605604171753
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 1.3311189413070679
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 1.1417630910873413
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 1.1005512475967407
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 1.2108503580093384
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 1.2179193496704102
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 1.0516465902328491
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.9458147287368774
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 1.2869044542312622
+              }
+            ],
+            "mean_action_FM_loss": 1.1719070434570313
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 1.4728387594223022
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 1.2947776317596436
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 1.3290222883224487
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 1.057766318321228
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.1144285202026367
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.2851675748825073
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 1.127443552017212
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 1.2122783660888672
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 1.1889373064041138
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 1.2125155925750732
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.3953553438186646
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.3550523519515991
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 1.2301557064056396
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 1.1317230463027954
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 1.311115026473999
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 1.1567249298095703
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.9915358424186707
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 1.2016351222991943
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 1.1403961181640625
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 1.222503662109375
+              }
+            ],
+            "mean_action_FM_loss": 1.22156865298748
+          }
+        },
+        {
+          "step": 64,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 1.1682885885238647
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 1.1523475646972656
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 1.1740998029708862
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 1.1233184337615967
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 1.0591797828674316
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 1.2022886276245117
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 1.1221259832382202
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 1.0691992044448853
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.9632676243782043
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.9200568199157715
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 1.0074725151062012
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 1.081383228302002
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 1.329663634300232
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 1.060501217842102
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 1.1218464374542236
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 1.0505622625350952
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 1.044307827949524
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 1.0475600957870483
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.9832848906517029
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 1.116537094116211
+              }
+            ],
+            "mean_action_FM_loss": 1.089864581823349
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 1.2474000453948975
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 1.150128722190857
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 1.1614166498184204
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 1.054903268814087
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.0617475509643555
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.1560027599334717
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 1.1968209743499756
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 1.1282777786254883
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 1.1053351163864136
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.9497359395027161
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.156222939491272
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.1065921783447266
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 1.1237938404083252
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 1.0250110626220703
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 1.1283073425292969
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 1.0267798900604248
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 1.0388308763504028
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 1.261895775794983
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 1.097138524055481
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 1.1734651327133179
+              }
+            ],
+            "mean_action_FM_loss": 1.117490318417549
+          }
+        },
+        {
+          "step": 128,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.6464056372642517
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.6700068712234497
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.7770906686782837
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.5452796816825867
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.589403510093689
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.708236038684845
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.7616103291511536
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.707750141620636
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.4214150309562683
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.4426248371601105
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.49718326330184937
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.6940885186195374
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.7925012707710266
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.44900059700012207
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.6270902752876282
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.5661060214042664
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.6278998255729675
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.8275765776634216
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.5870813131332397
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.5766125917434692
+              }
+            ],
+            "mean_action_FM_loss": 0.6257481500506401
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.8409442901611328
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.6979541778564453
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.6049927473068237
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.5991373062133789
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.6530022025108337
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.0926367044448853
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.9358380436897278
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.5727185010910034
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.6548590660095215
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.6415151357650757
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.8835411071777344
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.8837732076644897
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.6304779052734375
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.5989971160888672
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.6331204771995544
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.5593224167823792
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.5835902094841003
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.7675937414169312
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.7156851887702942
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.7103171944618225
+              }
+            ],
+            "mean_action_FM_loss": 0.713000836968422
+          }
+        },
+        {
+          "step": 256,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.5718634724617004
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.4403543770313263
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.5811079144477844
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.43113255500793457
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.5743416547775269
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.34114858508110046
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.6249218583106995
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.355640709400177
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.21872322261333466
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.26115700602531433
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.43598753213882446
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.2689512372016907
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.258873850107193
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.2788847088813782
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.2219279557466507
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.6747334599494934
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.6210818886756897
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.4353693425655365
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.18524543941020966
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.19265718758106232
+              }
+            ],
+            "mean_action_FM_loss": 0.39870519787073133
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.8528710007667542
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.500511646270752
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.37161922454833984
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.5020871162414551
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.5544732809066772
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 1.0441473722457886
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.5939307808876038
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.4213162958621979
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.3391663134098053
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.6436895728111267
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.8221988081932068
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 1.0147756338119507
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.2371997833251953
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.2573493421077728
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.618255615234375
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.3642682135105133
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.3282974362373352
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.37506648898124695
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.4256080985069275
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.36553674936294556
+              }
+            ],
+            "mean_action_FM_loss": 0.5316184386610985
+          }
+        },
+        {
+          "step": 512,
+          "train": {
+            "windows": 20,
+            "episodes": 20,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode190:frame12",
+                "episode_index": 190,
+                "task_index": 0,
+                "action_FM_loss": 0.21274390816688538
+              },
+              {
+                "index": 1,
+                "sample": "episode168:frame50",
+                "episode_index": 168,
+                "task_index": 1,
+                "action_FM_loss": 0.21476221084594727
+              },
+              {
+                "index": 2,
+                "sample": "episode139:frame43",
+                "episode_index": 139,
+                "task_index": 2,
+                "action_FM_loss": 0.35817474126815796
+              },
+              {
+                "index": 3,
+                "sample": "episode50:frame16",
+                "episode_index": 50,
+                "task_index": 3,
+                "action_FM_loss": 0.2066296488046646
+              },
+              {
+                "index": 4,
+                "sample": "episode237:frame61",
+                "episode_index": 237,
+                "task_index": 4,
+                "action_FM_loss": 0.37636420130729675
+              },
+              {
+                "index": 5,
+                "sample": "episode219:frame42",
+                "episode_index": 219,
+                "task_index": 5,
+                "action_FM_loss": 0.1172117367386818
+              },
+              {
+                "index": 6,
+                "sample": "episode283:frame118",
+                "episode_index": 283,
+                "task_index": 6,
+                "action_FM_loss": 0.5178713202476501
+              },
+              {
+                "index": 7,
+                "sample": "episode273:frame82",
+                "episode_index": 273,
+                "task_index": 7,
+                "action_FM_loss": 0.32555001974105835
+              },
+              {
+                "index": 8,
+                "sample": "episode338:frame58",
+                "episode_index": 338,
+                "task_index": 8,
+                "action_FM_loss": 0.10433834791183472
+              },
+              {
+                "index": 9,
+                "sample": "episode258:frame47",
+                "episode_index": 258,
+                "task_index": 9,
+                "action_FM_loss": 0.13454313576221466
+              },
+              {
+                "index": 10,
+                "sample": "episode0:frame136",
+                "episode_index": 0,
+                "task_index": 0,
+                "action_FM_loss": 0.22850003838539124
+              },
+              {
+                "index": 11,
+                "sample": "episode212:frame94",
+                "episode_index": 212,
+                "task_index": 1,
+                "action_FM_loss": 0.2605358064174652
+              },
+              {
+                "index": 12,
+                "sample": "episode324:frame160",
+                "episode_index": 324,
+                "task_index": 2,
+                "action_FM_loss": 0.26120203733444214
+              },
+              {
+                "index": 13,
+                "sample": "episode45:frame175",
+                "episode_index": 45,
+                "task_index": 3,
+                "action_FM_loss": 0.13225112855434418
+              },
+              {
+                "index": 14,
+                "sample": "episode208:frame84",
+                "episode_index": 208,
+                "task_index": 4,
+                "action_FM_loss": 0.21582968533039093
+              },
+              {
+                "index": 15,
+                "sample": "episode241:frame152",
+                "episode_index": 241,
+                "task_index": 5,
+                "action_FM_loss": 0.2650492489337921
+              },
+              {
+                "index": 16,
+                "sample": "episode204:frame204",
+                "episode_index": 204,
+                "task_index": 6,
+                "action_FM_loss": 0.3670642077922821
+              },
+              {
+                "index": 17,
+                "sample": "episode344:frame102",
+                "episode_index": 344,
+                "task_index": 7,
+                "action_FM_loss": 0.31141000986099243
+              },
+              {
+                "index": 18,
+                "sample": "episode198:frame136",
+                "episode_index": 198,
+                "task_index": 8,
+                "action_FM_loss": 0.17784544825553894
+              },
+              {
+                "index": 19,
+                "sample": "episode28:frame83",
+                "episode_index": 28,
+                "task_index": 9,
+                "action_FM_loss": 0.1468506157398224
+              }
+            ],
+            "mean_action_FM_loss": 0.24673637486994265
+          },
+          "validation": {
+            "windows": 20,
+            "episodes": 10,
+            "samples": [
+              {
+                "index": 0,
+                "sample": "episode33:frame64",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.4933694899082184
+              },
+              {
+                "index": 1,
+                "sample": "episode33:frame193",
+                "episode_index": 33,
+                "task_index": 0,
+                "action_FM_loss": 0.26605305075645447
+              },
+              {
+                "index": 14,
+                "sample": "episode19:frame62",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.2615165412425995
+              },
+              {
+                "index": 15,
+                "sample": "episode19:frame186",
+                "episode_index": 19,
+                "task_index": 1,
+                "action_FM_loss": 0.20573318004608154
+              },
+              {
+                "index": 28,
+                "sample": "episode84:frame61",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.31045007705688477
+              },
+              {
+                "index": 29,
+                "sample": "episode84:frame184",
+                "episode_index": 84,
+                "task_index": 2,
+                "action_FM_loss": 0.9263973236083984
+              },
+              {
+                "index": 40,
+                "sample": "episode48:frame69",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.5075560808181763
+              },
+              {
+                "index": 41,
+                "sample": "episode48:frame207",
+                "episode_index": 48,
+                "task_index": 3,
+                "action_FM_loss": 0.14231877028942108
+              },
+              {
+                "index": 56,
+                "sample": "episode41:frame58",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.3543098270893097
+              },
+              {
+                "index": 57,
+                "sample": "episode41:frame176",
+                "episode_index": 41,
+                "task_index": 4,
+                "action_FM_loss": 0.4239448010921478
+              },
+              {
+                "index": 72,
+                "sample": "episode92:frame69",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.5068116784095764
+              },
+              {
+                "index": 73,
+                "sample": "episode92:frame209",
+                "episode_index": 92,
+                "task_index": 5,
+                "action_FM_loss": 0.5701261758804321
+              },
+              {
+                "index": 84,
+                "sample": "episode10:frame95",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.21776196360588074
+              },
+              {
+                "index": 85,
+                "sample": "episode10:frame286",
+                "episode_index": 10,
+                "task_index": 6,
+                "action_FM_loss": 0.29111871123313904
+              },
+              {
+                "index": 94,
+                "sample": "episode17:frame62",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.4190087914466858
+              },
+              {
+                "index": 95,
+                "sample": "episode17:frame186",
+                "episode_index": 17,
+                "task_index": 7,
+                "action_FM_loss": 0.35716408491134644
+              },
+              {
+                "index": 112,
+                "sample": "episode14:frame64",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.17620839178562164
+              },
+              {
+                "index": 113,
+                "sample": "episode14:frame192",
+                "episode_index": 14,
+                "task_index": 8,
+                "action_FM_loss": 0.27632632851600647
+              },
+              {
+                "index": 126,
+                "sample": "episode27:frame58",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.29794400930404663
+              },
+              {
+                "index": 127,
+                "sample": "episode27:frame174",
+                "episode_index": 27,
+                "task_index": 9,
+                "action_FM_loss": 0.258628785610199
+              }
+            ],
+            "mean_action_FM_loss": 0.36313740313053133
+          }
+        }
+      ]
+    }
+  },
+  "total_retained_optimizer_updates": 1536,
+  "new_rollouts": 0,
+  "summary_directory": "/path/to/shared/assets/cosmos_visual_alignment/v86_stable_input_fit/summary_attempt0",
+  "limitations": "Fixed20 clean training windows/20episodes and20val windows/10episodes, one seed; not full training coverage or a control-success result"
+}

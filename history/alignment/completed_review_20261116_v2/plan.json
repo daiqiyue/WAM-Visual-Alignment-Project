@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-11-16T10:34:32.115388+00:00",
+  "proofs": [
+    "alignment/v46/semantic_control_40000_continuation_verified.json",
+    "alignment/v46/semantic_theia_40000_continuation_verified.json",
+    "alignment/v51/main_endpoint_10000_verified.json"
+  ],
+  "sources": {
+    "alignment/v34/safe_storage.py": "a6af02cd4e6e70c29c8e693decc1d4c1811191c9f1c06d6b31d64f5baa56a0aa",
+    "alignment/v33/common.py": "c423e49f16c14e593ed9ef92d436cdec470a9731a76bf839b11a50f1de227b9c",
+    "alignment/v46/semantic_control_40000_continuation_verified.json": "d2e025a216c2cdd05761005bdf97154bece2853427caf11f7887b39c1c1508b4",
+    "alignment/v46/semantic_theia_40000_continuation_verified.json": "84dd8296b0652d2465fd00ecde89e961d55829765a2e3d378c642de66c697c77",
+    "alignment/v51/main_endpoint_10000_verified.json": "eda52e6bee893a7a495eb7bf6f922d3462f2d02dd9357d9b76ed197794e73ec6",
+    "alignment/v46/outputs/continuation40000_attempt0/semantic_control/seed0/validation_40000.json": "8b1af78b47142dc58a9985d134560fbac666bd3ddd37277fd4aaa69f9ae2b479",
+    "alignment/v46/outputs/continuation40000_attempt0/semantic_theia/seed0/validation_40000.json": "dcf47ab0e3177f786a28b00aa7c674167d2019ab3e9de64f8f03bf70a00582e0",
+    "alignment/v51/outputs/dinov3_full5000_attempt1/warm_theia/seed0/updates.jsonl": "83d6e8a96848e3dc7612964aa666f3032f4dacd5dfbcd1ced38e08d31ecb1401",
+    "alignment/v51/outputs/dinov3_full5000_attempt1/warm_theia/seed0/validation_00000.json": "52c67210c31e3415d1ee6f0a09081dfe115eff9657c35788f4116870c3b70e60",
+    "alignment/v51/outputs/dinov3_full5000_attempt1/warm_theia/seed0/validation_01000.json": "d4207d310e980c46125fda8d8c8b341e3adb91488a17f1a84e744353d253a48c",
+    "alignment/v51/outputs/dinov3_full5000_attempt1/warm_theia/seed0/validation_02000.json": "da1fbab68449f691f4cad5def05ef6d07000a19ee2823f15741ee3459c84ca2d",
+    "alignment/v51/outputs/dinov3_full5000_attempt1/warm_theia/seed0/validation_02500.json": "8745cc182b21bc2b984c91f0850f0380a54e1af18d9ec3de5ea6096d0ba3a6f9",
+    "alignment/v51/outputs/dinov3_full5000_attempt1/warm_theia/seed0/validation_03000.json": "cdd304c010c6d306a799cf1eb03ad7ad96ea9ec50f86b8f4a6c8a1f273f777bc",
+    "alignment/v51/outputs/dinov3_full5000_attempt1/warm_theia/seed0/validation_04000.json": "9b96f7526d9373cd664aaffd0fe0de1e416db23d6dad42293e89cd4719052d46",
+    "alignment/v51/outputs/dinov3_full5000_attempt1/warm_theia/seed0/validation_05000.json": "6f0f71669961bb094d47286aaf16a3f028f3a35564dbfd953272621c30906267",
+    "alignment/v51/outputs/dinov3_full10000_attempt1/warm_theia/seed0/updates.jsonl": "e6812bb1b6139b42bd5bb86e723e7ff657e002e0f312f5fd5107979a0c38cdff",
+    "alignment/v51/outputs/dinov3_full10000_attempt1/warm_theia/seed0/validation_05000.json": "6f0f71669961bb094d47286aaf16a3f028f3a35564dbfd953272621c30906267",
+    "alignment/v51/outputs/dinov3_full10000_attempt1/warm_theia/seed0/validation_06000.json": "1733f4984efbebd03ffb92ef12c32774362ee0f5d70cb338222d16874a825596",
+    "alignment/v51/outputs/dinov3_full10000_attempt1/warm_theia/seed0/validation_07000.json": "37a31ad024e14068fe297ab73d9f9c8e435cc60cdff5f782a4796d43d4fff7c3",
+    "alignment/v51/outputs/dinov3_full10000_attempt1/warm_theia/seed0/validation_08000.json": "d250b5a2e9fe764887e2291cc9bd53bb2081d8bdc8c3226ce0027877ebb79f74",
+    "alignment/v51/outputs/dinov3_full10000_attempt1/warm_theia/seed0/validation_09000.json": "ec36c191b031cbc353016074fdcd883a861bf04b65ba8f3acb2c8735244ea201",
+    "alignment/v51/outputs/dinov3_full10000_attempt1/warm_theia/seed0/validation_10000.json": "232599ffbc7a8fe50b75cae25e38f96e4c875ce3da7f18531307e8252366b845",
+    "alignment/completed_review_20261116_v2/analyze.py": "0ac3a7171ab353fb7ac8179d09a66fa7c82e404db25f7f40fd550e5d23813775",
+    "alignment/completed_review_20261116_v2/analyze.sbatch": "b35111023fa637d2641bb1195faa1226c2fed6d777353f7066d5b953f25066cd"
+  },
+  "selection": "All actual 1..10000 DINO rows and all fixed142 validation points; P40k all71 episode pairs. No new checkpoint selection/training/trials.",
+  "shared_cap_bytes": 400000000000,
+  "reserve_bytes": 10000000,
+  "original_plan_sha256": "addc110df0b00f33571feec479b583f5dc27b08cd50b8e9220dc52ef88723fdb",
+  "execution_fix": "Filter actually unmeasured video-loss nulls in plot only; preserve 10000 CSV rows. No source training changes or GPU reruns.",
+  "preserved_failure": {
+    "CPU_job": 7110174,
+    "error": "np.convolve encountered unmeasured None video loss",
+    "code": "alignment/completed_review_20261116_v1/analyze.py",
+    "partial_assets": "assets/cosmos_visual_alignment/completed_review_20261116_v1"
+  },
+  "identity_sha256": "c45626b4ca33642d5dfa2158f6a3f31411b8e90e4bf1a72ea9c305ded73a79bc"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "CPU_integration_check_only",
+  "utc": "2026-11-18T23:15:23.334855+00:00",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v90_parallel_predictive_policy/runtime.py": "cb47c52888a2db92663e1b10188ef7f8b25301a76759c46bb2e23635752445e7",
+    "/path/to/Conv_AI/alignment/v90_parallel_predictive_policy/test_cpu.py": "f40b2aa757c90a1d65e5b33a5665a955bbb40e42aa200fbd179853b7dee8b5e4",
+    "/path/to/Conv_AI/alignment/v90_parallel_predictive_policy/__init__.py": "0057c5b26d271809b395dbd13ca9d509a1b92f1f6a10817cbd7b369c69f3bc19",
+    "/path/to/Conv_AI/alignment/v90_parallel_predictive_policy/CPU.sbatch": "6531f1096e03be7c02dfeb4da15eeaeddaa9588411473cb2c67db988453a6ed4",
+    "/path/to/Conv_AI/alignment/v89_parallel_predictive_reader/reader.py": "f92a3e772bf50bb747a3a16adf049d113dcc56fd7fde684a99177c7d08dee73c"
+  },
+  "prerequisite": "v89 prefix_v2 fullC0 GPU7163163 + CPU7163164 completed",
+  "interfaces": [
+    "none",
+    "current",
+    "future"
+  ],
+  "policy": "WarmRuntime native784 + predictive32 action-response branch; original sampler/normalization inherited, not reimplemented",
+  "action_head_scope": "Released pretrained action head base frozen; existingQ/V LoRA trainable; not a scratch/full new head",
+  "optimizer": "Original nativevideo/actionLoRA/bridge1e-5; addedpredictor/reader/lossheads1e-4,AdamW(.9,.95),wd1e-8; defined but no optimizer steps admitted",
+  "teacher": "Existing frozenVJEPA2; current control and future originalhorizon targets remain loss-only; innovationW0",
+  "checks": "Explicit small fake native wrapper fixture using actualPredictiveState; no C0 Runtime construction claim",
+  "optimizer_updates": 0,
+  "new_rollouts": 0,
+  "training_admitted": false,
+  "full_policy_nonzero_restore": "not run",
+  "full_policy_training": "not run",
+  "no_old_model_continuation": true
+}

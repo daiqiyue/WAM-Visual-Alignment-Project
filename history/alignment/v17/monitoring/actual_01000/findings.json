@@ -1,0 +1,88 @@
+{
+  "through": 1000,
+  "CPU_job": "6897554",
+  "CPU_elapsed_seconds": 79,
+  "source_summary_sha256": "166326868b55e3f3d70cba006e1d4a27046b56d864e3fdb3864a871d81f0224c",
+  "method_relative_to_control_percent": [
+    {
+      "training_seed": 0,
+      "mean_action_loss": -0.8092820758092145,
+      "mean_official_optical_action_loss": -1.2374877991075728,
+      "mean_photometric_action_loss": -2.3400455967962253,
+      "mean_background_action_loss": -3.178978728607962,
+      "mean_alignment_loss": -5.17252824524509,
+      "mean_video_loss": 0.13790728205005376
+    },
+    {
+      "training_seed": 1,
+      "mean_action_loss": -0.4079120884931564,
+      "mean_official_optical_action_loss": -1.866081390673402,
+      "mean_photometric_action_loss": -2.953866858914944,
+      "mean_background_action_loss": -2.6246735873080462,
+      "mean_alignment_loss": -4.84082024330863,
+      "mean_video_loss": 0.12307488296674496
+    },
+    {
+      "training_seed": 2,
+      "mean_action_loss": -0.37501415411538286,
+      "mean_official_optical_action_loss": -2.4924128924453948,
+      "mean_photometric_action_loss": -2.5740449905857887,
+      "mean_background_action_loss": -2.123779436317763,
+      "mean_alignment_loss": -4.549112069869898,
+      "mean_video_loss": 0.09384554899947162
+    }
+  ],
+  "coverage": [
+    {
+      "model": "native_official_aug",
+      "training_seed": 0,
+      "actual_action_updates": 1000,
+      "actual_video_FM_updates": 964,
+      "unique_windows": 999,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 0,
+      "actual_action_updates": 1000,
+      "actual_video_FM_updates": 964,
+      "unique_windows": 999,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_aug",
+      "training_seed": 1,
+      "actual_action_updates": 1000,
+      "actual_video_FM_updates": 964,
+      "unique_windows": 999,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 1,
+      "actual_action_updates": 1000,
+      "actual_video_FM_updates": 964,
+      "unique_windows": 999,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_aug",
+      "training_seed": 2,
+      "actual_action_updates": 1000,
+      "actual_video_FM_updates": 964,
+      "unique_windows": 999,
+      "episodes": 308
+    },
+    {
+      "model": "native_official_memory",
+      "training_seed": 2,
+      "actual_action_updates": 1000,
+      "actual_video_FM_updates": 964,
+      "unique_windows": 999,
+      "episodes": 308
+    }
+  ],
+  "extra_GPU_jobs": 0,
+  "extra_rollouts": 0,
+  "conclusion": "All three seeds show small lower clean/optical/background action FM and lower moving-clean memory error; video FM slightly higher. More consistent offline progress than500, not control success or convergence. Keep fixed5000 and original evaluation gates."
+}

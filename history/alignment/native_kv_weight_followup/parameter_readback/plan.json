@@ -1,0 +1,104 @@
+{
+  "created_utc": "2026-11-24T13:56:53.451463+00:00",
+  "points": {
+    "common_10k": {
+      "step": 10000,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/training/checkpoint_10000.pt.gz",
+        "bytes": 90760512,
+        "sha256": "1d4a727eba26d809e1098be1799ce0c23b5f842b1c7fbd34d4885d95fc4f7a79",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98544981,
+        "uncompressed_sha256": "881fb6b7d65d6afbc436079f49932b4329b1f9f2fef830b2abe18683337f7a44",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "full_restore_exact": true,
+      "fingerprint": "7cce1905c0f90dd75c0275a24ed458fc15aade9c03ac21fe1a1fac5ca52506c8",
+      "validation": "/path/to/Conv_AI/alignment/v184_query_free_wrist_policy/production/GPU_7205171/validation_10000.json",
+      "validation_sha256": "3b7999d8ea7b806b8747de68b2cab896e70becfc0bd19eccc9b51147eec85b75"
+    },
+    "matched_native": {
+      "step": 15000,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/v216_contact_direct/training/matched_native/checkpoint_15000.pt.gz",
+        "bytes": 91019328,
+        "sha256": "235cd63ff35a030d7435355271bf48a504afe188598f2db43e41b44943a1f3ec",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98525525,
+        "uncompressed_sha256": "1f2883cf4540a32461cf469436dfdf0c197fdbc1e16ff5aa9c8245c44609134f",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "fingerprint": "209110ac1796144e58351d85e5215c87cfbd23b8094709f9927f12b061a69be9",
+      "full_restore_exact": true,
+      "validation": "/path/to/Conv_AI/alignment/v216_contact_direct/production/GPU_7214347_matched_native/validation_15000.json",
+      "validation_sha256": "d36748df897baf9ba97c21c8c416eed5bf600dc7b770312be085296aab43e5e3"
+    },
+    "weight_001": {
+      "step": 15000,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/native_kv_alignment_followup/training/checkpoint_15000.pt.gz",
+        "bytes": 91017668,
+        "sha256": "b85f8c7b588be1191e525095dca505302f9eedbd665ab9c48d00452beb020271",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98522453,
+        "uncompressed_sha256": "1ebdb47ff45f361d6d9e43fb3a4d159c15cd093c9b75d0da05bed0e9f27a00c4",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "fingerprint": "4f30a63ac5f65954c716c409507216be7e9b73c56bf81ca2203f9b7188e350e6"
+    },
+    "weight_01": {
+      "step": 15000,
+      "receipt": {
+        "path": "/path/to/shared/assets/cosmos_visual_alignment/native_kv_weight_followup/training/checkpoint_15000.pt.gz",
+        "bytes": 91007425,
+        "sha256": "ce65a58eda7216223ea9ac2eb0504f7f89c7dc4112a3bca05311748d19ed85c5",
+        "format": "gzip_of_original_torch_serialization",
+        "uncompressed_bytes": 98526677,
+        "uncompressed_sha256": "dfe2c62e4863a096e9e6f2dfeae09834b4c40c23f78f14d6ef47337fbc2ab193",
+        "exact_training_resume_available": true,
+        "tensor_or_optimizer_precision_changed": false
+      },
+      "fingerprint": "99ca97d2455fc4a98cb601bcc6ef7ab0a94ac1600d2078b85843d48f08a926af"
+    }
+  },
+  "sources": {
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/parameter_readback/analyze.py": "30299d337a5700eaa6223c2cce72d0b8ca1b26386a13e13e9787123e4ce28817",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/parameter_readback/CPU.sbatch": "cf7a76eae5a436ef2facf5bbb942d6d3918821b6b0fefee6ca72f52b6f390ae7",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/segmented_plan.json": "516ea21a329aebb075df8230152b47601df8f9552c3fcb4155149392b8b02dc8",
+    "/path/to/Conv_AI/alignment/native_kv_weight_followup/training_verified.json": "f03678b9c21629df533cae6a4a8e66d7bed865ce592893b8f5b3650534ea3d07",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/training_verified.json": "cbb727f7b38f011a78b4fdac24e024bfb1857a3e372b16835d8fbfa8c2421735",
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/checkpoint_effect.py": "51800e28962a5aa01bc6c9ff54537a858b1927d14716eeb81d79a7ea0e06c63f"
+  },
+  "contrasts": [
+    [
+      "weight_001",
+      "matched_native"
+    ],
+    [
+      "weight_01",
+      "matched_native"
+    ],
+    [
+      "weight_01",
+      "weight_001"
+    ]
+  ],
+  "expected_parameter_counts": {
+    "video_lora": 3440640,
+    "bridge": 4244480,
+    "action_query_lora": 196608,
+    "action_value_lora": 278528
+  },
+  "expected_tensors": 336,
+  "selection": "All trainable tensors in the common10k and three locked15k endpoints; no OOD or validation outcome selection.",
+  "condition": "candidate15k minus control15k",
+  "baseline": "control15k minus common10k; high-vs-low uses low15k as control.",
+  "effective_LoRA": "FP64 mathematical B@A, same scale1; not a deployment forward.",
+  "scope": "Accumulated optimizer-trajectory differences, including ordinary-loss interactions; not an isolated auxiliary update, BF16 representation change or control benefit.",
+  "new_training_updates": 0,
+  "new_GPU_calls": 0,
+  "new_rollouts": 0
+}

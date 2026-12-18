@@ -1,0 +1,116 @@
+{
+  "state": "actual3500_all_three_seeds_CPU_complete_full5000_running",
+  "checked_UTC": "2026-11-09T15:28:52.003215+00:00",
+  "training_plan_sha256": "beb2641f801629522f50c213dea780d1fd7273d22e9de990d3b348569ae0c8ff",
+  "smoke_GPUs": [
+    {
+      "job": "6896793",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 636
+    },
+    {
+      "job": "6896799",
+      "state": "COMPLETED",
+      "allocated_GPU_seconds": 636
+    }
+  ],
+  "smoke_CPUs": [
+    "6896794",
+    "6896800"
+  ],
+  "full_models": [
+    {
+      "training_seed": 1,
+      "mode": "native_official_aug",
+      "GPU_job": "6896795",
+      "state": "running",
+      "node": "compute-node",
+      "allocated": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+      "actual_update_rows": 4086,
+      "initial_C0_validation_passed": true,
+      "own_smoke_prefix16_exact": true,
+      "status_reported_updates": 4080
+    },
+    {
+      "training_seed": 1,
+      "mode": "native_official_memory",
+      "GPU_job": "6896797",
+      "state": "running",
+      "node": "compute-node",
+      "allocated": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+      "actual_update_rows": 4081,
+      "initial_C0_validation_passed": true,
+      "own_smoke_prefix16_exact": true,
+      "status_reported_updates": 4080
+    },
+    {
+      "training_seed": 2,
+      "mode": "native_official_aug",
+      "GPU_job": "6896801",
+      "state": "running",
+      "node": "compute-node",
+      "allocated": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+      "actual_update_rows": 3988,
+      "initial_C0_validation_passed": true,
+      "own_smoke_prefix16_exact": true,
+      "status_reported_updates": 3980
+    },
+    {
+      "training_seed": 2,
+      "mode": "native_official_memory",
+      "GPU_job": "6896803",
+      "state": "running",
+      "node": "compute-node",
+      "allocated": "cpu=8,mem=96G,node=1,billing=8,gres/gpu=1,gres/gpu:h100=1",
+      "actual_update_rows": 3998,
+      "initial_C0_validation_passed": true,
+      "own_smoke_prefix16_exact": true,
+      "status_reported_updates": 3990
+    }
+  ],
+  "actual_smoke_GPU_seconds": 1272,
+  "new_success_rate": null,
+  "new_development160": "not_run_wait_all_four_actual5000_admissions",
+  "reused_seed0_valid_trials": 80,
+  "conditional_evaluation_dispatch": "6896805",
+  "terminal_raw_curves_CPU": "6896863",
+  "reserved140": "not_run_not_submitted",
+  "user_GPU_hour_cap": null,
+  "goal_achieved": false,
+  "next": "Await existing four GPU5000 jobs and recovery admissions, then original automatic160 rollout dispatch and predeclared CPU paired analysis. No duplicate submission or recipe change. Add diagnostic290GPU seconds once.",
+  "prefix_proof": "alignment/v17/monitoring/full_first16_CPU_replay.json",
+  "active_exec_sessions": [],
+  "next_command": "squeue -u researcher; read alignment/v17/outputs/native5000_attempt0/*/seed*/status.json and alignment/v17/training_jobs/after_full.json when present; do not duplicate the conditional dispatcher",
+  "actual500_CPU": "6897366_COMPLETED43sec",
+  "actual500_entry": "alignment/v17/training500_findings.md",
+  "existing_video_CPU": "6897186_COMPLETED41sec",
+  "existing_video_review": "alignment/v17/diagnostics/v16_fixed_video_review/report.md",
+  "new_GPU_jobs_this_goal_turn": 0,
+  "new_policy_rollouts_this_goal_turn": 0,
+  "CPU_milestone_watcher_job": "6897463",
+  "watcher_recovery": "Original session54957 actually exited143 and PID absent; failure evidence kept; new CPU-only Slurm watcher submitted, no GPU/rollout restart",
+  "watcher_recovery_checked_UTC": "2026-11-09T14:10:04.267053+00:00",
+  "CPU_milestone_watcher_state": "COMPLETED_all_five_fixed_CPU_dispatches_4088sec",
+  "actual_progress_this_goal_turn": [
+    "Actual3500 CPU finite/binding/validation/coverage checks passed; both raw figures AI inspected",
+    "CPU-only paired-statistics preflight6898729 completed4sec; conditional dispatcher6898730 already pending; no real outcome yet"
+  ],
+  "actual1000_CPU": "6897554_completed79sec",
+  "actual1000_entry": "alignment/v17/training1000_findings.md",
+  "prospective_native_teacher_CPU": "6897547_completed198sec",
+  "prospective_native_teacher_entry": "alignment/v17/diagnostics/native_teacher_contract/report.md",
+  "new_Theia_training": "not_run_not_submitted",
+  "actual2000_CPU": "6898034_COMPLETED28sec",
+  "actual2000_entry": "alignment/v17/training2000_findings.md",
+  "feature_drift_GPU": "6897892_COMPLETED290sec",
+  "feature_drift_CPU_gate": "6897891_COMPLETED2sec",
+  "feature_drift_CPU_report": "6898038_COMPLETED6sec",
+  "feature_drift_entry": "alignment/v17/diagnostics/feature_drift/report.md",
+  "extra_GPU_seconds_beyond_model_cohort": 290,
+  "extra_GPU_accounting": "alignment/v17/diagnostics/feature_drift/GPU_accounting_supplement.json",
+  "new_training_jobs_this_goal_turn": 0,
+  "actual2500_CPU": "6898274_COMPLETED28sec",
+  "actual2500_entry": "alignment/v17/training2500_findings.md",
+  "actual3500_CPU": "6898836_COMPLETED110sec",
+  "actual3500_entry": "alignment/v17/training3500_findings.md"
+}

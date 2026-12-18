@@ -1,0 +1,414 @@
+{
+  "status": "completed_read_only_v14_report_and_figures",
+  "CPU_job": "6889779",
+  "source_summary_sha256": "cbc81d2c124e874784d265e3de3461d0a1a958b7a8a546975994e83c17ae391e",
+  "source_training_summary_sha256": "ca11e47b11a7bca04ed765e2b1c5459e8818f8b71c99478e2689c2b35e77fb04",
+  "monitoring_source_sha256": "8f78cfbd86023106e99ff4936b06ebe15c57c7e2f1744d346737866d8666b112",
+  "raw_results": [
+    {
+      "model": "native_photometric",
+      "group": "Clean",
+      "successes": 10,
+      "trials": 10,
+      "rate": 1.0
+    },
+    {
+      "model": "native_photometric",
+      "group": "OOD",
+      "successes": 19,
+      "trials": 30,
+      "rate": 0.6333333333333333
+    },
+    {
+      "model": "native_photometric",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_photometric",
+      "group": "Background",
+      "successes": 6,
+      "trials": 10,
+      "rate": 0.6
+    },
+    {
+      "model": "native_photometric",
+      "group": "Sensor",
+      "successes": 4,
+      "trials": 10,
+      "rate": 0.4
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_aug",
+      "group": "OOD",
+      "successes": 18,
+      "trials": 30,
+      "rate": 0.6
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Background",
+      "successes": 5,
+      "trials": 10,
+      "rate": 0.5
+    },
+    {
+      "model": "native_background_aug",
+      "group": "Sensor",
+      "successes": 4,
+      "trials": 10,
+      "rate": 0.4
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Clean",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_readout",
+      "group": "OOD",
+      "successes": 17,
+      "trials": 30,
+      "rate": 0.5666666666666667
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Light",
+      "successes": 9,
+      "trials": 10,
+      "rate": 0.9
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Background",
+      "successes": 5,
+      "trials": 10,
+      "rate": 0.5
+    },
+    {
+      "model": "native_background_readout",
+      "group": "Sensor",
+      "successes": 3,
+      "trials": 10,
+      "rate": 0.3
+    }
+  ],
+  "paired_differences": [
+    {
+      "control": "native_photometric",
+      "method": "native_background_aug",
+      "group": "Clean",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "clean_case009"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_aug",
+      "group": "OOD",
+      "cases": 30,
+      "task_clusters": 10,
+      "difference_pp": -3.3333333333333335,
+      "descriptive_task_percentile95_pp": [
+        -13.333333333333334,
+        6.666666666666667
+      ],
+      "gains": [
+        "plus_case013",
+        "plus_case026"
+      ],
+      "losses": [
+        "plus_case001",
+        "plus_case005",
+        "plus_case025"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_aug",
+      "group": "Light",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_aug",
+      "group": "Background",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -40.0,
+        20.0
+      ],
+      "gains": [
+        "plus_case013"
+      ],
+      "losses": [
+        "plus_case001",
+        "plus_case025"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_aug",
+      "group": "Sensor",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        30.0
+      ],
+      "gains": [
+        "plus_case026"
+      ],
+      "losses": [
+        "plus_case005"
+      ]
+    },
+    {
+      "control": "native_background_aug",
+      "method": "native_background_readout",
+      "group": "Clean",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "native_background_aug",
+      "method": "native_background_readout",
+      "group": "OOD",
+      "cases": 30,
+      "task_clusters": 10,
+      "difference_pp": -3.3333333333333335,
+      "descriptive_task_percentile95_pp": [
+        -16.666666666666668,
+        10.0
+      ],
+      "gains": [
+        "plus_case001",
+        "plus_case005"
+      ],
+      "losses": [
+        "plus_case011",
+        "plus_case013",
+        "plus_case026"
+      ]
+    },
+    {
+      "control": "native_background_aug",
+      "method": "native_background_readout",
+      "group": "Light",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "native_background_aug",
+      "method": "native_background_readout",
+      "group": "Background",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        30.0
+      ],
+      "gains": [
+        "plus_case001"
+      ],
+      "losses": [
+        "plus_case013"
+      ]
+    },
+    {
+      "control": "native_background_aug",
+      "method": "native_background_readout",
+      "group": "Sensor",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -40.0,
+        20.0
+      ],
+      "gains": [
+        "plus_case005"
+      ],
+      "losses": [
+        "plus_case011",
+        "plus_case026"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_readout",
+      "group": "Clean",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "clean_case009"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_readout",
+      "group": "OOD",
+      "cases": 30,
+      "task_clusters": 10,
+      "difference_pp": -6.666666666666667,
+      "descriptive_task_percentile95_pp": [
+        -16.666666666666668,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "plus_case011",
+        "plus_case025"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_readout",
+      "group": "Light",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": 0.0,
+      "descriptive_task_percentile95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": []
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_readout",
+      "group": "Background",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "plus_case025"
+      ]
+    },
+    {
+      "control": "native_photometric",
+      "method": "native_background_readout",
+      "group": "Sensor",
+      "cases": 10,
+      "task_clusters": 10,
+      "difference_pp": -10.0,
+      "descriptive_task_percentile95_pp": [
+        -30.0,
+        0.0
+      ],
+      "gains": [],
+      "losses": [
+        "plus_case011"
+      ]
+    }
+  ],
+  "costs": {
+    "image_cache_GPU_hours": 1.3066666666666666,
+    "training_including_unique_smoke_GPU_hours": 3.423611111111111,
+    "control_GPU_hours": 1.253611111111111,
+    "this_run_total_GPU_hours": 5.983888888888888
+  },
+  "inference": [
+    {
+      "mode": "native_photometric",
+      "resident_policy_chunk_latency": {
+        "median": 0.25277278100838885,
+        "count": 1622,
+        "scope": "resident policy, excludes renderer/IPC/model loading; includes first prompt encode"
+      },
+      "parent_PyTorch_peak_allocated_bytes": 22000140800,
+      "note": "Eight-action replanning chunk; allocator peak excludes renderer/GL and is not full-board memory"
+    },
+    {
+      "mode": "native_background_aug",
+      "resident_policy_chunk_latency": {
+        "median": 0.25437661504838616,
+        "count": 1675,
+        "scope": "resident policy, excludes renderer/IPC/model loading; includes first prompt encode"
+      },
+      "parent_PyTorch_peak_allocated_bytes": 22000140800,
+      "note": "Eight-action replanning chunk; allocator peak excludes renderer/GL and is not full-board memory"
+    },
+    {
+      "mode": "native_background_readout",
+      "resident_policy_chunk_latency": {
+        "median": 0.253012330038473,
+        "count": 1685,
+        "scope": "resident policy, excludes renderer/IPC/model loading; includes first prompt encode"
+      },
+      "parent_PyTorch_peak_allocated_bytes": 22000140800,
+      "note": "Eight-action replanning chunk; allocator peak excludes renderer/GL and is not full-board memory"
+    }
+  ],
+  "report": "/path/to/Conv_AI/alignment/v14/completed_findings.md",
+  "figures": "/path/to/shared/assets/cosmos_visual_alignment/figures/v14_completed_development/results120_20261109",
+  "retained_intermediate_hashes_unchanged": true,
+  "new_GPU_measurements": 0,
+  "new_policy_rollouts": 0,
+  "general_near_clean_robustness_proven": false,
+  "scope": "Completed single-seed exposed development evidence only"
+}

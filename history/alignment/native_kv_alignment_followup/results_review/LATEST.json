@@ -1,0 +1,265 @@
+{
+  "cpu_job": "7266430",
+  "utc": "2026-11-24T06:32:03.021775+00:00",
+  "status": "completed_report_of_all_fixed140_verified_trials",
+  "directory": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/results_review/CPU_7266430",
+  "inputs": {
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development/summary.json": {
+      "snapshot": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/results_review/CPU_7266430/0_summary.json",
+      "sha256": "13336cb3af23b4924478cb1b47c2de998b679568ca631839fda53fa6bd0eed81"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/development/plan.json": {
+      "snapshot": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/results_review/CPU_7266430/1_plan.json",
+      "sha256": "1228a496527fb85dcdb8e76c235d8367c725ab286fa865f6a7e005e0096f50d9"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/training_verified.json": {
+      "snapshot": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/results_review/CPU_7266430/2_training_verified.json",
+      "sha256": "cbb727f7b38f011a78b4fdac24e024bfb1857a3e372b16835d8fbfa8c2421735"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/learning_review/CPU_7262994/summary.json": {
+      "snapshot": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/results_review/CPU_7266430/3_summary.json",
+      "sha256": "a60be005c02bea24c0515736ca01db4a89e433b13d6ba41a581a6410bf0dd40c"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/learning_review/CPU_7262994/training_costs.json": {
+      "snapshot": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/results_review/CPU_7266430/4_training_costs.json",
+      "sha256": "86fb0753c948c25dc6bcf3615a150d21b1fbbb4b49edb10a7ca90075d49c5d89"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/final_state_verified.json": {
+      "snapshot": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/results_review/CPU_7266430/5_final_state_verified.json",
+      "sha256": "a45c18f5006c48c6423a0e58d6128418409815322c3e18359da0505cabcdfa3f"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/results_review.py": {
+      "snapshot": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/results_review/CPU_7266430/6_results_review.py",
+      "sha256": "649ce89e31488146407dc05aa8f64062d2535550c6b81e8f9abb4e8604263950"
+    },
+    "/path/to/Conv_AI/alignment/native_kv_alignment_followup/RESULTS_CPU.sbatch": {
+      "snapshot": "/path/to/Conv_AI/alignment/native_kv_alignment_followup/results_review/CPU_7266430/7_RESULTS_CPU.sbatch",
+      "sha256": "e98ce4095f6af29c57d26320570762e4fe70294886b397dc9dfd8d3462f82531"
+    }
+  },
+  "new_rollouts_by_analysis": 0,
+  "new_optimizer_updates": 0,
+  "metrics": {
+    "Clean": {
+      "arm": "joint_current_kv",
+      "reference_arm": "contact_native_15k",
+      "cases": 20,
+      "wins": [],
+      "losses": [],
+      "net_percentage_points": 0.0,
+      "successes": {
+        "contact_native_15k": 20,
+        "joint_current_kv": 20
+      },
+      "task_cluster_95pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "OOD": {
+      "arm": "joint_current_kv",
+      "reference_arm": "contact_native_15k",
+      "cases": 120,
+      "wins": [
+        "plus_t03_c0_v0_i07",
+        "plus_t05_c2_v1_i08",
+        "plus_t09_c0_v0_i07",
+        "plus_t09_c0_v0_i08"
+      ],
+      "losses": [
+        "plus_t03_c0_v1_i08",
+        "plus_t03_c1_v0_i07",
+        "plus_t05_c0_v0_i07",
+        "plus_t05_c2_v0_i07",
+        "plus_t08_c2_v1_i08"
+      ],
+      "net_percentage_points": -0.8333333333333334,
+      "successes": {
+        "contact_native_15k": 66,
+        "joint_current_kv": 65
+      },
+      "task_cluster_95pp": [
+        -5.0,
+        4.166666666666666
+      ]
+    },
+    "Light Conditions": {
+      "arm": "joint_current_kv",
+      "reference_arm": "contact_native_15k",
+      "cases": 40,
+      "wins": [
+        "plus_t03_c0_v0_i07",
+        "plus_t09_c0_v0_i07",
+        "plus_t09_c0_v0_i08"
+      ],
+      "losses": [
+        "plus_t03_c0_v1_i08",
+        "plus_t05_c0_v0_i07"
+      ],
+      "net_percentage_points": 2.5,
+      "successes": {
+        "contact_native_15k": 34,
+        "joint_current_kv": 35
+      },
+      "task_cluster_95pp": [
+        -7.5,
+        15.0
+      ]
+    },
+    "Background Textures": {
+      "arm": "joint_current_kv",
+      "reference_arm": "contact_native_15k",
+      "cases": 40,
+      "wins": [],
+      "losses": [
+        "plus_t03_c1_v0_i07"
+      ],
+      "net_percentage_points": -2.5,
+      "successes": {
+        "contact_native_15k": 12,
+        "joint_current_kv": 11
+      },
+      "task_cluster_95pp": [
+        -7.5,
+        0.0
+      ]
+    },
+    "Sensor Noise": {
+      "arm": "joint_current_kv",
+      "reference_arm": "contact_native_15k",
+      "cases": 40,
+      "wins": [
+        "plus_t05_c2_v1_i08"
+      ],
+      "losses": [
+        "plus_t05_c2_v0_i07",
+        "plus_t08_c2_v1_i08"
+      ],
+      "net_percentage_points": -2.5,
+      "successes": {
+        "contact_native_15k": 20,
+        "joint_current_kv": 19
+      },
+      "task_cluster_95pp": [
+        -7.5,
+        0.0
+      ]
+    }
+  },
+  "versus_parent": {
+    "Clean": {
+      "arm": "joint_current_kv",
+      "reference_arm": "parent_v184",
+      "cases": 20,
+      "wins": [],
+      "losses": [],
+      "net_percentage_points": 0.0,
+      "successes": {
+        "parent_v184": 20,
+        "joint_current_kv": 20
+      },
+      "task_cluster_95pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "OOD": {
+      "arm": "joint_current_kv",
+      "reference_arm": "parent_v184",
+      "cases": 120,
+      "wins": [
+        "plus_t05_c1_v0_i07",
+        "plus_t05_c2_v1_i08",
+        "plus_t09_c0_v0_i08"
+      ],
+      "losses": [
+        "plus_t01_c1_v0_i08",
+        "plus_t02_c2_v0_i08",
+        "plus_t02_c2_v1_i07",
+        "plus_t02_c2_v1_i08",
+        "plus_t03_c0_v1_i08",
+        "plus_t03_c1_v0_i07",
+        "plus_t05_c0_v0_i07",
+        "plus_t05_c1_v0_i08",
+        "plus_t05_c2_v0_i07",
+        "plus_t08_c2_v1_i08"
+      ],
+      "net_percentage_points": -5.833333333333333,
+      "successes": {
+        "parent_v184": 72,
+        "joint_current_kv": 65
+      },
+      "task_cluster_95pp": [
+        -11.666666666666666,
+        -0.8333333333333334
+      ]
+    },
+    "Light Conditions": {
+      "arm": "joint_current_kv",
+      "reference_arm": "parent_v184",
+      "cases": 40,
+      "wins": [
+        "plus_t09_c0_v0_i08"
+      ],
+      "losses": [
+        "plus_t03_c0_v1_i08",
+        "plus_t05_c0_v0_i07"
+      ],
+      "net_percentage_points": -2.5,
+      "successes": {
+        "parent_v184": 36,
+        "joint_current_kv": 35
+      },
+      "task_cluster_95pp": [
+        -10.0,
+        5.0
+      ]
+    },
+    "Background Textures": {
+      "arm": "joint_current_kv",
+      "reference_arm": "parent_v184",
+      "cases": 40,
+      "wins": [
+        "plus_t05_c1_v0_i07"
+      ],
+      "losses": [
+        "plus_t01_c1_v0_i08",
+        "plus_t03_c1_v0_i07",
+        "plus_t05_c1_v0_i08"
+      ],
+      "net_percentage_points": -5.0,
+      "successes": {
+        "parent_v184": 13,
+        "joint_current_kv": 11
+      },
+      "task_cluster_95pp": [
+        -12.5,
+        0.0
+      ]
+    },
+    "Sensor Noise": {
+      "arm": "joint_current_kv",
+      "reference_arm": "parent_v184",
+      "cases": 40,
+      "wins": [
+        "plus_t05_c2_v1_i08"
+      ],
+      "losses": [
+        "plus_t02_c2_v0_i08",
+        "plus_t02_c2_v1_i07",
+        "plus_t02_c2_v1_i08",
+        "plus_t05_c2_v0_i07",
+        "plus_t08_c2_v1_i08"
+      ],
+      "net_percentage_points": -10.0,
+      "successes": {
+        "parent_v184": 23,
+        "joint_current_kv": 19
+      },
+      "task_cluster_95pp": [
+        -25.0,
+        0.0
+      ]
+    }
+  }
+}

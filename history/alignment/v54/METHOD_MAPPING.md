@@ -1,0 +1,3 @@
+候选关注动作实际读取位置，保留Theia全特征对齐；当前仅read-only可行性检查。若后续实现必须有均匀位置图匹配控制，不把注意力变化当成功率收益。
+
+实际只读GPU检查已完成：动作forward与RNG逐位相同，独立缓存核对时间/相机布局，KL梯度到达实际H17/videoLoRA/action-readers；移除teacher/projector/hooks后原生采样通过。无optimizer更新或新rollout，不证明控制收益。

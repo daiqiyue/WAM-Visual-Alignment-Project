@@ -1,0 +1,21 @@
+arm: clean_expert_release
+common_checkpoint_step: 10000
+endpoint_step: 15000
+optimizer_updates: 5000
+clean_training_demonstrations: 308
+auxiliary_every_updates: 4
+auxiliary_windows: 470
+auxiliary_demonstrations: 246
+heldout_release_windows: 103
+heldout_actions: 142
+paired_controls: [physical_object_placement, native_15000, native_10000]
+fixed_validation_steps: [10000, 10750, 12500, 15000]
+development_cases: {clean: 20, libero_plus: 120}
+training_job: '7226635'
+independent_terminal_audit: '7226658'
+development_controller: '7226636'
+control_readback: ['7226831', '7226832']
+paired_archive: '7226834'
+superseded_control_readback: ['7226644', '7226645']
+superseded_paired_archive: '7226660'
+status: running

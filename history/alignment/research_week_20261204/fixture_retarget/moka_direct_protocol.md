@@ -1,0 +1,7 @@
+# First closed-loop development check of phase-specific spatial alignment
+
+After the independent five-case clean report, use the same-donor local warp if it adds at least one success with no lost successes. This condition isolates visual landmark usage from changing the demonstration. Neither a different candidate nor a result-based selection of development cases is part of this comparison.
+
+Use all four locked t08 cases from the original forty-case exposed panel. Keep source selection, frozen DINOv2 geometry, start-state and first-observation checks, 8-step action contract, seed and v184 fallback unchanged. At the train-defined boundary, the same donor rebuilds its warp from the current wrist, the remaining pot estimate and the stove-region estimate from the first observation. The already targeted pot and other first-phase landmarks cease to influence the warp. This requires no simulator state input. Compare with the original archived actions through the cut, and require the identical source and frozen landmark estimates. A case whose source lacks a valid train cut uses exactly the old policy path and can reuse its checked result.
+
+Report the four task-specific cases separately and the whole 40-case panel only with the unaffected 36 cases explicitly reused. Test all changed cases before interpreting the result. A renderer guard rejection before actions does not count as a trial result. The four cases are exposed development, and scoring does not enter fitting. No protected case is opened.

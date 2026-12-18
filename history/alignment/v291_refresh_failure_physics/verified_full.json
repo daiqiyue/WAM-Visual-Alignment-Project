@@ -1,0 +1,765 @@
+{
+  "utc": "2026-11-21T20:27:13.713852+00:00",
+  "pairs": 18,
+  "additional_pairs": 2,
+  "plus_cases_scored": 120,
+  "flip_outcomes": {
+    "native": 17,
+    "refresh": 1
+  },
+  "regression_retained_stages": {
+    "first_contact": 17,
+    "sustained_bilateral": 12,
+    "moved_2cm": 13,
+    "stable_grasp_and_transport": 11
+  },
+  "only_archived_actions": true,
+  "no_new_scored_rollouts": true,
+  "plan": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228623_final/plan.json",
+  "sources": {
+    "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/verified.json": "e06ee6c1af0fcf08e2a616ec3754ae808342c23ce53df41a2cb63da8268fdf62",
+    "/path/to/Conv_AI/alignment/v289_observation_refresh/closed_loop/verified.json": "d7f8a097886d49edd0b4693561341d8325869771c2db104766633b74cb088d02",
+    "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/plan.json": "ef0e12dcb902e665adda89611256bfd99d9e36f096ed46ba410f32b5adbd0500",
+    "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/complete.py": "f9a3e633cff8ed4a4a5a58b7f3f5a1e2b73dee217afa85e735f55092ee666fe1",
+    "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t07_c0_v1_i08.json": "d7da6fb124966168eeb6c8f7348516a4c572c6510e0e4b814a9132b53e1cac9a",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/init_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.pruned_init": "2113ea5923fcbbe1b57b428383934496072f062729d0b72d3021573d55d25abc",
+    "/path/to/Conv_AI/phase1/vendor/LIBERO/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c0_v1_i08/actions.npy": "f4404bc6ebf49e00c557bc20489e12607b1d765171fae3cc435a6456b026fc19",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c0_v1_i08/initial_sim_state.npy": "c06647115a3352b9705d6d42e24a643a87f6d883fa16739c9733c611a9fff666",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c0_v1_i08/metadata.json": "46757d3fec94aaefd3e68fc4664d0f67c59dee19574850288273bd9e5ddabe4a",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c0_v1_i08/raw_initial_state_guard.json": "46cdf98fdb76ca7a18efd98213c5285b3cab380b1aade5c9a1d787d5814b1134",
+    "/path/to/Conv_AI/alignment/v289_observation_refresh/closed_loop/shard5/plus_t07_c0_v1_i08/actions.npy": "14a26abcc8b11191628350cfb9c6e151c49537def8d0dde8af822a01fb764425",
+    "/path/to/Conv_AI/alignment/v289_observation_refresh/closed_loop/shard5/plus_t07_c0_v1_i08/initial_sim_state.npy": "c06647115a3352b9705d6d42e24a643a87f6d883fa16739c9733c611a9fff666",
+    "/path/to/Conv_AI/alignment/v289_observation_refresh/closed_loop/shard5/plus_t07_c0_v1_i08/metadata.json": "ae9a19bb3deb7249d762f707f20e9010b61168187c4d6c3c6d2c36910eb542a0",
+    "/path/to/Conv_AI/alignment/v289_observation_refresh/closed_loop/shard5/plus_t07_c0_v1_i08/raw_initial_state_guard.json": "46cdf98fdb76ca7a18efd98213c5285b3cab380b1aade5c9a1d787d5814b1134",
+    "/path/to/shared/assets/cosmos_visual_alignment/v34_action_sensitive_alignment/canonical_starts/plus_t07_c2_v1_i08.json": "215d47da15e62afa7932a7e3ae198faf0495388af4e0bc01acf1c9d37a73c588",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c2_v1_i08/actions.npy": "fd80510e7806b03c254144c9970f0f46910553bf985d761294ca835c4538e84c",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c2_v1_i08/initial_sim_state.npy": "c06647115a3352b9705d6d42e24a643a87f6d883fa16739c9733c611a9fff666",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c2_v1_i08/metadata.json": "51215ed7c468c36461623a5d3d022aedb0d2a93525d481ff1e8da03d8625019c",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c2_v1_i08/raw_initial_state_guard.json": "46cdf98fdb76ca7a18efd98213c5285b3cab380b1aade5c9a1d787d5814b1134",
+    "/path/to/Conv_AI/alignment/v289_observation_refresh/closed_loop/shard5/plus_t07_c2_v1_i08/actions.npy": "cc309ad8bac031352ba1a7a450508378ec13aa4320aa8a0fb8ffe7fa9d365644",
+    "/path/to/Conv_AI/alignment/v289_observation_refresh/closed_loop/shard5/plus_t07_c2_v1_i08/initial_sim_state.npy": "c06647115a3352b9705d6d42e24a643a87f6d883fa16739c9733c611a9fff666",
+    "/path/to/Conv_AI/alignment/v289_observation_refresh/closed_loop/shard5/plus_t07_c2_v1_i08/metadata.json": "9889d70f055cf11260cd351f431edc971163472d703199c09c9bb9903b2d782b",
+    "/path/to/Conv_AI/alignment/v289_observation_refresh/closed_loop/shard5/plus_t07_c2_v1_i08/raw_initial_state_guard.json": "46cdf98fdb76ca7a18efd98213c5285b3cab380b1aade5c9a1d787d5814b1134"
+  },
+  "rows": [
+    {
+      "case_id": "plus_t00_c1_v0_i08",
+      "category": "Background Textures",
+      "winning_arm": "native",
+      "target": "alphabet_soup_1",
+      "events": {
+        "native": {
+          "first_contact": 54,
+          "sustained_bilateral": 57,
+          "sustained_closure": 53,
+          "moved_2cm": 65,
+          "goal_steps": [
+            137,
+            266
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 266,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228542_t00/plus_t00_c1_v0_i08_native.json",
+          "sha256": "b28e901a70af730771f7cdc2b6d5aca6f6f593c9179d931feab8981ff1a06ae7",
+          "command_sha256": "b1b71e28b4cb7aa79241ef82da69102cd171037b1a18b5897ed65998bbce4afc"
+        },
+        "refresh": {
+          "first_contact": 58,
+          "sustained_bilateral": 60,
+          "sustained_closure": 56,
+          "moved_2cm": 80,
+          "goal_steps": [
+            null,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228542_t00/plus_t00_c1_v0_i08_refresh.json",
+          "sha256": "2646328ee3da32d1adb8db6f0692cd3bbc777d2fc2fdafbcb50ab6b459b350f5",
+          "command_sha256": "ee21bf7e5f60459829fc92cd68631ccf9b220a0abfb936c3588e7979c3d41e4a"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i07",
+      "category": "Background Textures",
+      "winning_arm": "native",
+      "target": "cream_cheese_1",
+      "events": {
+        "native": {
+          "first_contact": 134,
+          "sustained_bilateral": 197,
+          "sustained_closure": 173,
+          "moved_2cm": 205,
+          "goal_steps": [
+            276,
+            376
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 376,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228543_t01/plus_t01_c1_v0_i07_native.json",
+          "sha256": "73338f2523216ebd63cbd9975087ffc4e7221b44ee3a4ff958aabd5006e390f0",
+          "command_sha256": "7189a179988b918e9ec7845684ede13b1da98940247a7c12a532f40c1a5de01b"
+        },
+        "refresh": {
+          "first_contact": 93,
+          "sustained_bilateral": null,
+          "sustained_closure": null,
+          "moved_2cm": null,
+          "goal_steps": [
+            null,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228543_t01/plus_t01_c1_v0_i07_refresh.json",
+          "sha256": "867ef9b0b75b0017f0529290f7dc1523dc00ccf8b922d92a8dc9de18f9e11456",
+          "command_sha256": "4a4cfe80d1f804d3624cc6d1bfda4d377ea97b7933abac4ad209b28cbd874ac5"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t01_c1_v0_i08",
+      "category": "Background Textures",
+      "winning_arm": "native",
+      "target": "cream_cheese_1",
+      "events": {
+        "native": {
+          "first_contact": 46,
+          "sustained_bilateral": 61,
+          "sustained_closure": 55,
+          "moved_2cm": 103,
+          "goal_steps": [
+            191,
+            319
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 319,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228543_t01/plus_t01_c1_v0_i08_native.json",
+          "sha256": "419c314e5fb93341f956f887fd25d86c6d79718f23d3e67fca6fc55c6d0e0a2e",
+          "command_sha256": "e17a919d511f65bda23945329c40e0eda32ad697a6b52580a986623ac07c6d05"
+        },
+        "refresh": {
+          "first_contact": 49,
+          "sustained_bilateral": 71,
+          "sustained_closure": 66,
+          "moved_2cm": 108,
+          "goal_steps": [
+            207,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228543_t01/plus_t01_c1_v0_i08_refresh.json",
+          "sha256": "5afb9515ab47151c56b9b07cca938923bd0de075d9c6f8b7e62d3b6f4f9e9c6a",
+          "command_sha256": "83e264f63d2ddc2bc74159b12a7ca2f96f861dd1db394a04e4566db96e418dad"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t02_c2_v0_i08",
+      "category": "Sensor Noise",
+      "winning_arm": "native",
+      "target": "moka_pot_1",
+      "events": {
+        "native": {
+          "first_contact": 245,
+          "sustained_bilateral": 246,
+          "sustained_closure": 61,
+          "moved_2cm": 261,
+          "goal_steps": [
+            95,
+            344
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 344,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228544_t02/plus_t02_c2_v0_i08_native.json",
+          "sha256": "7045b3c292675407b5b7316f4ff81cd79350edf365d53e84c4418bf538da7fa3",
+          "command_sha256": "1c830dbb70d26ebbb0144d92c831613a198ce27924b151a7ef918ad991b5f7ad"
+        },
+        "refresh": {
+          "first_contact": 299,
+          "sustained_bilateral": 497,
+          "sustained_closure": 60,
+          "moved_2cm": null,
+          "goal_steps": [
+            95,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228544_t02/plus_t02_c2_v0_i08_refresh.json",
+          "sha256": "6a8dc782379e3b7dfcfc1fa50898bff1426d127c01db8f300dc2a413f4d49a44",
+          "command_sha256": "431bdeccad6f0382883ce8d839a1a45b9ff06a94e25897409252b25436944b6f"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i07",
+      "category": "Sensor Noise",
+      "winning_arm": "native",
+      "target": "moka_pot_1",
+      "events": {
+        "native": {
+          "first_contact": 244,
+          "sustained_bilateral": 246,
+          "sustained_closure": 60,
+          "moved_2cm": 255,
+          "goal_steps": [
+            101,
+            304
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 304,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228544_t02/plus_t02_c2_v1_i07_native.json",
+          "sha256": "e200cfa510f94447be3a689d0628565d49e348b932ce8a55eaea5f5d5dc359c4",
+          "command_sha256": "09973e8a1e2f7431a9ac12339dba90f0329279a503d9a98fa55b2328cae14b4b"
+        },
+        "refresh": {
+          "first_contact": 186,
+          "sustained_bilateral": null,
+          "sustained_closure": 58,
+          "moved_2cm": 230,
+          "goal_steps": [
+            98,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228544_t02/plus_t02_c2_v1_i07_refresh.json",
+          "sha256": "f7635c16ceb815c4514b6399c352b4d038d443471263888500092b67156924ec",
+          "command_sha256": "8c645454f81d5056d5b23520e3bbba446d924af9313d6a1100e772d191e888a2"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t02_c2_v1_i08",
+      "category": "Sensor Noise",
+      "winning_arm": "native",
+      "target": "moka_pot_1",
+      "events": {
+        "native": {
+          "first_contact": 236,
+          "sustained_bilateral": 240,
+          "sustained_closure": 60,
+          "moved_2cm": 246,
+          "goal_steps": [
+            99,
+            293
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 293,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228544_t02/plus_t02_c2_v1_i08_native.json",
+          "sha256": "9d0a9afbc8f3679dddbda9460708704189c523bc30c6caeb4e2adeed76e4eaa0",
+          "command_sha256": "ded8b363c97ae1c448498d8daf05fc85001d807957c5b7c5814b324eaf5606f6"
+        },
+        "refresh": {
+          "first_contact": 288,
+          "sustained_bilateral": 288,
+          "sustained_closure": 62,
+          "moved_2cm": 294,
+          "goal_steps": [
+            99,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228544_t02/plus_t02_c2_v1_i08_refresh.json",
+          "sha256": "11344216c83312aef42339d3c4c63055987de9518108b7a1bc9c33db04d958be",
+          "command_sha256": "faa6431f40d300820d6a97e0aa6a734e60ffffcace2671aa0debac0e9eb9e4d8"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i07",
+      "category": "Light Conditions",
+      "winning_arm": "native",
+      "target": "akita_black_bowl_1",
+      "events": {
+        "native": {
+          "first_contact": 77,
+          "sustained_bilateral": 78,
+          "sustained_closure": 69,
+          "moved_2cm": 84,
+          "goal_steps": [
+            347,
+            128
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 347,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228545_t03/plus_t03_c0_v0_i07_native.json",
+          "sha256": "3fe468a9ed6b7bdd51047f39228220e4c07d1baebca659b6891feee56b2f35d1",
+          "command_sha256": "389dbc6348c8d63d25fee975f1cbad7aa38f664f9595ca4adea32218880ad866"
+        },
+        "refresh": {
+          "first_contact": 80,
+          "sustained_bilateral": 82,
+          "sustained_closure": 73,
+          "moved_2cm": 87,
+          "goal_steps": [
+            null,
+            133
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228545_t03/plus_t03_c0_v0_i07_refresh.json",
+          "sha256": "0cbb33b7018743dce9df2e0d5b9db670fac1f6ba0bbe86e32f98152d61d0daec",
+          "command_sha256": "e559213f8b64dc0caafc7b6400675db5f0634c57a68d27565640315b9288dae5"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t03_c0_v0_i08",
+      "category": "Light Conditions",
+      "winning_arm": "native",
+      "target": "akita_black_bowl_1",
+      "events": {
+        "native": {
+          "first_contact": 78,
+          "sustained_bilateral": 81,
+          "sustained_closure": 72,
+          "moved_2cm": 86,
+          "goal_steps": [
+            241,
+            138
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 241,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228545_t03/plus_t03_c0_v0_i08_native.json",
+          "sha256": "e560904483c3a2573f3539c726b68690154c4a94283af49851f460fb53236b5f",
+          "command_sha256": "43973641909ac2024f74d3d5d73f4559b24401e71a1abf89d851c6063de39878"
+        },
+        "refresh": {
+          "first_contact": 87,
+          "sustained_bilateral": 91,
+          "sustained_closure": 80,
+          "moved_2cm": 96,
+          "goal_steps": [
+            null,
+            140
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228545_t03/plus_t03_c0_v0_i08_refresh.json",
+          "sha256": "84cbf2a2079992e2dcf3a5bf370c72d9120b1e0f688875755aed0bda78264c9f",
+          "command_sha256": "8118e1dc57d34d04263333ac0fc9d1620e28bd556be8395b72b7bd7a5c6002a0"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t03_c1_v0_i07",
+      "category": "Background Textures",
+      "winning_arm": "native",
+      "target": "akita_black_bowl_1",
+      "events": {
+        "native": {
+          "first_contact": 81,
+          "sustained_bilateral": 88,
+          "sustained_closure": 79,
+          "moved_2cm": 89,
+          "goal_steps": [
+            346,
+            159
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 346,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228545_t03/plus_t03_c1_v0_i07_native.json",
+          "sha256": "465917cdff50ecc18652102ce22652881792e3d9c7126df2fbd2046ddc670590",
+          "command_sha256": "02c2a32b46dfc766079e67047653554af3a845ef3a1402ca0439b6c2f67e15b3"
+        },
+        "refresh": {
+          "first_contact": 87,
+          "sustained_bilateral": 93,
+          "sustained_closure": 84,
+          "moved_2cm": 94,
+          "goal_steps": [
+            null,
+            165
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228545_t03/plus_t03_c1_v0_i07_refresh.json",
+          "sha256": "d7561b4517ea7b53be7e3c6c25d6da46f033c0e87df3e0eb34741169bc6afa1c",
+          "command_sha256": "57f147c6d945ba317c024640a012f4f459c655c24e60601a1115a4cff0ad01c7"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t05_c0_v1_i08",
+      "category": "Light Conditions",
+      "winning_arm": "native",
+      "target": "black_book_1",
+      "events": {
+        "native": {
+          "first_contact": 64,
+          "sustained_bilateral": 68,
+          "sustained_closure": 60,
+          "moved_2cm": 72,
+          "goal_steps": [
+            168
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 168,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228546_t05/plus_t05_c0_v1_i08_native.json",
+          "sha256": "e6e319b7dc00d79cefd5b92d56515821b8b0d6605902904a7bf784eb6df32493",
+          "command_sha256": "f3c08fc957515b0dc7d0afaca3173881099d0d0d73477f3d8bde750adfe6da94"
+        },
+        "refresh": {
+          "first_contact": 66,
+          "sustained_bilateral": 73,
+          "sustained_closure": 63,
+          "moved_2cm": 77,
+          "goal_steps": [
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228546_t05/plus_t05_c0_v1_i08_refresh.json",
+          "sha256": "3e1c5a55a3217e5f2b0418eefd3cd1732bc862477768a6b71a9c7d8d148775a8",
+          "command_sha256": "3c4c3aa984f9bb1619105b93cc92abe23a36dd0095468a702b905b496d5cfeff"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t05_c2_v0_i07",
+      "category": "Sensor Noise",
+      "winning_arm": "native",
+      "target": "black_book_1",
+      "events": {
+        "native": {
+          "first_contact": 57,
+          "sustained_bilateral": 58,
+          "sustained_closure": 51,
+          "moved_2cm": 65,
+          "goal_steps": [
+            287
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 287,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228546_t05/plus_t05_c2_v0_i07_native.json",
+          "sha256": "06c55d75da419ea9e8704578a9cb8731f88f052348452b251dac3fcfb9499fca",
+          "command_sha256": "8f871f73f8bab9733dbe7993e4b4976575cbf550b3dfa3ced3ae10a36413c525"
+        },
+        "refresh": {
+          "first_contact": 57,
+          "sustained_bilateral": 59,
+          "sustained_closure": 52,
+          "moved_2cm": 68,
+          "goal_steps": [
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228546_t05/plus_t05_c2_v0_i07_refresh.json",
+          "sha256": "affa44adeffe782f8270bdf3611ffe961c010bd6e615153a53dc04d50f7be32d",
+          "command_sha256": "765c55d134f30eb20e7974607ce2111c749ca81854235482ce89508a03f29bd0"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t06_c2_v0_i07",
+      "category": "Sensor Noise",
+      "winning_arm": "native",
+      "target": "porcelain_mug_1",
+      "events": {
+        "native": {
+          "first_contact": 48,
+          "sustained_bilateral": 57,
+          "sustained_closure": 48,
+          "moved_2cm": 60,
+          "goal_steps": [
+            117,
+            207
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 207,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228555_t06/plus_t06_c2_v0_i07_native.json",
+          "sha256": "33b352cdba82e6427dcb992d2c4a933d7f75ac1b69ceb38f8a770771d226a558",
+          "command_sha256": "081f6bd965c6e16ba4373b6a37746efb9bf335d40c9289ef049c8c3039d10636"
+        },
+        "refresh": {
+          "first_contact": 47,
+          "sustained_bilateral": 61,
+          "sustained_closure": 50,
+          "moved_2cm": 63,
+          "goal_steps": [
+            120,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228555_t06/plus_t06_c2_v0_i07_refresh.json",
+          "sha256": "3141c894db1b58e643619d32a2b1b5ddc745117abfd0fb5ffb28617c0a5e33bd",
+          "command_sha256": "1d1252cd25f80bc6630c17d927d39aeb9218e7a78369f1aadc3d263525990aaf"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t07_c0_v0_i08",
+      "category": "Light Conditions",
+      "winning_arm": "native",
+      "target": "alphabet_soup_1",
+      "events": {
+        "native": {
+          "first_contact": 62,
+          "sustained_bilateral": 66,
+          "sustained_closure": 61,
+          "moved_2cm": 70,
+          "goal_steps": [
+            135,
+            253
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 253,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228556_t07/plus_t07_c0_v0_i08_native.json",
+          "sha256": "ecdada4e367ae4edaff7e24f4ddf8dda7e1cca1ee4d9f1728d2abc5035c85afc",
+          "command_sha256": "f4404bc6ebf49e00c557bc20489e12607b1d765171fae3cc435a6456b026fc19"
+        },
+        "refresh": {
+          "first_contact": 72,
+          "sustained_bilateral": null,
+          "sustained_closure": 69,
+          "moved_2cm": null,
+          "goal_steps": [
+            null,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228556_t07/plus_t07_c0_v0_i08_refresh.json",
+          "sha256": "52c4dee8b8e3728cfd61d83f4e3fc7e55e30f0545066ab7f882fe8f7ce354275",
+          "command_sha256": "14a26abcc8b11191628350cfb9c6e151c49537def8d0dde8af822a01fb764425"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t08_c2_v1_i08",
+      "category": "Sensor Noise",
+      "winning_arm": "native",
+      "target": "moka_pot_2",
+      "events": {
+        "native": {
+          "first_contact": 108,
+          "sustained_bilateral": 113,
+          "sustained_closure": 107,
+          "moved_2cm": 129,
+          "goal_steps": [
+            470,
+            200,
+            0
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 470,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228557_t08/plus_t08_c2_v1_i08_native.json",
+          "sha256": "ec745b3077ed6107bba7ac83a0c95c760a6a23a10cc2a277b2be174ab512f248",
+          "command_sha256": "bea53e80d9b116c8a1ff94d983e881896d78ee7747d0943c61ac091aa442618c"
+        },
+        "refresh": {
+          "first_contact": 105,
+          "sustained_bilateral": 110,
+          "sustained_closure": 104,
+          "moved_2cm": 121,
+          "goal_steps": [
+            null,
+            180,
+            0
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228557_t08/plus_t08_c2_v1_i08_refresh.json",
+          "sha256": "21db0932d5b1e5539361742504402756821e03fa0ff7ca81de592d6338b402d9",
+          "command_sha256": "42ac66a87d553b927e5cf6857e2b96adad54dc2425b57f12e23580dceb3efe8e"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t09_c0_v0_i08",
+      "category": "Light Conditions",
+      "winning_arm": "refresh",
+      "target": "white_yellow_mug_1",
+      "events": {
+        "native": {
+          "first_contact": 114,
+          "sustained_bilateral": 157,
+          "sustained_closure": 150,
+          "moved_2cm": 169,
+          "goal_steps": [
+            null,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228540_t09/plus_t09_c0_v0_i08_native.json",
+          "sha256": "1f29905a20662f1247663769f82662cb6ce48abb0b4ff508e67353068b3ea2a9",
+          "command_sha256": "f5623446b63f8b72858ec0282a57351897b61e01a9b300a93d7447b3199835bf"
+        },
+        "refresh": {
+          "first_contact": 116,
+          "sustained_bilateral": 120,
+          "sustained_closure": 112,
+          "moved_2cm": 129,
+          "goal_steps": [
+            173,
+            286
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 286,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228540_t09/plus_t09_c0_v0_i08_refresh.json",
+          "sha256": "a05a1619263752c659953020502e8176423e199bcab8db942ce248ba0f0b97c7",
+          "command_sha256": "d4da1d30fe591c9df91a57ce1eab7bdce67ea97f01b37115dfd0fbe47638061f"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t09_c0_v1_i08",
+      "category": "Light Conditions",
+      "winning_arm": "native",
+      "target": "white_yellow_mug_1",
+      "events": {
+        "native": {
+          "first_contact": 89,
+          "sustained_bilateral": 97,
+          "sustained_closure": 88,
+          "moved_2cm": 97,
+          "goal_steps": [
+            222,
+            335
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 335,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228540_t09/plus_t09_c0_v1_i08_native.json",
+          "sha256": "d4e571fa76f9306f8112af5e1ba394c3efd6bb4c4cf0e456dfd0c656c6b34f0b",
+          "command_sha256": "8c955b9d792bd589b331057d230aa3b75886259a32d7fb3344f243e29c208306"
+        },
+        "refresh": {
+          "first_contact": 92,
+          "sustained_bilateral": null,
+          "sustained_closure": null,
+          "moved_2cm": 338,
+          "goal_steps": [
+            null,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228540_t09/plus_t09_c0_v1_i08_refresh.json",
+          "sha256": "4896891c662f39482e8d7c84659e7dd89a9bddb08dc78ffe794713962ace90ce",
+          "command_sha256": "6d6052aa89a3010f7768f3f2818319b02c1a3488d7dbc4f2a1c5b0eb9da15562"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t07_c0_v1_i08",
+      "category": "Light Conditions",
+      "winning_arm": "native",
+      "target": "alphabet_soup_1",
+      "events": {
+        "native": {
+          "first_contact": 62,
+          "sustained_bilateral": 66,
+          "sustained_closure": 61,
+          "moved_2cm": 70,
+          "goal_steps": [
+            135,
+            253
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 253,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228623_final/plus_t07_c0_v1_i08_native.json",
+          "sha256": "ecdada4e367ae4edaff7e24f4ddf8dda7e1cca1ee4d9f1728d2abc5035c85afc",
+          "command_sha256": "f4404bc6ebf49e00c557bc20489e12607b1d765171fae3cc435a6456b026fc19"
+        },
+        "refresh": {
+          "first_contact": 72,
+          "sustained_bilateral": null,
+          "sustained_closure": 69,
+          "moved_2cm": null,
+          "goal_steps": [
+            null,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228623_final/plus_t07_c0_v1_i08_refresh.json",
+          "sha256": "52c4dee8b8e3728cfd61d83f4e3fc7e55e30f0545066ab7f882fe8f7ce354275",
+          "command_sha256": "14a26abcc8b11191628350cfb9c6e151c49537def8d0dde8af822a01fb764425"
+        }
+      }
+    },
+    {
+      "case_id": "plus_t07_c2_v1_i08",
+      "category": "Sensor Noise",
+      "winning_arm": "native",
+      "target": "alphabet_soup_1",
+      "events": {
+        "native": {
+          "first_contact": 58,
+          "sustained_bilateral": 63,
+          "sustained_closure": 58,
+          "moved_2cm": 67,
+          "goal_steps": [
+            127,
+            238
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 238,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228623_final/plus_t07_c2_v1_i08_native.json",
+          "sha256": "be20cca6714a72ab9260188f248365867025fb5622367a64132897b9368fe139",
+          "command_sha256": "fd80510e7806b03c254144c9970f0f46910553bf985d761294ca835c4538e84c"
+        },
+        "refresh": {
+          "first_contact": 67,
+          "sustained_bilateral": 241,
+          "sustained_closure": 64,
+          "moved_2cm": 132,
+          "goal_steps": [
+            null,
+            null
+          ],
+          "initial_sim_max_delta": 0.0,
+          "steps": 520,
+          "same_recorded_outcome": true,
+          "trace": "/path/to/Conv_AI/alignment/v291_refresh_failure_physics/CPU_7228623_final/plus_t07_c2_v1_i08_refresh.json",
+          "sha256": "147e31999c1097e23f576155ea7eb4b4ddcc3b36ea805bb59b1a53ab3e6e11d8",
+          "command_sha256": "cc309ad8bac031352ba1a7a450508378ec13aa4320aa8a0fb8ffe7fa9d365644"
+        }
+      }
+    }
+  ]
+}

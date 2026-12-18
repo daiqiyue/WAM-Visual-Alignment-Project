@@ -1,0 +1,12 @@
+version: v228
+data: original_clean_libero10
+architecture: native_784_tokens_and_released_action_head
+targets: clean_registered_metric_log_depth_difference
+shared_writes: 0
+stages:
+  cpu_gradient_support_test: {status: completed}
+  clean_frozen_readout_dependency: {job: 7217827, status: completed}
+  training_only_preparation: {job: 7217994, status: completed, selected_examples: 20}
+  gpu_action_memory_gradient: {job: 7217995, status: completed, qualified_examples: 20}
+  policy_updates: {status: not_run}
+  scored_rollouts: {status: not_run}

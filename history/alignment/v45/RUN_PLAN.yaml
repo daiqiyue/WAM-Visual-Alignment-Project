@@ -1,0 +1,119 @@
+{
+  "status": "completed20000_training_and_all140_dev_rollouts_reviewed",
+  "training": "independent_C0_main_through20000",
+  "evaluation": "COMPLETED140new_280reused",
+  "shared_cap_bytes": 400000000000,
+  "teacher": "same Theia",
+  "new_training_updates": 20000,
+  "new_rollouts": 140,
+  "updated_utc": "2026-11-16T09:48:59.530002+00:00",
+  "jobs": {
+    "mask_CPU": 7091715,
+    "preflight_CPU": 7091895,
+    "zero_smoke16": 7091909,
+    "zero_verify16": 7091910,
+    "zero_smallfit512": 7091911,
+    "zero_verify512": 7091912,
+    "motion_smoke16": 7091913,
+    "motion_verify16": 7091914,
+    "motion_smallfit512": 7091915,
+    "motion_verify512": 7091916
+  },
+  "plan": "training_plan.json",
+  "mask_images_AI_viewed": true,
+  "main_training_not_admitted": false,
+  "latest_measured": "review20000_v2/result.json",
+  "actual_16_updates_each": true,
+  "checkpoint_and_sampler_qualification": "COMPLETED",
+  "shared_last_measured_bytes": 355965612544,
+  "latest_completed": "completed_evaluation_findings.md",
+  "smallfit512": "submitted_dependencies_passed",
+  "main_execution_plan": "main_execution_plan.json",
+  "main_gate_rule": "main_gate_rule.json",
+  "preparatory_jobs": {
+    "preflight_main": 7092313,
+    "deployment_probe": 7092314
+  },
+  "deployment_status": "COMPLETED",
+  "deployment_scope": "deployment_scope_clarification.json",
+  "main_preflight_status": "COMPLETED",
+  "evaluation_execution_plan": "evaluation_execution_plan.json",
+  "fixed_main_updates": 20000,
+  "fixed_new_dev_rollouts": 140,
+  "reused_main_control_rollouts": 280,
+  "main_plan_CPU_imports_source_checks": "completed",
+  "main_controller": 7092968,
+  "main_jobs": {
+    "train5000": 7092960,
+    "verify5000": 7092961,
+    "train10000": 7092962,
+    "verify10000": 7092963,
+    "train15000": 7092964,
+    "verify15000": 7092965,
+    "train20000": 7092966,
+    "verify20000": 7092967,
+    "controller": 7092968
+  },
+  "main_admission": "main_admission.json",
+  "main_completed": false,
+  "main_first_GPU": 7092960,
+  "main_first_state": "completed5000_10000_15000;20000running",
+  "main_controller_time_limit_hours": 18,
+  "main_actual_start": "main_started_actual.json",
+  "actual5000": {
+    "status": "completed_GPU_and_independent_CPU",
+    "review": "matched5000_review.json",
+    "action_FM": {
+      "motion": 0.004299049413866285,
+      "baseline": 0.0042978958005387286,
+      "patch": 0.004302128480253807
+    },
+    "OOD_success": null,
+    "continuation": "completed10000_15000;fixed20000running"
+  },
+  "actual10000": {
+    "status": "completed_GPU_and_independent_CPU",
+    "train_episodes": 308,
+    "train_windows": 9452,
+    "action_FM": {
+      "motion": 0.00431202545116039,
+      "baseline": 0.00430363799059193,
+      "patch": 0.004328146792495702
+    },
+    "comparison_to_uniform_Theia": -0.372476769116592,
+    "uniform_teacher_loss_relative_percent": 4.1469726949179275,
+    "OOD_success": null,
+    "review": "review10000_v2/findings.md",
+    "continuation": "completed15000;fixed20000running"
+  },
+  "learning10000": "completed_CPU241seconds_all30000rawpoints_actualAIfigureviewed",
+  "actual15000": {
+    "training_episodes": 308,
+    "unique_training_windows": 13749,
+    "action_FM": {
+      "motion": 0.004303223405809725,
+      "baseline": 0.004307326710390249,
+      "patch": 0.004309163318473918
+    },
+    "uniform_teacher_loss_relative_percent": 3.846551414881594,
+    "OOD_success": null,
+    "relative_action_FM_percent": -0.13784375817753602,
+    "review": "review15000_v1/findings.md"
+  },
+  "new_rollouts_completed_asof_read": 140,
+  "v45_evaluation": "first20_completed; remaining120_submitted_fixed_protocol",
+  "v45_evaluation_jobs": {
+    "motion_shard0": 7105303,
+    "motion_shard1": 7106623,
+    "motion_shard2": 7106624,
+    "motion_shard3": 7106625,
+    "motion_shard4": 7106626,
+    "motion_shard5": 7106627,
+    "motion_shard6": 7106628
+  },
+  "new140_aggregate": "unavailable",
+  "DINO5000": "5000_updates_recorded; GPU_finalization_CPU_verification_not_complete",
+  "OOD": "66/120",
+  "clean": "20/20",
+  "more_training_admitted": false
+}

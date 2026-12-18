@@ -1,0 +1,62 @@
+{
+  "status": "completed_CPU_feature_drift_analysis",
+  "CPU_job": "6898038",
+  "GPU_job": "6897892",
+  "allocated_diagnostic_GPU_seconds": 290,
+  "own_vs_C0_reference_comparison": [
+    {
+      "branch": "official_optical",
+      "own_clean_error_relative_percent": -26.112682801866615,
+      "fixed_C0_error_relative_percent": -3.4258290175051997,
+      "baseline_C0_cosine": 0.957235025241971,
+      "method_C0_cosine": 0.9590775486081838
+    },
+    {
+      "branch": "background",
+      "own_clean_error_relative_percent": -24.97827440406478,
+      "fixed_C0_error_relative_percent": -12.910652450380377,
+      "baseline_C0_cosine": 0.8583668682724237,
+      "method_C0_cosine": 0.8801238156855107
+    }
+  ],
+  "clean_5000": [
+    {
+      "model": "native_official_aug",
+      "step": 5000,
+      "branch": "clean",
+      "region": "all",
+      "windows": 20,
+      "readers": 8,
+      "own_clean_relative_MSE": 0.0,
+      "C0_clean_relative_MSE": 0.007039860548684373,
+      "C0_clean_token_cosine": 0.9966111425310373,
+      "memory_RMS": 129.9344313621521,
+      "C0_RMS": 130.49687576293945,
+      "memory_to_C0_RMS_ratio": 0.9956944819539786,
+      "actual_residual_to_H17_RMS_ratio": 0.0006917803679243661,
+      "actual_memory_elements_different_from_H17": 0.598527892306447
+    },
+    {
+      "model": "native_official_memory",
+      "step": 5000,
+      "branch": "clean",
+      "region": "all",
+      "windows": 20,
+      "readers": 8,
+      "own_clean_relative_MSE": 0.0,
+      "C0_clean_relative_MSE": 0.025236393278464674,
+      "C0_clean_token_cosine": 0.9882965203374624,
+      "memory_RMS": 132.99692106246948,
+      "C0_RMS": 130.49687576293945,
+      "memory_to_C0_RMS_ratio": 1.0191819593310356,
+      "actual_residual_to_H17_RMS_ratio": 0.0006163817137348815,
+      "actual_memory_elements_different_from_H17": 0.5916797319427133
+    }
+  ],
+  "figures": "/path/to/shared/assets/cosmos_visual_alignment/figures/v17_feature_drift/analysis_attempt0",
+  "extra_training": 0,
+  "extra_rollouts": 0,
+  "human_reviews": 0,
+  "AI_plot_review": "pending actual visual inspection",
+  "interpretation": "Moving-reference fit and fixed-C0 similarity improve by different amounts. Clean drift is larger under alignment but remains close in cosine; no collapse/scale-only explanation or causal clean failure is established. Residuals are small and numerically present. Complete current replication before any new loss ablation."
+}

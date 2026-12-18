@@ -1,0 +1,77 @@
+{
+  "utc": "2026-11-22T03:19:23.268174+00:00",
+  "job": "7234318",
+  "plan": "31dd422dd083d5d4d33fd9999d0f0b3b01ca7973f2de563979f7a42d2c6bda12",
+  "source_sha256": "8398ecc0eab34417ce5108b805e23f211fb6fd05c8b86f26800c8de2a04ea1aa",
+  "original_clean_only": true,
+  "new_optimiser_updates": 0,
+  "new_rollouts": 0,
+  "held": {
+    "episode_count": 48,
+    "order": [
+      "task_neighborhood",
+      "displaced_neighborhood"
+    ],
+    "view_order": [
+      "image",
+      "wrist_image"
+    ],
+    "initial": [
+      [
+        0.13658062510916755,
+        0.47179390469359034
+      ],
+      [
+        0.16180717471676567,
+        0.5883996136900451
+      ]
+    ],
+    "capped_2500": [
+      [
+        0.13294534395552346,
+        0.1791673636891776
+      ],
+      [
+        0.15949145898533365,
+        0.17186719476659265
+      ]
+    ],
+    "target_minus_displaced_improvement_definition": "target change minus displaced change",
+    "target_minus_displaced_change": [
+      -0.0013195654222120836,
+      0.12390587791903979
+    ],
+    "paired_episode_delta95": [
+      [
+        -0.002651329029403212,
+        1.2597956487702121e-05
+      ],
+      [
+        0.08309967692863816,
+        0.16686980872893603
+      ]
+    ]
+  },
+  "gradient": {
+    "initial": {
+      "task_neighborhood": {
+        "weighted_aux_vs_ordinary_median": 15.593614501201394,
+        "conflicts_with_frozen_adam_action_direction": 12
+      },
+      "displaced_neighborhood": {
+        "weighted_aux_vs_ordinary_median": 20.732153305323546,
+        "conflicts_with_frozen_adam_action_direction": 12
+      }
+    },
+    "capped_2500": {
+      "task_neighborhood": {
+        "weighted_aux_vs_ordinary_median": 6.806010840926913,
+        "conflicts_with_frozen_adam_action_direction": 17
+      },
+      "displaced_neighborhood": {
+        "weighted_aux_vs_ordinary_median": 8.653561130598867,
+        "conflicts_with_frozen_adam_action_direction": 15
+      }
+    }
+  }
+}

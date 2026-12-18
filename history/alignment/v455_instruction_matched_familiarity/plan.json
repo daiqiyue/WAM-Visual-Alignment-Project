@@ -1,0 +1,1510 @@
+{
+  "sources": {
+    "/path/to/Conv_AI/alignment/v455_instruction_matched_familiarity/probe.py": "62ac060f7fcf7483a0cb2cbc9dc0ef15dc47603f145ef5c6f5e764567caebd62",
+    "/path/to/Conv_AI/alignment/v455_instruction_matched_familiarity/GPU.sbatch": "3ab19cbbb9eede89bf38322fc6b324b8b39cf1f148afeb448177fee77bc92298",
+    "/path/to/Conv_AI/alignment/v455_instruction_matched_familiarity/CPU.sbatch": "1fad300edfd6c813268c973f499130ff89a3518ba69f8eeb86bb7a0f23177573",
+    "/path/to/Conv_AI/alignment/v454_task_identity_audit/task_identity.json": "0fcad8d79d8584d85b1be76dcf884704739d4dd28ff0ebbca6170f09dec08a02",
+    "/path/to/Conv_AI/alignment/v442_clean_familiarity_transfer/plan.json": "d54835432b4c24025ca911de674727e39a8aa8a2e2ef02ad7ec30eaef4887ea5",
+    "/path/to/Conv_AI/alignment/v444_start_phase_reference/plan.json": "36e0288426e683ea1646c88caa07a9d760eeb1fd7eacd6deb01e62501d2ff907",
+    "/path/to/Conv_AI/alignment/v444_start_phase_reference/GPU_7250130.json": "0bb0e9decb31fd0c2bf0d6d80d7b967176ef2422dffce83df95006f9935c8cb7",
+    "/path/to/Conv_AI/alignment/v444_start_phase_reference/verified.json": "67b390c1062c9bf3e50faaad607c30001dd78f83bb822b3bf2b4c0b0834d8e0b",
+    "/path/to/Conv_AI/alignment/v440_clean_patch_memory_retrieval/retrieval.py": "bd364573b8a742d271f3dc76918b5a3a02bf135917eebd301ad83139e11ed884"
+  },
+  "starts": [
+    {
+      "case": "clean_t00_i07",
+      "task": 0,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t00_i07/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "clean_t00_i08",
+      "task": 0,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t00_i08/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "clean_t01_i07",
+      "task": 1,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t01_i07/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "clean_t01_i08",
+      "task": 1,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t01_i08/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "clean_t02_i07",
+      "task": 2,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t02_i07/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "clean_t02_i08",
+      "task": 2,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t02_i08/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "clean_t03_i07",
+      "task": 3,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t03_i07/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "clean_t03_i08",
+      "task": 3,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t03_i08/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "clean_t04_i07",
+      "task": 4,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t04_i07/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "clean_t04_i08",
+      "task": 4,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t04_i08/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "clean_t05_i07",
+      "task": 5,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t05_i07/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "clean_t05_i08",
+      "task": 5,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t05_i08/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "clean_t06_i07",
+      "task": 6,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t06_i07/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "clean_t06_i08",
+      "task": 6,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t06_i08/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "clean_t07_i07",
+      "task": 7,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t07_i07/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "clean_t07_i08",
+      "task": 7,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t07_i08/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "clean_t08_i07",
+      "task": 8,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t08_i07/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "clean_t08_i08",
+      "task": 8,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t08_i08/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "clean_t09_i07",
+      "task": 9,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t09_i07/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "clean_t09_i08",
+      "task": 9,
+      "category": "Clean",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t09_i08/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t00_c0_v0_i07",
+      "task": 0,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c0_v0_i07/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t00_c0_v0_i08",
+      "task": 0,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c0_v0_i08/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t00_c0_v1_i07",
+      "task": 0,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c0_v1_i07/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t00_c0_v1_i08",
+      "task": 0,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c0_v1_i08/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t00_c1_v0_i07",
+      "task": 0,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v0_i07/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t00_c1_v0_i08",
+      "task": 0,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v0_i08/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t00_c1_v1_i07",
+      "task": 0,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v1_i07/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t00_c1_v1_i08",
+      "task": 0,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v1_i08/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t00_c2_v0_i07",
+      "task": 0,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c2_v0_i07/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t00_c2_v0_i08",
+      "task": 0,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c2_v0_i08/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t00_c2_v1_i07",
+      "task": 0,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c2_v1_i07/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t00_c2_v1_i08",
+      "task": 0,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c2_v1_i08/first_current_before_guard.npz",
+      "reference_task": 5,
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "case": "plus_t01_c0_v0_i07",
+      "task": 1,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c0_v0_i07/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t01_c0_v0_i08",
+      "task": 1,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c0_v0_i08/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t01_c0_v1_i07",
+      "task": 1,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c0_v1_i07/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t01_c0_v1_i08",
+      "task": 1,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c0_v1_i08/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t01_c1_v0_i07",
+      "task": 1,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v0_i07/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t01_c1_v0_i08",
+      "task": 1,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v0_i08/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t01_c1_v1_i07",
+      "task": 1,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v1_i07/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t01_c1_v1_i08",
+      "task": 1,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v1_i08/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t01_c2_v0_i07",
+      "task": 1,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c2_v0_i07/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t01_c2_v0_i08",
+      "task": 1,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c2_v0_i08/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t01_c2_v1_i07",
+      "task": 1,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c2_v1_i07/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t01_c2_v1_i08",
+      "task": 1,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c2_v1_i08/first_current_before_guard.npz",
+      "reference_task": 7,
+      "instruction": "put both the cream cheese box and the butter in the basket"
+    },
+    {
+      "case": "plus_t02_c0_v0_i07",
+      "task": 2,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c0_v0_i07/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t02_c0_v0_i08",
+      "task": 2,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c0_v0_i08/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t02_c0_v1_i07",
+      "task": 2,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c0_v1_i07/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t02_c0_v1_i08",
+      "task": 2,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c0_v1_i08/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t02_c1_v0_i07",
+      "task": 2,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v0_i07/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t02_c1_v0_i08",
+      "task": 2,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v0_i08/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t02_c1_v1_i07",
+      "task": 2,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i07/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t02_c1_v1_i08",
+      "task": 2,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i08/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t02_c2_v0_i07",
+      "task": 2,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c2_v0_i07/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t02_c2_v0_i08",
+      "task": 2,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c2_v0_i08/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t02_c2_v1_i07",
+      "task": 2,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c2_v1_i07/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t02_c2_v1_i08",
+      "task": 2,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c2_v1_i08/first_current_before_guard.npz",
+      "reference_task": 3,
+      "instruction": "turn on the stove and put the moka pot on it"
+    },
+    {
+      "case": "plus_t03_c0_v0_i07",
+      "task": 3,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c0_v0_i07/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t03_c0_v0_i08",
+      "task": 3,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c0_v0_i08/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t03_c0_v1_i07",
+      "task": 3,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c0_v1_i07/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t03_c0_v1_i08",
+      "task": 3,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c0_v1_i08/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t03_c1_v0_i07",
+      "task": 3,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v0_i07/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t03_c1_v0_i08",
+      "task": 3,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v0_i08/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t03_c1_v1_i07",
+      "task": 3,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v1_i07/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t03_c1_v1_i08",
+      "task": 3,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v1_i08/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t03_c2_v0_i07",
+      "task": 3,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c2_v0_i07/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t03_c2_v0_i08",
+      "task": 3,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c2_v0_i08/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t03_c2_v1_i07",
+      "task": 3,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c2_v1_i07/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t03_c2_v1_i08",
+      "task": 3,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c2_v1_i08/first_current_before_guard.npz",
+      "reference_task": 8,
+      "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+    },
+    {
+      "case": "plus_t04_c0_v0_i07",
+      "task": 4,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c0_v0_i07/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t04_c0_v0_i08",
+      "task": 4,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c0_v0_i08/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t04_c0_v1_i07",
+      "task": 4,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c0_v1_i07/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t04_c0_v1_i08",
+      "task": 4,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c0_v1_i08/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t04_c1_v0_i07",
+      "task": 4,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v0_i07/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t04_c1_v0_i08",
+      "task": 4,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v0_i08/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t04_c1_v1_i07",
+      "task": 4,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v1_i07/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t04_c1_v1_i08",
+      "task": 4,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v1_i08/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t04_c2_v0_i07",
+      "task": 4,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c2_v0_i07/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t04_c2_v0_i08",
+      "task": 4,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c2_v0_i08/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t04_c2_v1_i07",
+      "task": 4,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c2_v1_i07/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t04_c2_v1_i08",
+      "task": 4,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c2_v1_i08/first_current_before_guard.npz",
+      "reference_task": 0,
+      "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+    },
+    {
+      "case": "plus_t05_c0_v0_i07",
+      "task": 5,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c0_v0_i07/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t05_c0_v0_i08",
+      "task": 5,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c0_v0_i08/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t05_c0_v1_i07",
+      "task": 5,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c0_v1_i07/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t05_c0_v1_i08",
+      "task": 5,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c0_v1_i08/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t05_c1_v0_i07",
+      "task": 5,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v0_i07/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t05_c1_v0_i08",
+      "task": 5,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v0_i08/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t05_c1_v1_i07",
+      "task": 5,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v1_i07/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t05_c1_v1_i08",
+      "task": 5,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v1_i08/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t05_c2_v0_i07",
+      "task": 5,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c2_v0_i07/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t05_c2_v0_i08",
+      "task": 5,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c2_v0_i08/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t05_c2_v1_i07",
+      "task": 5,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c2_v1_i07/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t05_c2_v1_i08",
+      "task": 5,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c2_v1_i08/first_current_before_guard.npz",
+      "reference_task": 9,
+      "instruction": "pick up the book and place it in the back compartment of the caddy"
+    },
+    {
+      "case": "plus_t06_c0_v0_i07",
+      "task": 6,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c0_v0_i07/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t06_c0_v0_i08",
+      "task": 6,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c0_v0_i08/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t06_c0_v1_i07",
+      "task": 6,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c0_v1_i07/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t06_c0_v1_i08",
+      "task": 6,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c0_v1_i08/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t06_c1_v0_i07",
+      "task": 6,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v0_i07/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t06_c1_v0_i08",
+      "task": 6,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v0_i08/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t06_c1_v1_i07",
+      "task": 6,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v1_i07/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t06_c1_v1_i08",
+      "task": 6,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v1_i08/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t06_c2_v0_i07",
+      "task": 6,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c2_v0_i07/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t06_c2_v0_i08",
+      "task": 6,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c2_v0_i08/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t06_c2_v1_i07",
+      "task": 6,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c2_v1_i07/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t06_c2_v1_i08",
+      "task": 6,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c2_v1_i08/first_current_before_guard.npz",
+      "reference_task": 1,
+      "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+    },
+    {
+      "case": "plus_t07_c0_v0_i07",
+      "task": 7,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c0_v0_i07/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t07_c0_v0_i08",
+      "task": 7,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c0_v0_i08/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t07_c0_v1_i07",
+      "task": 7,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c0_v1_i07/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t07_c0_v1_i08",
+      "task": 7,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c0_v1_i08/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t07_c1_v0_i07",
+      "task": 7,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v0_i07/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t07_c1_v0_i08",
+      "task": 7,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v0_i08/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t07_c1_v1_i07",
+      "task": 7,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v1_i07/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t07_c1_v1_i08",
+      "task": 7,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v1_i08/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t07_c2_v0_i07",
+      "task": 7,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c2_v0_i07/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t07_c2_v0_i08",
+      "task": 7,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c2_v0_i08/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t07_c2_v1_i07",
+      "task": 7,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c2_v1_i07/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t07_c2_v1_i08",
+      "task": 7,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c2_v1_i08/first_current_before_guard.npz",
+      "reference_task": 4,
+      "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+    },
+    {
+      "case": "plus_t08_c0_v0_i07",
+      "task": 8,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c0_v0_i07/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t08_c0_v0_i08",
+      "task": 8,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c0_v0_i08/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t08_c0_v1_i07",
+      "task": 8,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c0_v1_i07/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t08_c0_v1_i08",
+      "task": 8,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c0_v1_i08/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t08_c1_v0_i07",
+      "task": 8,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v0_i07/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t08_c1_v0_i08",
+      "task": 8,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v0_i08/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t08_c1_v1_i07",
+      "task": 8,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v1_i07/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t08_c1_v1_i08",
+      "task": 8,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v1_i08/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t08_c2_v0_i07",
+      "task": 8,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c2_v0_i07/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t08_c2_v0_i08",
+      "task": 8,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c2_v0_i08/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t08_c2_v1_i07",
+      "task": 8,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c2_v1_i07/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t08_c2_v1_i08",
+      "task": 8,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c2_v1_i08/first_current_before_guard.npz",
+      "reference_task": 6,
+      "instruction": "put both moka pots on the stove"
+    },
+    {
+      "case": "plus_t09_c0_v0_i07",
+      "task": 9,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c0_v0_i07/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t09_c0_v0_i08",
+      "task": 9,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c0_v0_i08/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t09_c0_v1_i07",
+      "task": 9,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c0_v1_i07/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t09_c0_v1_i08",
+      "task": 9,
+      "category": "Light Conditions",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c0_v1_i08/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t09_c1_v0_i07",
+      "task": 9,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v0_i07/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t09_c1_v0_i08",
+      "task": 9,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v0_i08/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t09_c1_v1_i07",
+      "task": 9,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v1_i07/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t09_c1_v1_i08",
+      "task": 9,
+      "category": "Background Textures",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v1_i08/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t09_c2_v0_i07",
+      "task": 9,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c2_v0_i07/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t09_c2_v0_i08",
+      "task": 9,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c2_v0_i08/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t09_c2_v1_i07",
+      "task": 9,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c2_v1_i07/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    },
+    {
+      "case": "plus_t09_c2_v1_i08",
+      "task": 9,
+      "category": "Sensor Noise",
+      "observation": "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c2_v1_i08/first_current_before_guard.npz",
+      "reference_task": 2,
+      "instruction": "put the yellow and white mug in the microwave and close it"
+    }
+  ],
+  "train": [
+    {
+      "task": 0,
+      "episode": 85,
+      "frame": 71,
+      "split": "train"
+    },
+    {
+      "task": 0,
+      "episode": 323,
+      "frame": 129,
+      "split": "train"
+    },
+    {
+      "task": 0,
+      "episode": 233,
+      "frame": 192,
+      "split": "train"
+    },
+    {
+      "task": 0,
+      "episode": 58,
+      "frame": 61,
+      "split": "train"
+    },
+    {
+      "task": 0,
+      "episode": 301,
+      "frame": 114,
+      "split": "train"
+    },
+    {
+      "task": 0,
+      "episode": 315,
+      "frame": 168,
+      "split": "train"
+    },
+    {
+      "task": 1,
+      "episode": 52,
+      "frame": 57,
+      "split": "train"
+    },
+    {
+      "task": 1,
+      "episode": 1,
+      "frame": 138,
+      "split": "train"
+    },
+    {
+      "task": 1,
+      "episode": 113,
+      "frame": 179,
+      "split": "train"
+    },
+    {
+      "task": 1,
+      "episode": 248,
+      "frame": 56,
+      "split": "train"
+    },
+    {
+      "task": 1,
+      "episode": 242,
+      "frame": 103,
+      "split": "train"
+    },
+    {
+      "task": 1,
+      "episode": 108,
+      "frame": 175,
+      "split": "train"
+    },
+    {
+      "task": 2,
+      "episode": 193,
+      "frame": 64,
+      "split": "train"
+    },
+    {
+      "task": 2,
+      "episode": 178,
+      "frame": 126,
+      "split": "train"
+    },
+    {
+      "task": 2,
+      "episode": 164,
+      "frame": 226,
+      "split": "train"
+    },
+    {
+      "task": 2,
+      "episode": 230,
+      "frame": 67,
+      "split": "train"
+    },
+    {
+      "task": 2,
+      "episode": 282,
+      "frame": 130,
+      "split": "train"
+    },
+    {
+      "task": 2,
+      "episode": 276,
+      "frame": 212,
+      "split": "train"
+    },
+    {
+      "task": 3,
+      "episode": 354,
+      "frame": 53,
+      "split": "train"
+    },
+    {
+      "task": 3,
+      "episode": 202,
+      "frame": 112,
+      "split": "train"
+    },
+    {
+      "task": 3,
+      "episode": 153,
+      "frame": 185,
+      "split": "train"
+    },
+    {
+      "task": 3,
+      "episode": 287,
+      "frame": 52,
+      "split": "train"
+    },
+    {
+      "task": 3,
+      "episode": 321,
+      "frame": 116,
+      "split": "train"
+    },
+    {
+      "task": 3,
+      "episode": 243,
+      "frame": 218,
+      "split": "train"
+    },
+    {
+      "task": 4,
+      "episode": 82,
+      "frame": 70,
+      "split": "train"
+    },
+    {
+      "task": 4,
+      "episode": 205,
+      "frame": 115,
+      "split": "train"
+    },
+    {
+      "task": 4,
+      "episode": 161,
+      "frame": 236,
+      "split": "train"
+    },
+    {
+      "task": 4,
+      "episode": 318,
+      "frame": 70,
+      "split": "train"
+    },
+    {
+      "task": 4,
+      "episode": 373,
+      "frame": 152,
+      "split": "train"
+    },
+    {
+      "task": 4,
+      "episode": 246,
+      "frame": 201,
+      "split": "train"
+    },
+    {
+      "task": 5,
+      "episode": 241,
+      "frame": 66,
+      "split": "train"
+    },
+    {
+      "task": 5,
+      "episode": 317,
+      "frame": 146,
+      "split": "train"
+    },
+    {
+      "task": 5,
+      "episode": 8,
+      "frame": 188,
+      "split": "train"
+    },
+    {
+      "task": 5,
+      "episode": 39,
+      "frame": 70,
+      "split": "train"
+    },
+    {
+      "task": 5,
+      "episode": 156,
+      "frame": 123,
+      "split": "train"
+    },
+    {
+      "task": 5,
+      "episode": 26,
+      "frame": 216,
+      "split": "train"
+    },
+    {
+      "task": 6,
+      "episode": 341,
+      "frame": 95,
+      "split": "train"
+    },
+    {
+      "task": 6,
+      "episode": 204,
+      "frame": 195,
+      "split": "train"
+    },
+    {
+      "task": 6,
+      "episode": 100,
+      "frame": 288,
+      "split": "train"
+    },
+    {
+      "task": 6,
+      "episode": 46,
+      "frame": 100,
+      "split": "train"
+    },
+    {
+      "task": 6,
+      "episode": 51,
+      "frame": 198,
+      "split": "train"
+    },
+    {
+      "task": 6,
+      "episode": 23,
+      "frame": 335,
+      "split": "train"
+    },
+    {
+      "task": 7,
+      "episode": 284,
+      "frame": 66,
+      "split": "train"
+    },
+    {
+      "task": 7,
+      "episode": 43,
+      "frame": 132,
+      "split": "train"
+    },
+    {
+      "task": 7,
+      "episode": 117,
+      "frame": 187,
+      "split": "train"
+    },
+    {
+      "task": 7,
+      "episode": 296,
+      "frame": 61,
+      "split": "train"
+    },
+    {
+      "task": 7,
+      "episode": 370,
+      "frame": 119,
+      "split": "train"
+    },
+    {
+      "task": 7,
+      "episode": 280,
+      "frame": 173,
+      "split": "train"
+    },
+    {
+      "task": 8,
+      "episode": 97,
+      "frame": 60,
+      "split": "train"
+    },
+    {
+      "task": 8,
+      "episode": 112,
+      "frame": 127,
+      "split": "train"
+    },
+    {
+      "task": 8,
+      "episode": 375,
+      "frame": 185,
+      "split": "train"
+    },
+    {
+      "task": 8,
+      "episode": 255,
+      "frame": 70,
+      "split": "train"
+    },
+    {
+      "task": 8,
+      "episode": 32,
+      "frame": 110,
+      "split": "train"
+    },
+    {
+      "task": 8,
+      "episode": 169,
+      "frame": 209,
+      "split": "train"
+    },
+    {
+      "task": 9,
+      "episode": 213,
+      "frame": 44,
+      "split": "train"
+    },
+    {
+      "task": 9,
+      "episode": 349,
+      "frame": 84,
+      "split": "train"
+    },
+    {
+      "task": 9,
+      "episode": 127,
+      "frame": 136,
+      "split": "train"
+    },
+    {
+      "task": 9,
+      "episode": 47,
+      "frame": 43,
+      "split": "train"
+    },
+    {
+      "task": 9,
+      "episode": 104,
+      "frame": 90,
+      "split": "train"
+    },
+    {
+      "task": 9,
+      "episode": 180,
+      "frame": 143,
+      "split": "train"
+    }
+  ],
+  "reference_plan": "bdfdd57026e82c15826bfa0804c1e97112f777d7970bde92f433da9bc4cc35c9",
+  "cutoffs": {
+    "later_bank": 0.827235996723175,
+    "first_frame_bank": 0.9598279595375061
+  },
+  "calibration": "Reuse the exact original clean calibration values and held-independent results from v444.",
+  "bank": "Six references per original training task; later and first-frame banks identical to v444.",
+  "change": "Only replace benchmark-index lookup by the original training task resolved from the visible instruction.",
+  "plus_fit_inputs": 0,
+  "new_rollouts": 0,
+  "optimizer_updates": 0,
+  "formal_holdout_accessed": false,
+  "identity_sha256": "a0f76385f18a54122f96fde002932414c7437e74b7c4a8fbeef4602e4785430b"
+}

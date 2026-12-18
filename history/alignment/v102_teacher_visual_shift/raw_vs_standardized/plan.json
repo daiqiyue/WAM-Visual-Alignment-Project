@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-19T10:02:28.892090+00:00",
+  "purpose": "Raw versus original clean-train-standardized metrics from the exact same saved teacher fields; no new model/forward/normalization change",
+  "parent_plan_sha256": "8346480508e12ae3643d837b9b6cb0a051e0828e4af5170140176a3b5d320337",
+  "sources": {
+    "alignment/v102_teacher_visual_shift/raw_vs_standardized/CPU.sbatch": "65eee95371d0332087df9a360a82b320764ed1d8f5e2f2013186c5d4c0767479",
+    "alignment/v102_teacher_visual_shift/raw_vs_standardized/analyze.py": "826203ddce070b4a6fcf2c1844ea877f21df20b7a80de3cd9ba3351957f6d1cb",
+    "alignment/v102_teacher_visual_shift/raw_vs_standardized/__init__.py": "7711e7d1111cc4a35ba9c21228370882eaf8d6ee5278fbf6236de44fe4731e9b"
+  },
+  "selection": "All120 state-paired oldOOD cases, bothviews, same original140feature cases. Compare both transforms and retain all results. No teacher metric values have been inspected at extension registration. Original execution had already begun; not represented as part of its original prelock.",
+  "original_CPU_receipt_exists_at_registration": true,
+  "readouts": [
+    "raw",
+    "train_standardized"
+  ],
+  "metrics": [
+    "patch_cosine",
+    "pooled_cosine",
+    "spatial_relation_KL",
+    "patch_MSE_over_same_task_clean_init7_vs8_change",
+    "spatial_relation_KL_over_same_task_clean_init7_vs8_change"
+  ],
+  "comparison_CPU_metric_atol": 1e-06,
+  "comparison_CPU_metric_rtol": 1e-05,
+  "new_training_updates": 0,
+  "new_rollouts": 0,
+  "new_GPU_forwards": 0,
+  "identity_sha256": "dfe21c6fcf49bba56cca2d3a3b23cf3a1c6c31119a8f8fd0649e2687715b3227"
+}

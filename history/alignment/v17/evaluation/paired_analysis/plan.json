@@ -1,0 +1,71 @@
+{
+  "created_UTC": "2026-11-09T15:12:30.031863+00:00",
+  "training_plan_sha256": "beb2641f801629522f50c213dea780d1fd7273d22e9de990d3b348569ae0c8ff",
+  "sources": {
+    "alignment/v17/evaluation/paired_analysis/stats.py": "942ce73476d21347651ead99332b5d88a9260fdee536bd50c5cef65e0a671494",
+    "alignment/v17/evaluation/paired_analysis/analyze.py": "cc05328babe2c05a15d83ebee8617231aadad8fdf4c6678d976292fb57b6efd1",
+    "alignment/v17/evaluation/paired_analysis/preflight.py": "af5eec2445e3656eefec1eb1d54e83a0b8fc2676515488c1ce2be26034d2a207",
+    "alignment/v17/evaluation/paired_analysis/dispatch.py": "8124266df8b474e4312db2c31b370cdbf132c33c67f60b80c4e414c2113db593",
+    "alignment/v17/evaluation/paired_analysis/prepare.py": "b15b0f573ff92c332e79cf17426456bad6449d6d52124ac66e24e185eefa4e5e",
+    "alignment/v17/evaluation/paired_analysis/preflight.sbatch": "f4ed9213004e32df7fbc07ff33aad4cde856bbbfe30c996486a237bbe22e5b92",
+    "alignment/v17/evaluation/paired_analysis/analyze.sbatch": "9ed8899281fc337d9aff4e860afd23587bf07be5f1445ad29b53b37c23ba57d7",
+    "alignment/v17/evaluation/paired_analysis/dispatch.sbatch": "c8414e102121f4ead7ed7b445d27f3844ec1f13c225738ae06801756f0879274",
+    "alignment/v17/training_plan.json": "85cbc6e9ec150358df3368372a9246bc695c14fb0860e7ed65c3392ef68de014",
+    "alignment/v17/diagnostics/feature_drift/GPU_accounting_supplement.json": "6f8707f1d6a93e6d07b330b7e60881e4cfc11a8e6856fef05b9694189dda9b8a",
+    "alignment/v16/monitoring/completed_development/summary.json": "fe34831eb432966452db59e1250db82b2e6a54a4f46e062af1f20999550478ad"
+  },
+  "analysis": "All three training seeds and all fixed40 cases; paired method-control outcomes; independently resample seed rows and task columns with replacement",
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "groups": [
+    "Clean",
+    "OOD",
+    "Light",
+    "Background",
+    "Sensor"
+  ],
+  "bootstrap_repeats": 20000,
+  "bootstrap_seed": 20261109,
+  "percentiles": [
+    2.5,
+    97.5
+  ],
+  "interpretation": "Descriptive percentile ranges only. Three seeds and ten exposed task/init groups do not establish calibrated95percent coverage, unseen-init/family generalization or universal significance.",
+  "common_draws": "Reuse the same seed/task draws across methods, perturbation groups and clean-OOD gap decomposition",
+  "raw_counts_first": true,
+  "never_treat_240_as_independent_physical_cases": true,
+  "unique_case_specs": 40,
+  "unique_task_initialization_groups": 10,
+  "old_common_failure_cases": [
+    "plus_case002",
+    "plus_case014",
+    "plus_case019",
+    "plus_case020",
+    "plus_case022",
+    "plus_case023",
+    "plus_case027",
+    "plus_case028",
+    "plus_case029"
+  ],
+  "hard_subset_role": "Fixed prior12-model common-failure diagnostic, not benchmark denominator or selected new evaluation",
+  "checkpoint_selection": "All six fixed5000; seed0 reused, no new checkpoint selection",
+  "formal_or_reserved": false,
+  "resources": "CPU only; after successful primary240 audit. Add independent completed290GPU-second diagnostic exactly once to the new model-cohort cost.",
+  "sources_reference": [
+    {
+      "title": "The pigeonhole bootstrap",
+      "author": "Art B. Owen",
+      "year": 2007,
+      "url": "https://arxiv.org/abs/0712.1111",
+      "role": "Separately resampling crossed row/column factors; does not validate our small-three-seed coverage"
+    }
+  ],
+  "goal_achieved": false,
+  "new_GPU_jobs": 0,
+  "new_training": 0,
+  "new_rollouts": 0,
+  "identity_sha256": "47fe0be76f426aa24d144d5c8620e9a7e9533a662aa58622014d29d3a2e2c1e4"
+}

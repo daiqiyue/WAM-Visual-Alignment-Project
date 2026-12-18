@@ -1,0 +1,7 @@
+# Independent paired confirmation of the deployed repair router
+
+Use all 20 clean and 40 official Long camera cases in the outcome-blind reservation. Qualify them before scoring with two exact resets for each case. Camera and clean cases in a pair must have the same instruction, proprioception, initial physics and wrist RGB. External RGB and camera geometry must change on camera cases. Keep previously recorded names flagged.
+
+Use three simultaneous controls on the exact same starting observations, native v184, the original clean-only appearance router, and that router with frozen landmark repair inside its retrieval branch. All arms execute directly in LIBERO or official LIBERO-Plus Long. The repair router makes the same initial actor choice as the original router. Keep the same behavior, seed, action format and 520-command step limit. If the repair does not change any landmark, compare complete actions and outcomes with the original router exactly. Score every simulator outcome, including step limits, and resume only unverified cases after infrastructure errors.
+
+The primary contrast is repair router versus original router on all 40 viewpoints. Report paired gains and losses and a 95% descriptive interval clustered by the ten tasks. Report the clean result and the new-environment-name subset separately. No component updates, thresholds or policy choices use these outcomes. This is a targeted camera confirmation to be interpreted alongside the broad seven-category OOD evaluation.

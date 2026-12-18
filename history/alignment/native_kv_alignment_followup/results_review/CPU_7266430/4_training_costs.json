@@ -1,0 +1,142 @@
+{
+  "utc": "2026-11-24T02:00:29.866167+00:00",
+  "jobs": [
+    {
+      "role": "failed_filename_qualification",
+      "job": "7259965",
+      "sacct": "7259965|FAILED|1:0|496|0",
+      "terminal": true,
+      "completed_epilog_allocations": [
+        {
+          "job": "7259965",
+          "node": "compute-node",
+          "resources": {
+            "cpu": "8",
+            "gres/gpu:h100": "1",
+            "mem": "96G",
+            "node": "1"
+          },
+          "actual_allocated_wall_seconds": 496,
+          "gpus": 1,
+          "gpu_seconds": 496,
+          "recorded_host_memory": "67153144K",
+          "gpu_peak_memory": "unavailable"
+        }
+      ],
+      "allocation_accounting_complete": true,
+      "completed_allocation_gpu_seconds": 496,
+      "log_sha256": "12a3393a77278b08229ffdf8936f3b13ee173ad00c95d031462915b7a38be982"
+    },
+    {
+      "role": "successful_two_arm_qualification",
+      "job": "7260524",
+      "sacct": "7260524|COMPLETED|0:0|766|0",
+      "terminal": true,
+      "completed_epilog_allocations": [
+        {
+          "job": "7260524",
+          "node": "compute-node",
+          "resources": {
+            "cpu": "8",
+            "gres/gpu:h100": "1",
+            "mem": "96G",
+            "node": "1"
+          },
+          "actual_allocated_wall_seconds": 766,
+          "gpus": 1,
+          "gpu_seconds": 766,
+          "recorded_host_memory": "69824516K",
+          "gpu_peak_memory": "unavailable"
+        }
+      ],
+      "allocation_accounting_complete": true,
+      "completed_allocation_gpu_seconds": 766,
+      "log_sha256": "663f07132a138bed69c1693c6ebb5af6a99f69765ca43400a6702398472cd6de"
+    },
+    {
+      "role": "matched_native15k_teacher_readout",
+      "job": "7260847",
+      "sacct": "7260847|COMPLETED|0:0|452|0",
+      "terminal": true,
+      "completed_epilog_allocations": [
+        {
+          "job": "7260847",
+          "node": "compute-node",
+          "resources": {
+            "cpu": "6",
+            "gres/gpu:h100": "1",
+            "mem": "96G",
+            "node": "1"
+          },
+          "actual_allocated_wall_seconds": 452,
+          "gpus": 1,
+          "gpu_seconds": 452,
+          "recorded_host_memory": "66900632K",
+          "gpu_peak_memory": "unavailable"
+        }
+      ],
+      "allocation_accounting_complete": true,
+      "completed_allocation_gpu_seconds": 452,
+      "log_sha256": "400255d1d0e5242d96b68668496f56ea6cfaf434dfd1ca8c62695c149106438f"
+    },
+    {
+      "role": "candidate_two_allocation_main",
+      "job": "7262336",
+      "sacct": "7262336|COMPLETED|0:0|3822|1",
+      "terminal": true,
+      "completed_epilog_allocations": [
+        {
+          "job": "7262336",
+          "node": "compute-node",
+          "resources": {
+            "cpu": "6",
+            "gres/gpu:h100": "1",
+            "mem": "96G",
+            "node": "1"
+          },
+          "actual_allocated_wall_seconds": 3749,
+          "gpus": 1,
+          "gpu_seconds": 3749,
+          "recorded_host_memory": "68411940K",
+          "gpu_peak_memory": "unavailable"
+        },
+        {
+          "job": "7262336",
+          "node": "compute-node",
+          "resources": {
+            "cpu": "6",
+            "gres/gpu:h100": "1",
+            "mem": "96G",
+            "node": "1"
+          },
+          "actual_allocated_wall_seconds": 3822,
+          "gpus": 1,
+          "gpu_seconds": 3822,
+          "recorded_host_memory": "69375568K",
+          "gpu_peak_memory": "unavailable"
+        }
+      ],
+      "allocation_accounting_complete": true,
+      "completed_allocation_gpu_seconds": 7571,
+      "log_sha256": "c07153b0cb2a2f88bdb3aef4dd316b9da81c845372f74cd163029ff10028072f"
+    }
+  ],
+  "completed_allocation_gpu_seconds": 9285,
+  "completed_allocation_gpu_hours": 2.5791666666666666,
+  "total_new_trial_gpu_hours": 2.5791666666666666,
+  "total_accounting_complete": true,
+  "includes": [
+    "failed qualification",
+    "two-arm qualification and discarded probes",
+    "read-only native endpoint validation",
+    "all main allocations including requeue"
+  ],
+  "excludes": [
+    "archived matched-native5k training reused rather than rerun",
+    "prior v3/v4 and pretrial mechanism studies",
+    "subsequent closed-loop evaluation"
+  ],
+  "running_or_missing_epilogs_not_counted_as_zero_cost": true,
+  "scope": "This fixed current-KV followup before development rollout; not entire project cost.",
+  "analysis_source_sha256": "365a551a5417b89b5faa7641b563061025fe430ceef1c8974304f83ef634c09b"
+}

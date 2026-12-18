@@ -1,0 +1,2388 @@
+{
+  "utc": "2026-12-06T04:20:15.114434+00:00",
+  "allocation": {
+    "JobId": "7584695",
+    "JobName": "cosmos-glass-transport",
+    "MCS_label": "N/A",
+    "Priority": "583339",
+    "Nice": "0",
+    "QOS": "coe-ice",
+    "JobState": "RUNNING",
+    "Reason": "None",
+    "Dependency": "(null)",
+    "Requeue": "0",
+    "Restarts": "0",
+    "BatchFlag": "1",
+    "Reboot": "0",
+    "ExitCode": "0:0",
+    "RunTime": "00:01:02",
+    "TimeLimit": "00:20:00",
+    "TimeMin": "N/A",
+    "SubmitTime": "2026-12-05T23:16:22",
+    "EligibleTime": "2026-12-05T23:16:22",
+    "AccrueTime": "Unknown",
+    "StartTime": "2026-12-05T23:16:45",
+    "EndTime": "2026-12-05T23:36:45",
+    "Deadline": "N/A",
+    "PreemptEligibleTime": "2026-12-05T23:46:45",
+    "PreemptTime": "None",
+    "SuspendTime": "None",
+    "SecsPreSuspend": "0",
+    "LastSchedEval": "2026-12-05T23:16:45",
+    "Scheduler": "Main",
+    "NumNodes": "1",
+    "NumCPUs": "4",
+    "NumTasks": "1",
+    "CPUs/Task": "4",
+    "ReqB:S:C:T": "0:0:*:*",
+    "ReqTRES": "cpu=4,mem=32G,node=1,billing=4,gres/gpu=1,gres/gpu:h100=1",
+    "AllocTRES": "cpu=4,mem=32G,node=1,billing=4,gres/gpu=1,gres/gpu:h100=1",
+    "Socks/Node": "*",
+    "NtasksPerN:B:S:C": "0:0:*:*",
+    "CoreSpec": "*",
+    "MinCPUsNode": "4",
+    "MinMemoryNode": "32G",
+    "MinTmpDiskNode": "0",
+    "Features": "platinum8462y+",
+    "DelayBoot": "00:00:00",
+    "OverSubscribe": "NO",
+    "Exclusive": "NO",
+    "Contiguous": "0",
+    "Licenses": "(null)",
+    "LicensesAlloc": "(null)",
+    "SubmitLine": "sbatch",
+    "--exclude": "compute-node,compute-node",
+    "TresPerNode": "gres/gpu:h100:1",
+    "TresPerTask": "cpu=4"
+  },
+  "execution": "09656fcb858e0e964bb30114d45f57ad8d8f033edb4f38cda812258650c0e988",
+  "source": "bd29e0331961746641ffedea2fb3fc0af442486e04bcee3ddee046dd217e972a",
+  "cpu_parity": "24e78a9835759b22866ba260fe233ceeba3875595cb7e8ce5d52dd4256258523",
+  "binding": {
+    "CUDA_VISIBLE_DEVICES_unchanged": "0",
+    "SLURM_JOB_GPUS": "3",
+    "current_CUDA_driver_device_handle": 0,
+    "selected_EGL_index": 0,
+    "EGL_mapping": [
+      {
+        "EGL_index": 0,
+        "CUDA_driver_device_handle": 0
+      },
+      {
+        "EGL_index": 1,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 2,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 3,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 4,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 5,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 6,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 7,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 8,
+        "CUDA_driver_device_handle": null
+      },
+      {
+        "EGL_index": 9,
+        "CUDA_driver_device_handle": null
+      }
+    ],
+    "CUDA_name": "NVIDIA H100 80GB HBM3",
+    "source": "https://registry.khronos.org/EGL/extensions/NV/EGL_NV_device_cuda.txt",
+    "no_model_or_case_change": true,
+    "installed_packages_unchanged": true
+  },
+  "rows": [
+    {
+      "case": "plus_long_1703_i09",
+      "code": 44,
+      "observed_transitions": 16,
+      "identical_observations": [
+        {
+          "image_sha256": "18f5775210037080feea077cf460124502a34d7e52c8b6bb4df3a7d803f9c0b6",
+          "wrist_sha256": "0aeb7e83314562f44c05fa8b74644420513de2ebcfc07217ca19d90c515c992f",
+          "proprio_sha256": "494bb1c1a8982e3370d3f197b21dab5c2ebefa363011bb30cf669008cfd0cd78",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "26e28ceed43c50fe17a2a3767712dd5b627042873c0f2c148251266599299cfb",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "58a01c19fc3ed720b49b67c8f4882e35cafc32311c25fdaf591ab72d1a3eb39a",
+          "wrist_sha256": "17b800f2d12a9511c85e8c60518db8145b845d1cb97cecc1aa819400e9ddab27",
+          "proprio_sha256": "df67b93dd96de296d9c6087d822f71b83fce7563539af4b9207b951d8b5b4144",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "ba5c80c7ee85e07e8086bdd49dde6fd45e7663f2bbe68543bdde2f134e198077",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "97685aa712801b62a1c6d5d40973b1c11f376aec37ec1797d8493f07b465183d",
+          "wrist_sha256": "85e6e522b90198ec57d7b3f95ec9b061a16942be70ba12df784ce9191e611d0e",
+          "proprio_sha256": "a0aee4430b2421528392a790614e2bd1ce46b4bc36f14ecfce6a0b480212e3a8",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "4b6bab46154ea7fccad5fa0794b6d926b4c9fedb8fdb4a7a40ffa30e92ada471",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "ef7a5056f5ab290d0e55a093882c0f1d3c1c3d1a6f1ef5bc8796d1b9a0cc6940",
+          "wrist_sha256": "c59069758dc0109e9f7b30875a073ff47cfc0e6a611f8859c92b7f682554726e",
+          "proprio_sha256": "fe084a8414f0d7adfda89166ab21661164a7e0c678fd7398eaeab7b575de658d",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "cc913d36a67022ff94b9768358a4268a106497da9450cb3d3be599e1d13a3388",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "01cf1a7c4157fcd6287a3bf2960b13a52ccff0e799cabaf2fe7b1910721f0097",
+          "wrist_sha256": "62d9248edacce0e6446999ad6319642fd44823d9b4da1463c162add086030628",
+          "proprio_sha256": "e80ca6cba6bc615b2877760992c27e44f5a7d28e26c50776f4ea58e79bc35c36",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "a5a8784b4ed037b8df5792d89d8f7699ab95ac35db796e03d75897dce7c43b6b",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "8dee86f764f57bef5cf7255ea5504124fa86611737eda0b360de3c75605c662e",
+          "wrist_sha256": "6979d78a754326b6d5b42bc8a546352673196d302df6bbfb7fb1faf940ae89a2",
+          "proprio_sha256": "9f81b4033a1ab53f636f267b6f01169991202aaa216cb4a1e5a1e3791e4375ca",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "ed191db51ba0cbdc2963e69ddb8ec28dbae6ef4cbcee7c87e281b3af855291c2",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "0258afc5588b6daf0cc0ab59dd1859a944a7b67f10ca8db8e140b63974cd1bc1",
+          "wrist_sha256": "2934ee6027ecea0bd312a8753cd3c56ab3fa7b47f055e60850449b2a8a6e1fdc",
+          "proprio_sha256": "e8875637aa95febf3355628f2a686330a1b47a724f7cc2aff4d3e21baf424c5a",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "6c3a32385a0c5e6c2e0574fa8f16cf32ee44875b07a27df34be349946c85e3c0",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "e393cc7362e287404ca1d923676ab6ea6e3cc181e9cc637bb5d730acb6d6374d",
+          "wrist_sha256": "19c654805455c061f4f1fb0556a4b24e4f054cbd48897010bd8d03b3654602af",
+          "proprio_sha256": "7930bcdc3a01ea0fc7048704914849917eeb7e3f7d2470586def7882095e8c84",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "0e5a7e72610fb599adfcd2544fdb33e1ed03ec8a26621c195d5682cb4cad2523",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "6b5a0ec132d679fd069737aa87ca57870fe8f6b2d6b755fa04daa49f7d154d61",
+          "wrist_sha256": "c050a680066ac831811452524ea99cbd0c3eac49488839788f0881e0bfa345d7",
+          "proprio_sha256": "d8444ef366115c88d4d183f225877f5cc03b540b8bd8688522f6764aeadce8f1",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "a54aae564f01d6724afae022e02adc217e2ac12486becd51965a12c343733929",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "a6acefcd0ec871a0d7d55dfc9ffd81f9acda10a1e66f30d27fd4debea8ce7783",
+          "wrist_sha256": "6cd728cee62b59f905bd54feaaeab24430843809af3a49648b3ffb49b3c98164",
+          "proprio_sha256": "213adea6b59e07df3353d944e9aae3808e1f1e02825e55c96208f0121cde0eb8",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "befe296c6bee0a1ba7b11307cf093c7a49eb157df0e210269a1e780f01659668",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "d81b992549e645fd2a048ed1ce72d7626af8be3a90abd877e5e17568a475540b",
+          "wrist_sha256": "0d67ecf5d28893009440c21664a2f107f88b7b75f4a5c48488de6d75d9c17ea7",
+          "proprio_sha256": "28cef551c2301bf2d53c2eb839c9c452a97bec7bfc221b21a2fcba295b53d968",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "7e82a5f1dfdbe312049c4b6775ef3aaf72d3100889e2a4a0283cde901170f31c",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "1a6de4d0bd47488d5e99ef4b796f06db710561f1ce62879f0f245de682a7d43a",
+          "wrist_sha256": "7892fe273c816a50f884bc7998000af9675419f65157b7d07559f2d5f069d207",
+          "proprio_sha256": "22f3b1ba2654d3e083e314806c1a804b63c9212ad63a5f40e785341b9767df70",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "4bdbe18b165bdedd4aa265c4fe96efdefc42f56a189aede677c8a97c49d0a712",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "ba3b87b5d782be684a5edc117bc0f303d2c975b9e0148761e226df8accfee6e5",
+          "wrist_sha256": "a8a57acf7f7f682b00ebe0483e3096620b0409a7dc0668a9cc2402093730c848",
+          "proprio_sha256": "ba2fe6212698194993a6b5b603376deafc7ddb6eecdb64f24261f8e120505f38",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "0563847d5036e044cec64ff69f8ad79b7e97785395f0e2c0aa6b0931d4f38657",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "81c4c4f9d966fa857ad7ba8bf292b6a77708732eb36e7f5257d41955a25142bb",
+          "wrist_sha256": "fec762f702d2fa7af8d111a50ad87f053eff9dbcfae8a9f68213666ee4227fce",
+          "proprio_sha256": "545eaa3bb12d64039021a55b71277c7e6a8abe3354b0582575d30902a84b9207",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "26a079fe617d608a485e1c4665b6eb9c938d273b51019dbc99be13b7e7a62973",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "2304d54a2ba64cf9ca09f59cd1ddda087f36afaa726f092894b57ebefc32e65c",
+          "wrist_sha256": "f35030bb2351e8a2ee14c46772aec06932aac797ea8cfa77815109c81b311b57",
+          "proprio_sha256": "4f46ee05e982a70cfbf0ac33ba5af8b5fc5d8f94303b7a9e0592774e58fad6bc",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "a3fb2eaad4f3842c1d5422e20cdb55f760a8e11f06c5b36e06269b6edb9d822c",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "3a5135b53c7470afc3add30a8fcaef91b18415d9c6a1df3fcb258bb668e23499",
+          "wrist_sha256": "7967a0714e159710d247673ca4c1bfafb3be21bb25545a2bf622ff6018decd1c",
+          "proprio_sha256": "7b6ab496a0218822926575fd0ca2e2ec8e0750f3579ed331025f555cf8585df1",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "010eb77b34a34bd97e7d674f72fc2aec5c581428e7913d2e8f4dd51c5bdd3419",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "9f4ef137312a63be5bece50f6a2139754edb9cc2716df2f3d57b48963baa5979",
+          "wrist_sha256": "5fed1772de8a21c709514148c0313a214a1d8528d4d497b377fcd8d65a0a9122",
+          "proprio_sha256": "235dc444fa632fcdc3998a10bf6ef4f4a4ffc0a798e5ed874a28caf0b589e212",
+          "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "post_warmup_simulator_state_sha256": "53a9cea2c1b74d80040876bc77a2f1b586c1bc7df52fd1187605df5a8f23c756",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 44,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        }
+      ],
+      "identical_rng": [
+        "e418a417f02f71ef427527efccefad2a9b5bade59085fc3f78c5b714f42d931a",
+        "c485eeecd88568a545a062a221589ee2fe28c77f9b17a476e3390ba7ee8e0ae1",
+        "8f4afa35edb0f79dea4e4ba4bb6c5fe392ac17b5265c956c48f52ac65ddc6012",
+        "fd85ed382e4c552234b30dda2cb86e823d51549cb4d25baf71f3ee49cb24d0bc",
+        "82b41e86348a91abd8080f2490921e91d09adc47eb6854f8af41fba922bcae4e",
+        "abd6fabd13c0661fc90f99d18c46961f0bfc7ae329084610c6ec500cdef54454",
+        "96cf09ec13e1fe0d3051836d8f811cee7700a8d5f36a12bcef007f6548f0c811",
+        "a0726048dd97aa7b799e408c8278700cdc1cc91f8a21a2f7b76944e1f812cef2",
+        "8eda9bd65de3848e933709f0d109a358f84477ee2b32371668920fc8fcd6a1a0",
+        "49030b9a18b110c3a94ae400c0b94680c2392b2df09313dc79732dacdac8d769",
+        "629a4f4f1553e36d10c29cec4f7a7b18086da6b29a58558d1623692e6f734d0a",
+        "dd3c34ec79d59c201f5d01a26f0d0f6e396f097c0ddc898f9a6fb80c55b13162",
+        "e95579e32f2171ddc879861a0bfb044144b6316f742e5373f50529454b5b0e8d",
+        "2a50536c5c32195439e5774f28de51660c77a64d6c80b6937a0591caa293b4fa",
+        "9e59f7294228b96ec6c4719ed6ae5fdb62e0383395c6c22fc33ad25b68ac5136",
+        "a9968cf9f4f72ea670a6f3bc237b4454ec940560be74638e24b539830cc6c16a",
+        "447cf45b367edb4df6d6b4a6791ea8a7537feb9c2ae4ba29c7efee47738f7803"
+      ],
+      "median_native_step_seconds": 0.892734507098794,
+      "median_batched_step_seconds": 0.02489941450767219
+    },
+    {
+      "case": "plus_long_1560_i10",
+      "code": 45,
+      "observed_transitions": 16,
+      "identical_observations": [
+        {
+          "image_sha256": "c6fc678854fd671d6591eeed738a4f0bcfe4abe2e7b5911707b5b4d7d00e722c",
+          "wrist_sha256": "9b2be3aa829586c658554e2671e2bc09d0f8b3a8f758739337adbef8832204b4",
+          "proprio_sha256": "b31591e68b00f4e0f15b750ac6867a676eca49e4e95cd656a77b356d8ac98152",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "3e128dcda8fa8b3bb52aad5f740e8410519228f6e36fa5260503cda49613e4c0",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "a6fb1909a27ce977323a38e6b1f733815a179646d96a67151c129635eb7a6e7f",
+          "wrist_sha256": "7d584e8f696accadceff5988a1739ba52a8660461d72b4c5eceaaaaf828439be",
+          "proprio_sha256": "d859dcf868b090031509927b5705c99c0557292528c16eb356d387c0d1db6f16",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "35e8c3b760ab1c0f5fa1b7f776cd734c5a02ad87fc7853d95f38a1330451fbbe",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "88d914028d71f5f1a5395ed2af288dcb73e69f30036aa47f6aaa6800fed2e040",
+          "wrist_sha256": "923ebed66e181ca54cc4ce830190fad9ce22ae55806e293789af943ab4fd9616",
+          "proprio_sha256": "a8bc0669e02d22e259824d9351797dfdb8506e15cbeeb0f2c7dc9746b0bd2e44",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "f32858dcbcc388615ad96d237d1a77861afc6b43af12862a675288df4a36449b",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "7a6c29bfc4944697cedb42188ef9dbc4c217bf7fcd3de97e3a211cf68725467d",
+          "wrist_sha256": "268a7179358429ba718e38c5937d3a4861971ed31b07e0a72048fec5092b51af",
+          "proprio_sha256": "a2608e9ee53507fe610ca839f331f4d2ed8a6f9d3bd2670518a67963e0543f49",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "32db2e675a3398f760642345b18e58e1757e162dd77913df2c9719b50bbb7748",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "d4d28c1c652029d34c6c8f7b72ef9115ad069e520e30dc44c7a1da21c29a0866",
+          "wrist_sha256": "c2274b39b1aa17e071fd970d633a662ea18d5ac065085861cfe2795fe169d834",
+          "proprio_sha256": "fa0ec34a93cb371c150188198427c3d46e1ef57146b42a25deb1f3841f4e5963",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "e35be62f82c5054641ffbc4d4f270e33c726c12a19ec6a69f1d2c1e7edaa9338",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "81aa6e297e462bb4f4a2f54cdaf1532103be1322c18f210bdd404240e0fc2986",
+          "wrist_sha256": "b064fe7cba8c23749a207b96fb9f6fe385dc75f00be2de844b7116f3f65711a7",
+          "proprio_sha256": "10b63143c98d529411b2b4ba68f1025df633d1b06d6b4ba4a808bfccbf8fecaa",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "989d0f39dbe3bb1c754521a8c0125871ead0d011fdc6948611982a4ade094e76",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "73d73eb9900089aaba728dca59344cdfe8b7a721c4cdf46396cdc786b89c2bff",
+          "wrist_sha256": "a1f99d3b15b512d88704e8d1bbb4ee5ad1cf47a5262da619ff928bbf8fee005c",
+          "proprio_sha256": "7da6c133a6a21f8e910f32a210e1d87124567496da194e369030d363f951ee22",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "afcaf74e2b1eceeafb57b9080fe434ded931ea2d0cb013583f4a555ccf0e6b03",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "4a366c2179912737329a78e130851f5b54b5b46a4f73029b0977b8a762986dca",
+          "wrist_sha256": "7116d19514c1a3b145beb28eb718ef3e9315670bc3a2abe54727d7133c0bda14",
+          "proprio_sha256": "ebc83cb55cd3251d85c4e03cdc14b290bd428cd62dda7ff1b726cd85bf51dcfb",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "3b95ef5c9d9c0ae009c6fd950bde7765faf4691118096c0d925bdff2e962f3e7",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "9e5caf50320311c8648c4e64cb693f16ea6bf5911289e5568c6a8c2a78e326bb",
+          "wrist_sha256": "b9f28917ce5f12b60317b50bb5ab34a0be351a06299e867e77d6a6cc186546a0",
+          "proprio_sha256": "4e34192ea17ded9fd60d4ee95e9ffb76fa6addc2d926b303b9b4baad26b03d2e",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "f44bdee3778a28a55877c0b442e6c6a14fd51aa65e2f067ab6fe6f26884d6751",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "c2095893ed9df6a5f093424edf3a7856fe7fd75e1d35a5a28db8e3f9d092e8ff",
+          "wrist_sha256": "6064788813f482fb63da4e8ecec5540d04479f2be36f0f6ccdd5a13d1243f8aa",
+          "proprio_sha256": "7dcc651d4e8c232987aa6d5fa523a4d0624889f634b8bc971d5469719d196232",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "f5eb970bfd4c8778e8e4877f6efdb237d00553cb5cc15a8ad5ca0f7b6524dffe",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "45e7fcd436d08f5f92856eace155e1895d65b3773034a5387df9dc4de87782a5",
+          "wrist_sha256": "c4f42b5ea6d852e98af132ea3c354d87e3a9d3a907a9a24297c6e3cf36097358",
+          "proprio_sha256": "05d4d4e06558732e9c359c7d917c329227faa5544e8669a897f58a334d7433a6",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "c8479a94356619634a60b06619d70cb6a5e3f6edd50a69c4b5fed6798bb905ab",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "0bf119d3832ab241de85e5b0077d870fc4b117d406407ccc6f547d2781e91e94",
+          "wrist_sha256": "a02c8830219088a4a02110483d7b17fa16360cccd6b637b8a1ea7b2973054642",
+          "proprio_sha256": "397f732c8d9ffc354bfcc2a0c9dc8ea14243e3bc141c174e646ececbe7c5c098",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "13b4322c1fc7060f89728c2db249c2c41ea2afc2bb7c072c267756262189fd9c",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "8151ac6ed3c812117ab941e9d985baa306785f5463eb72daed279de61a3e3fa7",
+          "wrist_sha256": "6c226db4d303326a678123772c1848f65d1f61972ca0a3a87425f0a80e10ea9d",
+          "proprio_sha256": "b1c75eec077a10e72d17c60c431367c89a55eb8c22758aa1af4cbb8214a7ebcd",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "9eb74734f7297b5ae14ce10511a5ae1a84b3092d46a81280ec55d4135bff7bb3",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "438b38352a32ba21e508fa3c1afc81a22262c50824dd661648b7e0a5699a39c6",
+          "wrist_sha256": "aa302625354132f4f97f319d6b6e5a9e81d98cffaa8f72865c4eefb5c0ca2c41",
+          "proprio_sha256": "485548cbd38f5af43068976e89f593a282578d4dd6c1aea08bea182e2008d5e0",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "ad3373ec8f9210310a16f2ee19c63247d11f01970c8d8bd4db6af01df2172308",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "5cd9354797ba5b4cd04e2fc77bd5247af252cd0050d08543be3eaec6e9c2a5b2",
+          "wrist_sha256": "5d13e9305e6eb17b2c75bf2ad9b79bf0c342baab0aa1c72971891de6b47b1253",
+          "proprio_sha256": "c7cfa78a848def725b3acc80af446c37dd70e218f44a782f6be3cad940dd3cb0",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "3308f17a796512565d687dc3c8eacdd19781c5d05ce05fb4e7322331ad8cd46e",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "464383339fecab702a4c8c827e436fb48d0806e54d1b967aaa1d12d634bbe71f",
+          "wrist_sha256": "9d215300a03748e95c125bcf4cab549cea5daedc822735282aff49e4c0db89dd",
+          "proprio_sha256": "a67c379b7281cac0238cb95664a2bdd5fbae1a7684826375d8ec1a53181ef371",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "ec68920beb1e9dcf3e83ec0861bcb78cae66716e40c5604c9c1eabdc374e88e7",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "968e88782171a501eda9c7d81c006460da35fd01840e984169365d3e963bccad",
+          "wrist_sha256": "22cb62a4f0687fe940bbb22d3c400d47e2a6719ca77828ba5f1b4ade4530abc5",
+          "proprio_sha256": "e3cc3d507be54308167a9969b809cd0a06978e402cfb36f679a83f38c96ab4e6",
+          "instruction": "put both the cream cheese box and the butter in the basket",
+          "post_warmup_simulator_state_sha256": "70ac323e9390502a34e3984a6dcde0466303e4c8a7b51943de25303424099810",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 45,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        }
+      ],
+      "identical_rng": [
+        "4b8d5a1e332ca10150ea06e168c4def7445f417c9f6f00ae056bee18cc7fd5ea",
+        "889d9ac8ee9f97c21669e58ec50a5410f32df2f5d0cbbc188ee296c7deeff931",
+        "9f8f3e4b54efe7c4dbb4fe8be52d726e603567e9a24572486a4bde81ae4cd29c",
+        "fc8686ee384b38f7abcffddad005c057c0d505ae56af6a09a6e58357d6d6390d",
+        "c3e16d7776609614821450a2b2325e97f42a05c1c48954e565cc02799f502033",
+        "b9329c44afff47dcd4341f96cbbd6f09a30cc98e6d8138aa456f40f130b9d1de",
+        "83154ed7b4e562e220919ada99b8f477bc303ec0131d50ed719b782da44e6afa",
+        "ec4e55ee4e388836376bf4cd169f68881e7f7f1f96c6692c7598ae185bb1122a",
+        "4b5fb43cf01dda56a941392ceb2b5ae2ff7e80bc4ac8507fd7397d2f36329635",
+        "67fa495bbaedff589ac99d1a22d7583398b1eafc210e82805860aef32dc25247",
+        "3304948ef8b0a34095d5c02c88ce6e8e1222bc753059572718c98aacb2fd26be",
+        "0de2e1168703e520e659b95522da30e74f87b97b7d2d18ca50720c9acea7d5d3",
+        "b78bab3bed882c0b55d2f36f00385c151f478a2a58c4b76a817af8aa2e91b206",
+        "78246f449e6428372781989bd0b4e13c9eb0092e7a9c441234e66644785f7981",
+        "1d9f989559305598678d666b4aea6d12c4077332c9b48e9adeea6fedc0de6dd8",
+        "8945f269e51cafa937807ade7659d76982fbf4dce191c85df0e416a513106cc9",
+        "b33edb4d96a33df0fe7aabf6861c4b906900aae6ca0d07ae70e2489b131d9da0"
+      ],
+      "median_native_step_seconds": 0.8713208090048283,
+      "median_batched_step_seconds": 0.028020927915349603
+    },
+    {
+      "case": "plus_long_1835_i10",
+      "code": 47,
+      "observed_transitions": 16,
+      "identical_observations": [
+        {
+          "image_sha256": "59b21f4b181df34f700c6399657d7c90920e3d450d2ff9bd72279a90d61009ab",
+          "wrist_sha256": "66fcae796e4b6020fbf29412f33e20135cea7e4b8704e1fe0ed913f990ed30e8",
+          "proprio_sha256": "c2ce5a6fadb70c37e8c691f201c776d8fdf9df79832cf2b6eb9ec7d80b80c564",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "f2df9c1bda80af25790d6896943f3600345a86082335e979e8a48d9a584f53cb",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "67c936dc91ea6a4f831a9302bfac66168de3798bedbcf1b9795b41eefed9f342",
+          "wrist_sha256": "a53708d45c938bf507a18ecbf05197f09f3057674f55b8f27bf802377083f43f",
+          "proprio_sha256": "2e3f7db81ab03760990ff1a39c460444cf964aefb3b369a1f5541c2fc812589e",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "f1e9c8fc116232dc983319bc3b9f86a4e4dacf42ad167036b619886177302705",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "46854cd9b275397accbc56b13c15615fb8acd74f49345e9753fcad498209c9fc",
+          "wrist_sha256": "71438b041d9fb07a11cb893e0ec50fbf9aa1a927860404f114e84c0b11704b3e",
+          "proprio_sha256": "55b514ef811e9f7ccce1ac6f86b9effd92f35f8716031b028fefda857889ea4d",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "dbe8d1bf43b83a968ab19cbb43a0277a3cf12fd4a519b55d1097bba7fbf55351",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "0f914274a57b552a3cd512fe11ea7f9c168657bd9a5e71eba024e939b7010a04",
+          "wrist_sha256": "3c707c6b1dca364ea4e2e00ab5dec605ecd5c915e58b6b62add0a4d3260858cd",
+          "proprio_sha256": "50e88ea37bad57b77f47a9871871c331b56dfba4aa5cb889bdcd72ab05a98bcd",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "a728a0bd368b18bed833645c56250e866335331fb6cc77c9ab257fefa530d336",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "41a05cd59d72aea6cf81c3322f2042cf7776d00d8176d140de607e7a7ee8ec75",
+          "wrist_sha256": "89db72cd33b481c7d1c7dbc63274e3f61026a4ef21bf4963a30fe9bb0538ff44",
+          "proprio_sha256": "fed3ff86a228a75e325d659232b9366d19c816130771855ad9a59d51f48aa606",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "0650cd1ef9fd7df09e9e0abf9329aeb86fce36ff878481d6e64fa92d69fc16e7",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "02643591ff2e82dd1014cb19925914098747983ab909af7d8ada99421f03160e",
+          "wrist_sha256": "0cd2a46506d0dbb1912929bcb6262c1eb33685acf8a16911da32ef7d319f7da2",
+          "proprio_sha256": "5de079684abf93ee375aa585abf33c0c72093badd5efd64afb1388d934903654",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "7f43d0e201ba49b4ca88b4f724fa4cbc25f839d83bae1259e6519cdb41934e8d",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "cb4bf429abacf615d4006b8e109e7d198324edd11201bfd949ff081ba36e593b",
+          "wrist_sha256": "2cbcc6afe000860a6a5a9685ece357a45bd33d92e62e7aacb24fc53cb1a4ced3",
+          "proprio_sha256": "4cec486e5ff5739d7860bc078ee5604bd35b7c3af9ab7c025a22ce6d05873bb6",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "e08cd8d0bcf4a614c057622c9fe199dedc00219324c2536ac4857a761afa875d",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "bbefc5d8d7eebe1e2ec49502f73502ac240a7d407677511c0b53e235715fd3a2",
+          "wrist_sha256": "094bd32cbeecee879b4acd280ba023cff99072b42816dca3bfd57318f9ba02f7",
+          "proprio_sha256": "7ad7d4798099abca0abd19acd82339066a6837403d23bd938cee6bd7dec7677c",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "71400eae1af73a587df5ccd3774ab665d54aff4713e7a2ccf17ef768123ac027",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "1900c8810c5c46223d1579ba913982044062c09f711b4639141ec6d521b573fd",
+          "wrist_sha256": "d3dc15df1d1ff09d32d64a797908a8ce04be2a9a716df6c1af8989b4036a07d9",
+          "proprio_sha256": "87c370a14b7f1ea6f20350508df945cd64d1e1fb3b9336392667438b9cb39759",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "ee8e4cc5e649f45df1ac9da7598ce1fff85cfa057abf6cdb8161f46ed2a1c6b5",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "64a0aa742061f8bc81cf5b51b4370850b0253de9b1b5fb1459cc38ed584aecfe",
+          "wrist_sha256": "0b4828498926cf9d79b9e11c0fb6523fc9e337bd21d619c5e73482bea1ba643e",
+          "proprio_sha256": "2d17978f021376e5b0d71dd2f13cd33612a45e6ff25f805159ef4008454e9f15",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "837360079f3a477a8828ef951b6cc5e8f915b64cb54b1691f34d75fa21394c5d",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "3f37e946862851abeb85fba42b063df8d4db2b52550cc8cc5746cad51eb86ea3",
+          "wrist_sha256": "cdb1c90f5d5915dd0cb6db6c8abff0ec640649ff80d3f6db209a2a57630dd1f2",
+          "proprio_sha256": "bb39c96ba54232494dda8cf5789ce26483a56d1ae60e2358dfd730bf45e86427",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "9eba8f9344cd0f555c6c7c41da946089e24a582b6341225bbc45435e07e4b44e",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "e819bad84f3c56ea5b4ffbb999d3f525fa46556a621e9b1578bfe5925a3f9921",
+          "wrist_sha256": "71a8324e5879b593f9bcf604ecc442fd62fe2a07a99e8e22009be9fe96e4c8bd",
+          "proprio_sha256": "735ce0ed6a3b5f5b5bbadd9e08b21b18ad3e964b3d48599c3b07b9a3c9a56b7e",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "da4d763096be0aec0fe49e13211f1bfd457b5c488152df9226bb550397d00df5",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "f16cf33314410513c58a717c269c83f512ca19772ed4a5bc610baddab11ce953",
+          "wrist_sha256": "17bb395a6d0742cc0fb4e34a5161c91c891286159c01dacc53484a110e222433",
+          "proprio_sha256": "bbf046d324816cc3dc753d80ced07ca6dde6e71bdbf6d73750998b554e45059a",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "8c31a5d0ecf04373c96fe8af851fb6556010421f3ee391e94520d915ba614e57",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "6b7e1f0a1b251b5323edc2dfddc716179b430e5285737640938c1f62cab57a24",
+          "wrist_sha256": "c13b0e16bcbf2820a86d3a61be8050b0dbc29c11e6a2c3bca683638003184ad3",
+          "proprio_sha256": "d447fc986a3e0331b08216e01989fe4eb11164b87ee97b746ec1472f893687a6",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "784449e6b09207d72511b03311f167feb49bb227be2c27ae3686d96455dd8125",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "d36614442e3df2be4e2c03a5a1be4fd993caad6572fbbb2256d29b29be46018b",
+          "wrist_sha256": "6c324b56a75e444ee6a3220dc78214ee3fb884b3784cdf35ef2259ee7ce36a58",
+          "proprio_sha256": "c871084170b6087232f7f988a04af47ecec578c11a837c52ff935d404877df4b",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "67be29daf05b7cdd30de3d5c2862bfdca163c012eaec3f2b5a936737a9eb17fc",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "1a8cb3a6550be9371a088eb4c5936c54c3bec7077de2ec0d5e1f9db5dfef092b",
+          "wrist_sha256": "5747f4a4466084c2596f1a6ceb859a7ee7a5fcc8ccf5bb42cb16fc710a134f38",
+          "proprio_sha256": "b900796982f177bdeb541ddf05452a560eccd9ebad76855e8e856458ba760676",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "e84ad7ac2fc73b7808bb9a7a0077cfbbbb9d1c4a057471996474bf62c7627685",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        },
+        {
+          "image_sha256": "70387b384bd5722bafa708abf18a4b412799b36f6c1518dd307b6ef60309f0bb",
+          "wrist_sha256": "9fea9c6c2f0ca616600d8ca9ee3ff13644b83d0a30e9759df8894ff111190739",
+          "proprio_sha256": "3ee459a96f15784413d6bf6869ca4339b82c615790c7a1e7644a6bc71db7b733",
+          "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+          "post_warmup_simulator_state_sha256": "f9be7e5d4f45c40ebc5364ae2ffca15cebea37945fdfe59bfbb05b85df9f52a6",
+          "goal_before_policy": false,
+          "robot": "OnTheGroundPanda",
+          "noise_code": 47,
+          "camera_settings": {
+            "agentview": {
+              "position": [
+                0.6066,
+                0.0,
+                0.96
+              ],
+              "quaternion": [
+                0.6182262875406312,
+                0.34321459379479885,
+                0.34321459379479885,
+                0.6182262875406312
+              ],
+              "vertical_fov": 45.0
+            },
+            "robot0_eye_in_hand": {
+              "position": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "quaternion": [
+                0.0,
+                0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "vertical_fov": 75.0
+            }
+          }
+        }
+      ],
+      "identical_rng": [
+        "9da954a1fa61de0ecf7ecd40aeb8b2a4164cfb4dd1132e5ac41029bb11093c42",
+        "083f42204556a48d7b48d75433eba1b4fe10a34e9ae95793a774cbf6bc8aa9a1",
+        "4e9b9b61aef923aea71ff7a83c0d4838d7045ee5435807bfee5baa2a792c8908",
+        "54b8a7f0b574c01e9f40eb27108c982a4d599c960f1bddd1adab10aa17477140",
+        "c09bcc82758bf6f649af3865fb3f30911c6fefdde81742e26971163a9b304cd1",
+        "7a4e4b60eac5ce41818f4165c7dc909cc2587c2870845620a556e70f255a6279",
+        "759a318c98300076ebb3b94a1c7e008fc1213f73faf74974c5991c4a54cb0446",
+        "d41a477c07fa84a504ebd28363946e46271a6a92d6ba6190de093f5f065e36b6",
+        "a531c46b90b5473994daff135e5f63cc2e33871bde5659224938065710be1bba",
+        "398108a0cd10297f4e4d8952b76b3c9e02d082b1d0442c77a100925a584b6b8e",
+        "c0b59b58f52b58e32615c1a9f46dd79480df0f7593b27b969a5bb665c86473a3",
+        "8be3cfff77cb51d40688afa9469b0f75d28389f596db0bbf3c78a2fd2ca872e4",
+        "dfd3a24523b6a655aa40f8ea7b8efdd8b173939669d636a44ec7c3db79572d6e",
+        "5b9bf48cb80e6e81d96d19b9d7dcffd92bb6a2296082b18267be354467f208df",
+        "eeddbf6212a1310f50714ff54f2971682463a8717ba6ae955623f11a0d3e8e1a",
+        "c0b21108a32c4a048365f15f955dbb96344f8ece9720979737599565fe91db39",
+        "80a9cc34b7cf8d769096ebb95f82b341ce11536eef13b92f51347d6ae8b90853"
+      ],
+      "median_native_step_seconds": 0.8567273186054081,
+      "median_batched_step_seconds": 0.023350251140072942
+    }
+  ],
+  "fixed_pulse": [
+    [
+      0.05,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      0.05,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      0.05,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      0.05,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      0.05,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      0.05,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      0.05,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      0.05,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      -0.05,
+      0.025,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      -0.05,
+      0.025,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      -0.05,
+      0.025,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      -0.05,
+      0.025,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      -0.05,
+      0.025,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      -0.05,
+      0.025,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      -0.05,
+      0.025,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      -0.05,
+      0.025,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ]
+  ],
+  "trained_policy_calls": 0,
+  "new_policy_rollouts": 0,
+  "scope": "Fixed-pulse renderer parity; native scored evaluation unchanged."
+}

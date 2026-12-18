@@ -1,0 +1,2540 @@
+{
+  "plan_sha256": "fd1b77e781aaacfa9785cea027baa8cc49ec4dc9d5bcd761df38c4375c8f528b",
+  "stats": {
+    "all_cases": {
+      "cases": 40,
+      "phases": {
+        "start": {
+          "xyz_rms_median": 0.0680736765467581,
+          "rotation_rms_median": 0.01709675386672167,
+          "early_gripper": 0,
+          "missed_gripper": 0
+        },
+        "lead32": {
+          "xyz_rms_median": 0.11081803917882949,
+          "rotation_rms_median": 0.021547406610994052,
+          "early_gripper": 0,
+          "missed_gripper": 0
+        },
+        "lead16": {
+          "xyz_rms_median": 0.07096109334111994,
+          "rotation_rms_median": 0.013328376089881147,
+          "early_gripper": 43,
+          "missed_gripper": 16
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "median_cosine": -0.1694046339625222,
+          "median_paired_rms_change": 0.019389714748650727,
+          "improves": 11,
+          "worsens": 29
+        },
+        "start_to_16": {
+          "median_cosine": 0.063318579538449,
+          "median_paired_rms_change": 0.014222043161149486,
+          "improves": 11,
+          "worsens": 29
+        },
+        "lead32_to_16": {
+          "median_cosine": 0.7246714896525754,
+          "median_paired_rms_change": 0.001019286337130526,
+          "improves": 18,
+          "worsens": 22
+        }
+      }
+    },
+    "common_failures": {
+      "cases": 23,
+      "phases": {
+        "start": {
+          "xyz_rms_median": 0.08204001806649033,
+          "rotation_rms_median": 0.017355222361092118,
+          "early_gripper": 0,
+          "missed_gripper": 0
+        },
+        "lead32": {
+          "xyz_rms_median": 0.15235131043233863,
+          "rotation_rms_median": 0.022696813086205626,
+          "early_gripper": 0,
+          "missed_gripper": 0
+        },
+        "lead16": {
+          "xyz_rms_median": 0.09592533953035624,
+          "rotation_rms_median": 0.01501026642909077,
+          "early_gripper": 33,
+          "missed_gripper": 15
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "median_cosine": -0.14483922356329623,
+          "median_paired_rms_change": 0.017711440269680884,
+          "improves": 7,
+          "worsens": 16
+        },
+        "start_to_16": {
+          "median_cosine": 0.22980350685745046,
+          "median_paired_rms_change": 0.015400834612073602,
+          "improves": 8,
+          "worsens": 15
+        },
+        "lead32_to_16": {
+          "median_cosine": 0.7513083133040208,
+          "median_paired_rms_change": 0.0016685039318999964,
+          "improves": 11,
+          "worsens": 12
+        }
+      }
+    },
+    "at_least_one_succeeds": {
+      "cases": 17,
+      "phases": {
+        "start": {
+          "xyz_rms_median": 0.047061986800260476,
+          "rotation_rms_median": 0.01086342163011137,
+          "early_gripper": 0,
+          "missed_gripper": 0
+        },
+        "lead32": {
+          "xyz_rms_median": 0.07683160161641009,
+          "rotation_rms_median": 0.014072794191307657,
+          "early_gripper": 0,
+          "missed_gripper": 0
+        },
+        "lead16": {
+          "xyz_rms_median": 0.06091903951151757,
+          "rotation_rms_median": 0.012505908255364923,
+          "early_gripper": 10,
+          "missed_gripper": 1
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "median_cosine": -0.4586669091238796,
+          "median_paired_rms_change": 0.03157365244725589,
+          "improves": 4,
+          "worsens": 13
+        },
+        "start_to_16": {
+          "median_cosine": 0.035120347486755486,
+          "median_paired_rms_change": 0.008917441551991007,
+          "improves": 3,
+          "worsens": 14
+        },
+        "lead32_to_16": {
+          "median_cosine": 0.6046696954740166,
+          "median_paired_rms_change": 0.00037006874236105575,
+          "improves": 7,
+          "worsens": 10
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "case": "plus_t00_c1_v0_i07",
+      "task": 0,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.07058395076643664,
+          "rotation_rms": 0.017534283958874894,
+          "xyz_clean_minus_plus": [
+            -0.0922393798828125,
+            0.001773834228515625,
+            -0.05161285400390625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.011656506460784337,
+          "rotation_rms": 0.011794734315984826,
+          "xyz_clean_minus_plus": [
+            -0.00812530517578125,
+            -0.0025177001953125,
+            0.013275146484375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.04518122030484903,
+          "rotation_rms": 0.006184261506856471,
+          "xyz_clean_minus_plus": [
+            -0.039825439453125,
+            -0.0070953369140625,
+            0.04669189453125
+          ],
+          "early_gripper_commands": 3,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.06181445611627962,
+          "clipped_error": 0.06181445611627962,
+          "cosine": 0.03590182536962336
+        },
+        "start_to_16": {
+          "error": 0.07023102944072851,
+          "clipped_error": 0.07023102944072851,
+          "cosine": 0.1915538865329924
+        },
+        "lead32_to_16": {
+          "error": 0.03851414405725402,
+          "clipped_error": 0.03851414405725402,
+          "cosine": 0.9869219304423263
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c1_v0_i08",
+      "task": 0,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.026673982514348486,
+          "rotation_rms": 0.0026989489706035425,
+          "xyz_clean_minus_plus": [
+            -0.0299835205078125,
+            0.00263214111328125,
+            -0.008697509765625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.04160301212686462,
+          "rotation_rms": 0.004544948184788584,
+          "xyz_clean_minus_plus": [
+            0.040283203125,
+            0.01888275146484375,
+            0.0347900390625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.06223229354932804,
+          "rotation_rms": 0.0064679425053664015,
+          "xyz_clean_minus_plus": [
+            -0.0922393798828125,
+            -0.0043487548828125,
+            -0.033416748046875
+          ],
+          "early_gripper_commands": 1,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.05506194078546967,
+          "clipped_error": 0.05506194078546967,
+          "cosine": -0.8255261857334621
+        },
+        "start_to_16": {
+          "error": 0.04658485747406759,
+          "clipped_error": 0.04658485747406759,
+          "cosine": 0.9896485209983137
+        },
+        "lead32_to_16": {
+          "error": 0.09079094092663588,
+          "clipped_error": 0.09079094092663588,
+          "cosine": -0.8943811889951799
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c1_v1_i07",
+      "task": 0,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.047061986800260476,
+          "rotation_rms": 0.016630860180287897,
+          "xyz_clean_minus_plus": [
+            -0.063629150390625,
+            -0.035190582275390625,
+            -0.019512176513671875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.019234246833027182,
+          "rotation_rms": 0.011071102537442179,
+          "xyz_clean_minus_plus": [
+            0.02460479736328125,
+            -0.00240325927734375,
+            0.016937255859375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.03425691599091487,
+          "rotation_rms": 0.002396176455460014,
+          "xyz_clean_minus_plus": [
+            0.039825439453125,
+            -0.0084686279296875,
+            0.00732421875
+          ],
+          "early_gripper_commands": 1,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.058880176673047534,
+          "clipped_error": 0.058880176673047534,
+          "cosine": -0.8029381733557038
+        },
+        "start_to_16": {
+          "error": 0.06818183660189457,
+          "clipped_error": 0.06818183660189457,
+          "cosine": -0.7638370521555612
+        },
+        "lead32_to_16": {
+          "error": 0.026895157790106105,
+          "clipped_error": 0.026895157790106105,
+          "cosine": 0.906890960675699
+        }
+      }
+    },
+    {
+      "case": "plus_t00_c1_v1_i08",
+      "task": 0,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.012930979743355572,
+          "rotation_rms": 0.006372729647481844,
+          "xyz_clean_minus_plus": [
+            -0.00537872314453125,
+            -0.015048980712890625,
+            -0.005092620849609375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.022775851204800388,
+          "rotation_rms": 0.009803695388323081,
+          "xyz_clean_minus_plus": [
+            0.002346038818359375,
+            0.0052642822265625,
+            0.03387451171875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.03495953080208316,
+          "rotation_rms": 0.0064836200048391315,
+          "xyz_clean_minus_plus": [
+            0.03753662109375,
+            0.01178741455078125,
+            -0.0384521484375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.028084735497291735,
+          "clipped_error": 0.028084735497291735,
+          "cosine": -0.4586669091238796
+        },
+        "start_to_16": {
+          "error": 0.03792437457205057,
+          "clipped_error": 0.03792437457205057,
+          "cosine": -0.19882440704900117
+        },
+        "lead32_to_16": {
+          "error": 0.04882646721767518,
+          "clipped_error": 0.04882646721767518,
+          "cosine": -0.6096423639307049
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c1_v0_i07",
+      "task": 1,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.10852430903382275,
+          "rotation_rms": 0.020100171149873933,
+          "xyz_clean_minus_plus": [
+            -0.085601806640625,
+            0.15094757080078125,
+            -0.03421783447265625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.0720407169331195,
+          "rotation_rms": 0.031279347793793065,
+          "xyz_clean_minus_plus": [
+            0.10162353515625,
+            -0.0144195556640625,
+            -0.029296875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.06160068771077406,
+          "rotation_rms": 0.02970820216586176,
+          "xyz_clean_minus_plus": [
+            -0.0830841064453125,
+            -0.05756378173828125,
+            -0.0091552734375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.14899647902895016,
+          "clipped_error": 0.14899647902895016,
+          "cosine": -0.522964739131562
+        },
+        "start_to_16": {
+          "error": 0.12273957844879085,
+          "clipped_error": 0.12273957844879085,
+          "cosine": -0.07039711631584118
+        },
+        "lead32_to_16": {
+          "error": 0.11175505754227874,
+          "clipped_error": 0.11175505754227874,
+          "cosine": -0.6780119852952118
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c1_v0_i08",
+      "task": 1,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.12413265223600504,
+          "rotation_rms": 0.02279044319094606,
+          "xyz_clean_minus_plus": [
+            -0.1654815673828125,
+            0.11426925659179688,
+            -0.043773651123046875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.10806325693124635,
+          "rotation_rms": 0.06617899892698714,
+          "xyz_clean_minus_plus": [
+            0.1318359375,
+            -0.03021240234375,
+            0.11077880859375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.07994892001169614,
+          "rotation_rms": 0.01320928008894137,
+          "xyz_clean_minus_plus": [
+            0.0311279296875,
+            -0.0272369384765625,
+            0.128173828125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.2141857960381216,
+          "clipped_error": 0.2141857960381216,
+          "cosine": -0.8370352420544519
+        },
+        "start_to_16": {
+          "error": 0.17251221559975594,
+          "clipped_error": 0.17251221559975594,
+          "cosine": -0.5005266002035135
+        },
+        "lead32_to_16": {
+          "error": 0.06188619479864308,
+          "clipped_error": 0.06188619479864308,
+          "cosine": 0.8122495212957482
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c1_v1_i07",
+      "task": 1,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.09837832822453793,
+          "rotation_rms": 0.017852161402260428,
+          "xyz_clean_minus_plus": [
+            -0.1453399658203125,
+            -0.0482940673828125,
+            -0.03673553466796875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.10819059821891513,
+          "rotation_rms": 0.020332424958759674,
+          "xyz_clean_minus_plus": [
+            0.15289306640625,
+            -0.07335662841796875,
+            0.04852294921875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.057717718498165496,
+          "rotation_rms": 0.013447472090820922,
+          "xyz_clean_minus_plus": [
+            0.0494384765625,
+            -0.04589080810546875,
+            -0.06866455078125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.18334279177850574,
+          "clipped_error": 0.18334279177850574,
+          "cosine": -0.7365382959370148
+        },
+        "start_to_16": {
+          "error": 0.11502598932517623,
+          "clipped_error": 0.11502598932517623,
+          "cosine": -0.16139335998047316
+        },
+        "lead32_to_16": {
+          "error": 0.0929501459922519,
+          "clipped_error": 0.0929501459922519,
+          "cosine": 0.44725005623208364
+        }
+      }
+    },
+    {
+      "case": "plus_t01_c1_v1_i08",
+      "task": 1,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.06283832077213593,
+          "rotation_rms": 0.0054693469811566645,
+          "xyz_clean_minus_plus": [
+            -0.08514404296875,
+            -0.022287368774414062,
+            -0.00812530517578125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.13078429075008086,
+          "rotation_rms": 0.06540380125896803,
+          "xyz_clean_minus_plus": [
+            0.20782470703125,
+            -0.074615478515625,
+            0.03204345703125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.08270122906940308,
+          "rotation_rms": 0.02370317626287979,
+          "xyz_clean_minus_plus": [
+            0.006866455078125,
+            -0.050811767578125,
+            -0.1263427734375
+          ],
+          "early_gripper_commands": 1,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.1748434342477546,
+          "clipped_error": 0.1748434342477546,
+          "cosine": -0.8261262822516441
+        },
+        "start_to_16": {
+          "error": 0.09161867062139409,
+          "clipped_error": 0.09161867062139409,
+          "cosine": 0.1306378118734265
+        },
+        "lead32_to_16": {
+          "error": 0.15051470938492867,
+          "clipped_error": 0.15051470938492867,
+          "cosine": 0.0384540828169026
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c1_v0_i07",
+      "task": 2,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.03007839204891047,
+          "rotation_rms": 0.014811923828848899,
+          "xyz_clean_minus_plus": [
+            0.04543304443359375,
+            -0.0030040740966796875,
+            0.024433135986328125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.21693458565144935,
+          "rotation_rms": 0.040129976770733995,
+          "xyz_clean_minus_plus": [
+            -0.0006866455078125,
+            0.026092529296875,
+            -0.3742218017578125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.059767237342328416,
+          "rotation_rms": 0.014177453425668963,
+          "xyz_clean_minus_plus": [
+            0.0263214111328125,
+            0.0318145751953125,
+            0.077362060546875
+          ],
+          "early_gripper_commands": 1,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.2326356180771342,
+          "clipped_error": 0.2326356180771342,
+          "cosine": -0.4773427207907726
+        },
+        "start_to_16": {
+          "error": 0.04968420140830113,
+          "clipped_error": 0.04968420140830113,
+          "cosine": 0.6599533953330079
+        },
+        "lead32_to_16": {
+          "error": 0.2631328291404993,
+          "clipped_error": 0.2631328291404993,
+          "cosine": -0.8553793628903372
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c1_v0_i08",
+      "task": 2,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.010881018568372952,
+          "rotation_rms": 0.009134696673249032,
+          "xyz_clean_minus_plus": [
+            -0.0009441375732421875,
+            0.0030040740966796875,
+            -0.017852783203125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.119893671464079,
+          "rotation_rms": 0.011156727529394036,
+          "xyz_clean_minus_plus": [
+            -0.01190185546875,
+            0.0620269775390625,
+            -0.19443511962890625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.2331749266590066,
+          "rotation_rms": 0.05288130344746285,
+          "xyz_clean_minus_plus": [
+            -0.14940261840820312,
+            0.01865386962890625,
+            -0.373992919921875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.10971866715970478,
+          "clipped_error": 0.10971866715970478,
+          "cosine": 0.9899328868427232
+        },
+        "start_to_16": {
+          "error": 0.22337745297315695,
+          "clipped_error": 0.22337745297315695,
+          "cosine": 0.9405138092397932
+        },
+        "lead32_to_16": {
+          "error": 0.1336668942072261,
+          "clipped_error": 0.1336668942072261,
+          "cosine": 0.9178817903988005
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c1_v1_i07",
+      "task": 2,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.011783432519378493,
+          "rotation_rms": 0.01086342163011137,
+          "xyz_clean_minus_plus": [
+            0.015249252319335938,
+            -0.0031185150146484375,
+            0.011959075927734375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.17544082619299348,
+          "rotation_rms": 0.03307774288521952,
+          "xyz_clean_minus_plus": [
+            0.047149658203125,
+            0.06214141845703125,
+            -0.28564453125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.03933528188369327,
+          "rotation_rms": 0.01896655240961885,
+          "xyz_clean_minus_plus": [
+            -0.03742218017578125,
+            0.02986907958984375,
+            0.012359619140625
+          ],
+          "early_gripper_commands": 2,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.18120467977194796,
+          "clipped_error": 0.18120467977194796,
+          "cosine": -0.4973806929428719
+        },
+        "start_to_16": {
+          "error": 0.04494097301423229,
+          "clipped_error": 0.04494097301423229,
+          "cosine": -0.5316029932803139
+        },
+        "lead32_to_16": {
+          "error": 0.18183951246950256,
+          "clipped_error": 0.18183951246950256,
+          "cosine": -0.23485099263229103
+        }
+      }
+    },
+    {
+      "case": "plus_t02_c1_v1_i08",
+      "task": 2,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.004560198949289126,
+          "rotation_rms": 0.008473701854962774,
+          "xyz_clean_minus_plus": [
+            0.0007152557373046875,
+            0.0047206878662109375,
+            0.002346038818359375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.11882766674638076,
+          "rotation_rms": 0.009845965144233942,
+          "xyz_clean_minus_plus": [
+            0.0478363037109375,
+            0.13092041015625,
+            -0.1457977294921875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.22674302231869042,
+          "rotation_rms": 0.04951286054693733,
+          "xyz_clean_minus_plus": [
+            -0.12851715087890625,
+            0.021343231201171875,
+            -0.37021636962890625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.11799426347263567,
+          "clipped_error": 0.11799426347263567,
+          "cosine": 0.28908765030761396
+        },
+        "start_to_16": {
+          "error": 0.2280240591370896,
+          "clipped_error": 0.2280240591370896,
+          "cosine": -0.41176533744067406
+        },
+        "lead32_to_16": {
+          "error": 0.17670716615881452,
+          "clipped_error": 0.17670716615881452,
+          "cosine": 0.6394755824555285
+        }
+      }
+    },
+    {
+      "case": "plus_t03_c1_v0_i07",
+      "task": 3,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.013593321911159124,
+          "rotation_rms": 0.004474018238319281,
+          "xyz_clean_minus_plus": [
+            0.015535354614257812,
+            0.00652313232421875,
+            -0.01178741455078125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.08884399630215223,
+          "rotation_rms": 0.013821452777714816,
+          "xyz_clean_minus_plus": [
+            0.0981903076171875,
+            0.11272430419921875,
+            -0.0347900390625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.052596164842070484,
+          "rotation_rms": 0.012505908255364923,
+          "xyz_clean_minus_plus": [
+            0.049495697021484375,
+            0.06834983825683594,
+            0.024261474609375
+          ],
+          "early_gripper_commands": 1,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.07908005616599602,
+          "clipped_error": 0.07908005616599602,
+          "cosine": 0.846218663298133
+        },
+        "start_to_16": {
+          "error": 0.04783407062355875,
+          "clipped_error": 0.04783407062355875,
+          "cosine": 0.5144058838481106
+        },
+        "lead32_to_16": {
+          "error": 0.05296623358443154,
+          "clipped_error": 0.05296623358443154,
+          "cosine": 0.8696535516348648
+        }
+      }
+    },
+    {
+      "case": "plus_t03_c1_v0_i08",
+      "task": 3,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.00794114702267688,
+          "rotation_rms": 0.009734588924707684,
+          "xyz_clean_minus_plus": [
+            0.0018024444580078125,
+            -0.003833770751953125,
+            -0.010986328125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.05130902540288895,
+          "rotation_rms": 0.007014946248143457,
+          "xyz_clean_minus_plus": [
+            0.007781982421875,
+            0.047149658203125,
+            -0.069122314453125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.062462030552394784,
+          "rotation_rms": 0.01059340231709869,
+          "xyz_clean_minus_plus": [
+            0.019283294677734375,
+            0.09859085083007812,
+            -0.035247802734375
+          ],
+          "early_gripper_commands": 1,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.04778829074701284,
+          "clipped_error": 0.04778829074701284,
+          "cosine": 0.5989720020845524
+        },
+        "start_to_16": {
+          "error": 0.06259688289471661,
+          "clipped_error": 0.06259688289471661,
+          "cosine": 0.035120347486755486
+        },
+        "lead32_to_16": {
+          "error": 0.03784206605630934,
+          "clipped_error": 0.03784206605630934,
+          "cosine": 0.8087030462209062
+        }
+      }
+    },
+    {
+      "case": "plus_t03_c1_v1_i07",
+      "task": 3,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.12000595461733497,
+          "rotation_rms": 0.04595386309570148,
+          "xyz_clean_minus_plus": [
+            -0.032444000244140625,
+            0.05295753479003906,
+            0.17103195190429688
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.15235131043233863,
+          "rotation_rms": 0.044623126916199594,
+          "xyz_clean_minus_plus": [
+            0.13458251953125,
+            0.218353271484375,
+            -0.04486083984375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.1406411098712318,
+          "rotation_rms": 0.0546323599367458,
+          "xyz_clean_minus_plus": [
+            0.12176513671875,
+            0.1911449432373047,
+            0.075531005859375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 2
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.18591482838678575,
+          "clipped_error": 0.18591482838678575,
+          "cosine": -0.010037526594269791
+        },
+        "start_to_16": {
+          "error": 0.13449701748572282,
+          "clipped_error": 0.13449701748572282,
+          "cosine": 0.4391787388084418
+        },
+        "lead32_to_16": {
+          "error": 0.07674735523335854,
+          "clipped_error": 0.07674735523335854,
+          "cosine": 0.8799403985086774
+        }
+      }
+    },
+    {
+      "case": "plus_t03_c1_v1_i08",
+      "task": 3,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.05172972124873983,
+          "rotation_rms": 0.009524978241309595,
+          "xyz_clean_minus_plus": [
+            0.010614395141601562,
+            -0.04517555236816406,
+            0.06849288940429688
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.18793619350779087,
+          "rotation_rms": 0.03166558506096293,
+          "xyz_clean_minus_plus": [
+            0.2657318115234375,
+            0.11444091796875,
+            -0.098876953125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.10415886111494138,
+          "rotation_rms": 0.034136733829401626,
+          "xyz_clean_minus_plus": [
+            0.067291259765625,
+            0.10774612426757812,
+            -0.124053955078125
+          ],
+          "early_gripper_commands": 3,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.20900418273541144,
+          "clipped_error": 0.20900418273541144,
+          "cosine": -0.3605969490529777
+        },
+        "start_to_16": {
+          "error": 0.1468469427999378,
+          "clipped_error": 0.1468469427999378,
+          "cosine": -0.8611390339717266
+        },
+        "lead32_to_16": {
+          "error": 0.11701543290270769,
+          "clipped_error": 0.11701543290270769,
+          "cosine": 0.7824386176606424
+        }
+      }
+    },
+    {
+      "case": "plus_t04_c1_v0_i07",
+      "task": 4,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.10686364094473855,
+          "rotation_rms": 0.012957357660957748,
+          "xyz_clean_minus_plus": [
+            0.0070667266845703125,
+            -0.03490447998046875,
+            -0.1812744140625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.21925828625797567,
+          "rotation_rms": 0.022696813086205626,
+          "xyz_clean_minus_plus": [
+            -0.01922607421875,
+            -0.0771331787109375,
+            -0.355682373046875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.09592533953035624,
+          "rotation_rms": 0.03124899900664424,
+          "xyz_clean_minus_plus": [
+            0.0217437744140625,
+            0.14591217041015625,
+            -0.06500244140625
+          ],
+          "early_gripper_commands": 4,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.12149921690705709,
+          "clipped_error": 0.12149921690705709,
+          "cosine": 0.9955872583940256
+        },
+        "start_to_16": {
+          "error": 0.12655142580207243,
+          "clipped_error": 0.12655142580207243,
+          "cosine": 0.22980350685745046
+        },
+        "lead32_to_16": {
+          "error": 0.21411766284284123,
+          "clipped_error": 0.21411766284284123,
+          "cosine": 0.19483808808118475
+        }
+      }
+    },
+    {
+      "case": "plus_t04_c1_v0_i08",
+      "task": 4,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.13295979431275493,
+          "rotation_rms": 0.026061337668397997,
+          "xyz_clean_minus_plus": [
+            -0.019683837890625,
+            -0.17795562744140625,
+            -0.14133453369140625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.2027667982470569,
+          "rotation_rms": 0.024505753579424402,
+          "xyz_clean_minus_plus": [
+            -0.09675979614257812,
+            0.0872039794921875,
+            -0.31585693359375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.09070278454132649,
+          "rotation_rms": 0.05030474439003753,
+          "xyz_clean_minus_plus": [
+            -0.02941131591796875,
+            0.0029754638671875,
+            -0.140533447265625
+          ],
+          "early_gripper_commands": 4,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.19435270110748196,
+          "clipped_error": 0.19435270110748196,
+          "cosine": 0.39812676917813966
+        },
+        "start_to_16": {
+          "error": 0.11088850564326899,
+          "clipped_error": 0.11088850564326899,
+          "cosine": 0.6078471108004017
+        },
+        "lead32_to_16": {
+          "error": 0.12439994931971488,
+          "clipped_error": 0.12439994931971488,
+          "cosine": 0.9679637157076295
+        }
+      }
+    },
+    {
+      "case": "plus_t04_c1_v1_i07",
+      "task": 4,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.13310574661099586,
+          "rotation_rms": 0.018364581902903365,
+          "xyz_clean_minus_plus": [
+            -0.2277660369873047,
+            -0.01018524169921875,
+            0.005779266357421875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.10402656362107189,
+          "rotation_rms": 0.05022683962125972,
+          "xyz_clean_minus_plus": [
+            0.0281524658203125,
+            0.04669189453125,
+            -0.14923095703125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.12138465003401383,
+          "rotation_rms": 0.027651354502385726,
+          "xyz_clean_minus_plus": [
+            0.0817108154296875,
+            -0.0803375244140625,
+            -0.1590728759765625
+          ],
+          "early_gripper_commands": 1,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.1825554372360721,
+          "clipped_error": 0.1825554372360721,
+          "cosine": -0.21388644213985064
+        },
+        "start_to_16": {
+          "error": 0.21106179072896877,
+          "clipped_error": 0.21106179072896877,
+          "cosine": -0.4184996990846572
+        },
+        "lead32_to_16": {
+          "error": 0.09104866499480836,
+          "clipped_error": 0.09104866499480836,
+          "cosine": 0.7155469324613926
+        }
+      }
+    },
+    {
+      "case": "plus_t04_c1_v1_i08",
+      "task": 4,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.09847583914662852,
+          "rotation_rms": 0.01290265982465384,
+          "xyz_clean_minus_plus": [
+            0.009555816650390625,
+            -0.15855789184570312,
+            0.021686553955078125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.21033123122090827,
+          "rotation_rms": 0.029755761703019776,
+          "xyz_clean_minus_plus": [
+            -0.062041282653808594,
+            -0.1430511474609375,
+            -0.2831268310546875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.18359880744785975,
+          "rotation_rms": 0.038779216796135454,
+          "xyz_clean_minus_plus": [
+            -0.0354766845703125,
+            -0.2400970458984375,
+            -0.16204833984375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 2
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.2053630361950277,
+          "clipped_error": 0.2053630361950277,
+          "cosine": 0.3077829671777066
+        },
+        "start_to_16": {
+          "error": 0.139517963305268,
+          "clipped_error": 0.139517963305268,
+          "cosine": 0.7313305444724613
+        },
+        "lead32_to_16": {
+          "error": 0.11653940757565202,
+          "clipped_error": 0.11653940757565202,
+          "cosine": 0.8738527818701616
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c1_v0_i07",
+      "task": 5,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.10612032542552774,
+          "rotation_rms": 0.02710315455758971,
+          "xyz_clean_minus_plus": [
+            -0.0780487060546875,
+            0.04314422607421875,
+            -0.1604461669921875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.16310478129423034,
+          "rotation_rms": 0.02750051689835368,
+          "xyz_clean_minus_plus": [
+            0.05321502685546875,
+            0.10351181030273438,
+            0.245361328125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.03437434241859005,
+          "rotation_rms": 0.00921813947259144,
+          "xyz_clean_minus_plus": [
+            -0.01739501953125,
+            0.039153099060058594,
+            0.010986328125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.2527283981173311,
+          "clipped_error": 0.2527283981173311,
+          "cosine": -0.7834423588611181
+        },
+        "start_to_16": {
+          "error": 0.10750571169290346,
+          "clipped_error": 0.10750571169290346,
+          "cosine": 0.15816945883414446
+        },
+        "lead32_to_16": {
+          "error": 0.1479279080752002,
+          "clipped_error": 0.1479279080752002,
+          "cosine": 0.48477334113272635
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c1_v0_i08",
+      "task": 5,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.08049176426860083,
+          "rotation_rms": 0.0260087010092542,
+          "xyz_clean_minus_plus": [
+            0.051784515380859375,
+            0.010271072387695312,
+            -0.12788772583007812
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.07230673889854572,
+          "rotation_rms": 0.026904604205258018,
+          "xyz_clean_minus_plus": [
+            0.01842498779296875,
+            0.0968170166015625,
+            0.01007080078125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.06126855094886673,
+          "rotation_rms": 0.012564149502867902,
+          "xyz_clean_minus_plus": [
+            -0.0794219970703125,
+            0.0235748291015625,
+            -0.062255859375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 1
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.10568186720653497,
+          "clipped_error": 0.10568186720653497,
+          "cosine": 0.04819649683965857
+        },
+        "start_to_16": {
+          "error": 0.08606541802697866,
+          "clipped_error": 0.08606541802697866,
+          "cosine": 0.28533054281855624
+        },
+        "lead32_to_16": {
+          "error": 0.08304955155362627,
+          "clipped_error": 0.08304955155362627,
+          "cosine": 0.01871413380404745
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c1_v1_i07",
+      "task": 5,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.1373600328897289,
+          "rotation_rms": 0.03145187486054554,
+          "xyz_clean_minus_plus": [
+            -0.15941619873046875,
+            0.10062217712402344,
+            -0.1439666748046875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.221033708380863,
+          "rotation_rms": 0.017458228570409417,
+          "xyz_clean_minus_plus": [
+            0.16199111938476562,
+            0.30487060546875,
+            -0.14202117919921875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.16927086589977022,
+          "rotation_rms": 0.006508008920433635,
+          "xyz_clean_minus_plus": [
+            -0.1064300537109375,
+            0.20640850067138672,
+            -0.170745849609375
+          ],
+          "early_gripper_commands": 2,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.22526602504203055,
+          "clipped_error": 0.22526602504203055,
+          "cosine": 0.2857072851673689
+        },
+        "start_to_16": {
+          "error": 0.07656654949158503,
+          "clipped_error": 0.07656654949158503,
+          "cosine": 0.9114421037554247
+        },
+        "lead32_to_16": {
+          "error": 0.16876188987603832,
+          "clipped_error": 0.16876188987603832,
+          "cosine": 0.6499447928523286
+        }
+      }
+    },
+    {
+      "case": "plus_t05_c1_v1_i08",
+      "task": 5,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.08204001806649033,
+          "rotation_rms": 0.02137849749455491,
+          "xyz_clean_minus_plus": [
+            0.07452964782714844,
+            0.06494522094726562,
+            -0.09778976440429688
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.2474655478739739,
+          "rotation_rms": 0.03911204501811762,
+          "xyz_clean_minus_plus": [
+            0.13092041015625,
+            0.371246337890625,
+            -0.155181884765625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.17806634188089465,
+          "rotation_rms": 0.014513012999364666,
+          "xyz_clean_minus_plus": [
+            -0.123138427734375,
+            0.16571044921875,
+            -0.221099853515625
+          ],
+          "early_gripper_commands": 3,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.1870528672131505,
+          "clipped_error": 0.1870528672131505,
+          "cosine": 0.8335312358817781
+        },
+        "start_to_16": {
+          "error": 0.15060585772601998,
+          "clipped_error": 0.15060585772601998,
+          "cosine": 0.5516870549601377
+        },
+        "lead32_to_16": {
+          "error": 0.19557672747485794,
+          "clipped_error": 0.19557672747485794,
+          "cosine": 0.6227224069491731
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c1_v0_i07",
+      "task": 6,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.11495478654683795,
+          "rotation_rms": 0.03506437855428244,
+          "xyz_clean_minus_plus": [
+            -0.16416549682617188,
+            -0.06134033203125,
+            -0.06780624389648438
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.04937998525812006,
+          "rotation_rms": 0.021037610526935775,
+          "xyz_clean_minus_plus": [
+            -0.01132965087890625,
+            0.0368499755859375,
+            0.05218505859375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.04735734253451659,
+          "rotation_rms": 0.009157095513274016,
+          "xyz_clean_minus_plus": [
+            -0.05035400390625,
+            -0.0054931640625,
+            -0.012359619140625
+          ],
+          "early_gripper_commands": 3,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.12974800164395392,
+          "clipped_error": 0.12974800164395392,
+          "cosine": -0.3230773239879219
+        },
+        "start_to_16": {
+          "error": 0.08785591085653334,
+          "clipped_error": 0.08785591085653334,
+          "cosine": 0.9636563756839809
+        },
+        "lead32_to_16": {
+          "error": 0.06189116780825644,
+          "clipped_error": 0.06189116780825644,
+          "cosine": -0.08185963913330205
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c1_v0_i08",
+      "task": 6,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.07620688239189673,
+          "rotation_rms": 0.017355222361092118,
+          "xyz_clean_minus_plus": [
+            -0.1146697998046875,
+            0.0482940673828125,
+            -0.04154205322265625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.07222219358981839,
+          "rotation_rms": 0.013667892144327365,
+          "xyz_clean_minus_plus": [
+            -0.03650665283203125,
+            -0.060596466064453125,
+            0.0787353515625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.08103462194927212,
+          "rotation_rms": 0.01259953343591629,
+          "xyz_clean_minus_plus": [
+            -0.0203704833984375,
+            0.01590728759765625,
+            0.1300048828125
+          ],
+          "early_gripper_commands": 3,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.11087153628645742,
+          "clipped_error": 0.11087153628645742,
+          "cosine": -0.14483922356329623
+        },
+        "start_to_16": {
+          "error": 0.11761544365470632,
+          "clipped_error": 0.11761544365470632,
+          "cosine": -0.13208275746401973
+        },
+        "lead32_to_16": {
+          "error": 0.06020057319402927,
+          "clipped_error": 0.06020057319402927,
+          "cosine": 0.7138713894705304
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c1_v1_i07",
+      "task": 6,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.224601142767425,
+          "rotation_rms": 0.02021810031096797,
+          "xyz_clean_minus_plus": [
+            -0.3694725036621094,
+            -0.030927658081054688,
+            -0.049724578857421875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.17694811166520436,
+          "rotation_rms": 0.020629113288731706,
+          "xyz_clean_minus_plus": [
+            -0.137786865234375,
+            -0.2162933349609375,
+            -0.1409912109375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.06699581553474965,
+          "rotation_rms": 0.013081133604755464,
+          "xyz_clean_minus_plus": [
+            -0.071868896484375,
+            -0.0203704833984375,
+            -0.05859375
+          ],
+          "early_gripper_commands": 4,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.18677403591365555,
+          "clipped_error": 0.18677403591365555,
+          "cosine": 0.5901552291544327
+        },
+        "start_to_16": {
+          "error": 0.1762668607745116,
+          "clipped_error": 0.1762668607745116,
+          "cosine": 0.8474487526554281
+        },
+        "lead32_to_16": {
+          "error": 0.13412963806224,
+          "clipped_error": 0.13412963806224,
+          "cosine": 0.8123257112350319
+        }
+      }
+    },
+    {
+      "case": "plus_t06_c1_v1_i08",
+      "task": 6,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.27727838664420806,
+          "rotation_rms": 0.04941189811051465,
+          "xyz_clean_minus_plus": [
+            -0.4644012451171875,
+            -0.101165771484375,
+            -0.04543304443359375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.10987484890915263,
+          "rotation_rms": 0.024972490914938434,
+          "xyz_clean_minus_plus": [
+            -0.06076812744140625,
+            -0.10926246643066406,
+            -0.1190185546875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.17017854479551353,
+          "rotation_rms": 0.03302032799437158,
+          "xyz_clean_minus_plus": [
+            -0.230255126953125,
+            -0.017910003662109375,
+            -0.1732635498046875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 3
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.24139943143976889,
+          "clipped_error": 0.24139943143976889,
+          "cosine": 0.5421406894323879
+        },
+        "start_to_16": {
+          "error": 0.16494476605443942,
+          "clipped_error": 0.16494476605443942,
+          "cosine": 0.8459441789777938
+        },
+        "lead32_to_16": {
+          "error": 0.12046769534953776,
+          "clipped_error": 0.12046769534953776,
+          "cosine": 0.7337960468437583
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c1_v0_i07",
+      "task": 7,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.07117847911004004,
+          "rotation_rms": 0.023045045224909366,
+          "xyz_clean_minus_plus": [
+            -0.12182235717773438,
+            -0.0061798095703125,
+            0.00881195068359375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.07219713419248655,
+          "rotation_rms": 0.014072794191307657,
+          "xyz_clean_minus_plus": [
+            0.009613037109375,
+            0.07232666015625,
+            0.086517333984375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.0575275952032946,
+          "rotation_rms": 0.00962439219091128,
+          "xyz_clean_minus_plus": [
+            0.06591796875,
+            0.06448745727539062,
+            0.012359619140625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.10377078663974244,
+          "clipped_error": 0.10377078663974244,
+          "cosine": -0.06182045798026189
+        },
+        "start_to_16": {
+          "error": 0.11765001803190756,
+          "clipped_error": 0.11765001803190756,
+          "cosine": -0.7311883529911767
+        },
+        "lead32_to_16": {
+          "error": 0.05774301341305118,
+          "clipped_error": 0.05774301341305118,
+          "cosine": 0.6046696954740166
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c1_v0_i08",
+      "task": 7,
+      "all_policies_failed": false,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.0312991900653711,
+          "rotation_rms": 0.004074222570436407,
+          "xyz_clean_minus_plus": [
+            -0.0373077392578125,
+            -0.0006866455078125,
+            0.037136077880859375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.07683160161641009,
+          "rotation_rms": 0.030750665848599094,
+          "xyz_clean_minus_plus": [
+            0.065460205078125,
+            0.053558349609375,
+            0.08331298828125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.06091903951151757,
+          "rotation_rms": 0.004869861586332291,
+          "xyz_clean_minus_plus": [
+            0.065460205078125,
+            0.01583576202392578,
+            0.07781982421875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.08010570656981951,
+          "clipped_error": 0.08010570656981951,
+          "cosine": 0.09839563024440702
+        },
+        "start_to_16": {
+          "error": 0.0659066532443091,
+          "clipped_error": 0.0659066532443091,
+          "cosine": 0.08063510015908737
+        },
+        "lead32_to_16": {
+          "error": 0.025786441795325996,
+          "clipped_error": 0.025786441795325996,
+          "cosine": 0.9507546189766213
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c1_v1_i07",
+      "task": 7,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.06074319389021658,
+          "rotation_rms": 0.03513227693545482,
+          "xyz_clean_minus_plus": [
+            -0.058879852294921875,
+            -0.065460205078125,
+            -0.0537872314453125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.12773739216242158,
+          "rotation_rms": 0.025381892312401733,
+          "xyz_clean_minus_plus": [
+            0.1563262939453125,
+            0.07598876953125,
+            -0.114898681640625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.09050168878328703,
+          "rotation_rms": 0.011933523041869294,
+          "xyz_clean_minus_plus": [
+            -0.00091552734375,
+            -0.000286102294921875,
+            -0.15106201171875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.15873743613869246,
+          "clipped_error": 0.15873743613869246,
+          "cosine": -0.37207404724383814
+        },
+        "start_to_16": {
+          "error": 0.0792063236246763,
+          "clipped_error": 0.0792063236246763,
+          "cosine": 0.5259735090662025
+        },
+        "lead32_to_16": {
+          "error": 0.10583264849951328,
+          "clipped_error": 0.10583264849951328,
+          "cosine": 0.5461941356751445
+        }
+      }
+    },
+    {
+      "case": "plus_t07_c1_v1_i08",
+      "task": 7,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.05357432330987388,
+          "rotation_rms": 0.017463870693531745,
+          "xyz_clean_minus_plus": [
+            -0.06900787353515625,
+            -0.01739501953125,
+            -0.05481719970703125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.1681518381606853,
+          "rotation_rms": 0.008496434016443653,
+          "xyz_clean_minus_plus": [
+            0.21480560302734375,
+            -0.0702667236328125,
+            -0.150146484375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.07492637114749022,
+          "rotation_rms": 0.01199420973973685,
+          "xyz_clean_minus_plus": [
+            0.031585693359375,
+            -0.007853507995605469,
+            -0.1201629638671875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.18586327843036618,
+          "clipped_error": 0.18586327843036618,
+          "cosine": -0.22032945778805035
+        },
+        "start_to_16": {
+          "error": 0.0726259522449149,
+          "clipped_error": 0.0726259522449149,
+          "cosine": 0.40631505023033493
+        },
+        "lead32_to_16": {
+          "error": 0.11504690068080263,
+          "clipped_error": 0.11504690068080263,
+          "cosine": 0.7513083133040208
+        }
+      }
+    },
+    {
+      "case": "plus_t08_c1_v0_i07",
+      "task": 8,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.039412464678862905,
+          "rotation_rms": 0.0037142224318717667,
+          "xyz_clean_minus_plus": [
+            0.044403076171875,
+            0.020112991333007812,
+            -0.04337310791015625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.07420474344946595,
+          "rotation_rms": 0.012734875699395461,
+          "xyz_clean_minus_plus": [
+            0.074615478515625,
+            0.10016441345214844,
+            -0.007781982421875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.05413962645043345,
+          "rotation_rms": 0.010401107870047178,
+          "xyz_clean_minus_plus": [
+            0.04268646240234375,
+            0.0487518310546875,
+            0.06591796875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.056112508696547124,
+          "clipped_error": 0.056112508696547124,
+          "cosine": 0.6938115807790151
+        },
+        "start_to_16": {
+          "error": 0.06587086632144719,
+          "clipped_error": 0.06587086632144719,
+          "cosine": 0.0028001429498626953
+        },
+        "lead32_to_16": {
+          "error": 0.05580813038233345,
+          "clipped_error": 0.05580813038233345,
+          "cosine": 0.6531465804829739
+        }
+      }
+    },
+    {
+      "case": "plus_t08_c1_v0_i08",
+      "task": 8,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.03834146509687188,
+          "rotation_rms": 0.017090201503136015,
+          "xyz_clean_minus_plus": [
+            -0.0304412841796875,
+            0.00835418701171875,
+            -0.057849884033203125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.104949747070398,
+          "rotation_rms": 0.011446021207590426,
+          "xyz_clean_minus_plus": [
+            0.1265716552734375,
+            0.0757598876953125,
+            0.1050567626953125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.04885009926818787,
+          "rotation_rms": 0.01566943923941162,
+          "xyz_clean_minus_plus": [
+            0.03078460693359375,
+            0.050296783447265625,
+            0.0455474853515625
+          ],
+          "early_gripper_commands": 2,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.136603620655804,
+          "clipped_error": 0.136603620655804,
+          "cosine": -0.7790345160601486
+        },
+        "start_to_16": {
+          "error": 0.07704062101373926,
+          "clipped_error": 0.07704062101373926,
+          "cosine": -0.6418611951847324
+        },
+        "lead32_to_16": {
+          "error": 0.07064428998409202,
+          "clipped_error": 0.07064428998409202,
+          "cosine": 0.9257423181011607
+        }
+      }
+    },
+    {
+      "case": "plus_t08_c1_v1_i07",
+      "task": 8,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.049868453451811186,
+          "rotation_rms": 0.002911116720859738,
+          "xyz_clean_minus_plus": [
+            0.05710601806640625,
+            0.021915435791015625,
+            -0.059051513671875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.07858090028127564,
+          "rotation_rms": 0.01438101536767398,
+          "xyz_clean_minus_plus": [
+            0.106658935546875,
+            0.07882118225097656,
+            -0.0164794921875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.06496818069419125,
+          "rotation_rms": 0.0070978810687595826,
+          "xyz_clean_minus_plus": [
+            0.06557464599609375,
+            0.048065185546875,
+            0.076904296875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.052187244051629375,
+          "clipped_error": 0.052187244051629375,
+          "cosine": 0.7737287853672705
+        },
+        "start_to_16": {
+          "error": 0.08036901530626485,
+          "clipped_error": 0.08036901530626485,
+          "cosine": 0.02698516709454342
+        },
+        "lead32_to_16": {
+          "error": 0.061893480033460756,
+          "clipped_error": 0.061893480033460756,
+          "cosine": 0.6362034954671452
+        }
+      }
+    },
+    {
+      "case": "plus_t08_c1_v1_i08",
+      "task": 8,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.044058514862487096,
+          "rotation_rms": 0.017103306230307324,
+          "xyz_clean_minus_plus": [
+            -0.00640869140625,
+            0.007953643798828125,
+            -0.07513046264648438
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.11176122944850635,
+          "rotation_rms": 0.010047487364760176,
+          "xyz_clean_minus_plus": [
+            0.150146484375,
+            0.0716400146484375,
+            0.0972747802734375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.05211859368803351,
+          "rotation_rms": 0.015876864559147063,
+          "xyz_clean_minus_plus": [
+            0.05069732666015625,
+            0.05218505859375,
+            0.0341033935546875
+          ],
+          "early_gripper_commands": 3,
+          "missed_gripper_commands": 0
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.13978807836560833,
+          "clipped_error": 0.13978807836560833,
+          "cosine": -0.5270193188660096
+        },
+        "start_to_16": {
+          "error": 0.07925076949348571,
+          "clipped_error": 0.07925076949348571,
+          "cosine": -0.4057546605245047
+        },
+        "lead32_to_16": {
+          "error": 0.07291949233330532,
+          "clipped_error": 0.07291949233330532,
+          "cosine": 0.947233126088982
+        }
+      }
+    },
+    {
+      "case": "plus_t09_c1_v0_i07",
+      "task": 9,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.13523158166119595,
+          "rotation_rms": 0.009376198463758421,
+          "xyz_clean_minus_plus": [
+            0.2289104461669922,
+            -0.01499176025390625,
+            -0.0148773193359375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.2176017644535223,
+          "rotation_rms": 0.022057202695052326,
+          "xyz_clean_minus_plus": [
+            -0.23838043212890625,
+            0.042514801025390625,
+            -0.28472900390625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.1743148695453259,
+          "rotation_rms": 0.010449681434482428,
+          "xyz_clean_minus_plus": [
+            -0.1446533203125,
+            0.17955780029296875,
+            -0.1879119873046875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 3
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.3145557398831871,
+          "clipped_error": 0.3145557398831871,
+          "cosine": -0.5931950288718897
+        },
+        "start_to_16": {
+          "error": 0.2645883185831131,
+          "clipped_error": 0.2645883185831131,
+          "cosine": -0.4827373646631492
+        },
+        "lead32_to_16": {
+          "error": 0.11491969569930174,
+          "clipped_error": 0.11491969569930174,
+          "cosine": 0.8600685833233155
+        }
+      }
+    },
+    {
+      "case": "plus_t09_c1_v0_i08",
+      "task": 9,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.042821718448146515,
+          "rotation_rms": 0.00973755762237059,
+          "xyz_clean_minus_plus": [
+            0.06975173950195312,
+            -0.0008296966552734375,
+            -0.022487640380859375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.11258326580764044,
+          "rotation_rms": 0.023026200463889368,
+          "xyz_clean_minus_plus": [
+            0.016021728515625,
+            0.10700225830078125,
+            -0.1494598388671875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.11361927718625044,
+          "rotation_rms": 0.01501026642909077,
+          "xyz_clean_minus_plus": [
+            -0.08056640625,
+            0.06643295288085938,
+            -0.1627349853515625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 1
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.10741994926165152,
+          "clipped_error": 0.10741994926165152,
+          "cosine": 0.3246106238787272
+        },
+        "start_to_16": {
+          "error": 0.1266625288964758,
+          "clipped_error": 0.1266625288964758,
+          "cosine": -0.1422038687293193
+        },
+        "lead32_to_16": {
+          "error": 0.06453016807931336,
+          "clipped_error": 0.06453016807931336,
+          "cosine": 0.8448124462380953
+        }
+      }
+    },
+    {
+      "case": "plus_t09_c1_v1_i07",
+      "task": 9,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.08237486767961173,
+          "rotation_rms": 0.03097630114112861,
+          "xyz_clean_minus_plus": [
+            0.13092041015625,
+            0.013818740844726562,
+            0.051670074462890625
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.22219797864430776,
+          "rotation_rms": 0.022798166288357024,
+          "xyz_clean_minus_plus": [
+            -0.2698516845703125,
+            0.15941619873046875,
+            -0.2098846435546875
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.21514507300396965,
+          "rotation_rms": 0.031108122875081055,
+          "xyz_clean_minus_plus": [
+            -0.2696514129638672,
+            0.2094268798828125,
+            -0.131378173828125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 3
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.29215211085393217,
+          "clipped_error": 0.29215211085393217,
+          "cosine": -0.8242540317783736
+        },
+        "start_to_16": {
+          "error": 0.2812220184376893,
+          "clipped_error": 0.2812220184376893,
+          "cosine": -0.7576182051812932
+        },
+        "lead32_to_16": {
+          "error": 0.0675644244439894,
+          "clipped_error": 0.0675644244439894,
+          "cosine": 0.9690748639872356
+        }
+      }
+    },
+    {
+      "case": "plus_t09_c1_v1_i08",
+      "task": 9,
+      "all_policies_failed": true,
+      "phases": {
+        "start": {
+          "xyz_rms": 0.06556340232707955,
+          "rotation_rms": 0.01206008276497077,
+          "xyz_clean_minus_plus": [
+            -0.06099700927734375,
+            -0.023603439331054688,
+            0.038166046142578125
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead32": {
+          "xyz_rms": 0.09305289960792129,
+          "rotation_rms": 0.009507611427247212,
+          "xyz_clean_minus_plus": [
+            -0.06214141845703125,
+            0.09767532348632812,
+            -0.0970458984375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 0
+        },
+        "lead16": {
+          "xyz_rms": 0.1526177520142873,
+          "rotation_rms": 0.027652648940414012,
+          "xyz_clean_minus_plus": [
+            -0.157012939453125,
+            0.025920867919921875,
+            -0.2108001708984375
+          ],
+          "early_gripper_commands": 0,
+          "missed_gripper_commands": 1
+        }
+      },
+      "transfers": {
+        "start_to_32": {
+          "error": 0.10977053825561914,
+          "clipped_error": 0.10977053825561914,
+          "cosine": -0.1939700443617482
+        },
+        "start_to_16": {
+          "error": 0.15681279834393197,
+          "clipped_error": 0.15681279834393197,
+          "cosine": 0.04600205891781063
+        },
+        "lead32_to_16": {
+          "error": 0.09522641437175071,
+          "clipped_error": 0.09522641437175071,
+          "cosine": 0.8207187695840024
+        }
+      }
+    }
+  ],
+  "archive_hashes": {
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t00_i07/actions.npy": "962118354c8038a47f24e9bede29bba5c70650410750fd3a475823a634e3d906",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t00_i07/canonical_start_guard.json": "bd05d255cec79bffe457ec5ee7613afd4f4a6f0286d5355978d3dd5194753e35",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t00_i08/actions.npy": "bc7563393e582d4b5871ed8cb2edced44cd11b09748f19ab0047b538b3263c30",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t00_i08/canonical_start_guard.json": "e07732f7f658161409f2bb177330d73bae25f3da2da99681a30890d440d17f17",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t01_i07/actions.npy": "4f77807694e0a75d9587a6840c6b10eec8d6d1c5b3b2822d99f2ea0d3909b094",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t01_i07/canonical_start_guard.json": "a566db30968b96c881a25117d500a0b82544020518f789099ab3709a24824376",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t01_i08/actions.npy": "0eece58da6e689910434dc161e3c07d3e8ba5b6cd3ba1ee85a4610d912b323eb",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t01_i08/canonical_start_guard.json": "21ebe3bd8c981f05d31f6e593f1409a13420f0088e368267ef372a306682f333",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t02_i07/actions.npy": "f10f46b4680501c39e8344e29a37071e2499166da88f201b217e4e30eef258e4",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t02_i07/canonical_start_guard.json": "ac8a446cc41f68b469a872e2c85ba6e7b9cd63947c0333353f445b38f1acf805",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t02_i08/actions.npy": "efacdc934bc9d2f1c5b5c9df15e20595280477cb179c6bd08f9e5507ec433872",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t02_i08/canonical_start_guard.json": "e76a835cd9482df1b5362b74dd7a63e2af2543cf527a77eea15d5dda706567a6",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t03_i07/actions.npy": "b92dcf543f7e4fff49fd47bba6f00eeb658c42c8a29509258e78ff1bf93671f6",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t03_i07/canonical_start_guard.json": "39b663aee0042bf3ccd07dd413ece2c471f8e29d40b608a3c7e290387298a5cb",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t03_i08/actions.npy": "7b433afa7988ee67505632e043f796e751321174c4bddcceec521e7640310cd4",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t03_i08/canonical_start_guard.json": "e7f8cd2d75c9c16b1b9653ca0f7a4c7d47388447f8e226c133121ec8b33029c5",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t04_i07/actions.npy": "bd67e8c33aba1f1f92a4d628f91c215c8455010f772d6867680af4de6ca78cc3",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t04_i07/canonical_start_guard.json": "6b83bdaf9824959163d7146b14edca8085cfbfb70ed78662782cb0fef865ad67",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t04_i08/actions.npy": "4736e1bf5541d4c0bac47e7faf099ad3e2ffc71f0aa085e12e656b94eb72a2d5",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t04_i08/canonical_start_guard.json": "cfcc21b1862a7805ad49afbc406f5faaef6cf0af0ab4d250d6f8714299e985ef",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t05_i07/actions.npy": "8129ec74ac131c231c8ab17bdb6821c69c6186c5fe199b8ebdd723aa250a5356",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t05_i07/canonical_start_guard.json": "642d20f509544e7d8ced09778bef5650c84fce5c7504188281d1c5a628a80c1a",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t05_i08/actions.npy": "058b6f8e8c2ef5386b43cadf06d11e41cf9a760562c70fda9be5d5db34dbac60",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t05_i08/canonical_start_guard.json": "b8940966d9c2b64ffc5cd841a98477da204c11efd9bab5723c73c974b6871a02",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t06_i07/actions.npy": "66c31760aa9fed29d2963d4db60d42c8d79ba391c42f53a67c08e7a6e0e85361",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t06_i07/canonical_start_guard.json": "51d6644615cd9fa3715e74d769acad3d4eba27af87d9fd7bcb9202ff21495c44",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t06_i08/actions.npy": "436077c2bd0171c65f3fd690bcd69210e6d59672dac4668940e256b0059f5f58",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t06_i08/canonical_start_guard.json": "7ea496b8c9e593c29f8bd745694f5b7ee8740b0165b752dabf37cdeed72f1e77",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t07_i07/actions.npy": "26117857178eac9563992e791cf0081be7684f78f1ff88fd6d4cd8faeb64a9a4",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t07_i07/canonical_start_guard.json": "5c40088f42e28d3929aaf76e56d650262274e8e8c1b5bb2d46dcfce1f778fab0",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t07_i08/actions.npy": "d853c167a31769bace4cb64a210cd520110d4e313dea8502d749326a6bad72dc",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t07_i08/canonical_start_guard.json": "552f08fbf41298b04495bc3ba17c2814f29701de6c5b0bf4e8a1df14e12b110b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t08_i07/actions.npy": "eae6197e9547a3118dc2bead350aabf51252b472aac09b6cbd7e6c273b0130ea",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t08_i07/canonical_start_guard.json": "ef8c2548de147caea87e9688626b9e4875348c4ef7c7b6c9a98760eecc6dc59f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t08_i08/actions.npy": "e12b7267461be722d368a55939a12d755623406ffc3ed001f9645045f48760bc",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t08_i08/canonical_start_guard.json": "cbb9b055d0d4cef7f84ccf3329d9de455d57873d495ece93e697a77516fe8f9c",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t09_i07/actions.npy": "da297ae3e6eb5b98fa04c59b6b75a3d8b396b9de7da836b3073d5d61b9307f1b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t09_i07/canonical_start_guard.json": "e36e00c12f347bf11988e3d943062fc8282d2541384d32305bdfc9007fc5564b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t09_i08/actions.npy": "8c379733ef91da449482156c8f3bd627413b3b94f74d1027f3fa67b4f1ab9df4",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/clean/clean_t09_i08/canonical_start_guard.json": "70cd2a2feae2da3afb9bedb5766b1d00c2d7d7ba386a95ed14e9634f4e037548",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v0_i07/actions.npy": "11295a65f79d0e6871eba58388be1878b51d89c5605ca25637d6a23411104c1f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v0_i07/canonical_start_guard.json": "e5dc2576b60ea1cc3f8b54d5698b782b45ee9cc3e9e3b4aba5dcf657d013a05e",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v0_i08/actions.npy": "b1b71e28b4cb7aa79241ef82da69102cd171037b1a18b5897ed65998bbce4afc",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v0_i08/canonical_start_guard.json": "5567bb5c807bc9d9a77e9e23237b5a1aa800481953a466fed589032aa30c87a4",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v1_i07/actions.npy": "b75dfdfba675670d1477cac2addefe2f178cafa4e63958c65e408d425b5144ba",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v1_i07/canonical_start_guard.json": "d37d3966a801feb781631649f2033a10c9e2d3636d8e27153141027ed5bd3086",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v1_i08/actions.npy": "f6aaabe2c53dfdeaabea2fb30a9738838457e3d773a31260461d213777ef0fec",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t00_c1_v1_i08/canonical_start_guard.json": "261098ac8d8141c5ee51ddb01d8196648cb546b7a671c2658844083d2ed651a1",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v0_i07/actions.npy": "7189a179988b918e9ec7845684ede13b1da98940247a7c12a532f40c1a5de01b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v0_i07/canonical_start_guard.json": "18c8883c9d5299b368c1220c2ac2c8b34d24555c4a030a12c00fa8486d9c6ae2",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v0_i08/actions.npy": "e17a919d511f65bda23945329c40e0eda32ad697a6b52580a986623ac07c6d05",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v0_i08/canonical_start_guard.json": "811486a4f4cc743e9be94a17761f32976e5e9ed42a8ad9821a5ab322e2ab964b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v1_i07/actions.npy": "dc9b24d5b2a986d1f19a44daa2e4882dc4c0eb2aff41d0605c4299b48f57987e",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v1_i07/canonical_start_guard.json": "a246dd65430da3819698e3881669d55ef5c59d1971b79e2337af6aabb4a1356d",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v1_i08/actions.npy": "1cbcb35a53e54129eea8087a639522ba1ddd2b645c96881489ffaabfdf954b30",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t01_c1_v1_i08/canonical_start_guard.json": "8cfbe8a07c8d3c1f42153b3dab112e9bd268623a525f6c71b44b16b1c9b84736",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v0_i07/actions.npy": "5a6a2c482457172d70cbbd90a010fb4eb5756d2747b97e2388bb501882c111a9",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v0_i07/canonical_start_guard.json": "893efcefa6eb53d03896e45940869037e26c23b9d8862a4cf6bd2c39161813c4",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v0_i08/actions.npy": "b0da68b1bb6181f64fef741bae535d822f755cbfd8de2651b41bc19ccf88b94f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v0_i08/canonical_start_guard.json": "a20c55ed94fa123040d5b20aa8dada0319f87527c98978cc8e60f357b6dab7f2",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i07/actions.npy": "a8ed43316b6e7a0db3d7a9b408c39be18af58c0f67770672c00e9f777d90538f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i07/canonical_start_guard.json": "6965a94b743264400b53a3d3b9631a3743a886a01f1d2a337b6814d553380779",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i08/actions.npy": "a96bd53185f33dc3c8ea687b9c836e05fbf9f67353997bdf66b6a0ae7e1198ea",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t02_c1_v1_i08/canonical_start_guard.json": "e1780f2f40d4d374cad0abe4ccad2201faeadfdb1967eedcb52b155b9595374f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v0_i07/actions.npy": "02c2a32b46dfc766079e67047653554af3a845ef3a1402ca0439b6c2f67e15b3",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v0_i07/canonical_start_guard.json": "19b110d0922a7cb92877c21170844873c7f019e93bde7657a5e5e3e42d781f5f",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v0_i08/actions.npy": "46574284c1952f2dbaebbcbe96b75d64c54f3245aa0ae4f7a267d42b16665638",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v0_i08/canonical_start_guard.json": "c5bb35e4ff734e06662c615a4c0dd446e8d5e9c2ab33a60bc6f0cbab81d486d0",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v1_i07/actions.npy": "5d3f9dad968925e5a103aa9281042919a465c229e5d8b7dd09e88f65d1b19eea",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v1_i07/canonical_start_guard.json": "1e6e6c25f145c1260f0ca9c6ea03a5d1482da95a030d67be2bd9b9280a186cf7",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v1_i08/actions.npy": "4ee0d5378a6d3c70d3c1bcf88e0f5507b6e626330621f2c246765e0cde160ad7",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t03_c1_v1_i08/canonical_start_guard.json": "43733d9f25769a12def2245bd1fc2605bb9b9b49831b4f281b567fc0200e860d",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v0_i07/actions.npy": "65604eabc3f99914f61c6f7a8bb9bc6a28f29d3c6ca3b9b49e1212fab270a7cd",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v0_i07/canonical_start_guard.json": "0fa2290b1db7961d7173b35a39d3c4dbd85e913385f7754db62e8c247b20b5b5",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v0_i08/actions.npy": "7bdbbed86da64b9aa947dec7bb3b5c446ffd4b35af7c3c3ef8f01a0449da3e32",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v0_i08/canonical_start_guard.json": "b10f17ed2d946b7ed211322d9b715525d88e739282bda95ed0f781b3ee2f95e3",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v1_i07/actions.npy": "391b2786e09b56fbd00c9836de9aa0b07edd7f8c96610eb76b8678a47c3ef6d1",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v1_i07/canonical_start_guard.json": "443afcbfac2e5d63b581b70ef4fdd73bd8749fc9348409cb6768db9f56d67ae7",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v1_i08/actions.npy": "ed19d31a9c939a49465d18a9200cdd9736a760c6fb72a034d777fcd88157ed65",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t04_c1_v1_i08/canonical_start_guard.json": "ebeaae3408b9169a6ba26914793f87ac39c734efe179d37d924629a4f8d8bf45",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v0_i07/actions.npy": "6fb8ab4088620e3ba95487f8e81869d2f46c5d857f966227b539df60aa0d4110",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v0_i07/canonical_start_guard.json": "d0f828455db5f928635b5560217aadb8b8c07c73abdf33e4f79aa79d341c7c72",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v0_i08/actions.npy": "838c2c3aa59b04ebc2fa2bc3bc9d961e4c35f6e3ae02e7205f8866e941a40eda",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v0_i08/canonical_start_guard.json": "d2620b8ec35e9e7b6d874510632dad78fb7d98f729091b779ef62880e86fff67",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v1_i07/actions.npy": "e05421190f3f80d8baf50dcd29829544c92cea3d2786938d5dde07d5b13523fb",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v1_i07/canonical_start_guard.json": "51d4cb4b4851f307b81625d594ed1f84b4f7c50bafef43b4c38442c4fdd6f877",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v1_i08/actions.npy": "99a895cdbfcefa93d678c5a93ce07479d531a5c77e812df15f9d55fdf619f0f2",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t05_c1_v1_i08/canonical_start_guard.json": "74cc5b2cc33f5271fa3cefb4162ce16971d99236cfa27a021092e9915510710c",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v0_i07/actions.npy": "5b6d92b2e193f8a805e185aa19246a4d8850a57a82a6344c682624bb195ae7a5",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v0_i07/canonical_start_guard.json": "8e9ca0310a1fe7e1740e725c78f9d24e2da56024b6eb29612a3f3f30a52ce1b1",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v0_i08/actions.npy": "0beb6327126332502fe7e6dc311e8932209bff690e74cee0f29fdb7bec1c2eaf",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v0_i08/canonical_start_guard.json": "c7976347b1ba98958955ab5125f40d572d5245770c238f966defce771f570552",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v1_i07/actions.npy": "19ed154dc68071336995a96952f54d1ef45f586b44e3beac2f299bcb23b8b301",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v1_i07/canonical_start_guard.json": "d071e9274c8727f7cadc3aa826aecaf5e0efb71a985688ecd2f2802f7785222b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v1_i08/actions.npy": "b8b61ad4077d98c3e4d28d5ec954c129698e7304accabe4487fe2a1243449b71",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t06_c1_v1_i08/canonical_start_guard.json": "fa7ad7384adaebc496db05706923498d6959c6ab73b79a07e9615f37516a5f22",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v0_i07/actions.npy": "f31445939d6d0c1caee810856894943493272ea53cce8bef91547a484a429505",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v0_i07/canonical_start_guard.json": "2825d16e0e38b858124f9fe246beabc0426d002cd58ce21a05cebcc8572caa5a",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v0_i08/actions.npy": "f3851fe317b8951bf2dcf8e8efbf0752463a1f9786b2af36a5de0a6ecf407404",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v0_i08/canonical_start_guard.json": "5ce916ad853aa7e8eeebde3382770267b6fb6ab5c8dd4d60533049e898433e0c",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v1_i07/actions.npy": "cde928aa30b8e912ff518fde5f8cb3e11b98913c280a475beb29e84a5e60cb1c",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v1_i07/canonical_start_guard.json": "efb12c63ed708a1a19211c2ecb8ff624afcfeea4ecce49afe475432de12f9de7",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v1_i08/actions.npy": "e9586f6f2b21c28b6f2e1539565c765e1dfbcb840619013bb21d91a19359c0f3",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t07_c1_v1_i08/canonical_start_guard.json": "acf37a5bc7b39834262aecac19dab180ed1fafedf03e81a7db2c19b612e9b28a",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v0_i07/actions.npy": "585b5869d869d0fdbbab3292e21db7741e1fb0e3979746d30bdc03424532f972",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v0_i07/canonical_start_guard.json": "a41395443faa2c94614d981b52948437d1c042740ec48f7779ca22bb37517a67",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v0_i08/actions.npy": "79cf9716f51a26707362fd5441eed1c7bc8aeddf7ff7f26585592413463b6a29",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v0_i08/canonical_start_guard.json": "752f1eea8b2d60d32af24e7b385f1f3462ce21469bafedded5e8ce8669c6353b",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v1_i07/actions.npy": "4961059e306c6f3e54056f057d46ce279598dc13c840f8cafbbeae6caceecc46",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v1_i07/canonical_start_guard.json": "6598baf9ab0242fa59b3bfd363aaeb342f8da6ae4c865d7c7233d6358cb199fb",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v1_i08/actions.npy": "fbbc476ef32c45605e4f9bb3ee7faccc181f8816a24958932d919daae832bdb4",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t08_c1_v1_i08/canonical_start_guard.json": "b3cdbbc6b9804858f2e87b4f8132da5d7def930630c6918bae3b6514b3523570",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v0_i07/actions.npy": "ad353e5704e17243af689c413422a64877f5c9679d4b5ed1d3027095120bde21",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v0_i07/canonical_start_guard.json": "28dc1b63519ae7a46958431022586f3a2946facfe989c8992023a928e3d18b32",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v0_i08/actions.npy": "00eb7215193f1a7c45ed3d246b7d199cfe7ab354e66540f9a61e3f8113aac16e",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v0_i08/canonical_start_guard.json": "5c092759a9af0550a43a0aa2dcd4e5f2d7ec9a46323561f1d0a1debfd7d850ce",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v1_i07/actions.npy": "37f2a421042d4a3359e8a33c4c4d62642f757f4c89a2eff9d35db99ba8b7792d",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v1_i07/canonical_start_guard.json": "09b190a6501f4413a1cd6aa1868e2d382028ad849a62b022ff1d066e51423427",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v1_i08/actions.npy": "964ee4552f33eb2883a25e1f5e2019b7b10972ccfcd840b009021e8f13df7bf0",
+    "/path/to/shared/assets/cosmos_visual_alignment/v184_query_free_wrist_policy/evaluation/rollouts/plus/plus_t09_c1_v1_i08/canonical_start_guard.json": "9e0181103d26105f582cd8a89c5426a87044e6f03520c89a3c84fb8a7e2b5024"
+  },
+  "models_updated": 0,
+  "new_scored_rollouts": 0
+}

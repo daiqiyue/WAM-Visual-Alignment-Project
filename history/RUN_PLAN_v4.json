@@ -1,0 +1,72 @@
+{
+  "updated_UTC": "2026-10-28T02:31:41.163925+00:00",
+  "v3_training_complete": 21,
+  "v3_formal_models_complete": 22,
+  "v3_valid_episodes": 3278,
+  "v3_final_no_rerun": true,
+  "v3_final_exposed_for_v4": true,
+  "GPU_hours_actual": 0.40027777777777773,
+  "GPU_hours_soft_cap": 10,
+  "GPU_hours_requested_upper_bound": 4.416666666666667,
+  "Slurm": {
+    "6633627": {
+      "Slurm_state": "COMPLETED",
+      "elapsed_seconds": 529,
+      "node": "compute-node"
+    },
+    "6633685": {
+      "Slurm_state": "COMPLETED",
+      "elapsed_seconds": 323,
+      "node": "compute-node"
+    },
+    "6633686": {
+      "Slurm_state": "COMPLETED",
+      "elapsed_seconds": 133,
+      "node": "compute-node"
+    },
+    "6633687": {
+      "Slurm_state": "COMPLETED",
+      "elapsed_seconds": 125,
+      "node": "compute-node"
+    },
+    "6633784": {
+      "Slurm_state": "COMPLETED",
+      "elapsed_seconds": 198,
+      "node": "compute-node"
+    },
+    "6633785": {
+      "Slurm_state": "COMPLETED",
+      "elapsed_seconds": 133,
+      "node": "compute-node"
+    }
+  },
+  "same_state_replay": {
+    "status": "completed",
+    "completed_pairs": 30,
+    "valid_pairs": 30
+  },
+  "completed_model_diagnostics": [
+    "alignment/v4/outputs/diagnostics/agra_cosmos/6633687",
+    "alignment/v4/outputs/diagnostics/continued_baseline/6633686",
+    "alignment/v4/outputs/diagnostics/robustwam_cosmos/6633785",
+    "alignment/v4/outputs/diagnostics/frozen_video_baseline/6633685",
+    "alignment/v4/outputs/diagnostics/svam_cosmos/6633784"
+  ],
+  "failed_model_diagnostics": [],
+  "fixed_visual_reviews_completed": 26,
+  "fixed_visual_reviews_planned": 26,
+  "new_policy_training_started": false,
+  "mechanism_diagnostics_status": "completed",
+  "correction_decision": {
+    "status": "skip_new_training",
+    "decided_UTC": "2026-10-28T02:30:21.970884+00:00",
+    "only_candidate_considered": "agra_observed_target_only",
+    "new_policy_updates": 0,
+    "new_closed_loop_episodes": 0,
+    "reason": "No consistent future-target-specific failure was established: future versus action gradient directions are mixed in four windows, both current and future projector readouts trail their repeat-current reference, and slightly improved current hidden-state invariance does not reduce action sensitivity. Larger unweighted future gradients alone do not justify removing targets. End expansion and write the course report.",
+    "not_a_budget_exhaustion_stop": true,
+    "not_a_significance_seeking_stop": true,
+    "unresolved": "Current-target versus future-target causal contribution remains untested. The sole candidate can answer that attribution question later, but is not a supported robustness improvement now."
+  },
+  "v4_analysis_complete": true
+}

@@ -1,0 +1,89 @@
+{
+  "source": "alignment/v394_future_noise_symmetry/GPU_7242002/completed.json",
+  "source_sha256": "e7a39a365a88a985b0b71be49f533b9c1626c320a9a9292cbbd1246f3c2d3456",
+  "windows": 142,
+  "episodes": 71,
+  "metrics": [
+    "full eight commands",
+    "first four commands"
+  ],
+  "metric": "normalized continuous-action MAE",
+  "absolute": {
+    "native": [
+      0.01205062703092849,
+      0.012054461746881313
+    ],
+    "antithetic_future_flow": [
+      0.011863621587854393,
+      0.011848973294471645
+    ],
+    "independent_future_flow": [
+      0.011944018435725144,
+      0.011972434685420419
+    ]
+  },
+  "paired": {
+    "antithetic_vs_native": {
+      "relative_percent": [
+        -1.5518316399149912,
+        -1.7046671740679753
+      ],
+      "episode_bootstrap_95_percent": [
+        [
+          -2.492620016678368,
+          -0.6509576208226423
+        ],
+        [
+          -2.853427036847254,
+          -0.5850343260190851
+        ]
+      ],
+      "episode_wins": [
+        45,
+        39
+      ]
+    },
+    "independent_vs_native": {
+      "relative_percent": [
+        -0.8846725977804337,
+        -0.6804705442954861
+      ],
+      "episode_bootstrap_95_percent": [
+        [
+          -1.7606083260479144,
+          0.00877634748110843
+        ],
+        [
+          -1.6982394666441325,
+          0.407083705177706
+        ]
+      ],
+      "episode_wins": [
+        43,
+        42
+      ]
+    },
+    "antithetic_vs_independent": {
+      "relative_percent": [
+        -0.6731138963272154,
+        -1.0312137354912432
+      ],
+      "episode_bootstrap_95_percent": [
+        [
+          -1.603728730008459,
+          0.23639618822262834
+        ],
+        [
+          -2.1675314777949635,
+          0.019310258823273172
+        ]
+      ],
+      "episode_wins": [
+        39,
+        42
+      ]
+    }
+  },
+  "new_optimizer_updates": 0,
+  "new_closed_loop_scores": 0
+}
